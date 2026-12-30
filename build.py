@@ -245,7 +245,7 @@ def make_html(config_raw, cfg, version, index, files, en, b):
     html, n = re.subn(r"<title>.*?</title>", lambda m: "<title>%s</title>" % html_text(cfg["name"]), html, count=1)
     if not n:
         fail("src/index.html에 <title>이 없어요")
-    html, n = re.subn(r"<html\b([^>]*\blang\s*=\s*[\"'])[^\"']*([\"'][^>]*)>",
+    html, n = re.subn(r"(<html\b[^>]*\blang\s*=\s*[\"'])[^\"']*([\"'][^>]*)>",
                       lambda m: m.group(1) + html_text(cfg["lang"]) + m.group(2) + ">", html, count=1, flags=re.I)
     if not n:
         fail("src/index.html에 html lang 속성이 없어요")
