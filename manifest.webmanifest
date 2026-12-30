@@ -1,0 +1,13 @@
+{
+  "name": "Fashion Retail Management Academy",
+  "short_name": "Fashion Retail Academy",
+  "description": "Professional education for fashion retail management.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F8FB",
+  "theme_color": "#3b6ef5",
+  "icons": []
+}
