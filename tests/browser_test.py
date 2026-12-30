@@ -190,13 +190,24 @@ def home_ready(page):
     fits(page, "홈")
 
 
+def select_language(page, language):
+    home_ready(page)
+    if language == "ko":
+        page.locator('[data-go="settings"]').click()
+        page.locator('[data-lang="ko"]').click()
+        page.locator('[data-go="home"]').click()
+        home_ready(page)
+    expect(page.locator("html")).to_have_attribute("lang", language)
+
+
 # ---------------------------------------------------------------- 시험
 
-def test_full_path(open_page, example_url):
+@pytest.mark.parametrize("language", ["en", "ko"])
+def test_full_path(language, open_page, example_url):
     p = open_page(example_url)
     page = p.page
-    home_ready(page)  # 회사가 하나면 회사 고르기 없이 바로 학습 길
-    expect(page.locator('[data-lesson="1-1"]')).to_contain_text("지금")
+    select_language(page, language)  # 회사가 하나면 회사 고르기 없이 바로 학습 길
+    expect(page.locator('[data-lesson="1-1"]')).to_contain_text("Now" if language == "en" else "지금")
     page.locator("#now-start").click()
     play(page, load_lesson(EXAMPLE, "example-co", "1-1"))
     expect(page.locator(".done-screen h1")).to_contain_text("1-1")
@@ -205,7 +216,7 @@ def test_full_path(open_page, example_url):
     fits(page, "레슨 끝")
     page.locator("#done-next").click()
     home_ready(page)
-    expect(page.locator('[data-lesson="1-2"]')).to_contain_text("지금")
+    expect(page.locator('[data-lesson="1-2"]')).to_contain_text("Now" if language == "en" else "지금")
     expect(page.locator('[data-lesson="1-1"]')).to_have_attribute("data-status", "done")
     s = save_of(page)
     assert s["packs"]["example-co"]["completed_lessons"] == ["1-1"]
@@ -213,10 +224,11 @@ def test_full_path(open_page, example_url):
     assert p.errors == []
 
 
-def test_speak_flow(open_page, example_url):
+@pytest.mark.parametrize("language", ["en", "ko"])
+def test_speak_flow(language, open_page, example_url):
     p = open_page(example_url, clock=DAY1)
     page = p.page
-    home_ready(page)
+    select_language(page, language)
     page.locator("#now-start").click()
     lesson = load_lesson(EXAMPLE, "example-co", "1-1")
     play(page, lesson, stop_at_speak=True)
@@ -234,31 +246,35 @@ def test_speak_flow(open_page, example_url):
     page.wait_for_selector(".done-screen")
     page.locator("#done-next").click()
     home_ready(page)
-    expect(page.locator(".review-panel")).not_to_contain_text("오늘 복습 1장")
+    expect(page.locator(".review-panel h2")).to_have_text(
+        "Nothing to review today" if language == "en" else "오늘은 복습할 카드가 없어요")
     # 다음 날
     page.clock.set_fixed_time(DAY2)
     page.reload()
     home_ready(page)
-    expect(page.locator(".review-panel")).to_contain_text("오늘 복습 1장")
+    expect(page.locator(".review-panel h2")).to_have_text(
+        "1 card to review today" if language == "en" else "오늘 복습 1장")
     page.locator("#review-start").click()
     page.wait_for_selector(".speak-card")
     fits(page, "복습")
     page.locator("#flip").click()
     page.locator('.rate [data-rate="full"]').click()
     page.wait_for_selector(".done-screen")
-    expect(page.locator(".done-screen h1")).to_contain_text("복습 완료")
+    expect(page.locator(".done-screen h1")).to_have_text("Review done!" if language == "en" else "복습 완료!")
     page.locator("#done-next").click()
     home_ready(page)
-    expect(page.locator(".review-panel")).not_to_contain_text("오늘 복습 1장")
+    expect(page.locator(".review-panel h2")).to_have_text(
+        "Nothing to review today" if language == "en" else "오늘은 복습할 카드가 없어요")
     assert save_of(page)["stats"]["review_items"] == 1
     assert p.errors == []
 
 
-def test_customer_speak_has_four_step_labels(open_page, example_url, browser):
+@pytest.mark.parametrize("language", ["en", "ko"])
+def test_customer_speak_has_four_step_labels(language, open_page, example_url, browser):
     # 3-1의 고객 문의 카드를 오늘 복습할 것으로 넣은 저장
     p = open_page(example_url, clock=DAY1)
     page = p.page
-    home_ready(page)
+    select_language(page, language)
     save = save_of(page)
     save["packs"]["example-co"] = {"completed_lessons": ["1-1", "1-2", "3-1"], "current_lesson": None,
                                    "review": [{"lessonId": "3-1", "index": 5, "due": "2026-12-01", "step": 2, "streak": 0},
@@ -274,7 +290,8 @@ def test_customer_speak_has_four_step_labels(open_page, example_url, browser):
     assert [e["index"] for e in save_of(page)["packs"]["example-co"]["review"]] == [5]
     page.locator("#flip").click()
     tags = page.locator(".steps .step-tag")
-    expect(tags).to_have_text(["공감", "확인", "안내", "마무리"])
+    expect(tags).to_have_text(["Empathize", "Confirm", "Guide", "Close"] if language == "en" else
+                              ["공감", "확인", "안내", "마무리"])
     fits(page, "고객 문의 뒷면")
     assert p.errors == []
 
@@ -445,9 +462,10 @@ def test_english_ui(open_page, example_url):
     home_ready(page)
     # Fresh install on the Korean-locale browser still starts in English.
     assert page.evaluate("document.documentElement.lang") == "en"
-    expect(page.locator(".app-name")).to_have_text("Fashion Retail Management Academy")
+    expect(page).to_have_title("Fashion Retail Management Academy")
     expect(page.locator(".tabbar")).to_contain_text("Learn")
     page.locator('[data-go="settings"]').click()
+    expect(page.locator(".settings-screen .app-name")).to_have_text("Fashion Retail Management Academy")
     page.locator('[data-lang="en"]').click()
     expect(page.locator(".settings-screen h1")).to_have_text("Settings")
     page.locator('[data-go="home"]').click()
