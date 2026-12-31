@@ -7,7 +7,7 @@
       "title": "Standard Operating Procedures",
       "goal": "Follow a receiving checklist and handle an exception.",
       "summary": [
-        "Expected minus counted equals two missing. Recording 16 hides the shortage and 14 is the quantity present.",
+        "Keep expected and counted quantities on separate lines. Resolve the gap before accepting the delivery record.",
         "The shop requires a written record of the discrepancy and review.",
         "The carton listed 16 shirts. Two counts confirmed 14. I recorded a shortage of two for Lina’s review before posting."
       ],
@@ -142,7 +142,7 @@
       "title": "Productivity and Cost Control",
       "goal": "Compare output and labor cost without sacrificing quality.",
       "summary": [
-        "$90 ÷ 72 = $1.25. The old cost was $1.50. Twelve is the new hourly output, not a dollar cost.",
+        "Divide labor cost by pieces that passed inspection. Rework consumes time even when it adds no accepted units.",
         "Counting all 66 gives 11 per labor-hour, but only ten passed per labor-hour.",
         "Use accepted shirts per labor-hour and labor cost per accepted shirt. Our baseline is ten and $1.50. Keep the inspection rules the same."
       ],
@@ -277,7 +277,7 @@
       "title": "Managing High-Volume Store Operations",
       "goal": "Coordinate a rush while protecting safety and service.",
       "summary": [
-        "The queue improved but the hazard remains. A sales measure cannot establish that the floor is safe.",
+        "Name the person covering each essential task and agree on when the team will regroup.",
         "State the location, the responsible person and what must happen before reopening.",
         "The queue fell from eight to four after the second till opened. Jo is covering the wet fitting room. Keep it closed until Jo confirms safety and pass that on at handover."
       ],

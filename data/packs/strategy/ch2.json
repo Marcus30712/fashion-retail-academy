@@ -7,7 +7,7 @@
       "title": "Market Research",
       "goal": "Choose a sample that includes missed customers.",
       "summary": [
-        "An exit invitation reaches people who left without paying. More receipts would still miss them.",
+        "Include visitors who left without buying when investigating why shoppers walk away.",
         "People can decline and some visit times may remain underrepresented.",
         "Receipt surveys miss nonbuyers. Invite every fifth visitor leaving across shifts and ask who looked for shirts. Track refusals without names."
       ],
@@ -142,7 +142,7 @@
       "title": "Consumer Trends",
       "goal": "Distinguish rising interest from rising traffic.",
       "summary": [
-        "30 divided by 200 and 36 divided by 240 both give 15%. The larger counts reflect a larger sample too.",
+        "Compare the share of visitors showing interest across periods of different traffic.",
         "Requests increased from 20 to 30 to 36 even though the share fell and then stayed flat.",
         "Requests rose to 36, but their share fell from 20% to 15% and stayed there. Let’s collect more weeks before expanding the range."
       ],
@@ -277,7 +277,7 @@
       "title": "Competitive Analysis",
       "goal": "Compare competing offers on equal terms.",
       "summary": [
-        "Eastrail totals $52 for today. Its $46 option misses the deadline.",
+        "Include mandatory fees and match delivery timing before comparing offers.",
         "The comparison covers one size, item and collection date.",
         "For this size today Central costs $50 and Eastrail costs $52 with pickup. Tomorrow’s free option could change the result."
       ],

@@ -7,7 +7,7 @@
       "title": "Value-Based Pricing",
       "goal": "Compare value using a realistic wear estimate.",
       "summary": [
-        "A is $200 ÷ 40. B is $280 ÷ 80. Comparing purchase prices alone omits care.",
+        "Divide the purchase and expected care costs by realistic wears. Try a lower wear count to test the estimate.",
         "The same $280 spread across 40 wears gives $7.",
         "At 80 wears B costs about $3.50 each time including care. At 40 wears that doubles to $7, so your routine matters."
       ],
@@ -20,7 +20,7 @@
           }
         },
         {
-          "say": "Across two years Kim expects to wear jacket A 40 times and jacket B 80 times. A costs $160 plus $40 care. B costs $220 plus $60 care. Divide each combined cost by its own expected wears. Ignore resale. Kim’s $240 cap applies to the purchase today.",
+          "say": "Across two years Kim expects to wear jacket A 40 times and jacket B 80 times. A costs $160 plus $40 care. B costs $220 plus $60 care. Divide each combined cost by its own expected wears. Ignore resale. Kim’s $240 cap applies to the purchase today.\n\nCost per wear = (purchase price + expected care costs) ÷ expected wears. Compare the same period for both garments and explain which costs you included.",
           "src": {
             "id": "lane",
             "loc": "26-1 · Shift brief"
@@ -142,7 +142,7 @@
       "title": "Price Perception",
       "goal": "Compare complete prices for the same need.",
       "summary": [
-        "C totals $230. B totals $220. The lower initial tag can draw attention away from the extra fee.",
+        "Include required alterations and fees on both sides of a price comparison.",
         "At $200 the unaltered C is $20 below B.",
         "With sleeve work C comes to $230. B includes it at $220, saving $10 if you need the adjustment."
       ],
@@ -277,7 +277,7 @@
       "title": "Protecting Product Value",
       "goal": "Respond to a discount request transparently.",
       "summary": [
-        "The offer is limited to scarves. A review addresses the confusing display without inventing urgency or terms.",
+        "Explain the current terms and offer an affordable alternative within your authority.",
         "The same placement could confuse another shopper.",
         "I see why that sign was confusing. It covers marked scarves. The jacket is $220. I can ask our lead to review the sign or show you another option."
       ],

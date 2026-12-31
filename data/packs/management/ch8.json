@@ -7,7 +7,7 @@
       "title": "Leadership Fundamentals",
       "goal": "Model accountability after a mistake.",
       "summary": [
-        "Acknowledging the report encourages others to speak up and helps everyone find the correct sheet.",
+        "Explain what went wrong, who will repair it and how the team can check the fix.",
         "Responsibility can include arranging a second check.",
         "I sent yesterday’s sheet. Thank you for catching it, Jo. Use today’s approved file and I’ll verify dates before sending future updates."
       ],
@@ -142,7 +142,7 @@
       "title": "Conflict Management",
       "goal": "Resolve a routine task disagreement fairly.",
       "summary": [
-        "Explicit roles resolve the ambiguity that left the desk empty.",
+        "Agree on the service priority before dividing disputed tasks. Check that each person knows their role.",
         "Each person needs a chance to explain their understanding.",
         "Jo owns pickup at two and Min is backup. Please confirm the rota together. We’ll check the handoff tomorrow."
       ],
@@ -277,7 +277,7 @@
       "title": "Building a High-Performance Culture",
       "goal": "Lead a weekly review that rewards learning.",
       "summary": [
-        "Misses fell to 15%, but the six-minute wait exceeded the four-minute limit. A second trial can test a better schedule.",
+        "Review the side effects of a successful change. Faster size checks can still leave checkout understaffed.",
         "Availability met the goal. Checkout waits exceeded the limit by two minutes.",
         "Thanks, Jo. Misses fell to 15%, but waits reached six minutes. Jo will try quieter times and we’ll review both figures next Friday."
       ],
@@ -290,7 +290,7 @@
           }
         },
         {
-          "say": "Jo’s size checks reduced misses from 8 in 20 to 3 in 20. Average checkout waits grew from two minutes to six. The team agreed to keep waits at or below four minutes. Lina thanks Jo and proposes moving checks outside the rush for one week.",
+          "say": "During Jo’s size checks, misses fell from 8 in 20 to 3 in 20. Average checkout waits grew from two minutes to six. The team agreed to keep waits at or below four minutes. Lina thanks Jo and proposes moving checks outside the rush for one week.\n\nThe two results changed during the same trial. Other factors may have affected the queue. Record staffing and traffic in the next test.",
           "src": {
             "id": "lane",
             "loc": "23-3 · Shift brief"

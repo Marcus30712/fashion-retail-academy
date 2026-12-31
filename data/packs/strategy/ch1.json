@@ -7,7 +7,7 @@
       "title": "Competitive Advantage",
       "goal": "Identify a service advantage worth testing.",
       "summary": [
-        "Fast collection fits the need and uses an existing skill. There is no evidence for the price or tailoring claims.",
+        "Choose a service benefit shoppers value and define a measurable test of delivery.",
         "A reason to choose a shop depends partly on available alternatives.",
         "Commuters have little time. Central can prepare confirmed stock in 20 minutes while nearby rivals take a day. Let’s measure pickup demand."
       ],
@@ -142,7 +142,7 @@
       "title": "Business Model Development",
       "goal": "Check whether a service can cover its setup cost.",
       "summary": [
-        "Each order contributes $15. Dividing $300 by $15 gives 20. Six uses revenue before costs.",
+        "Divide fixed monthly cost by positive contribution per additional order. Round up for whole orders.",
         "A transferred sale may have earned contribution through the original channel.",
         "Each extra order leaves $15. We need 20 additional orders a month to cover $300. Check how many orders are genuinely new."
       ],
@@ -277,7 +277,7 @@
       "title": "Strategic Planning",
       "goal": "Write a pilot decision rule before launch.",
       "summary": [
-        "44 of 50 is 88%. Demand cleared its threshold but service missed 90% by two percentage points.",
+        "Set both the sales threshold and the service threshold before collecting pilot results.",
         "45 divided by 50 equals 90%.",
         "We estimate 28 extra orders, but only 88% were ready on time. Jo will investigate delays before we expand."
       ],

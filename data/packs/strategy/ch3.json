@@ -7,7 +7,7 @@
       "title": "Merchandise Financial Planning",
       "goal": "Calculate a buying budget using retail values.",
       "summary": [
-        "Required receipts are $4,000 + $500 + $3,000 − $5,000 = $2,500. Subtract $1,000 already ordered.",
+        "Calculate the receipts needed to reach closing stock, then subtract commitments already on order.",
         "This retail-value plan needs a conversion to cost before estimating cash payments.",
         "We need $2,500 in receipts at retail. Existing orders cover $1,000, leaving $1,500 at retail. Check cost before issuing orders."
       ],
@@ -20,7 +20,7 @@
           }
         },
         {
-          "say": "Use retail dollars throughout. Opening stock is $5,000. Planned sales are $4,000 and planned markdowns reduce stock value by $500. Target ending stock is $3,000. Receipts must replace sales and markdowns and reach the target. Existing orders cover $1,000 of receipts. Ignore other changes.",
+          "say": "Use retail dollars throughout. Opening stock is $5,000. Planned sales are $4,000 and planned markdowns reduce stock value by $500. Target ending stock is $3,000. Receipts must replace sales and markdowns and reach the target. Existing orders cover $1,000 of receipts. Ignore other changes.\n\nOpen-to-buy (OTB) at retail = planned sales + planned markdowns + target ending stock − opening stock − receipts already ordered. Keep every term at retail value.",
           "src": {
             "id": "lane",
             "loc": "38-1 · Shift brief"
@@ -142,7 +142,7 @@
       "title": "Category Management",
       "goal": "Choose a measure that fits a category’s job.",
       "summary": [
-        "20 of 80 shirt baskets included belts. The ten belt-only purchases do not qualify.",
+        "For attachment rate, count qualifying baskets containing the add-on once each, regardless of the number of add-ons.",
         "The numerator counts transactions, not units.",
         "Belts complement shirts. Twenty of 80 shirt baskets included a belt, a 25% rate. Track this alongside belt margin."
       ],
@@ -277,7 +277,7 @@
       "title": "Assortment Optimization",
       "goal": "Avoid dropping a style just because it sold out early.",
       "summary": [
-        "18 divided by three is six. White sold more units over the week but averaged four per available day.",
+        "Use in-stock days to compare sales pace. Record requests missed after a stockout.",
         "The three days may differ from the rest of the week and demand can change.",
         "Navy averaged six per available day versus four for white. Keep both stocked for a week and track switching before dropping a color."
       ],

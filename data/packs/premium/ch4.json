@@ -7,7 +7,7 @@
       "title": "Personalized Customer Service",
       "goal": "Adapt a fitting to a customer’s stated preferences.",
       "summary": [
-        "A short agreed check-in preserves time and space. Physical help requires permission.",
+        "Ask permission before assisting with a fit and let the customer choose the level of help.",
         "Ari asked for two options. The team can provide them and then step back.",
         "I’ll bring two relaxed cuts and a mirror. You can try them privately. Would a check-in in five minutes suit you?"
       ],
@@ -142,7 +142,7 @@
       "title": "Consultative Selling",
       "goal": "Test a recommendation against the real use case.",
       "summary": [
-        "The first question checks function and invites Ari to describe the remaining concern.",
+        "Test the garment in a movement the customer expects to make, such as sitting or reaching.",
         "Reaching forward tests a different shoulder position.",
         "You mentioned cycling over to work. Try reaching forward in both jackets over your knit. Which balance of shape and movement works better?"
       ],
@@ -277,7 +277,7 @@
       "title": "Customer Relationship Management",
       "goal": "Respect the agreed scope of follow-up.",
       "summary": [
-        "The request specifies one item, one channel and one purpose. It does not cover promotions.",
+        "Confirm the purpose, channel and timing of the next contact before recording it.",
         "A cancellation ends this alert under Studio rules.",
         "We’ll email you once when the navy relaxed jacket arrives. We won’t add promotions. You can cancel the alert at any time."
       ],

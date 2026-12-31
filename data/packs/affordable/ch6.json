@@ -7,7 +7,7 @@
       "title": "Service Standards",
       "goal": "Serve two shoppers without losing a request.",
       "summary": [
-        "The first response gives a clear option without promising stock or dismissing Pat.",
+        "Acknowledge the next shopper and agree on who will follow up before leaving the first request.",
         "A teammate needs to accept the request. Check that the customer received help.",
         "Lina, Pat would like a medium jacket. Can you check the rack with Pat? I will follow up after this payment."
       ],
@@ -142,7 +142,7 @@
       "title": "Handling Customer Complaints",
       "goal": "Respond to a concern without promising an unauthorized outcome.",
       "summary": [
-        "Neither a blanket refusal nor a specific refund is justified before review. Acknowledge the problem and arrange help.",
+        "Separate what you can do now from what needs authorization. Give a time for the next update.",
         "Showing empathy and authorizing a remedy are separate actions.",
         "I’m sorry the zipper broke on first wear. You would like a refund. Let me bring the supervisor so we can review your options together."
       ],
@@ -277,7 +277,7 @@
       "title": "Returns and Exchanges",
       "goal": "Apply a fictional change-of-mind policy and recognize its limits.",
       "summary": [
-        "The original paid price carries over. The $6 difference is waived under this shop’s size-swap rule. The shopper has already paid $22.",
+        "Ask whether the shopper changed their mind or found a fault. Different rights and procedures may apply.",
         "This rule covers a change of mind. Escalate faults for the appropriate review and applicable rights.",
         "Your receipt and tags meet our size-swap terms. The same style and color keep your $22 price. I will check the new size before confirming."
       ],

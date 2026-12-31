@@ -7,7 +7,7 @@
       "title": "Inventory Fundamentals",
       "goal": "Reconcile physical stock with what you can promise.",
       "summary": [
-        "Use the confirmed physical count. Subtract three holds and two damaged units from 12. Using the screen alone would give eight.",
+        "Separate reserved and damaged pieces before promising a pickup. Subtract each unavailable unit only once.",
         "A counting or posting error is possible. Record the difference without assuming its cause.",
         "Two counts show 12 against 13 on screen. Three are held and two are damaged. Seven can be sold now. Please review the difference."
       ],
@@ -142,7 +142,7 @@
       "title": "Stock Replenishment",
       "goal": "Decide when to request a refill.",
       "summary": [
-        "13 is below the trigger of 14. Waiting risks running out. The trigger tells you when to order, not how many.",
+        "Allow for demand during the delivery wait and keep a buffer for delays.",
         "Four packs per day for four days plus two extra packs gives 18.",
         "We expect to sell 12 before delivery and need two extra. Our trigger is 14 and we have 13, so I recommend a refill now."
       ],
@@ -155,7 +155,7 @@
           }
         },
         {
-          "say": "You sell about four packs of socks a day. Delivery takes three days. Keep two extra packs as a buffer. The trigger is daily demand × lead time + safety stock, or 4 × 3 + 2 = 14. No orders are in transit and no packs are reserved. Order at or below the trigger.",
+          "say": "You sell about four packs of socks a day. Delivery takes three days. Keep two extra packs as a buffer. The trigger is daily demand × lead time + safety stock, or 4 × 3 + 2 = 14. No orders are in transit and no packs are reserved. Order at or below the trigger.\n\nLead time is the wait between ordering and receiving goods. Use the same time unit for demand and lead time. Check outstanding orders before sending another request.",
           "src": {
             "id": "lane",
             "loc": "10-2 · Shift brief"
@@ -277,7 +277,7 @@
       "title": "Stockouts and Overstock",
       "goal": "Use weeks of supply to balance two locations.",
       "summary": [
-        "East needs 4 × 6 = 24 pairs. Only 36 − 24 = 12 are surplus.",
+        "Before moving stock, ask how long the sending shop can keep selling after the transfer.",
         "Approval, shipment and receipt must be confirmed before promising pickup.",
         "We have no medium jeans. Could you confirm a transfer of up to 12 pairs while keeping 24 for your branch? Please confirm arrival before I contact the customer."
       ],

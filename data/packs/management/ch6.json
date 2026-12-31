@@ -7,7 +7,7 @@
       "title": "Building a KPI Dashboard",
       "goal": "Build a dashboard with a clear denominator.",
       "summary": [
-        "40 ÷ 200 gives 20%. $1,200 ÷ 40 gives $30. Six dollars is sales per visit.",
+        "Write the unit beside each figure. Visits, purchases and items answer different questions.",
         "Both counts must cover Saturday.",
         "We had 200 visits and 40 purchases. That is 20 purchases per 100 visits, averaging $30 per purchase."
       ],
@@ -142,7 +142,7 @@
       "title": "Identifying Performance Gaps",
       "goal": "Describe a gap in percentage points.",
       "summary": [
-        "25% minus 20% gives five points. At 200 visits that corresponds to ten purchases.",
+        "A move from 20% to 25% is five percentage points, or a 25% increase relative to the original rate.",
         "A gap measures the difference without establishing why it occurred.",
         "We are five points below target, equivalent to ten purchases at this traffic. I’ll check availability records next."
       ],
@@ -155,7 +155,7 @@
           }
         },
         {
-          "say": "The conversion target is 25%. On 200 visits the store made 40 sales, or 20%. Subtract 20 from 25 for the gap in points. At fixed traffic the target would require 50 sales. A stock issue is one possible explanation.",
+          "say": "The conversion target is 25%. On 200 visits the store made 40 sales, or 20%. Subtract 20 from 25 for the gap in points. At fixed traffic the target would require 50 sales. A stock issue is one possible explanation.\n\nPercentage points measure the gap between two rates. Relative change measures the gap against the starting rate. Moving from 20% to 25% adds 5 percentage points and increases the rate by 25% relative to its starting value.",
           "src": {
             "id": "lane",
             "loc": "21-2 · Shift brief"
@@ -277,7 +277,7 @@
       "title": "Developing Action Plans",
       "goal": "Turn a gap into a testable action.",
       "summary": [
-        "The goal is at most 20%. Six of forty is 15%, while the others are 25% and 30%.",
+        "Pair a service target with a second measure that could worsen during the trial.",
         "The team could improve availability while slowing checkout.",
         "Jo will check sizes hourly next Saturday. We want misses at or below 20%. I’ll compare waits and misses at closing."
       ],

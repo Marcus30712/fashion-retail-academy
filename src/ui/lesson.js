@@ -29,6 +29,16 @@ export function waitScreen(root, app, error, retry) {
         : el("p", { class: "muted center" }, t`레슨을 펼치는 중…`))));
 }
 
+export function notesButton(pack, lesson) {
+  if (!hasLina(pack.id)) return null;
+  return el("button", { type: "button", class: "study-notes", onclick: () => dialog({
+    cls: "notes-dialog", title: lesson.title,
+    body: lesson.cards.map((card, i) => el("section", null,
+      el("strong", null, t`설명 ${i + 1}/${lesson.cards.length}`), el("p", null, card.say))),
+    buttons: [{ label: t`문제로 돌아가기`, kind: "primary", value: true }],
+  }) }, icon("book"), t`레슨 설명 다시 보기`);
+}
+
 let renderToken = 0;
 
 export function render(root, app, params = {}) {
@@ -102,16 +112,6 @@ function run(root, app, pack, lesson) {
     footButton(t`다음`, "primary", () => { S.flow = nextCard(S.flow); step(); });
   }
 
-  function notesButton() {
-    if (!tracks.includes(pack.id)) return null;
-    return el("button", { type: "button", class: "study-notes", onclick: () => dialog({
-      cls: "notes-dialog", title: lesson.title,
-      body: lesson.cards.map((card, i) => el("section", null,
-        el("strong", null, t`설명 ${i + 1}/${lesson.cards.length}`), el("p", null, card.say))),
-      buttons: [{ label: t`문제로 돌아가기`, kind: "primary", value: true }],
-    }) }, icon("book"), t`레슨 설명 다시 보기`);
-  }
-
   function showItem(cur) {
     const it = cur.item;
     let check = null;
@@ -122,7 +122,7 @@ function run(root, app, pack, lesson) {
       character(/[0-9].*[%$]|[$][0-9]|calculate|how many|how much/i.test(q) ? "measure" : "think"),
       cur.retry ? el("p", { class: "tag retry" }, icon("review"), t`다시 한 번`) : null,
       el("h1", { class: "q" }, q),
-      view.node), notesButton());
+      view.node), notesButton(pack, lesson));
     check = footButton(t`확인`, "primary", () => {
       const ok = judge(it, view.response());
       view.lock();
@@ -165,7 +165,7 @@ function run(root, app, pack, lesson) {
     const guide = character("present");
     if (guide) card.prepend(guide);
     card.dataset.index = String(cur.index);
-    mount(body, card, notesButton());
+    mount(body, card, notesButton(pack, lesson));
   }
 
   function finish() {

@@ -7,7 +7,7 @@
       "title": "Full-Price Selling",
       "goal": "Calculate the share of sold units at full price.",
       "summary": [
-        "18 ÷ 24 gives 75%. Dividing 18 by launch stock gives 60%. Overall sell-through is 24 ÷ 30 or 80%.",
+        "Divide full-price sales units by all units sold. Use opening stock only for a different measure such as sell-through.",
         "Revenue share needs the actual prices as well as quantities.",
         "We sold 24 of 30 cases, so sell-through was 80%. Of the 24 sold, 18 went at full price, giving us a 75% full-price unit share."
       ],
@@ -20,7 +20,7 @@
           }
         },
         {
-          "say": "During a capsule launch 30 cases were available. Eighteen sold at regular price and six at a markdown. Six remain unsold. There were no returns. For this review divide regular-price units sold by all units sold. A separate measure compares all units sold with launch stock.",
+          "say": "During a capsule launch 30 cases were available. Eighteen sold at regular price and six at a markdown. Six remain unsold. There were no returns. For this review divide regular-price units sold by all units sold. A separate measure compares all units sold with launch stock.\n\nFull-price share uses units sold as its base. Sell-through here uses units available at launch. A single launch can therefore have two different percentages.",
           "src": {
             "id": "lane",
             "loc": "35-1 · Shift brief"
@@ -142,7 +142,7 @@
       "title": "Customer Relationship Performance",
       "goal": "Evaluate follow-up without overclaiming impact.",
       "summary": [
-        "Six of 30 attended. Six of twelve is the share among respondents if all attendees replied. Twelve of 30 is the reply rate.",
+        "Report replies and attendance separately. Establish a comparison before attributing visits to an invitation.",
         "Without a comparison we cannot tell how many would have visited anyway.",
         "Thirty people received an agreed invitation. Twelve replied and six attended. That is 40% responding and 20% attending. We cannot claim six extra visits."
       ],
@@ -277,7 +277,7 @@
       "title": "Protecting Long-Term Brand Equity",
       "goal": "Protect a promise when short-term revenue is tempting.",
       "summary": [
-        "An immediate sale would break the reservation. An alternative preserves the agreement without promising a release.",
+        "Review commitments to existing clients before accepting a new sale that could conflict with one.",
         "A daily total cannot capture future trust. Track broken promises and client feedback over time.",
         "Keep the hold until five. Offer the other color and ask permission for an update. Next month let’s review missed commitments and complaints alongside sales."
       ],

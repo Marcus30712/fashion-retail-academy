@@ -7,7 +7,7 @@
       "title": "Inventory Shrinkage",
       "goal": "Reconcile a count before reporting a loss.",
       "summary": [
-        "After posting the transfer, 96 expected minus 94 present leaves two.",
+        "Reconcile authorized stock movements before labeling a gap as unexplained loss.",
         "Other recording errors may still explain the difference.",
         "We counted 94 twice. The transfer reduced expected stock to 96. Two units remain unexplained and need review."
       ],
@@ -142,7 +142,7 @@
       "title": "Store Safety and Security",
       "goal": "Protect people during a store incident.",
       "summary": [
-        "Only the designated lead can confirm the inspection and authorize access.",
+        "Move people away from danger and follow the site emergency plan before documenting the incident.",
         "An empty aisle reduces exposure while the hazard remains.",
         "Please use the next aisle. A display is damaged here and we’re waiting for a safety check. I can show you the route."
       ],
@@ -277,7 +277,7 @@
       "title": "Operational Risk Management",
       "goal": "Choose and verify a risk control.",
       "summary": [
-        "Checks after deliveries capture the time when the hazard usually appears.",
+        "Give each safety action an owner and a date to confirm that the risk has been reduced.",
         "Likelihood and severity describe separate aspects of risk.",
         "Boxes narrowed the route twice. Use the marked bay and have Min log a path check after each delivery this week."
       ],

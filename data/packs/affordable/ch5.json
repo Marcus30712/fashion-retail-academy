@@ -7,7 +7,7 @@
       "title": "Understanding Sales Targets",
       "goal": "Turn a daily target into a realistic hourly pace.",
       "summary": [
-        "The remaining gap is $240. Divide it by two hours. Dividing sales so far by two answers a different question.",
+        "Divide the remaining sales gap by the hours still available. Update the pace as each hour closes.",
         "Demand may change. Recalculate at each check.",
         "We have $960 against $1,200. That leaves $240 in two hours, or $120 per hour. Let’s check sizes on the busiest rack."
       ],
@@ -142,7 +142,7 @@
       "title": "Conversion Rate and Average Transaction Value",
       "goal": "Separate the share of visits that buy from the amount spent.",
       "summary": [
-        "25 of 100 visits converted. $625 divided by 25 is $25. Dividing by visits gives revenue per visit.",
+        "If more visitors buy but spend less per purchase, check both measures before changing the sales pitch.",
         "Conversion rose from 20% to 25%, but average spend fell from $30 to $25.",
         "Five more visits converted. Average spend fell by $5, but 25 purchases at $25 still produced $625, up $25."
       ],
@@ -277,7 +277,7 @@
       "title": "Improving Sales Performance",
       "goal": "Choose a small test instead of guessing why sales changed.",
       "summary": [
-        "The relative increase is 4 ÷ 20 × 100 = 20%. Two observations show a difference but cannot rule out other causes.",
+        "Change one feature at a time and compare similar shifts. Record what else changed.",
         "Either change or their combination could affect the result.",
         "Conversion rose from 20% to 24% during the refill trial. Let’s repeat it at comparable times and log missing sizes before deciding."
       ],

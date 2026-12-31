@@ -7,7 +7,7 @@
       "title": "Managing a High-Volume Store",
       "goal": "Keep a rush moving without abandoning floor cover.",
       "summary": [
-        "Thirty arrive and twenty finish. Ten remain. With relief the team could serve four per minute while demand lasts.",
+        "Estimate the growing queue from arrivals less completions and confirm floor cover before adding a cashier.",
         "Extra capacity helps only when shoppers need it.",
         "Our line grows by one per minute. Please open the relief till while Jo covers the floor. We’ll recount in ten minutes."
       ],
@@ -142,7 +142,7 @@
       "title": "Solving Inventory Problems",
       "goal": "Recover a missing size without double selling.",
       "summary": [
-        "Six counted minus two damaged minus three reserved leaves one available. Four requested minus one gives three.",
+        "Confirm a physical piece and record the hold before promising it to the shopper.",
         "A count gap needs investigation before a promise.",
         "I have one ready and need three more. I’ll check the other branch and confirm the transfer time before you decide."
       ],
@@ -277,7 +277,7 @@
       "title": "Improving Store Profitability",
       "goal": "Choose a price using contribution rather than volume.",
       "summary": [
-        "Regular gives 40 × $10 − $300 = $100. Markdown gives 50 × $7 − $300 = $50.",
+        "Compare units sold times contribution per unit, then deduct shift expenses for each plan.",
         "Fifty at $17 gives $850 versus $800. Revenue and profit point in different directions.",
         "I’d keep $20. We expect $100 profit instead of $50, even though the lower price could sell ten more tees."
       ],

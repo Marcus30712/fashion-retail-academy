@@ -7,7 +7,7 @@
       "title": "Managing Customer Experience",
       "goal": "Repair an appointment delay with an honest choice.",
       "summary": [
-        "Waiting plus fitting takes 35 minutes. Immediate cover leaves five minutes spare.",
+        "Offer a realistic option that fits the remaining appointment window and let the client choose.",
         "Offer a choice and respect the customer’s preference.",
         "I’m sorry about the delay. Waiting would take your visit to 35 minutes. A colleague can fit you now in 20, or we can rebook."
       ],
@@ -142,7 +142,7 @@
       "title": "Improving Product Performance",
       "goal": "Diagnose why a jacket gets trials but few sales.",
       "summary": [
-        "Eight sales divided by 40 trials gives 20%. Twelve comments are not twelve purchases.",
+        "Check sales per trial alongside fit feedback. Test the proposed alternative under comparable conditions.",
         "Price, timing and other factors could also matter.",
         "Eight of 40 trials converted. Let’s compare a roomier cut during similar shifts and track purchase rates and comments."
       ],
@@ -277,7 +277,7 @@
       "title": "Balancing Service and Profit",
       "goal": "Decide if an extra stylist is worth the cost.",
       "summary": [
-        "Four times $40 less $120 gives $40. A six-minute wait also meets the limit.",
+        "Subtract the added staffing fee from extra contribution and check the resulting wait time.",
         "Three cover the $120 fee exactly.",
         "Book the stylist for one shift. Four added purchases would leave $40 and the wait should fall to six minutes. Check both afterward."
       ],

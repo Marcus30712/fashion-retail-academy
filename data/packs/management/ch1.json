@@ -7,7 +7,7 @@
       "title": "Roles and Responsibilities",
       "goal": "Assign a refund decision to the right person.",
       "summary": [
-        "The full $80 exceeds Lina’s $50 limit. Splitting one return bypasses the rule.",
+        "Check the approval limit before offering a refund. Tell the customer who can decide.",
         "System access and decision rights can differ.",
         "I checked your receipt. For an $80 return I need my manager’s approval. I’ll call them now."
       ],
@@ -142,7 +142,7 @@
       "title": "Daily Management Routines",
       "goal": "Get a shop ready to open.",
       "summary": [
-        "A note cannot protect shoppers from an unstable fixture. Isolate the area under store procedure.",
+        "Check safety and essential systems before opening the doors. Assign any unresolved issue to a named person.",
         "Lina must verify readiness before entry.",
         "The rail passed our check. Jo takes the entrance and I’ll handle the till. Report any movement immediately."
       ],
@@ -277,7 +277,7 @@
       "title": "Operational Decision-Making",
       "goal": "Make a reversible decision during a rush.",
       "summary": [
-        "Pausing folding protects service while retaining floor cover.",
+        "Make a temporary change, set a time to check the result and agree on when to reverse it.",
         "Five is above the four-person trigger.",
         "Jo, please open till two. Folding can wait. I’ll check the line again in ten minutes."
       ],

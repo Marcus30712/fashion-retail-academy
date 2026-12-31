@@ -7,7 +7,7 @@
       "title": "Area and Regional Management",
       "goal": "Decide what to standardize across branches.",
       "summary": [
-        "Verification protects every customer. A fixed desk position may create access problems in a different layout.",
+        "Keep metric definitions consistent while allowing branches to adapt staffing to local demand.",
         "All branches can measure verified readiness even with different layouts.",
         "Verify each order before sending a notice. Each manager should approve a safe local collection point. We’ll check readiness each week."
       ],
@@ -142,7 +142,7 @@
       "title": "Multi-Store Performance Analysis",
       "goal": "Calculate the chain rate without giving small stores extra weight.",
       "summary": [
-        "145 ÷ 170 is about 85.3%. Averaging 90%, 90% and 50% gives 76.7%, which weights each store equally.",
+        "Add all on-time orders and all eligible orders separately before dividing the totals.",
         "Hill missed 20 − 10 and Central missed 100 − 90. Their volumes differ sharply.",
         "We prepared 145 of 170 orders on time, or 85.3%. Hill met only half its deadlines. Let’s investigate the handoff there."
       ],
@@ -155,7 +155,7 @@
           }
         },
         {
-          "say": "Central prepared 90 of 100 orders on time, Riverside 45 of 50 and Hill 10 of 20. All use the same definition and week. To describe the experience of a randomly chosen order, sum the timely counts and divide by all orders. Round to one decimal place.",
+          "say": "Central prepared 90 of 100 orders on time, Riverside 45 of 50 and Hill 10 of 20. All use the same definition and week. To describe the experience of a randomly chosen order, sum the timely counts and divide by all orders. Round to one decimal place.\n\nFor a chain rate per order, divide total on-time orders by total eligible orders. A simple average of branch rates answers a different question about the average branch.",
           "src": {
             "id": "lane",
             "loc": "43-2 · Shift brief"
@@ -277,7 +277,7 @@
       "title": "Strategic Leadership",
       "goal": "Choose a regional action and set a review rule.",
       "summary": [
-        "90% of 170 requires 153 timely orders. With 135 elsewhere Hill needs 18 of 20, eight more than its current ten.",
+        "Translate the regional target into a number of orders and check whether the branch can deliver the change.",
         "Seven exceeds the five-minute limit. Review the staffing trade-off before expanding.",
         "Test a dedicated picker at Hill for one week. Aim for 18 of 20 on time and waits no longer than five minutes. Lina will review both on Friday."
       ],

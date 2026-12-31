@@ -7,7 +7,7 @@
       "title": "Retail Information Systems",
       "goal": "Find the right record for an order problem.",
       "summary": [
-        "The order record connects a purchase to its assigned branch. A local till can lack an online payment.",
+        "Follow the order identifier to the system that records the disputed event.",
         "The shop still has to locate and verify the item.",
         "Your order is assigned to Riverside. I’ll ask them to verify the pick and confirm when it’s ready. No second payment is needed."
       ],
@@ -142,7 +142,7 @@
       "title": "Data Analytics in Retail",
       "goal": "Remove duplicate events before measuring service.",
       "summary": [
-        "45 divided by 50 equals 90%. The denominator counts orders, not the 52 messages.",
+        "Choose one valid event per order and include late orders in the eligible population.",
         "Each repeated order still needs its first valid event in the analysis.",
         "We saw 52 messages for 50 orders. Using the first valid notice for each order gives 45 on time, or 90%."
       ],
@@ -277,7 +277,7 @@
       "title": "AI Applications in Retail Management",
       "goal": "Test an AI forecast against a simple baseline.",
       "summary": [
-        "AI misses by one and five, averaging three. The baseline misses by four twice, averaging four.",
+        "Compare forecasts on the same unseen periods. Check results across more than one demand pattern.",
         "A short test cannot cover unusual events or branch differences. Continue testing and retain approval controls.",
         "AI averaged three units of error versus four for our baseline. Test more weeks and have the planner check festival demand before approving orders."
       ],
@@ -290,7 +290,7 @@
           }
         },
         {
-          "say": "An AI tool and a moving average predict two unseen weeks. Actual demand is 30 then 40. AI predicts 31 then 35. The baseline predicts 26 then 36. Average the absolute misses for each. A festival is coming. Use only approved aggregate data and have the planner review exceptions before ordering.",
+          "say": "An AI tool and a moving average predict two unseen weeks. Actual demand is 30 then 40. AI predicts 31 then 35. The baseline predicts 26 then 36. Average the absolute misses for each. A festival is coming. Use only approved aggregate data and have the planner review exceptions before ordering.\n\nMean absolute error (MAE) is the average size of a forecast miss. Remove the sign from each error before averaging so overestimates cannot cancel underestimates.",
           "src": {
             "id": "lane",
             "loc": "41-3 · Shift brief"
@@ -380,7 +380,7 @@
         {
           "type": "truefalse",
           "concept": "AI Applications in Retail Management",
-          "q": "Two weeks of lower error justify automatic purchasing in every branch.",
+          "q": "A lower average forecast error across two weeks justifies automatic purchasing in every branch.",
           "explain": "A short test cannot cover unusual events or branch differences. Continue testing and retain approval controls.",
           "src": {
             "id": "lane",

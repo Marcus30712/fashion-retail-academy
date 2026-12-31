@@ -7,7 +7,7 @@
       "title": "Product Assortment Planning",
       "goal": "Distinguish more styles from more units of one style.",
       "summary": [
-        "Eight per style is more than four. Equal total space does not mean equal depth.",
+        "Count distinct styles first. Then count units within each style to see where the range runs deep.",
         "Eight units could all be one size. Inspect the size breakdown.",
         "Try three styles with eight units each. Allocate sizes using actual requests and check whether fewer shoppers leave without their size."
       ],
@@ -142,7 +142,7 @@
       "title": "Core and Seasonal Products",
       "goal": "Set different reorder rules for year-round and short-season items.",
       "summary": [
-        "The shipment arrives four days late. A transfer may help only if another shop can confirm a suitable arrival.",
+        "Before reordering a seasonal item, compare its arrival date with the weeks left to sell it.",
         "Regular demand does not tell you how many units are already available.",
         "Check current sock stock against steady demand. The scarf shipment would miss the festival, so I would ask about a faster transfer."
       ],
@@ -277,7 +277,7 @@
       "title": "Understanding Product Performance",
       "goal": "Compare sales against stock available for the same period.",
       "summary": [
-        "15 ÷ 20 is 75%. Blue sold more units but only 24 ÷ 40, or 60%.",
+        "Compare the same selling period. A color with fewer sales can sell a larger share of its starting stock.",
         "Profit also depends on price and cost. Neither is supplied here.",
         "Blue sold 24 units against 15 for Sand. Sand sold a larger share at 75% versus 60%. I would check prices and costs before comparing profit."
       ],
@@ -290,7 +290,7 @@
           }
         },
         {
-          "say": "No deliveries or returns occurred this week. Blue sold 24 of 40 shirts. Sand sold 15 of 20. Divide units sold by opening units and multiply by 100. Blue reached 60% and Sand reached 75%.",
+          "say": "No deliveries or returns occurred this week. Blue sold 24 of 40 shirts. Sand sold 15 of 20. Divide units sold by opening units and multiply by 100. Blue reached 60% and Sand reached 75%.\n\nThis example uses opening stock because no new stock arrived. If deliveries occur, agree on the stock base before comparing reports. One common approach uses opening stock plus receipts.",
           "src": {
             "id": "lane",
             "loc": "9-3 · Shift brief"

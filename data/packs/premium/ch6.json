@@ -5,15 +5,15 @@
     {
       "id": "29-1",
       "title": "Customer Retention",
-      "goal": "Measure return visits for one customer group.",
+      "goal": "Calculate a 90-day repeat purchase rate and distinguish it from period retention.",
       "summary": [
-        "15 distinct repeat buyers divided by 50 gives 30%. Counting 22 orders would count some people twice.",
-        "This measure tracks people rather than orders.",
+        "Count customers who bought again within the same window. A frequent buyer counts once.",
+        "Repeat purchase tracks another sale within a window. Period retention tracks how many starting customers remain active.",
         "Of 50 January first-time buyers, 15 bought again within 90 days. That is 30%. Their 22 orders include multiple visits."
       ],
       "cards": [
         {
-          "say": "Cohort — Group defined by a shared starting event.\n\nRepeat buyer — Customer making another purchase.\n\nWindow — Fixed period for measurement.",
+          "say": "Cohort — Group defined by a shared starting event.\n\nRepeat buyer — Customer making another purchase.\n\nWindow — Fixed period for measurement.\n\nA repeat purchase requires another sale. A return visit alone does not count. For a separate period retention measure, start with active customers and count how many are still active at period end. For example, 32 of the original 40 still active gives 80% retention. Define active before counting and exclude new arrivals.",
           "src": {
             "id": "lane",
             "loc": "29-1 · Terms"
@@ -110,13 +110,13 @@
         {
           "type": "truefalse",
           "concept": "Customer Retention",
-          "q": "A customer with three repeat orders counts once in this rate.",
-          "explain": "This measure tracks people rather than orders.",
+          "q": "A return visit without a purchase counts toward this 90-day repeat purchase rate.",
+          "explain": "Count a customer once if they bought again. A visit without a sale is not a repeat purchase.",
           "src": {
             "id": "lane",
             "loc": "29-1 · Shift brief"
           },
-          "answer": true
+          "answer": false
         },
         {
           "type": "speak",
@@ -142,13 +142,13 @@
       "title": "Customer Lifetime Value",
       "goal": "Build a simple customer lifetime value estimate.",
       "summary": [
-        "Each order contributes $45. Six contribute $270 before the single $30 acquisition cost. $720 is revenue.",
+        "Estimate contribution per order, multiply by expected lifetime orders and deduct acquisition cost once.",
         "Four times $45 less $30 equals $150. Actual behavior can differ from the forecast.",
         "At six orders we expect $270 contribution before acquisition and $240 after it. Four orders would bring that down to $150. These are estimates before fixed overhead."
       ],
       "cards": [
         {
-          "say": "Contribution — Sales less the variable costs included here.\n\nFrequency — Expected orders per year.\n\nAcquisition cost — One-time expense to win a customer.",
+          "say": "Contribution — Sales less the variable costs included here.\n\nFrequency — Expected orders per year.\n\nAcquisition cost — One-time expense to win a customer.\n\nCustomer lifetime value (CLV) estimates what one customer contributes over the relationship. Here we assume two years and report value after acquisition cost. Other reports may show CLV before acquisition cost. Check the definition before comparing them.",
           "src": {
             "id": "lane",
             "loc": "29-2 · Terms"
@@ -277,7 +277,7 @@
       "title": "Balancing Profitability and Experience",
       "goal": "Choose a service trial using profit and waiting time.",
       "summary": [
-        "A earns 6 × $45 − $180 = $90 but fails the wait limit. B earns 5 × $45 − $150 = $75 and meets it.",
+        "Check the wait limit alongside financial gain before expanding a service pilot.",
         "The team must also protect the walk-in experience. Recheck both measures during the next trial.",
         "I recommend another week of B. It gained $75 and kept waits at four minutes. A gained $90 but missed the wait limit. Let’s review both measures next week."
       ],

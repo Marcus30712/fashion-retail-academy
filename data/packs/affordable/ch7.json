@@ -7,7 +7,7 @@
       "title": "Promotional Strategies",
       "goal": "Pick a promotion that fits a clear objective.",
       "summary": [
-        "Count eligible shoe purchases with socks and divide by all eligible shoe purchases. Posters and visits do not measure paired purchases.",
+        "Write the promotion goal before choosing a discount. Track whether the offer changes the intended purchase.",
         "It saves $2 compared with buying both at regular prices. It still costs $4 more than shoes alone.",
         "The shoes are $30. If you want matching socks, both cost $34 instead of $36. You can buy just the shoes."
       ],
@@ -142,7 +142,7 @@
       "title": "Discount and Markdown Management",
       "goal": "Apply two permitted reductions in the correct order.",
       "summary": [
-        "The coupon saves $4 against $40. Adding the two percentages incorrectly gives $35. Stopping at the ticket misses the coupon.",
+        "For sequential discounts, calculate the second saving on the price left after the first.",
         "The total saving is $14. Dividing by $50 gives 0.28, or 28%.",
         "The markdown takes $50 to $40. The allowed coupon takes another $4 off that amount. The final charge is $36."
       ],
@@ -277,7 +277,7 @@
       "title": "Evaluating Promotion Performance",
       "goal": "Judge a promotion using both units and gross profit.",
       "summary": [
-        "Each discounted hat contributes $5 gross profit. $200 ÷ $5 = 40. Thirty earn $150 and twenty earn $100.",
+        "Divide the original gross profit by the new profit per item to find the sales volume needed to match it.",
         "Revenue rose from $400 to $450. Gross profit fell by $50 because each hat earned less.",
         "We sold ten more hats and took $50 more revenue, but gross profit fell by $50. At that price we need 40 sales to match the original profit."
       ],

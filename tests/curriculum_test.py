@@ -1,0 +1,80 @@
+"""Cross-course editorial checks for the published English curriculum."""
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1] / "data" / "packs"
+CORE = "foundations affordable management premium luxury strategy simulation".split()
+
+
+def lessons():
+    for slug in CORE + ["store-floor"]:
+        folder = ROOT / slug
+        meta = json.loads((folder / "pack.json").read_text(encoding="utf-8"))
+        sources = {s["id"] for s in meta["sources"]}
+        for chapter in meta["chapters"]:
+            data = json.loads((folder / chapter["file"]).read_text(encoding="utf-8"))
+            for lesson in data["lessons"]:
+                yield slug, lesson, sources
+
+
+def test_content_coverage():
+    titles, notes, explanations = set(), set(), set()
+    total = 0
+    for slug, lesson, sources in lessons():
+        total += 1
+        assert lesson["goal"].strip() and lesson["summary"]
+        assert lesson["title"] not in titles
+        titles.add(lesson["title"])
+        assert any(i["type"] == "speak" for i in lesson["items"])
+        for part in lesson["cards"] + lesson["items"]:
+            refs = part["src"]
+            for ref in refs if isinstance(refs, list) else [refs]:
+                assert ref["id"] in sources and ref["loc"].strip(), lesson["id"]
+        for card in lesson["cards"]:
+            assert card["say"].strip() and card["say"] not in notes
+            notes.add(card["say"])
+        text = "\n".join(c["say"] for c in lesson["cards"])
+        for i in lesson["items"]:
+            assert i["explain"].strip() and i["explain"] not in explanations
+            explanations.add(i["explain"])
+            if slug in CORE and i["type"] == "order":
+                positions = [text.index(line) for line in i["lines"]]
+                assert positions == sorted(positions), lesson["id"]
+            if slug in CORE and i["type"] == "match":
+                assert all(f"{term} — {definition}" in text for term, definition in i["pairs"])
+            if slug in CORE[1:]:
+                assert lesson["summary"][0] != i["explain"]
+    assert total == 150
+
+
+def test_case_calculations():
+    answers = {l["id"]: [i["options"][i["answer"]] for i in l["items"] if i["type"] == "choice"]
+               for slug, l, _ in lessons() if slug in CORE}
+    expected = {
+        "5-1": f"${10*(20-8)-60}", "5-2": f"${16-10}", "5-3": str(24//12),
+        "6-3": f"${600-420-50}", "8-2": str((6-4)*3),
+        "9-3": "Sand" if 15/20 > 24/40 else "Blue",
+        "10-1": str(12-3-2), "10-3": f"{36-4*6} pairs",
+        "12-1": f"${(1200-960)//2} per hour",
+        "12-2": f"{25/100:.0%} conversion and ${625//25} ATV",
+        "14-2": f"${50*.8*.9:.0f}", "14-3": str(200//(15-10)),
+        "15-2": f"${90/72:.2f}", "18-3": f"Tuesday at ${840//24}",
+        "20-1": f"${10000-500-5500-3000:,}", "20-2": f"{(2000-1200)/2000:.0%}",
+        "21-1": f"{40/200:.0%} conversion and ${1200//40} per purchase",
+        "21-2": f"{25-100*40//200} percentage points",
+        "26-1": f"A costs ${(160+40)//40} per wear and B costs ${(220+60)/80:.2f}",
+        "26-2": f"B by ${200+30-220}", "29-1": f"{15/50:.0%}",
+        "29-2": f"${(120-75)*3*2-30}", "29-3": f"B with a ${5*45-150} gain and four-minute wait",
+        "35-1": f"{18/(18+6):.0%}", "35-2": f"{6/30:.0%}",
+        "36-2": str(300//(50-35)), "37-2": f"{20/100:.0%} to {30/200:.0%} to {36/240:.0%}",
+        "37-3": f"Central by ${46+6-50}", "38-1": f"${4000+500+3000-5000-1000:,}",
+        "38-2": f"{20/80:.0%}", "39-2": f"{(24+30+36)//3} units and {abs(34-30)} units",
+        "39-3": f"No, position {22+8-2} is above {5*4+6}", "41-2": f"{45/50:.0%}",
+        "43-2": f"{(90+45+10)/(100+50+20):.1%}", "44-1": str((3-2)*10),
+        "44-3": f"Regular price by ${40*(20-10)-50*(17-10)}",
+        "45-2": f"{8/40:.0%}", "45-3": f"${4*40-120} gain and a six-minute wait",
+        "48-1": f"Two left and ${min(24,20,18)*(50-20)-300} profit",
+        "48-2": f"${(24-18)*30-90-30} more",
+    }
+    for key, value in expected.items():
+        assert value in answers[key], (key, value, answers[key])

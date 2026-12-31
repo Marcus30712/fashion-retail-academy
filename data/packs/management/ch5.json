@@ -7,7 +7,7 @@
       "title": "Understanding Store P&L",
       "goal": "Read a simplified profit and loss statement.",
       "summary": [
-        "Net sales are $9,500. Subtract $5,500 to get $4,000 gross profit, then $3,000 to get $1,000.",
+        "Deduct returns before calculating gross profit. Then subtract operating expenses to reach operating profit.",
         "The expense deduction comes after gross profit.",
         "We kept $9,500 in sales after returns. Product cost left $4,000 and shop expenses reduced that to $1,000 operating profit."
       ],
@@ -142,7 +142,7 @@
       "title": "Gross Margin and Operating Expenses",
       "goal": "Distinguish a margin rate from profit dollars.",
       "summary": [
-        "800 ÷ 2,000 = 0.40. The 25% figure includes rent and 60% represents product cost.",
+        "Use net sales as the base for gross margin. A higher percentage can still produce fewer profit dollars.",
         "Here rent affects operating profit after gross profit is calculated.",
         "We earned $800 gross profit, or 40% of sales. After $300 rent we have $500 left before other costs."
       ],
@@ -277,7 +277,7 @@
       "title": "Budget Management",
       "goal": "Investigate an expense overrun.",
       "summary": [
-        "460 − 400 = 60. Keep recorded spending until the possible duplicate is verified.",
+        "Check the invoice, period and approval before explaining a cost difference.",
         "Check invoice numbers and receipts first.",
         "Packaging is $60 over our $400 plan. I’ll check the two invoice records before requesting any adjustment."
       ],

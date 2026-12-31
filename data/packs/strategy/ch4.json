@@ -7,7 +7,7 @@
       "title": "Fashion Supply Chain Fundamentals",
       "goal": "Find the earliest realistic delivery date.",
       "summary": [
-        "Sewing occupies Monday and Tuesday. Transport takes Wednesday and receiving takes Thursday.",
+        "Add each required handoff to the timeline and check which steps can overlap.",
         "The receiving team must still check quantities and sizes.",
         "Sewing ends Tuesday. Wednesday is for transport and Thursday for checks. Release the shirts only after Thursday’s checks pass."
       ],
@@ -142,7 +142,7 @@
       "title": "Demand Forecasting",
       "goal": "Create a baseline forecast and measure its error.",
       "summary": [
-        "The first three weeks total 90. Divide by three to forecast 30. Actual demand was four higher.",
+        "Keep forecast and actual demand in the same units. Use absolute error to measure the size of the miss.",
         "A forecast must use information available before the period being predicted.",
         "Our three-week average predicted 30. We saw 34, so we were four short. Check the festival calendar before the next forecast."
       ],
@@ -277,7 +277,7 @@
       "title": "Inventory Optimization",
       "goal": "Decide when to reorder without counting incoming goods twice.",
       "summary": [
-        "Five times four plus six gives 26. Position is 22 + 8 − 2 = 28. The incoming eight already count.",
+        "Add confirmed incoming stock once and subtract backorders before checking the reorder trigger.",
         "With no incoming units, 22 minus two is below 26.",
         "Our trigger is 26 and position is 28, so wait. Confirm the delivery because a cancellation would bring us down to 20."
       ],
@@ -290,7 +290,7 @@
           }
         },
         {
-          "say": "The shop expects five units daily over four days of lead time and keeps six extra units. Reorder when inventory position reaches or falls below expected lead-time demand plus the buffer. There are 22 on hand, eight confirmed incoming and two backordered. Ignore other commitments.",
+          "say": "The shop expects five units daily over four days of lead time and keeps six extra units. Reorder when inventory position reaches or falls below expected lead-time demand plus the buffer. There are 22 on hand, eight confirmed incoming and two backordered. Ignore other commitments.\n\nBackorders are customer commitments that have not yet been filled. Only count incoming goods if their arrival is confirmed and relevant to the decision.",
           "src": {
             "id": "lane",
             "loc": "39-3 · Shift brief"

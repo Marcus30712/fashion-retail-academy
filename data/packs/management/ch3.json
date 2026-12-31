@@ -7,7 +7,7 @@
       "title": "Staffing Requirements",
       "goal": "Estimate peak staffing from workload.",
       "summary": [
-        "18 × 5 = 90 minutes. Two hosts provide exactly 90 usable minutes.",
+        "Divide task minutes by usable minutes per person and round up to a whole person. Allow for uneven arrivals.",
         "The estimate does not describe arrival times.",
         "We expect 90 minutes of fittings. Each host has 45 minutes, so please schedule two and watch for queues."
       ],
@@ -20,7 +20,7 @@
           }
         },
         {
-          "say": "From noon to one, expect 18 fittings of five minutes each. Each host has 45 usable minutes after other duties. Divide 90 task minutes by 45 per host. This estimates average need. A sudden group arrival can still cause waits.",
+          "say": "From noon to one, expect 18 fittings of five minutes each. Each host has 45 usable minutes after other duties. Divide 90 task minutes by 45 per host. This estimates average need. A sudden group arrival can still cause waits.\n\nIf the calculation gives 2.2 hosts, schedule at least three for that interval under these assumptions. Check the timing of breaks and customer arrivals separately.",
           "src": {
             "id": "lane",
             "loc": "18-1 · Shift brief"
@@ -142,7 +142,7 @@
       "title": "Shift Scheduling",
       "goal": "Spot an uncovered break in a rota.",
       "summary": [
-        "Min starts at one. The shared hour starts after the break.",
+        "Mark breaks on the same timeline as shift changes to expose gaps in qualified cover.",
         "Both shifts include 1–2.",
         "Jo takes lunch at 12:30. The lead covers cash until Min starts at one. Please confirm the handoff."
       ],
@@ -277,7 +277,7 @@
       "title": "Labor Productivity",
       "goal": "Compare sales per paid hour fairly.",
       "summary": [
-        "900 ÷ 30 = 30 and 840 ÷ 24 = 35. Monday led in total dollars only.",
+        "Compare sales per paid hour across similar trading periods. Include paid time spent away from the till.",
         "The higher rate coincided with longer lines.",
         "Tuesday reached $35 per hour versus $30 on Monday. Queues grew, so I’ll check waits before revising shifts."
       ],

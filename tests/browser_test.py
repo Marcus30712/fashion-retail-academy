@@ -844,3 +844,24 @@ def test_retail_welcome(open_page):
         page.locator('[data-go="settings"]').click()
         expect(page.locator(".settings-screen")).to_be_visible()
         expect(page.locator("[data-lang]")).to_have_count(0)
+
+
+def test_retail_review_case_context(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.locator("#welcome-start").click()
+        page.evaluate("""() => {
+            const app = window.__app;
+            const review = [{ lessonId: "29-1", index: 5, due: app.today(), step: 1, streak: 0 }];
+            app.commit({ ...app.save, currentPack: "premium", packs: {
+                premium: { ...app.progress("premium"), review }
+            } });
+            app.show("review");
+        }""")
+        page.locator(".study-notes").click()
+        expect(page.locator(".notes-dialog")).to_contain_text("50 people")
+        page.locator(".notes-dialog .primary").click()
+        expect(page.locator(".speak-card")).to_have_attribute("data-side", "front")
+        page.locator("#flip").click()
+        page.locator('[data-rate="full"]').click()
+        expect(page.locator(".done-screen")).to_be_visible()

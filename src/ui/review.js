@@ -4,7 +4,7 @@ import { lina } from "./lina.js";
 // (없는 레슨·범위 밖 번호·말해 보기가 아닌 자리는 버리고, 못 불러온 장의 항목은 남김).
 import { el, mount, icon, bar, dialog } from "./dom.js";
 import { renderSpeak } from "./speak.js";
-import { waitScreen } from "./lesson.js";
+import { waitScreen, notesButton } from "./lesson.js";
 import { dueToday } from "../lesson/review.js";
 import { finishReview } from "../reward/finish.js";
 import { reviewChapterIds, pruneQueue } from "../appstate.js";
@@ -77,7 +77,7 @@ function run(root, app, pack, cards) {
     }, `${c.lesson.id} ${c.lesson.title}`);
     card.dataset.index = String(c.entry.index);
     if (hasLina(pack.id)) card.prepend(lina("notes", app.save));
-    mount(body, card);
+    mount(body, card, notesButton(pack, c.lesson));
   }
 
   function finish() {

@@ -7,7 +7,7 @@
       "title": "Physical and Digital Retail",
       "goal": "Trace one purchase across channels.",
       "summary": [
-        "One paid order generated several interactions. Handover completes the same order.",
+        "Link channel events to one order identifier so collection does not create a second sale.",
         "A fulfillment count measures work separately from sales.",
         "Dee paid online. Central fulfilled the same order. Report one sale and one pickup so the team’s work remains visible."
       ],
@@ -142,7 +142,7 @@
       "title": "Integrated Customer Journeys",
       "goal": "Fix a gap between confirmation and collection.",
       "summary": [
-        "The initial receipt confirms the order. The final scan establishes readiness at the assigned location.",
+        "Verify that the item is ready for collection before issuing a pickup notice.",
         "An accurate location prevents travel to the wrong shop.",
         "We received your order. Please wait for our next message. Once your shirt is ready, we’ll confirm the collection desk at Central."
       ],
@@ -277,7 +277,7 @@
       "title": "Omnichannel Operations",
       "goal": "Resolve competing claims on the last unit.",
       "summary": [
-        "Five minus three reserved minus one damaged leaves one. The new confirmed order takes that last unit.",
+        "Check the reservation record before accepting another order for the last item.",
         "Units can remain on site until collection despite an active reservation.",
         "The last sellable shirt was just reserved. I’ll check another branch and confirm availability before suggesting a trip."
       ],

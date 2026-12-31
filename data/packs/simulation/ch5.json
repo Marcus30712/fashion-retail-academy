@@ -7,7 +7,7 @@
       "title": "Retail Business Diagnosis",
       "goal": "Reconstruct a shift result from a stock and sales report.",
       "summary": [
-        "18 sales bring $900. Subtract $360 product cost and $300 expenses. Two pieces remain in stock.",
+        "Use the smallest of demand, available stock and service capacity as the sales limit.",
         "Staff could still handle only 18 sales.",
         "Capacity limited us to 18 sales. We earned $240 and have two units left. Review staffing before ordering more."
       ],
@@ -142,7 +142,7 @@
       "title": "Strategic Improvement Planning",
       "goal": "Choose an improvement with enough stock to support it.",
       "summary": [
-        "Six extra sales add $180. Deduct $90 for help and $30 for transfer. Total profit becomes $300.",
+        "Test added capacity against available stock before paying for extra help.",
         "Stock limits sales to 20. Two extra sales add $60 against a $90 fee, reducing profit by $30.",
         "Pair the helper with four extra pieces. At 24 sales we gain $60 after both fees. Confirm demand before committing."
       ],
@@ -155,7 +155,7 @@
           }
         },
         {
-          "say": "Replay the previous shift from 20 opening units. Demand stays at 24. A helper costs $90 and raises capacity from 18 to 24. Each sale contributes $30. A transfer can add four units for a $30 fee, with the same $20 product cost already included in contribution. Compare against the original $240 profit.",
+          "say": "Replay the previous shift from 20 opening units. Demand stays at 24. A helper costs $90 and raises capacity from 18 to 24. Each sale contributes $30. A transfer can add four units for a $30 fee, with the same $20 product cost already included in contribution. Compare against the original $240 profit.\n\nThe original $300 shift expense still applies in both plans. The $30 fee is paid once per transfer. The $30 contribution is earned separately on each sale.",
           "src": {
             "id": "lane",
             "loc": "48-2 · Shift brief"
@@ -277,7 +277,7 @@
       "title": "Final Management Assessment",
       "goal": "Defend a final decision across profit, service and team health.",
       "summary": [
-        "A misses team health by seven points. B clears all three thresholds despite earning less.",
+        "Check profit, guest experience and team health separately. Identify the first missed target before changing the plan.",
         "The final assessment includes guest satisfaction and team health as separate requirements.",
         "I choose B. It clears $600 profit and both scores exceed 75. For A I would protect breaks and reassess staffing before the next rush."
       ],
@@ -290,7 +290,7 @@
           }
         },
         {
-          "say": "Use the five-shift challenge on the course home screen. Aim for at least $600 profit and scores of at least 75 for guests and team. Practice report A shows $720, 80 and 68. Report B shows $620, 76 and 78. All three targets matter. Your own results will depend on your decisions.",
+          "say": "Use the five-shift challenge under Advanced or on the simulation course home screen. Aim for at least $600 profit and scores of at least 75 for guests and team. Practice report A shows $720, 80 and 68. Report B shows $620, 76 and 78. All three targets matter. Your own results will depend on your decisions.",
           "src": {
             "id": "lane",
             "loc": "48-3 · Shift brief"

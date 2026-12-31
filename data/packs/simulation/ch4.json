@@ -7,7 +7,7 @@
       "title": "Declining Sales",
       "goal": "Locate the driver of a sales decline.",
       "summary": [
-        "Ten fewer transactions at $40 explain $400. Visits and average purchase value stayed fixed.",
+        "Break sales into visits, conversion and spend per purchase to isolate which measure changed.",
         "Investigate waiting times alongside other possible causes.",
         "Sales fell $400. Visits and ticket size held steady, but conversion dropped five points. Let’s examine waits and ask about missed purchases."
       ],
@@ -142,7 +142,7 @@
       "title": "Staffing and Inventory Crises",
       "goal": "Protect minimum coverage during a delivery delay.",
       "summary": [
-        "Seven units are verified. Ten minus seven leaves three uncertain. Both workers are needed on the floor.",
+        "Reserve essential floor cover first and reschedule receiving tasks around the delayed delivery.",
         "Late goods may still be delayed or short.",
         "Both of you stay on the floor. We have seven confirmed units and three unresolved requests. I’ll call the relief lead and check the delivery."
       ],
@@ -277,7 +277,7 @@
       "title": "Customer Experience Failures",
       "goal": "Recover from incorrect pickup messages.",
       "summary": [
-        "A controlled test checks the failing sequence. An empty line does not demonstrate a repair.",
+        "Check the physical order before issuing a corrected message and prevent further incorrect notices.",
         "A private update should refer only to that guest’s order.",
         "We paused early notices and are checking each order privately. We’ll test the scan sequence before restarting messages."
       ],

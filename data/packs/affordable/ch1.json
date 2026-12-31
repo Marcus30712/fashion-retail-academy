@@ -7,7 +7,7 @@
       "title": "Understanding Value-Oriented Retail",
       "goal": "Recommend a useful outfit within a spending limit.",
       "summary": [
-        "Two machine-washable shirts cost $28. The cheaper option needs hand washing and three shirts cost $36.",
+        "Price the whole outfit before suggesting a second piece. Leave room for anything the shopper still needs.",
         "A low price cannot make up for a care requirement Sam cannot meet.",
         "You want two shirts you can machine wash. These are $14 each, so the pair costs $28. Would you like to check the fit?"
       ],
@@ -142,7 +142,7 @@
       "title": "High-Volume Retail Operations",
       "goal": "Compare the flow of shoppers with checkout capacity.",
       "summary": [
-        "18 joined and 12 were served. The difference is six waiting.",
+        "Track arrivals and completed checkouts over the same minutes. A gap adds to the existing line.",
         "Three tills serve six per minute. That stops growth but leaves the existing backlog.",
         "Six arrive per minute and we can serve four. The line grows by two each minute. Can a trained colleague open another till?"
       ],
@@ -277,7 +277,7 @@
       "title": "Balancing Price, Quality and Accessibility",
       "goal": "Balance price, usable quality and access to sizes.",
       "summary": [
-        "Only the $22 option meets size, price and condition requirements.",
+        "Check three things before offering a bargain. Does it fit, is it usable and can the shopper buy it today?",
         "A shortage does not remove the shop’s inspection rule.",
         "I found a medium in good condition for $22. The other medium has a damaged seam. Would you like to try this one?"
       ],
