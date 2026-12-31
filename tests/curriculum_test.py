@@ -78,3 +78,19 @@ def test_case_calculations():
     }
     for key, value in expected.items():
         assert value in answers[key], (key, value, answers[key])
+
+
+def test_review_balance_and_shuffle_safe_feedback():
+    import re
+    for pack in CORE:
+        keys = []
+        for slug, lesson, _ in lessons():
+            if slug != pack:
+                continue
+            for item in lesson["items"]:
+                if item["type"] == "truefalse":
+                    keys.append(item["answer"])
+                if item["type"] == "choice":
+                    assert not re.search(r"^The (first|second|third) (question|response|measure|note|sign|comment|keeps)\b",
+                                         item["explain"]), lesson["id"]
+        assert abs(sum(keys) - len(keys) / 2) <= 1, pack

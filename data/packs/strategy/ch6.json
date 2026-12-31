@@ -230,7 +230,7 @@
           "type": "choice",
           "concept": "Data Analytics in Retail",
           "q": "What is the on-time readiness rate?",
-          "explain": "45 divided by 50 equals 90%. The denominator counts orders, not the 52 messages.",
+          "explain": "Count the 45 on-time orders out of 50 eligible orders. Using 52 messages gives 86.5%. Removing both repeated orders entirely shrinks the denominator to 48 without justification.",
           "src": {
             "id": "lane",
             "loc": "41-2 · Shift brief"
@@ -238,20 +238,20 @@
           "options": [
             "90%",
             "About 86.5%",
-            "104%"
+            "About 93.8%"
           ],
           "answer": 0
         },
         {
           "type": "truefalse",
           "concept": "Data Analytics in Retail",
-          "q": "Deleting all records for any repeated order would preserve the correct count.",
-          "explain": "Each repeated order still needs its first valid event in the analysis.",
+          "q": "A reminder should leave the original order in the calculation.",
+          "explain": "Keep the first valid ready time for each order. Dropping the entire order would exclude an eligible purchase.",
           "src": {
             "id": "lane",
             "loc": "41-2 · Shift brief"
           },
-          "answer": false
+          "answer": true
         },
         {
           "type": "speak",
@@ -308,7 +308,7 @@
         {
           "type": "match",
           "concept": "AI Applications in Retail Management",
-          "q": "Match each term to its meaning.",
+          "q": "You are comparing two demand forecasts. Match each term to its meaning in the test.",
           "explain": "Baseline — Simple reference method.\n\nMean absolute error — Average size of forecast misses.\n\nHuman review — Person checking a proposed decision.",
           "src": {
             "id": "lane",

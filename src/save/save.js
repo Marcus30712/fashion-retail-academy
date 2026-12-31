@@ -1,3 +1,4 @@
+import { updateReviewPrompts } from "./review-revisions.js";
 // 저장: localStorage 한 칸에 JSON 하나(열쇠는 호출하는 쪽이 saveKey(cfg)로 넘김).
 // 공통 칸(XP·레벨·연속 기록·퀘스트·배지·설정)과 회사별 진도(packs)로 나뉜다.
 // saveVer는 1에서 시작한다. 형식이 바뀔 때를 위해 판 번호와 migrate 자리만 둔다.
@@ -175,6 +176,7 @@ export function migrate(raw) {
     }
   }
   s.settings.langChosen = chosen;
+  updateReviewPrompts(s);
   s.levels = cleanLevels(raw.levels, s.xp);
   // 앞으로 판이 바뀌면 여기서 ver 보다 오래된 저장을 옮긴다. 지금은 옮길 것이 없다.
   s.saveVer = ver > SAVE_VER ? ver : SAVE_VER;

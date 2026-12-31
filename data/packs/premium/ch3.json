@@ -44,7 +44,7 @@
         {
           "type": "match",
           "concept": "Value-Based Pricing",
-          "q": "Match each term to its meaning.",
+          "q": "A traveler is comparing two jackets. Match each term to its role in estimating long-term cost.",
           "explain": "Cost per wear — Total estimated cost divided by expected wears.\n\nUpkeep — Care costs during use.\n\nAssumption — Estimate that could change.",
           "src": {
             "id": "lane",

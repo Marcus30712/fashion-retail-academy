@@ -230,14 +230,14 @@
           "type": "choice",
           "concept": "Experience-Oriented Merchandising",
           "q": "Which measure best answers whether visitors compared fits?",
-          "explain": "The first measure counts the intended behavior among people exposed to the display.",
+          "explain": "Count visitors who try both cuts out of everyone who saw the display. Total fittings can include one cut only. Purchases measure a later decision.",
           "src": {
             "id": "lane",
             "loc": "28-2 · Shift brief"
           },
           "options": [
-            "Total shop revenue",
-            "Number of hangers used",
+            "Total jacket fittings across the store",
+            "Share of display visitors who bought a jacket",
             "Visitors trying both cuts divided by display visitors"
           ],
           "answer": 2

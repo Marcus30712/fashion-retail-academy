@@ -38,7 +38,7 @@
         {
           "type": "match",
           "concept": "Customer Retention",
-          "q": "Match each term to its meaning.",
+          "q": "Before counting returning customers, match each term to its role in the report.",
           "explain": "Cohort — Group defined by a shared starting event.\n\nRepeat buyer — Customer making another purchase.\n\nWindow — Fixed period for measurement.",
           "src": {
             "id": "lane",

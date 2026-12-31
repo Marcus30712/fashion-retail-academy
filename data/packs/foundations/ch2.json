@@ -108,7 +108,7 @@
           "type": "choice",
           "concept": "From Design to Store",
           "q": "The delivery record says 20. Lina counts 18 twice. What should she report?",
-          "explain": "Compare the 18 received with the 20 sent to this store. The other 20 made at the factory were never due here.",
+          "explain": "Compare the 18 received with the 20 dispatched here. The factory made 40 for multiple destinations. Reporting all 20 would hide the shortage.",
           "src": [
             {
               "id": "studio",
@@ -120,8 +120,8 @@
             }
           ],
           "options": [
-            "Twenty-two shirts missing",
-            "All 20 received",
+            "Twenty-two short against factory output",
+            "All 20 received because the dispatch was signed",
             "Two shirts missing from this delivery"
           ],
           "answer": 2

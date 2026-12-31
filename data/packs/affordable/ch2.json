@@ -320,7 +320,7 @@
         {
           "type": "match",
           "concept": "Understanding Product Performance",
-          "q": "Match each term to its meaning.",
+          "q": "Lina is reading a weekly stock report. Match each heading to its meaning.",
           "explain": "Sell-through — Percentage of starting units sold here.\n\nOpening stock — Units at the start.\n\nUnits sold — Items purchased in the period.",
           "src": {
             "id": "lane",

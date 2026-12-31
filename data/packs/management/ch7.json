@@ -122,13 +122,13 @@
         {
           "type": "truefalse",
           "concept": "Inventory Shrinkage",
-          "q": "The remaining gap proves theft.",
-          "explain": "Other recording errors may still explain the difference.",
+          "q": "Posting the four-unit transfer still leaves two scarves to investigate.",
+          "explain": "The corrected record shows 96 against a count of 94. The gap identifies a quantity, not its cause.",
           "src": {
             "id": "lane",
             "loc": "22-1 · Shift brief"
           },
-          "answer": false
+          "answer": true
         },
         {
           "type": "speak",

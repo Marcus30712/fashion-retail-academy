@@ -95,15 +95,15 @@
           "type": "choice",
           "concept": "Understanding Premium Customers",
           "q": "Which comparison should Lina offer first?",
-          "explain": "Kim named creasing as the problem. Compare relevant evidence within budget before narrowing by color.",
+          "explain": "Kim needs a jacket that looks tidy after travel. A packing comparison tests that directly. Color and price alone cannot tell Kim how the fabric will look after unpacking.",
           "src": {
             "id": "lane",
             "loc": "24-1 · Shift brief"
           },
           "options": [
             "How two jackets within budget recover after packing",
-            "Which jacket has the biggest logo",
-            "Which jacket exceeds $240 by the least"
+            "Which navy shade looks best under store lighting",
+            "Which navy jacket has the lowest price"
           ],
           "answer": 0
         },
@@ -377,15 +377,15 @@
           "type": "choice",
           "concept": "Brand Positioning",
           "q": "Which sign fits the brief?",
-          "explain": "The first sign names a customer and a service the team can deliver. The other claims require evidence the shop lacks.",
+          "explain": "A fitting lets travelers test the pockets. A claim about competitors’ prices or a guarantee about creasing needs evidence beyond the fitting.",
           "src": {
             "id": "lane",
             "loc": "24-3 · Shift brief"
           },
           "options": [
             "Tailoring for travelers. Book a fitting and test our travel pockets.",
-            "The world’s finest jacket.",
-            "Exclusive fabrics at the lowest prices anywhere."
+            "Our tailoring costs less than other travel brands.",
+            "Our travel jackets stay crease-free on every flight."
           ],
           "answer": 0
         },

@@ -230,7 +230,7 @@
           "type": "choice",
           "concept": "Conversion Rate and Average Transaction Value",
           "q": "Which figures describe today?",
-          "explain": "25 of 100 visits converted. $625 divided by 25 is $25. Dividing by visits gives revenue per visit.",
+          "explain": "25 buying visits out of 100 give 25%. Divide $625 by 25 purchases to get $25. Dividing by all visits gives $6.25 per visit, and 20% belongs to yesterday.",
           "src": {
             "id": "lane",
             "loc": "12-2 · Shift brief"
@@ -245,13 +245,13 @@
         {
           "type": "truefalse",
           "concept": "Conversion Rate and Average Transaction Value",
-          "q": "Both conversion and average transaction value rose.",
-          "explain": "Conversion rose from 20% to 25%, but average spend fell from $30 to $25.",
+          "q": "Today more visits led to a purchase, but the average purchase was smaller.",
+          "explain": "Conversion rose from 20% to 25%. Sales rose by just $25 across five more purchases, so the average fell from $30 to $25.",
           "src": {
             "id": "lane",
             "loc": "12-2 · Shift brief"
           },
-          "answer": false
+          "answer": true
         },
         {
           "type": "speak",

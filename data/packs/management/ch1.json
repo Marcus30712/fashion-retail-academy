@@ -122,13 +122,13 @@
         {
           "type": "truefalse",
           "concept": "Roles and Responsibilities",
-          "q": "A working refund button gives Lina permission.",
-          "explain": "System access and decision rights can differ.",
+          "q": "Lina needs manager approval even if the till accepts the $80 refund.",
+          "explain": "The screen accepts the amount, but Lina’s authority stops at $50. The approval rule still applies.",
           "src": {
             "id": "lane",
             "loc": "16-1 · Shift brief"
           },
-          "answer": false
+          "answer": true
         },
         {
           "type": "speak",

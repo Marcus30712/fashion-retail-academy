@@ -206,7 +206,7 @@
         {
           "type": "match",
           "concept": "Markup rate",
-          "q": "Match the terms to their meanings.",
+          "q": "Before changing a price tag, match each pricing term to its calculation or action.",
           "explain": "Markup rate — Gross profit divided by cost.\n\nGross margin rate — Gross profit divided by sales.\n\nMarkdown — Reduction from an earlier selling price.",
           "src": {
             "id": "studio",

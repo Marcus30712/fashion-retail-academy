@@ -95,7 +95,7 @@
           "type": "choice",
           "concept": "Retail Business Diagnosis",
           "q": "What is the closing position?",
-          "explain": "18 sales bring $900. Subtract $360 product cost and $300 expenses. Two pieces remain in stock.",
+          "explain": "Staff can serve 18 people, leaving two pieces. Deduct $360 in product cost and $300 in expenses from $900 sales. Selling all 20 exceeds capacity. A $600 result skips product cost.",
           "src": {
             "id": "lane",
             "loc": "48-1 · Shift brief"
@@ -179,7 +179,7 @@
         {
           "type": "match",
           "concept": "Strategic Improvement Planning",
-          "q": "Match each term to its meaning.",
+          "q": "Lina is deciding whether to add a helper. Match each planning term to its meaning.",
           "explain": "Bottleneck — Factor limiting output.\n\nIncremental profit — Change in profit from a decision.\n\nScenario — Set of assumed conditions.",
           "src": {
             "id": "lane",
@@ -257,13 +257,13 @@
         {
           "type": "truefalse",
           "concept": "Strategic Improvement Planning",
-          "q": "The helper alone would increase profit.",
-          "explain": "Stock limits sales to 20. Two extra sales add $60 against a $90 fee, reducing profit by $30.",
+          "q": "With the helper alone, extra sales would cover only $60 of the $90 fee.",
+          "explain": "Capacity rises to 24 but stock stops sales at 20. Two more sales contribute $60, leaving profit $30 below the original shift.",
           "src": {
             "id": "lane",
             "loc": "48-2 · Shift brief"
           },
-          "answer": false
+          "answer": true
         },
         {
           "type": "speak",

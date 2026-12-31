@@ -173,7 +173,7 @@
         {
           "type": "match",
           "concept": "Solving Inventory Problems",
-          "q": "Match each term to its meaning.",
+          "q": "Help Lina check a group order. Match each stock term to the right description.",
           "explain": "Recorded stock — Units shown in the system.\n\nQuarantine — Separation of suspect goods.\n\nTransfer — Movement between locations.",
           "src": {
             "id": "lane",
@@ -245,13 +245,13 @@
         {
           "type": "truefalse",
           "concept": "Solving Inventory Problems",
-          "q": "The two missing units can be promised because the system lists them.",
-          "explain": "A count gap needs investigation before a promise.",
+          "q": "Lina needs confirmation before promising a transfer for the group.",
+          "explain": "Only one tee is available after the quality and reservation checks. A transfer request alone does not secure the other three.",
           "src": {
             "id": "lane",
             "loc": "44-2 · Shift brief"
           },
-          "answer": false
+          "answer": true
         },
         {
           "type": "speak",

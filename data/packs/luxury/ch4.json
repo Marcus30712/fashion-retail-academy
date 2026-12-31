@@ -110,13 +110,13 @@
         {
           "type": "truefalse",
           "concept": "Craftsmanship and Product Knowledge",
-          "q": "Hand finishing on one part proves all components are handmade.",
-          "explain": "A claim about one step cannot establish the method for every step.",
+          "q": "The workshop can use hand painting and machine stitching on the same case.",
+          "explain": "The record describes edges and panels separately. A hand-painted edge tells us how the edge was finished, not how the panels were sewn.",
           "src": {
             "id": "lane",
             "loc": "33-1 · Shift brief"
           },
-          "answer": false
+          "answer": true
         },
         {
           "type": "speak",

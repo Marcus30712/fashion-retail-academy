@@ -108,7 +108,7 @@
           "type": "choice",
           "concept": "Why Customers Buy",
           "q": "The shopper already likes the color. What should Lina ask next?",
-          "explain": "The first question explores comfort. The expensive option violates the limit and checkout assumes a decision.",
+          "explain": "Asking about comfort on the commute lets the shopper explain the need. The $60 shirt exceeds the budget, and offering checkout skips the fit check.",
           "src": [
             {
               "id": "studio",

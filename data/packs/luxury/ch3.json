@@ -155,7 +155,7 @@
           }
         },
         {
-          "say": "Under the fictional house policy, Ren approves one call about a 32 cm case tomorrow. The approved system already holds the contact details. A colleague suggests adding guesses about Ren’s salary. Staff must close the task after the update and follow the house retention policy.",
+          "say": "Under the fictional house policy, Ren approves one call about a 32 cm case tomorrow at noon. The approved system already holds the contact details. A colleague suggests adding guesses about Ren’s salary. Staff must close the task after the update and follow the house retention policy.",
           "src": {
             "id": "lane",
             "loc": "32-2 · Shift brief"
@@ -173,7 +173,7 @@
         {
           "type": "match",
           "concept": "Clienteling Fundamentals",
-          "q": "Match each term to its meaning.",
+          "q": "A client agrees to one follow-up call. Match each term to its meaning for the service team.",
           "explain": "Clienteling — Personal service based on agreed preferences.\n\nScope — Limits of an agreement.\n\nRetention — How long information is kept.",
           "src": {
             "id": "lane",
@@ -230,14 +230,14 @@
           "type": "choice",
           "concept": "Clienteling Fundamentals",
           "q": "Which note belongs in the task?",
-          "explain": "The first note supports the agreed service. Income guesses and recurring messages exceed permission.",
+          "explain": "The approved task is one call at noon about the requested size. A text changes the channel. Recurring calls extend permission beyond tomorrow.",
           "src": {
             "id": "lane",
             "loc": "32-2 · Shift brief"
           },
           "options": [
-            "Likely wealthy, send all launches",
-            "Call weekly about every collection",
+            "Text tomorrow at noon about a case fitting 32 cm",
+            "Call at noon each week until a 32 cm case arrives",
             "Call tomorrow at noon about a case fitting 32 cm"
           ],
           "answer": 2
@@ -245,13 +245,13 @@
         {
           "type": "truefalse",
           "concept": "Clienteling Fundamentals",
-          "q": "An agreed stock call authorizes promotional texts.",
-          "explain": "The purpose and contact method are limited to one call.",
+          "q": "A promotional text would go beyond the stock call Ren approved.",
+          "explain": "Ren agreed to one call for a specific purpose. A marketing message changes both the purpose and the channel.",
           "src": {
             "id": "lane",
             "loc": "32-2 · Shift brief"
           },
-          "answer": false
+          "answer": true
         },
         {
           "type": "speak",

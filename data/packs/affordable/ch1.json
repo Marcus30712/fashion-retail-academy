@@ -257,13 +257,13 @@
         {
           "type": "truefalse",
           "concept": "High-Volume Retail Operations",
-          "q": "A third identical till immediately clears an existing line at six arrivals per minute.",
-          "explain": "Three tills serve six per minute. That stops growth but leaves the existing backlog.",
+          "q": "With three tills serving two people each per minute, six arrivals a minute leave the existing line unchanged.",
+          "explain": "Three tills serve six people per minute. To shorten the line, service must exceed arrivals for a while.",
           "src": {
             "id": "lane",
             "loc": "8-2 · Shift brief"
           },
-          "answer": false
+          "answer": true
         },
         {
           "type": "speak",

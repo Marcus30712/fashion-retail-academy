@@ -230,7 +230,7 @@
           "type": "choice",
           "concept": "Product Presentation",
           "q": "Which sequence matches the local rule and retains all four garments?",
-          "explain": "The first keeps both smalls and sorts ascending. The second drops a unit and the third reverses the rule.",
+          "explain": "S, S, M, L keeps all four pieces in ascending size order. S, M, L loses a small. L, M, S, S keeps four but reverses the rack plan.",
           "src": {
             "id": "lane",
             "loc": "11-2 · Shift brief"

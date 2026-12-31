@@ -95,14 +95,14 @@
           "type": "choice",
           "concept": "Promotional Strategies",
           "q": "Which measure directly tracks the goal?",
-          "explain": "Count eligible shoe purchases with socks and divide by all eligible shoe purchases. Posters and visits do not measure paired purchases.",
+          "explain": "Count shoe receipts with matching socks and divide by eligible shoe receipts. Sock sales include unrelated purchases, and bundle revenue can rise just because more people bought shoes.",
           "src": {
             "id": "lane",
             "loc": "14-1 · Shift brief"
           },
           "options": [
-            "Number of posters printed",
-            "All visitors entering the shop",
+            "Total pairs of socks sold during the offer",
+            "Revenue from all shoe and sock bundles",
             "Share of eligible shoe purchases including matching socks"
           ],
           "answer": 2
@@ -110,13 +110,13 @@
         {
           "type": "truefalse",
           "concept": "Promotional Strategies",
-          "q": "The bundle saves money compared with buying shoes alone.",
-          "explain": "It saves $2 compared with buying both at regular prices. It still costs $4 more than shoes alone.",
+          "q": "Adding the discounted socks raises the shoe shopper’s bill by $4.",
+          "explain": "The $2 saving applies to the $6 socks. The shopper pays $34 instead of $30 for shoes alone.",
           "src": {
             "id": "lane",
             "loc": "14-1 · Shift brief"
           },
-          "answer": false
+          "answer": true
         },
         {
           "type": "speak",
@@ -173,7 +173,7 @@
         {
           "type": "match",
           "concept": "Discount and Markdown Management",
-          "q": "Match each term to its meaning.",
+          "q": "A shopper brings a coupon to a sale. Match each term to the price change it describes.",
           "explain": "Markdown — Reduction to the ticket price.\n\nDiscount — Reduction applied under offer terms.\n\nStacking — Using multiple reductions on one item.",
           "src": {
             "id": "lane",

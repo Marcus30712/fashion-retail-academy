@@ -380,13 +380,13 @@
         {
           "type": "truefalse",
           "concept": "Handling Complex Service Situations",
-          "q": "The team should wait silently past noon if no decision is ready.",
-          "explain": "The agreed update remains due even when the answer is pending.",
+          "q": "The team should call at noon even if the decision is pending.",
+          "explain": "The commitment concerns the update. Explain what is still being checked and agree on the next contact.",
           "src": {
             "id": "lane",
             "loc": "46-3 · Shift brief"
           },
-          "answer": false
+          "answer": true
         },
         {
           "type": "speak",

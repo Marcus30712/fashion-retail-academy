@@ -230,7 +230,7 @@
           "type": "choice",
           "concept": "Customer Relationship Performance",
           "q": "What percentage of recipients attended?",
-          "explain": "Six of 30 attended. Six of twelve is the share among respondents if all attendees replied. Twelve of 30 is the reply rate.",
+          "explain": "Six attendees divided by 30 recipients gives 20%. Six divided by 12 is attendance among respondents. Twelve divided by 30 is the reply rate.",
           "src": {
             "id": "lane",
             "loc": "35-2 · Shift brief"
@@ -245,13 +245,13 @@
         {
           "type": "truefalse",
           "concept": "Customer Relationship Performance",
-          "q": "The invitations definitely caused six extra visits.",
-          "explain": "Without a comparison we cannot tell how many would have visited anyway.",
+          "q": "Some of the six attendees might have visited without the invitation.",
+          "explain": "Some guests already planned to visit. Without a comparison group, attendance alone cannot establish the invitation’s effect.",
           "src": {
             "id": "lane",
             "loc": "35-2 · Shift brief"
           },
-          "answer": false
+          "answer": true
         },
         {
           "type": "speak",

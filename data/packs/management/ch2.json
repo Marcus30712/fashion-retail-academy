@@ -179,7 +179,7 @@
         {
           "type": "match",
           "concept": "Delegation and Accountability",
-          "q": "Match each term to its meaning.",
+          "q": "Prepare a stock count handover. Match each part of the assignment to its purpose.",
           "explain": "Owner — Person doing the task.\n\nDeadline — Latest completion time.\n\nEvidence — Record showing what happened.",
           "src": {
             "id": "lane",
@@ -392,13 +392,13 @@
         {
           "type": "truefalse",
           "concept": "Team Communication",
-          "q": "Sending a group message proves everyone understood.",
-          "explain": "Delivery alone cannot reveal a misunderstanding.",
+          "q": "Jo’s reply confirms the new desk but reveals a timing error.",
+          "explain": "Jo repeated desk B correctly. Two o’clock is two hours later than noon, so Lina must correct the time.",
           "src": {
             "id": "lane",
             "loc": "17-3 · Shift brief"
           },
-          "answer": false
+          "answer": true
         },
         {
           "type": "speak",

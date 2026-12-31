@@ -371,7 +371,7 @@
           "type": "choice",
           "concept": "Balancing Service and Profit",
           "q": "Which result is expected with the stylist?",
-          "explain": "Four times $40 less $120 gives $40. A six-minute wait also meets the limit.",
+          "explain": "Four sales contribute $160 before the $120 fee. That leaves $40 and a six-minute wait. Fourteen minutes describes the shift without help.",
           "src": [
             {
               "id": "lane",
@@ -384,21 +384,21 @@
           ],
           "options": [
             "$40 gain and a six-minute wait",
-            "$160 gain after the fee",
-            "$40 loss and a 14-minute wait"
+            "$160 gain and a six-minute wait",
+            "$40 gain and a 14-minute wait"
           ],
           "answer": 0
         },
         {
           "type": "truefalse",
           "concept": "Balancing Service and Profit",
-          "q": "Three extra purchases would produce a positive net gain.",
-          "explain": "Three cover the $120 fee exactly.",
+          "q": "Three extra purchases would cover the stylist fee exactly.",
+          "explain": "Three times $40 equals $120. The store needs another sale to produce a positive gain.",
           "src": {
             "id": "lane",
             "loc": "45-3 · Shift brief"
           },
-          "answer": false
+          "answer": true
         },
         {
           "type": "speak",

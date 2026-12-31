@@ -191,7 +191,7 @@
         {
           "type": "match",
           "concept": "Gross Margin and Operating Expenses",
-          "q": "Match each term to its meaning.",
+          "q": "Read the store’s profit report. Match each line to the figure it represents.",
           "explain": "Gross profit — Net sales less product cost.\n\nGross margin rate — Gross profit divided by net sales.\n\nOperating expense — Cost of running the shop.",
           "src": {
             "id": "lane",
@@ -248,7 +248,7 @@
           "type": "choice",
           "concept": "Gross Margin and Operating Expenses",
           "q": "What is the gross margin rate?",
-          "explain": "800 ÷ 2,000 = 0.40. The 25% figure includes rent and 60% represents product cost.",
+          "explain": "The $800 gross profit is 40% of $2,000. The 60% measures product cost. Subtracting rent first gives 25%, a different measure that includes operating expenses.",
           "src": [
             {
               "id": "lane",
@@ -269,13 +269,13 @@
         {
           "type": "truefalse",
           "concept": "Gross Margin and Operating Expenses",
-          "q": "Higher rent alone reduces this gross margin rate.",
-          "explain": "Here rent affects operating profit after gross profit is calculated.",
+          "q": "A rent increase can lower operating profit while leaving gross margin unchanged.",
+          "explain": "Rent is an operating expense here. With sales and product costs unchanged, gross profit remains $800 on $2,000 of sales.",
           "src": {
             "id": "lane",
             "loc": "20-2 · Shift brief"
           },
-          "answer": false
+          "answer": true
         },
         {
           "type": "speak",

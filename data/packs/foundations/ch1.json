@@ -343,7 +343,7 @@
         {
           "type": "match",
           "concept": "Designer",
-          "q": "Match the terms to their meanings.",
+          "q": "Follow a shirt from sketch to store. Match each person or business to its job.",
           "explain": "Designer — Plans the shape and details.\n\nManufacturer — Makes the garment.\n\nRetailer — Sells to the final customer.",
           "src": {
             "id": "studio",

@@ -110,13 +110,13 @@
         {
           "type": "truefalse",
           "concept": "Declining Sales",
-          "q": "The numbers prove queues caused every missed purchase.",
-          "explain": "Investigate waiting times alongside other possible causes.",
+          "q": "The figures identify a conversion drop but leave its cause open.",
+          "explain": "Traffic and average purchase value stayed flat. The ten fewer purchases explain the $400 gap, while the queue remains a hypothesis.",
           "src": {
             "id": "lane",
             "loc": "47-1 · Shift brief"
           },
-          "answer": false
+          "answer": true
         },
         {
           "type": "speak",

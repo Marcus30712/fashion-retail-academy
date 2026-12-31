@@ -44,7 +44,7 @@
         {
           "type": "match",
           "concept": "Inventory Fundamentals",
-          "q": "Match each term to its meaning.",
+          "q": "A customer wants the last shirt. Match each stock label to what it tells you.",
           "explain": "On hand — Units physically present.\n\nReserved — Units held for a shopper.\n\nSellable now — Unrestricted units in good condition.",
           "src": {
             "id": "lane",
@@ -122,13 +122,13 @@
         {
           "type": "truefalse",
           "concept": "Inventory Fundamentals",
-          "q": "The one-unit difference proves theft.",
-          "explain": "A counting or posting error is possible. Record the difference without assuming its cause.",
+          "q": "Lina should check stock records before assigning a cause to the one-unit gap.",
+          "explain": "The count shows a difference. A missed transfer or a counting error could also explain it.",
           "src": {
             "id": "lane",
             "loc": "10-1 · Shift brief"
           },
-          "answer": false
+          "answer": true
         },
         {
           "type": "speak",

@@ -257,13 +257,13 @@
         {
           "type": "truefalse",
           "concept": "Customer Expectations",
-          "q": "A premium fee automatically shortens the stated preparation time.",
-          "explain": "No faster service has been confirmed.",
+          "q": "Standard wrapping leaves Sol time to write a personal note before departure.",
+          "explain": "Wrapping takes 15 of the available 120 minutes. Hand lettering would take 180 minutes, an hour too long.",
           "src": {
             "id": "lane",
             "loc": "31-2 · Shift brief"
           },
-          "answer": false
+          "answer": true
         },
         {
           "type": "speak",

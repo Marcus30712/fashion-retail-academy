@@ -173,7 +173,7 @@
         {
           "type": "match",
           "concept": "Category Management",
-          "q": "Match each term to its meaning.",
+          "q": "The buyer is checking which items sell together. Match each term to its role in the analysis.",
           "explain": "Category — Group of related products.\n\nDestination category — Range that draws people to the shop.\n\nAttachment rate — Share of qualifying baskets containing an extra item.",
           "src": {
             "id": "lane",
@@ -245,13 +245,13 @@
         {
           "type": "truefalse",
           "concept": "Category Management",
-          "q": "Selling two belts in one shirt basket counts as two attached baskets.",
-          "explain": "The numerator counts transactions, not units.",
+          "q": "A shirt receipt with two belts counts once in the attachment numerator.",
+          "explain": "The unit of analysis is a receipt containing both products. A second belt adds units but does not create a second receipt.",
           "src": {
             "id": "lane",
             "loc": "38-2 · Shift brief"
           },
-          "answer": false
+          "answer": true
         },
         {
           "type": "speak",

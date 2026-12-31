@@ -179,7 +179,7 @@
         {
           "type": "match",
           "concept": "Identifying Performance Gaps",
-          "q": "Match each term to its meaning.",
+          "q": "Compare today’s results with the plan. Match each term to its role in the comparison.",
           "explain": "Target — Desired result.\n\nActual rate — Measured percentage.\n\nPercentage point — Unit for subtracting percentages.",
           "src": {
             "id": "lane",

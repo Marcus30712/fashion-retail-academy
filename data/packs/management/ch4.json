@@ -110,13 +110,13 @@
         {
           "type": "truefalse",
           "concept": "Employee Onboarding",
-          "q": "One correct run after the error is enough.",
-          "explain": "The store requires two consecutive successes.",
+          "q": "After the missed check, Eli needs two correct practice runs in a row.",
+          "explain": "One successful run shows improvement. This shop requires a second consecutive success before solo work.",
           "src": {
             "id": "lane",
             "loc": "19-1 · Shift brief"
           },
-          "answer": false
+          "answer": true
         },
         {
           "type": "speak",
@@ -365,15 +365,15 @@
           "type": "choice",
           "concept": "Giving Effective Feedback",
           "q": "Which comment is most useful?",
-          "explain": "The first comment identifies a repeatable action and its effect.",
+          "explain": "Naming the time labels and the six orders connects an action to its result. General praise and a request to repeat the whole shift leave Min guessing which habit helped.",
           "src": {
             "id": "lane",
             "loc": "19-3 · Shift brief"
           },
           "options": [
-            "You are naturally gifted.",
+            "You handled the busy period really well.",
             "Your time labels helped us find six orders quickly.",
-            "Keep doing everything exactly the same."
+            "Use the same routine on your next shift."
           ],
           "answer": 1
         },

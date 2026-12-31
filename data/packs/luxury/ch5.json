@@ -179,7 +179,7 @@
         {
           "type": "match",
           "concept": "Boutique Operations",
-          "q": "Match each term to its meaning.",
+          "q": "You are reconciling numbered cases at closing. Match each term to its meaning during the count.",
           "explain": "Register — Record of item movements.\n\nIdentifier — Unique code for one piece.\n\nDiscrepancy — Difference between expected and observed records.",
           "src": {
             "id": "lane",
@@ -257,13 +257,13 @@
         {
           "type": "truefalse",
           "concept": "Boutique Operations",
-          "q": "Six pieces with one duplicated number would be enough to close the register.",
-          "explain": "Quantity alone cannot establish that all six distinct pieces are present.",
+          "q": "Six pieces with a repeated serial number still need investigation.",
+          "explain": "A duplicate can conceal a missing case. Match each individual number against the register before signing off.",
           "src": {
             "id": "lane",
             "loc": "34-2 · Shift brief"
           },
-          "answer": false
+          "answer": true
         },
         {
           "type": "speak",

@@ -242,28 +242,28 @@
           "type": "choice",
           "concept": "Exclusivity and Scarcity",
           "q": "What can Lina say right now?",
-          "explain": "Four less two sold and one held leaves one. The local count cannot establish global stock.",
+          "explain": "Subtract two sales and one hold from four local cases. Counting the hold as available overstates local supply. Subtracting local sales from the whole edition ignores other boutiques.",
           "src": {
             "id": "lane",
             "loc": "30-2 · Shift brief"
           },
           "options": [
-            "Only one exists worldwide",
+            "The collection has 58 cases available worldwide",
             "One case is available here",
-            "Four are ready to buy here"
+            "Two cases are ready to buy here"
           ],
           "answer": 1
         },
         {
           "type": "truefalse",
           "concept": "Exclusivity and Scarcity",
-          "q": "The held case is certain to be available after five.",
-          "explain": "The client may buy it before the hold expires.",
+          "q": "Lina should check the reservation again after five before offering the held case.",
+          "explain": "The holder might complete the purchase before the deadline. A time limit alone tells Lina nothing about the final status.",
           "src": {
             "id": "lane",
             "loc": "30-2 · Shift brief"
           },
-          "answer": false
+          "answer": true
         },
         {
           "type": "speak",

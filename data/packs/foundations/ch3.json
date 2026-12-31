@@ -188,7 +188,7 @@
         {
           "type": "match",
           "concept": "Fiber",
-          "q": "Match the terms to their meanings.",
+          "q": "You are inspecting a T-shirt. Match each term to what you would check.",
           "explain": "Fiber — Material such as cotton.\n\nKnit — Fabric made with loops of yarn.\n\nSeam — Join between pieces of fabric.",
           "src": {
             "id": "studio",

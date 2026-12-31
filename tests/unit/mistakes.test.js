@@ -20,3 +20,25 @@ test("a miss resets the review interval", () => {
   assert.equal(entries(s)[0].stage,0);
   assert.equal(entries(s)[0].due,"2027-01-07");
 });
+
+import { readFileSync } from "node:fs";
+import { revisions } from "../../src/save/review-revisions.js";
+import { prompt } from "../../src/lesson/mistakes.js";
+
+test("Revised notebook items keep their exact review slot and timing after import", () => {
+  const mistakes = revisions.map(([pack,lesson,index,concept,question,,type]) => ({
+    pack,lesson,index,topic:concept,question,prompt:prompt({type,concept,q:question}),stage:2,due:"2027-02-01"
+  }));
+  const other = {...mistakes[0],prompt:"unrelated"};
+  const raw = {...newSave(),mistakes:[...mistakes,other]};
+  const updated = migrate(raw);
+  assert.deepEqual(updated, migrate(updated));
+  assert.deepEqual(updated.mistakes.at(-1),other);
+  mistakes.forEach((m,i) => {
+    const read = file => JSON.parse(readFileSync(new URL("../../data/packs/"+m.pack+"/"+file,import.meta.url)));
+    const lesson = read("pack.json").chapters.flatMap(c=>read(c.file).lessons).find(l=>l.id===m.lesson);
+    const item = lesson.items[m.index];
+    assert.notEqual(m.question,item.q);
+    assert.deepEqual(updated.mistakes[i],{...m,question:item.q,prompt:prompt(item)});
+  });
+});

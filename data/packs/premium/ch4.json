@@ -230,15 +230,15 @@
           "type": "choice",
           "concept": "Consultative Selling",
           "q": "What is the most useful next question?",
-          "explain": "The first question checks function and invites Ari to describe the remaining concern.",
+          "explain": "Asking Ari to reach and comment on the look checks comfort and style together. A mirror check alone misses cycling movement, and a size change alone may leave the same concern.",
           "src": {
             "id": "lane",
             "loc": "27-2 · Shift brief"
           },
           "options": [
-            "Can I wrap the fitted one now?",
+            "Which jacket looks neater when you stand still?",
             "How does the relaxed cut feel when you reach, and what would you change about the look?",
-            "Why are you worried about style?"
+            "Should I bring a larger fitted jacket before we compare the cuts?"
           ],
           "answer": 1
         },

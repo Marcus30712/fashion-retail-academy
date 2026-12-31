@@ -95,15 +95,15 @@
           "type": "choice",
           "concept": "Service Standards",
           "q": "What can you say while finishing payment?",
-          "explain": "The first response gives a clear option without promising stock or dismissing Pat.",
+          "explain": "Asking permission to involve Lina gives Pat a clear next step. A pickup time needs verified stock, and pointing to the desk leaves Pat to restart the request.",
           "src": {
             "id": "lane",
             "loc": "13-1 · Shift brief"
           },
           "options": [
             "May I ask Lina to check the medium for you?",
-            "You will have it in a minute",
-            "Find someone else"
+            "You can pick up the medium in a minute.",
+            "Lina handles sizes at the next desk."
           ],
           "answer": 0
         },

@@ -45,7 +45,7 @@
         {
           "type": "match",
           "concept": "SKU",
-          "q": "Match the terms to their meanings.",
+          "q": "A trainee is learning the shop floor. Match the three abbreviations to their full names.",
           "explain": "SKU — Stock keeping unit.\n\nPOS — Point of sale.\n\nVMD — Visual merchandising.",
           "src": {
             "id": "studio",
