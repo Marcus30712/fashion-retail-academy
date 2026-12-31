@@ -1,3 +1,4 @@
+import { calculator } from "./calculator.js";
 import { weekPanel } from "./week.js";
 import { decisionPanel } from "./decisions.js";
 import { studyPanel } from "./studies.js";
@@ -42,6 +43,7 @@ export function render(root, app) {
   }
   mount(root, el("div", { class: "screen with-tabs" },
     el("main", null, el("h1", null, t`심화학습`),
+      calculator(),
       mathPanel(app),
       studyPanel(app),
       decisionPanel(app),

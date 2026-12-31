@@ -527,3 +527,10 @@ button, a { touch-action: manipulation; }
 .week-menu strong { color:var(--accent-ink); font-size:.9rem; }
 .week-row { border-top:1px solid var(--line); padding-top:12px; }
 .week-screen .shift-option { min-height:96px; }
+
+.calculator summary { cursor:pointer; color:var(--accent-ink); font-weight:700; padding:10px 0 }
+.calculator :is(select,input) { display:block; width:100%; min-width:0; margin-top:6px; padding:12px; font:inherit; font-size:16px; border:2px solid var(--line); border-radius:12px; background:var(--paper); color:var(--ink) }
+.calculator form { grid-template-columns:minmax(0,1fr); margin-top:12px }
+.calculator [role=status]:not(:empty) { background:var(--accent-soft); padding:14px; border-radius:14px; overflow-wrap:anywhere }
+.calculator strong { font-size:1.55rem; color:var(--accent-ink) }
+.calculator .lina { float:right; width:72px }
