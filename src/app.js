@@ -1,3 +1,5 @@
+import * as welcome from "./ui/welcome.js";
+import { hasLina } from "./pack/tracks.js";
 import { watchUpdates, offerUpdate } from "./ui/updates.js";
 import * as academy from "./ui/academy.js";
 // 앱 시작과 화면 전환. 저장·회사 목록·장 파일 불러오기를 한곳에서 맡고, 화면 파일에 app 객체를 넘긴다.
@@ -19,7 +21,7 @@ import * as done from "./ui/done.js";
 import * as settings from "./ui/settings.js";
 
 import * as wardrobe from "./ui/wardrobe.js";
-const SCREENS = { academy, wardrobe, chooser, home, lesson, review, done, settings };
+const SCREENS = { welcome, academy, wardrobe, chooser, home, lesson, review, done, settings };
 const root = document.getElementById("app");
 
 async function fetchJson(url) {
@@ -48,6 +50,7 @@ function createApp(cfg, index, loaded) {
   const chapters = new Map(); // "회사:장" → Promise<loadChapter 결과>
   const app = {
     cfg,
+    retail: index.some(pack => hasLina(pack.id)),
     index,
     save: loaded.save,
     screen: null,
@@ -156,7 +159,7 @@ async function boot() {
 
   root.setAttribute("aria-busy", "false");
   if (!index.length) { emptyScreen(cfg); return; }
-  app.show(app.pack() ? "home" : "chooser");
+  app.show(app.retail ? "welcome" : "home");
 }
 
 boot().catch((e) => {

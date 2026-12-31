@@ -510,3 +510,23 @@ button, a { touch-action: manipulation; }
 .home-guide .modal-body :is(p,h3,ol) {margin:0}
 #offline-status {overflow-wrap:anywhere}
 #update-note:empty {display:none}
+
+.welcome {
+  min-height: 100dvh; padding: calc(24px + var(--sat)) 22px calc(28px + var(--sab));
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; gap: clamp(16px, 3.5svh, 32px);
+}
+.welcome .lina { width: clamp(112px, 23svh, 192px); }
+.welcome h1 { font: bold clamp(1.55rem, 7vw, 2rem)/1.15 Georgia, serif; color: var(--accent-ink); margin: 0; }
+.welcome-tip {
+  position: relative; width: 100%; padding: 20px 18px; background: var(--card);
+  border: 1px solid var(--line); border-radius: 22px; color: var(--ink);
+}
+.welcome-tip::before {
+  content: ""; position: absolute; top: -8px; left: calc(50% - 8px);
+  width: 14px; height: 14px; transform: rotate(45deg); background: var(--card);
+  border-top: 1px solid var(--line); border-left: 1px solid var(--line);
+}
+.welcome-tip strong { color: var(--accent-ink); font-size: .9rem; }
+.welcome-tip p { margin: 8px 0 0; line-height: 1.55; word-break: keep-all; text-wrap: pretty; }
+.welcome .btn { min-height: 56px; border-radius: 28px; }

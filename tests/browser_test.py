@@ -517,6 +517,7 @@ def test_store_floor_course(open_page):
     with dev_server(packs) as url:
         p = open_page(url)
         page = p.page
+        page.locator("#welcome-start").click()
         page.locator('[data-pack="store-floor"]').click()
         select_language(page, "en")
         expect(page.locator(".now-panel .lina-wave")).to_be_visible()
@@ -534,6 +535,7 @@ def test_store_floor_course(open_page):
             completed.append(lesson_id)
             assert save_of(page)["packs"]["store-floor"]["completed_lessons"] == completed
             page.reload()
+            page.locator("#welcome-start").click()
             home_ready(page)
             expect(page.locator(f'[data-lesson="{lesson_id}"]')).to_have_attribute("data-status", "done")
         assert not p.errors
@@ -545,6 +547,7 @@ def test_store_floor_course(open_page):
 def test_wardrobe_rewards(open_page):
     with dev_server(os.path.join(ROOT, "data", "packs")) as url:
         page = open_page(url).page
+        page.locator("#welcome-start").click()
         page.locator('[data-pack="store-floor"]').click()
         home_ready(page)
         page.locator('[data-go="wardrobe"]').click()
@@ -576,6 +579,7 @@ def test_wardrobe_rewards(open_page):
         expect(preview.locator(".lina-wave")).to_be_visible()
         expect(page.locator("#balance")).to_contain_text(f"{earned - 20} XP")
         page.reload()
+        page.locator("#welcome-start").click()
         home_ready(page)
         expect(page.locator('.lina[data-outfit="academy"][data-accessory="tape"]')).to_be_visible()
         assert save_of(page)["xp"] == earned
@@ -586,6 +590,7 @@ def test_academy_path(open_page):
     packs = os.path.join(ROOT, "data", "packs")
     with dev_server(packs) as url:
         page = open_page(url).page
+        page.locator("#welcome-start").click()
         expect(page.locator(".roadmap details")).to_have_count(7)
         expect(page.locator(".module")).to_have_count(48)
         expect(page.locator(".module p")).to_have_count(144)
@@ -597,6 +602,7 @@ def test_academy_path(open_page):
             page.locator("#now-start").click()
             play(page, load_lesson(packs, "foundations", lid))
             page.reload()
+            page.locator("#welcome-start").click()
         home_ready(page)
         expect(page.locator(".honors")).to_have_count(0)
         page.locator("#pack-chip").click()
@@ -609,6 +615,7 @@ def test_foundations_notes_keep_selection(open_page):
     packs = os.path.join(ROOT, "data", "packs")
     with dev_server(packs) as url:
         page = open_page(url).page
+        page.locator("#welcome-start").click()
         page.locator('[data-pack="foundations"]').click()
         page.locator("#now-start").click()
         lesson = load_lesson(packs, "foundations", "1-1")
@@ -629,6 +636,7 @@ def test_affordable_start(open_page):
     packs = os.path.join(ROOT, "data", "packs")
     with dev_server(packs) as url:
         page = open_page(url).page
+        page.locator("#welcome-start").click()
         page.locator("summary").nth(1).click()
         page.locator(".module button").nth(7).click()
         home_ready(page)
@@ -637,6 +645,7 @@ def test_affordable_start(open_page):
         page.locator("#now-start").click()
         play(page, load_lesson(packs, "affordable", "8-1"))
         page.reload()
+        page.locator("#welcome-start").click()
         home_ready(page)
         expect(page.locator('[data-lesson="8-2"]')).to_have_attribute("data-status", "current")
         page.locator("#pack-chip").click()
@@ -648,6 +657,7 @@ def test_management_start(open_page):
     packs = os.path.join(ROOT, "data", "packs")
     with dev_server(packs) as url:
         page = open_page(url).page
+        page.locator("#welcome-start").click()
         page.locator("summary").nth(2).click()
         page.locator(".module button").nth(15).click()
         home_ready(page)
@@ -656,6 +666,7 @@ def test_management_start(open_page):
         page.locator("#now-start").click()
         play(page, load_lesson(packs, "management", "16-1"))
         page.reload()
+        page.locator("#welcome-start").click()
         home_ready(page)
         expect(page.locator('[data-lesson="16-2"]')).to_have_attribute("data-status", "current")
         page.locator("#pack-chip").click()
@@ -668,6 +679,7 @@ def test_premium_start(open_page):
     packs = os.path.join(ROOT, "data", "packs")
     with dev_server(packs) as url:
         page = open_page(url).page
+        page.locator("#welcome-start").click()
         page.locator("summary").nth(3).click()
         page.locator(".module button").nth(23).click()
         home_ready(page)
@@ -676,6 +688,7 @@ def test_premium_start(open_page):
         page.locator("#now-start").click()
         play(page, load_lesson(packs, "premium", "24-1"))
         page.reload()
+        page.locator("#welcome-start").click()
         home_ready(page)
         expect(page.locator('[data-lesson="24-2"]')).to_have_attribute("data-status", "current")
         page.locator("#pack-chip").click()
@@ -688,6 +701,7 @@ def test_luxury_start(open_page):
     packs = os.path.join(ROOT, "data", "packs")
     with dev_server(packs) as url:
         page = open_page(url).page
+        page.locator("#welcome-start").click()
         page.locator("summary").nth(4).click()
         page.locator(".module button").nth(29).click()
         home_ready(page)
@@ -696,6 +710,7 @@ def test_luxury_start(open_page):
         page.locator("#now-start").click()
         play(page, load_lesson(packs, "luxury", "30-1"))
         page.reload()
+        page.locator("#welcome-start").click()
         home_ready(page)
         expect(page.locator('[data-lesson="30-2"]')).to_have_attribute("data-status", "current")
         page.locator("#pack-chip").click()
@@ -708,6 +723,7 @@ def test_strategy_start(open_page):
     packs = os.path.join(ROOT, "data", "packs")
     with dev_server(packs) as url:
         page = open_page(url).page
+        page.locator("#welcome-start").click()
         page.locator("summary").nth(5).click()
         page.locator(".module button").nth(35).click()
         home_ready(page)
@@ -716,6 +732,7 @@ def test_strategy_start(open_page):
         page.locator("#now-start").click()
         play(page, load_lesson(packs, "strategy", "36-1"))
         page.reload()
+        page.locator("#welcome-start").click()
         home_ready(page)
         expect(page.locator('[data-lesson="36-2"]')).to_have_attribute("data-status", "current")
         page.locator("#pack-chip").click()
@@ -728,6 +745,7 @@ def test_simulation_start(open_page):
     packs = os.path.join(ROOT, "data", "packs")
     with dev_server(packs) as url:
         page = open_page(url).page
+        page.locator("#welcome-start").click()
         page.locator("summary").nth(6).click()
         page.locator(".module button").nth(43).click()
         home_ready(page)
@@ -736,6 +754,7 @@ def test_simulation_start(open_page):
         page.locator("#now-start").click()
         play(page, load_lesson(packs, "simulation", "44-1"))
         page.reload()
+        page.locator("#welcome-start").click()
         home_ready(page)
         expect(page.locator('[data-lesson="44-2"]')).to_have_attribute("data-status", "current")
         page.locator("#pack-chip").click()
@@ -747,11 +766,13 @@ def test_simulation_start(open_page):
 def test_harbor_decisions(open_page):
     with dev_server(os.path.join(ROOT, "data", "packs")) as url:
         page = open_page(url).page
+        page.locator("#welcome-start").click()
         page.locator('[data-pack="simulation"]').click()
         home_ready(page)
         before = save_of(page)
         page.locator('[data-pick="0"]').click()
         page.reload()
+        page.locator("#welcome-start").click()
         home_ready(page)
         expect(page.locator("#shift h2")).to_have_text("Premium fittings")
         for n in [1, 1, 1, 0]:
@@ -771,6 +792,7 @@ def test_academy_tools(open_page):
     packs = os.path.join(ROOT, "data", "packs")
     with dev_server(packs) as url:
         page = open_page(url).page
+        page.locator("#welcome-start").click()
         page.locator("#dashboard").click()
         expect(page.locator(".academy-bar").first).to_have_attribute("aria-valuenow", "0")
         expect(page.locator("#graduate")).to_have_count(0)
@@ -781,6 +803,7 @@ def test_academy_tools(open_page):
         expect(page.locator(".definitions")).to_contain_text("Stock keeping unit")
         fits(page, "glossary")
         page.reload()
+        page.locator("#welcome-start").click()
         home_ready(page)
         save = save_of(page)
         save["packs"] = {}
@@ -795,6 +818,7 @@ def test_academy_tools(open_page):
             save["packs"][slug] = {"completed_lessons": ids}
         page.evaluate(f"s => localStorage.setItem({SAVE_KEY!r}, JSON.stringify(s))", save)
         page.reload()
+        page.locator("#welcome-start").click()
         page.locator("#dashboard").click()
         expect(page.locator("[id^=award-]")).to_have_count(7)
         page.locator("#graduate").click()
@@ -802,3 +826,17 @@ def test_academy_tools(open_page):
         expect(page.locator(".award")).to_contain_text("Demo Learner")
         fits(page, "certificate")
         assert "Demo Learner" not in str(save_of(page))
+
+
+def test_retail_welcome(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        tip = page.locator(".welcome-tip p").inner_text()
+        expect(page.locator('.welcome [data-outfit="classic"][data-accessory="none"]')).to_be_visible()
+        page.reload()
+        assert page.locator(".welcome-tip p").inner_text() != tip
+        page.locator("#welcome-start").click()
+        page.locator('[data-pack="store-floor"]').click()
+        page.locator('[data-go="settings"]').click()
+        expect(page.locator(".settings-screen")).to_be_visible()
+        expect(page.locator("[data-lang]")).to_have_count(0)

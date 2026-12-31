@@ -60,7 +60,7 @@ export function render(root, app) {
       el("span", { class: "app-name" }, app.cfg.name)),
     el("main", null,
       el("h1", null, t`설정`),
-      row(t`언어`, langPick(lang(), (l) => app.setLanguage(l)), t`화면 문구만 바뀌어요. 레슨 내용은 그대로예요.`),
+      !app.retail && row(t`언어`, langPick(lang(), (l) => app.setLanguage(l)), t`화면 문구만 바뀌어요. 레슨 내용은 그대로예요.`),
       row(t`화면`, segment(t`화면`, [["system", t`시스템`], ["light", t`밝게`], ["dark", t`어둡게`]], getTheme(themeKey(app.cfg)),
         (v) => { setTheme(themeKey(app.cfg), v); rerender(); })),
       row(t`소리`, segment(t`소리`, [[true, t`켜기`], [false, t`끄기`]], s.sound !== false,
