@@ -1,3 +1,4 @@
+import * as studies from "./ui/studies.js";
 import * as math from "./ui/math.js";
 import * as welcome from "./ui/welcome.js";
 import { hasLina } from "./pack/tracks.js";
@@ -23,7 +24,7 @@ import * as settings from "./ui/settings.js";
 
 import * as advanced from "./ui/advanced.js";
 import * as badges from "./ui/badges.js";
-const SCREENS = { math, welcome, academy, advanced, badges, chooser, home, lesson, review, done, settings };
+const SCREENS = { studies, math, welcome, academy, advanced, badges, chooser, home, lesson, review, done, settings };
 const root = document.getElementById("app");
 
 async function fetchJson(url) {

@@ -891,3 +891,23 @@ def test_free_retail_math(open_page):
         page.locator('[data-go="advanced"]').click()
         expect(page.locator(".math-cover")).to_contain_text("2 / 15 solved")
         assert save_of(page)["xp"] == 0
+
+
+def test_free_case_studies(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.locator("#welcome-start").click()
+        page.locator('[data-go="advanced"]').click()
+        page.locator(".case-cover .primary").click()
+        page.locator(".case-options button").first.click()
+        assert not save_of(page).get("caseStudies")
+        page.locator(".case-response button").click()
+        page.locator(".case-options button").nth(1).click()
+        expect(page.locator(".case-response")).to_contain_text("South needs 20")
+        page.reload()
+        page.locator("#welcome-start").click()
+        page.locator('[data-go="advanced"]').click()
+        expect(page.locator(".case-cover")).to_contain_text("1 / 15 solved")
+        page.locator(".case-cover .primary").click()
+        expect(page.locator("h1")).to_have_text("The missing medium")
+        assert save_of(page)["xp"] == 0
