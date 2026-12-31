@@ -14,10 +14,16 @@
       "cards": [
         {
           "say": "Value — Benefit compared with price.\n\nBudget — Maximum planned spend.\n\nUnit price — Cost to buy one item.",
-          "src": {
-            "id": "lane",
-            "loc": "8-1 · Terms"
-          }
+          "src": [
+            {
+              "id": "lane",
+              "loc": "8-1 · Terms"
+            },
+            {
+              "id": "os119",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "Welcome to Thread Lane, our fictional neighborhood shop. On your first morning Lina asks you to help Sam find two washable work shirts for $30 total. The $12 shirt needs hand washing. The $14 shirt can go in a machine. Sam only uses a machine.",
@@ -96,10 +102,16 @@
           "concept": "Understanding Value-Oriented Retail",
           "q": "What should you offer?",
           "explain": "Two machine-washable shirts cost $28. The cheaper option needs hand washing and three shirts cost $36.",
-          "src": {
-            "id": "lane",
-            "loc": "8-1 · Shift brief"
-          },
+          "src": [
+            {
+              "id": "lane",
+              "loc": "8-1 · Shift brief"
+            },
+            {
+              "id": "os119",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "Two $14 shirts",
             "Two $12 shirts",

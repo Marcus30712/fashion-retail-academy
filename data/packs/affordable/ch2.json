@@ -14,10 +14,16 @@
       "cards": [
         {
           "say": "Assortment — Selection of goods offered.\n\nBreadth — Number of styles in this exercise.\n\nDepth — Units held per style in this exercise.",
-          "src": {
-            "id": "lane",
-            "loc": "9-1 · Terms"
-          }
+          "src": [
+            {
+              "id": "lane",
+              "loc": "9-1 · Terms"
+            },
+            {
+              "id": "os119",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "Lina gives you space for 24 shirts. Plan A has six styles with four units each. Plan B has three styles with eight each. Both use 24 spaces. Shoppers often ask for missing sizes in three established styles.",
@@ -96,10 +102,16 @@
           "concept": "Product Assortment Planning",
           "q": "Which plan gives each of the three established styles more depth?",
           "explain": "Eight per style is more than four. Equal total space does not mean equal depth.",
-          "src": {
-            "id": "lane",
-            "loc": "9-1 · Shift brief"
-          },
+          "src": [
+            {
+              "id": "lane",
+              "loc": "9-1 · Shift brief"
+            },
+            {
+              "id": "os119",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "Plan A",
             "Both have the same depth",

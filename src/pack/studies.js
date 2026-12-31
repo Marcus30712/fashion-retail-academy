@@ -22,7 +22,7 @@ export const studies = [
     ["Sell it and replace it at closing.", "Replacement stock is unconfirmed. The pickup customer may arrive before closing."],
     ["Set it aside for pickup and check alternatives.", "Protect the confirmed hold. Verify stock elsewhere before offering a transfer or another collection time."],
     ["Release the hold if a call goes unanswered.", "The promised window still has two hours left. Silence gives no permission to cancel."]],
-  ["traffic", "A quieter till", "On two comparable Saturdays, 200 visitors spent $40 per purchase on average. Purchases fell from 50 to 40. What should the manager investigate first?", 0,
+  ["traffic", "A quieter till", "Each Saturday had 200 visits and at most one purchase per visit. Purchases fell from 50 to 40 while average transaction value stayed at $40. What should the manager investigate first?", 0,
     ["Where shoppers leave without buying.", "Conversion fell from 25% to 20%. Observe fitting waits and missing sizes to investigate the $400 gap."],
     ["Why each buyer spent less.", "Average spend stayed at $40. It cannot explain this decline."],
     ["Why fewer shoppers entered.", "Traffic stayed at 200. A new campaign would address a different problem."]],

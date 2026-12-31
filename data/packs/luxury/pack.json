@@ -15,6 +15,24 @@
       "id": "lane",
       "title": "House Vale · fictional shift workbook",
       "kind": "case"
+    },
+    {
+      "id": "os67862",
+      "title": "OpenStax · Physical inventory checks",
+      "kind": "web",
+      "url": "https://github.com/openstax/osbooks-principles-accounting-bundle/blob/main/modules/m67862/index.cnxml"
+    },
+    {
+      "id": "os3",
+      "title": "OpenStax · Buying motives",
+      "kind": "web",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/main/modules/m00003/index.cnxml"
+    },
+    {
+      "id": "os119",
+      "title": "OpenStax · Retail strategy and value",
+      "kind": "web",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/main/modules/m00119/index.cnxml"
     }
   ],
   "chapters": [

@@ -1,8 +1,8 @@
 export const groups = ["Sales & traffic", "Pricing & profit", "Stock & planning"];
 
 export const drills = [
-  ["conversion", "Conversion rate", "%", "Lina counts 120 visits and 30 purchases. Each buyer makes one purchase. What percentage of visits led to a sale?",
-    "Purchases ÷ visits × 100", 30 / 120 * 100, "30 ÷ 120 × 100", "One in four visits led to a sale. Count visits over the same period as purchases."],
+  ["conversion", "Conversion rate", "%", "Lina counts 120 visits and 30 visits with a purchase. Each visit has at most one purchase. What percentage of visits led to a sale?",
+    "Visits with a purchase ÷ total visits × 100", 30 / 120 * 100, "30 ÷ 120 × 100", "One in four visits led to a sale. Count each buying visit once, even if it produces two receipts."],
   ["upt", "Units per transaction", "items", "The team sold 45 items on 30 receipts. How many items were sold per transaction (UPT)?",
     "Items sold ÷ transactions", 45 / 30, "45 ÷ 30", "An average can include a fraction even when each receipt lists whole items."],
   ["atv", "Average transaction value", "$", "Thirty purchases generated $1,260 in sales. What was the average transaction value (ATV)?",

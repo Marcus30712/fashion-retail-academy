@@ -14,10 +14,16 @@
       "cards": [
         {
           "say": "Functional need — A task the product must perform.\n\nEmotional motive — A feeling the buyer wants.\n\nConstraint — A limit on the decision.",
-          "src": {
-            "id": "studio",
-            "loc": "Lesson 4.1 · Vocabulary"
-          }
+          "src": [
+            {
+              "id": "studio",
+              "loc": "Lesson 4.1 · Vocabulary"
+            },
+            {
+              "id": "os3",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "A commute is a regular trip to work. Breathable fabric lets air or moisture pass through. Wanting comfort is a practical need. Wanting confidence is an emotional motive.",
@@ -103,10 +109,16 @@
           "concept": "Why Customers Buy",
           "q": "The shopper already likes the color. What should Lina ask next?",
           "explain": "The first question explores comfort. The expensive option violates the limit and checkout assumes a decision.",
-          "src": {
-            "id": "studio",
-            "loc": "Lesson 4.1 · Training case"
-          },
+          "src": [
+            {
+              "id": "studio",
+              "loc": "Lesson 4.1 · Training case"
+            },
+            {
+              "id": "os3",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "Shall I bring the $60 one?",
             "Can I ring it up immediately?",
@@ -300,10 +312,16 @@
       "cards": [
         {
           "say": "Discovery — First encounter with a product.\n\nTouchpoint — Any interaction with the shop.\n\nAfter-sales service — Help following a purchase.",
-          "src": {
-            "id": "studio",
-            "loc": "Lesson 4.3 · Vocabulary"
-          }
+          "src": [
+            {
+              "id": "studio",
+              "loc": "Lesson 4.3 · Vocabulary"
+            },
+            {
+              "id": "os4",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "A channel is a way of shopping, such as a website or store. A product code identifies an item. When care instructions conflict, check the code and ask the responsible team before recommending a wash.",
@@ -389,10 +407,16 @@
           "concept": "The Customer Journey",
           "q": "Which response best handles the conflicting instructions?",
           "explain": "Checking the item prevents a mistaken match. Guessing risks damage and payment does not end customer support.",
-          "src": {
-            "id": "studio",
-            "loc": "Lesson 4.3 · Training case"
-          },
+          "src": [
+            {
+              "id": "studio",
+              "loc": "Lesson 4.3 · Training case"
+            },
+            {
+              "id": "os4",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "Guess from a similar shirt",
             "Check the product code and ask the product team",

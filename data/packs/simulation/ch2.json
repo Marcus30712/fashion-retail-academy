@@ -284,10 +284,16 @@
       "cards": [
         {
           "say": "Incremental sale — Sale added by the change.\n\nBreak-even — Point where gains cover costs.\n\nService limit — Maximum acceptable wait here.",
-          "src": {
-            "id": "lane",
-            "loc": "45-3 · Terms"
-          }
+          "src": [
+            {
+              "id": "lane",
+              "loc": "45-3 · Terms"
+            },
+            {
+              "id": "os68116",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "An extra stylist costs $120. Each additional purchase contributes $40 before that fee. Expect four extra purchases and a six-minute average wait with help. Without help the wait is 14 minutes. The studio requires no more than eight minutes and a positive incremental result.",
@@ -366,10 +372,16 @@
           "concept": "Balancing Service and Profit",
           "q": "Which result is expected with the stylist?",
           "explain": "Four times $40 less $120 gives $40. A six-minute wait also meets the limit.",
-          "src": {
-            "id": "lane",
-            "loc": "45-3 · Shift brief"
-          },
+          "src": [
+            {
+              "id": "lane",
+              "loc": "45-3 · Shift brief"
+            },
+            {
+              "id": "os68116",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "$40 gain and a six-minute wait",
             "$160 gain after the fee",

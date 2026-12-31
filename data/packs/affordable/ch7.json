@@ -284,10 +284,16 @@
       "cards": [
         {
           "say": "Baseline sales — Sales before the test.\n\nUnit gross profit — Selling price minus item cost.\n\nTotal gross profit — Unit gross profit times units sold here.",
-          "src": {
-            "id": "lane",
-            "loc": "14-3 · Terms"
-          }
+          "src": [
+            {
+              "id": "lane",
+              "loc": "14-3 · Terms"
+            },
+            {
+              "id": "os67866",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "In a regular week 20 hats sold at $20. In a promotion week 30 sold at $15. Cost stayed $10 per hat. Regular gross profit was 20 × $10 = $200. Promotional gross profit was 30 × $5 = $150. Exclude other expenses and returns.",
@@ -366,10 +372,16 @@
           "concept": "Evaluating Promotion Performance",
           "q": "How many $15 hats would match the regular $200 gross profit?",
           "explain": "Each discounted hat contributes $5 gross profit. $200 ÷ $5 = 40. Thirty earn $150 and twenty earn $100.",
-          "src": {
-            "id": "lane",
-            "loc": "14-3 · Shift brief"
-          },
+          "src": [
+            {
+              "id": "lane",
+              "loc": "14-3 · Shift brief"
+            },
+            {
+              "id": "os67866",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "40",
             "30",

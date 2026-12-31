@@ -149,10 +149,16 @@
       "cards": [
         {
           "say": "Register — Record of item movements.\n\nIdentifier — Unique code for one piece.\n\nDiscrepancy — Difference between expected and observed records.",
-          "src": {
-            "id": "lane",
-            "loc": "34-2 · Terms"
-          }
+          "src": [
+            {
+              "id": "lane",
+              "loc": "34-2 · Terms"
+            },
+            {
+              "id": "os67862",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "The register lists six numbered cases in the boutique. Five are on the floor. One is documented in the photo room on site. Lina checks that its number matches the sixth record. House rules require a second colleague to confirm the reconciliation before sign-off.",
@@ -231,10 +237,16 @@
           "concept": "Boutique Operations",
           "q": "How many pieces remain unaccounted for after the match?",
           "explain": "Five on the floor plus one verified on site accounts for all six. The second check is still required.",
-          "src": {
-            "id": "lane",
-            "loc": "34-2 · Shift brief"
-          },
+          "src": [
+            {
+              "id": "lane",
+              "loc": "34-2 · Shift brief"
+            },
+            {
+              "id": "os67862",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "One",
             "Two",

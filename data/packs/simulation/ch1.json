@@ -284,10 +284,16 @@
       "cards": [
         {
           "say": "Unit contribution — Price less variable cost.\n\nVolume — Number sold.\n\nOperating result — Total contribution less shift expenses here.",
-          "src": {
-            "id": "lane",
-            "loc": "44-3 · Terms"
-          }
+          "src": [
+            {
+              "id": "lane",
+              "loc": "44-3 · Terms"
+            },
+            {
+              "id": "os68116",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "A tee costs $10 per sale. At $20 the team expects 40 sales. At $17 it expects 50. Either shift costs $300 to run. Assume enough stock and no other costs. Multiply price less unit cost by sales and deduct shift expenses once.",
@@ -366,10 +372,16 @@
           "concept": "Improving Store Profitability",
           "q": "Which plan earns more for this shift?",
           "explain": "Regular gives 40 × $10 − $300 = $100. Markdown gives 50 × $7 − $300 = $50.",
-          "src": {
-            "id": "lane",
-            "loc": "44-3 · Shift brief"
-          },
+          "src": [
+            {
+              "id": "lane",
+              "loc": "44-3 · Shift brief"
+            },
+            {
+              "id": "os68116",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "Regular price by $50",
             "Markdown by $10",

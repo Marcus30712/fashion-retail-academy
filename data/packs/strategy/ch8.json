@@ -14,10 +14,16 @@
       "cards": [
         {
           "say": "Regional standard — Shared requirement across locations.\n\nLocal discretion — Choice left to each shop.\n\nAccountability — Responsibility for an outcome.",
-          "src": {
-            "id": "lane",
-            "loc": "43-1 · Terms"
-          }
+          "src": [
+            {
+              "id": "lane",
+              "loc": "43-1 · Terms"
+            },
+            {
+              "id": "os67686",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "Central has a wide entrance, Riverside has two floors and Hill has a narrow front desk. Every site must verify the order before sending a ready notice. Each manager may choose an accessible collection point after a safety review. Lina needs one owner per site and a weekly check.",
@@ -96,10 +102,16 @@
           "concept": "Area and Regional Management",
           "q": "Which instruction fits all three sites?",
           "explain": "Verification protects every customer. A fixed desk position may create access problems in a different layout.",
-          "src": {
-            "id": "lane",
-            "loc": "43-1 · Shift brief"
-          },
+          "src": [
+            {
+              "id": "lane",
+              "loc": "43-1 · Shift brief"
+            },
+            {
+              "id": "os67686",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "Install every desk at the entrance",
             "Use the same verification rule and approve a suitable desk locally",

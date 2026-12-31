@@ -14,10 +14,16 @@
       "cards": [
         {
           "say": "Craft — Skill used to make an object.\n\nAftercare — Support after purchase.\n\nProvenance — Documented history of an object.",
-          "src": {
-            "id": "lane",
-            "loc": "30-1 · Terms"
-          }
+          "src": [
+            {
+              "id": "lane",
+              "loc": "30-1 · Terms"
+            },
+            {
+              "id": "os119",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "Join Lina at House Vale, a fictional luxury boutique. Ren asks why a travel case costs $900. Its workshop record describes hand-finished edges. The house offers an annual inspection at no charge. Repairs require a separate quote. Ren plans to use the case for years.",
@@ -96,10 +102,16 @@
           "concept": "Understanding Luxury Retail",
           "q": "What can Lina promise?",
           "explain": "The inspection is included. Repair fees depend on the quote and future resale is unknown.",
-          "src": {
-            "id": "lane",
-            "loc": "30-1 · Shift brief"
-          },
+          "src": [
+            {
+              "id": "lane",
+              "loc": "30-1 · Shift brief"
+            },
+            {
+              "id": "os119",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "An annual inspection at no charge",
             "Free repairs forever",

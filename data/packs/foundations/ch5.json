@@ -14,10 +14,16 @@
       "cards": [
         {
           "say": "Cost of goods sold means what the store paid for the items it sold. Operating expenses are other costs of running the shop, such as rent and staff wages. A negative result is a loss.\n\nCost of goods sold (COGS) applies only to the units sold. Unsold shirts stay in inventory. A simplified profit and loss statement (P&L) shows sales, costs and the profit left over.",
-          "src": {
-            "id": "studio",
-            "loc": "Lesson 5.1 · Worked example"
-          }
+          "src": [
+            {
+              "id": "studio",
+              "loc": "Lesson 5.1 · Worked example"
+            },
+            {
+              "id": "os67866",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "Revenue — Sales before costs in this case.\n\nGross profit — Revenue less the cost of goods sold.\n\nOperating profit — Gross profit less operating expenses.",
@@ -103,10 +109,16 @@
           "concept": "Revenue, Cost and Profit",
           "q": "If operating expenses rise to $60 with sales and shirt costs unchanged, what is operating profit?",
           "explain": "Gross profit stays at $120. Subtract $60 from that, not from revenue alone.",
-          "src": {
-            "id": "studio",
-            "loc": "Lesson 5.1 · Training case"
-          },
+          "src": [
+            {
+              "id": "studio",
+              "loc": "Lesson 5.1 · Training case"
+            },
+            {
+              "id": "os67866",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "$120",
             "$140",
@@ -157,10 +169,16 @@
       "cards": [
         {
           "say": "A percentage tells you how many parts per hundred. Divide the part by the base, then multiply by 100. For a price reduction, 20% means 20 ÷ 100 = 0.20. Multiply the original price by 0.20 to find the saving.",
-          "src": {
-            "id": "studio",
-            "loc": "Lesson 5.2 · Worked example"
-          }
+          "src": [
+            {
+              "id": "studio",
+              "loc": "Lesson 5.2 · Worked example"
+            },
+            {
+              "id": "os67866",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "Markup rate — Gross profit divided by cost.\n\nGross margin rate — Gross profit divided by sales.\n\nMarkdown — Reduction from an earlier selling price.",
@@ -246,10 +264,16 @@
           "concept": "Understanding Retail Pricing",
           "q": "What is gross profit per shirt after that markdown?",
           "explain": "The customer pays $16 and the shirt cost $10. The $4 is the reduction and $10 was the previous profit.",
-          "src": {
-            "id": "studio",
-            "loc": "Lesson 5.2 · Training case"
-          },
+          "src": [
+            {
+              "id": "studio",
+              "loc": "Lesson 5.2 · Training case"
+            },
+            {
+              "id": "os67866",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "$6",
             "$4",

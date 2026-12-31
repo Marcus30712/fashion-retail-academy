@@ -15,6 +15,30 @@
       "id": "lane",
       "title": "Northline · fictional shift workbook",
       "kind": "case"
+    },
+    {
+      "id": "os117",
+      "title": "OpenStax · Distribution channels",
+      "kind": "web",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/main/modules/m00117/index.cnxml"
+    },
+    {
+      "id": "os67686",
+      "title": "OpenStax · Performance standards",
+      "kind": "web",
+      "url": "https://github.com/openstax/osbooks-introduction-business/blob/main/modules/m67686/index.cnxml"
+    },
+    {
+      "id": "os36",
+      "title": "OpenStax · Research sampling",
+      "kind": "web",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/main/modules/m00036/index.cnxml"
+    },
+    {
+      "id": "os68116",
+      "title": "OpenStax · Contribution and break-even",
+      "kind": "web",
+      "url": "https://github.com/openstax/osbooks-principles-accounting-bundle/blob/main/modules/m68116/index.cnxml"
     }
   ],
   "chapters": [

@@ -23,6 +23,36 @@
       "title": "O*NET OnLine · First-Line Supervisors of Retail Sales Workers",
       "kind": "web",
       "url": "https://www.onetonline.org/link/summary/41-1011.00"
+    },
+    {
+      "id": "os3",
+      "title": "OpenStax · Buying motives",
+      "kind": "web",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/main/modules/m00003/index.cnxml"
+    },
+    {
+      "id": "os4",
+      "title": "OpenStax · Purchase decisions",
+      "kind": "web",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/main/modules/m00004/index.cnxml"
+    },
+    {
+      "id": "os67866",
+      "title": "OpenStax · Gross profit and margin",
+      "kind": "web",
+      "url": "https://github.com/openstax/osbooks-principles-accounting-bundle/blob/main/modules/m67866/index.cnxml"
+    },
+    {
+      "id": "os67687",
+      "title": "OpenStax · Managerial roles",
+      "kind": "web",
+      "url": "https://github.com/openstax/osbooks-introduction-business/blob/main/modules/m67687/index.cnxml"
+    },
+    {
+      "id": "os117",
+      "title": "OpenStax · Distribution channels",
+      "kind": "web",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/main/modules/m00117/index.cnxml"
     }
   ],
   "chapters": [

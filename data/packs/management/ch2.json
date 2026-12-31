@@ -149,10 +149,16 @@
       "cards": [
         {
           "say": "Owner — Person doing the task.\n\nDeadline — Latest completion time.\n\nEvidence — Record showing what happened.",
-          "src": {
-            "id": "lane",
-            "loc": "17-2 · Terms"
-          }
+          "src": [
+            {
+              "id": "lane",
+              "loc": "17-2 · Terms"
+            },
+            {
+              "id": "os67684",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "Lina needs the denim count by 11. Min will count each size, log totals and flag differences. Lina checks the sheet at 11 before releasing stock. Delegating the count leaves Lina responsible for review.",
@@ -231,10 +237,16 @@
           "concept": "Delegation and Accountability",
           "q": "What would show that Min finished?",
           "explain": "Only the sheet records the requested figures for review.",
-          "src": {
-            "id": "lane",
-            "loc": "17-2 · Shift brief"
-          },
+          "src": [
+            {
+              "id": "lane",
+              "loc": "17-2 · Shift brief"
+            },
+            {
+              "id": "os67684",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "A dated count sheet by size",
             "A tidy denim wall",

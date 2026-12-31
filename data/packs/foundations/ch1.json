@@ -14,10 +14,16 @@
       "cards": [
         {
           "say": "Retail means selling goods or services directly to final customers for personal or household use. A retailer helps people find what they need and earns revenue, the money received from sales before costs.",
-          "src": {
-            "id": "studio",
-            "loc": "Lesson 1.1 · note 1"
-          }
+          "src": [
+            {
+              "id": "studio",
+              "loc": "Lesson 1.1 · note 1"
+            },
+            {
+              "id": "os117",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "A final customer buys for personal use, including gifts. A reseller buys in order to sell again. A transfer moves stock between shops in the same business without a customer purchase.\n\nIf the shop pays $8 and sells a scarf for $20, revenue is $20. The $12 difference still has to cover other expenses.",
@@ -53,10 +59,16 @@
           ],
           "answer": 0,
           "explain": "The wearer buys for personal use. A reseller sells again, and a transfer between branches is not a customer sale.",
-          "src": {
-            "id": "studio",
-            "loc": "Lesson 1.1 · note 1"
-          }
+          "src": [
+            {
+              "id": "studio",
+              "loc": "Lesson 1.1 · note 1"
+            },
+            {
+              "id": "os117",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "type": "choice",
@@ -294,10 +306,16 @@
       "cards": [
         {
           "say": "Designer — Plans the shape and details.\n\nManufacturer — Makes the garment.\n\nRetailer — Sells to the final customer.",
-          "src": {
-            "id": "studio",
-            "loc": "Lesson 1.3 · Vocabulary"
-          }
+          "src": [
+            {
+              "id": "studio",
+              "loc": "Lesson 1.3 · Vocabulary"
+            },
+            {
+              "id": "os117",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "A sample is a trial garment. A designer can adjust a tight sleeve before the factory makes hundreds of copies.",
@@ -383,10 +401,16 @@
           "concept": "How the Fashion Industry Works",
           "q": "A sleeve is too tight on the first sample. Who can change the planned shape?",
           "explain": "A sample is a trial garment. Changing its shape is a design decision, while delivery and checkout handle finished goods.",
-          "src": {
-            "id": "studio",
-            "loc": "Lesson 1.3 · Training case"
-          },
+          "src": [
+            {
+              "id": "studio",
+              "loc": "Lesson 1.3 · Training case"
+            },
+            {
+              "id": "os117",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "The delivery driver",
             "The designer",

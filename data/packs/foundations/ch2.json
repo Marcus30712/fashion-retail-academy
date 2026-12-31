@@ -14,10 +14,16 @@
       "cards": [
         {
           "say": "Supply chain — Steps that move goods to customers.\n\nSupplier — Provides materials or goods.\n\nDistribution center — Receives and sends goods to stores.",
-          "src": {
-            "id": "studio",
-            "loc": "Lesson 2.1 · Vocabulary"
-          }
+          "src": [
+            {
+              "id": "studio",
+              "loc": "Lesson 2.1 · Vocabulary"
+            },
+            {
+              "id": "os117",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "A shipment is a batch sent together. Compare the number sent to your store with the number received. The factory may supply several stores.",
@@ -103,10 +109,16 @@
           "concept": "From Design to Store",
           "q": "The delivery record says 20. Lina counts 18 twice. What should she report?",
           "explain": "Compare the 18 received with the 20 sent to this store. The other 20 made at the factory were never due here.",
-          "src": {
-            "id": "studio",
-            "loc": "Lesson 2.1 · Training case"
-          },
+          "src": [
+            {
+              "id": "studio",
+              "loc": "Lesson 2.1 · Training case"
+            },
+            {
+              "id": "os117",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "Twenty-two shirts missing",
             "All 20 received",
@@ -157,10 +169,16 @@
       "cards": [
         {
           "say": "Direct sale — Brand sells to its final customer.\n\nWholesale — Goods sold to a reseller.\n\nMarketplace — Site connecting sellers and shoppers.",
-          "src": {
-            "id": "studio",
-            "loc": "Lesson 2.2 · Vocabulary"
-          }
+          "src": [
+            {
+              "id": "studio",
+              "loc": "Lesson 2.2 · Vocabulary"
+            },
+            {
+              "id": "os117",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "A business model describes how a business serves customers and earns money. In this case the shop buys the shirts, owns them and takes the risk that some may remain unsold.",
@@ -246,10 +264,16 @@
           "concept": "Fashion Retail Business Models",
           "q": "A customer paid Lina’s independent shop for a shirt. Who made the retail sale?",
           "explain": "The receipt identifies the seller. Supplying fabric or selling a batch to another business is a different transaction.",
-          "src": {
-            "id": "studio",
-            "loc": "Lesson 2.2 · Training case"
-          },
+          "src": [
+            {
+              "id": "studio",
+              "loc": "Lesson 2.2 · Training case"
+            },
+            {
+              "id": "os117",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "Lina’s shop",
             "The fabric supplier",

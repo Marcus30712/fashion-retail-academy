@@ -14,10 +14,16 @@
       "cards": [
         {
           "say": "Book stock — Quantity in the system.\n\nPhysical count — Units verified on site.\n\nShrinkage — Unexplained stock loss after reconciliation.",
-          "src": {
-            "id": "lane",
-            "loc": "22-1 · Terms"
-          }
+          "src": [
+            {
+              "id": "lane",
+              "loc": "22-1 · Terms"
+            },
+            {
+              "id": "os67862",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "The system lists 100 scarves. Two counts find 94. An approved transfer of four scarves left yesterday but was never posted. The authorized lead posts it, reducing book stock to 96. Investigate any remaining shortage without accusing anyone.",
@@ -96,10 +102,16 @@
           "concept": "Inventory Shrinkage",
           "q": "How many units remain unexplained?",
           "explain": "After posting the transfer, 96 expected minus 94 present leaves two.",
-          "src": {
-            "id": "lane",
-            "loc": "22-1 · Shift brief"
-          },
+          "src": [
+            {
+              "id": "lane",
+              "loc": "22-1 · Shift brief"
+            },
+            {
+              "id": "os67862",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "Six",
             "Four",

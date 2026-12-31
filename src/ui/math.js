@@ -31,8 +31,17 @@ export function render(root, app, { index = 0 }) {
   const feedback = el("div", { class: "math-feedback", role: "status", tabindex: "-1" });
   const check = el("button", { class: "btn primary wide", type: "submit" }, "Check answer");
   const hint = el("details", null, el("summary", null, "Formula hint"), el("p", null, d.formula));
+  const reading = {
+    profit: ["67866", "Gross profit"],
+    margin: ["67866", "Gross profit margin"],
+    "break-even": ["68116", "Break-even units"],
+    turnover: ["67893", "Inventory turnover"]
+  }[d.id];
   const solution = () => el("div", { class: "study" },
-    el("strong", null, d.formula), el("p", null, d.steps + " = " + d.answer + " " + d.unit), el("p", null, d.meaning));
+    el("strong", null, d.formula), el("p", null, d.steps + " = " + d.answer + " " + d.unit), el("p", null, d.meaning),
+    reading && el("a", { class: "src-url", target: "_blank", rel: "noopener noreferrer",
+      href: "https://github.com/openstax/osbooks-principles-accounting-bundle/blob/main/modules/m" + reading[0] + "/index.cnxml"
+    }, "OpenStax · " + reading[1]));
   function submit(e) {
     e.preventDefault();
     if (input.disabled) return;

@@ -14,10 +14,16 @@
       "cards": [
         {
           "say": "Cost per wear — Total estimated cost divided by expected wears.\n\nUpkeep — Care costs during use.\n\nAssumption — Estimate that could change.",
-          "src": {
-            "id": "lane",
-            "loc": "26-1 · Terms"
-          }
+          "src": [
+            {
+              "id": "lane",
+              "loc": "26-1 · Terms"
+            },
+            {
+              "id": "os76",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "Across two years Kim expects to wear jacket A 40 times and jacket B 80 times. A costs $160 plus $40 care. B costs $220 plus $60 care. Divide each combined cost by its own expected wears. Ignore resale. Kim’s $240 cap applies to the purchase today.\n\nCost per wear = (purchase price + expected care costs) ÷ expected wears. Compare the same period for both garments and explain which costs you included.",
@@ -96,10 +102,16 @@
           "concept": "Value-Based Pricing",
           "q": "Which estimate is correct?",
           "explain": "A is $200 ÷ 40. B is $280 ÷ 80. Comparing purchase prices alone omits care.",
-          "src": {
-            "id": "lane",
-            "loc": "26-1 · Shift brief"
-          },
+          "src": [
+            {
+              "id": "lane",
+              "loc": "26-1 · Shift brief"
+            },
+            {
+              "id": "os76",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "A costs $4 and B costs $2.75 including care",
             "B costs $7 at 80 wears",
@@ -149,10 +161,16 @@
       "cards": [
         {
           "say": "Reference price — Number used as a comparison point.\n\nAdd-on — Separately priced extra.\n\nTotal price — Combined amount payable.",
-          "src": {
-            "id": "lane",
-            "loc": "26-2 · Terms"
-          }
+          "src": [
+            {
+              "id": "lane",
+              "loc": "26-2 · Terms"
+            },
+            {
+              "id": "os76",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "Kim needs one sleeve adjustment. Jacket C is marked $200 and the required adjustment costs $30. Jacket B is $220 including the same adjustment. Both fit the purchase budget. No other charges apply. The first tag Kim saw was $200.",
@@ -231,10 +249,16 @@
           "concept": "Price Perception",
           "q": "Which option costs less for this need?",
           "explain": "C totals $230. B totals $220. The lower initial tag can draw attention away from the extra fee.",
-          "src": {
-            "id": "lane",
-            "loc": "26-2 · Shift brief"
-          },
+          "src": [
+            {
+              "id": "lane",
+              "loc": "26-2 · Shift brief"
+            },
+            {
+              "id": "os76",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "C by $20",
             "Both cost $220",

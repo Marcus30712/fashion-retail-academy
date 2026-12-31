@@ -23,6 +23,19 @@ export const metrics = [
     fmt(b-a) + " units remain if there were no other stock movements. Check which sizes remain before reordering.", "bounded"]
 ];
 
+// Scale both inputs equally and round the exact ratio once, half away from zero.
+function roundedRatio(values, diff, unit) {
+  const [a,b] = values.map(v => {
+    const [whole, fraction = ""] = v.split(/[.,]/);
+    return BigInt(whole + fraction.padEnd(2, "0"));
+  });
+  const numerator = (diff ? b-a : a) * (unit === "%" ? 10000n : 100n);
+  const magnitude = numerator < 0n ? -numerator : numerator;
+  const hundredths = (2n * magnitude + b) / (2n * b);
+  const tail = String(hundredths % 100n).padStart(2, "0").replace(/0+$/, "");
+  return (numerator < 0n && hundredths ? "-" : "") + fmt(hundredths / 100n) + (tail ? "." + tail : "");
+}
+
 export function calculate(metric, values) {
   const [,first,second,,unit,,mode] = metric;
   const counts = mode === "bounded" || mode === "units";
@@ -38,8 +51,7 @@ export function calculate(metric, values) {
     return { error: first + " cannot exceed " + second.toLowerCase() + "." };
   if (mode === "units" && a < b) return { error: "Each purchase must include at least one unit." };
   const diff = mode === "difference" || mode === "discount";
-  const base = diff ? b-a : a;
-  return { result: fmt(base / b * (unit === "%" ? 100 : 1)) + unit,
+  return { result: roundedRatio(values, diff, unit) + unit,
     formula: (diff ? "(" + fmt(b) + " − " + fmt(a) + ")" : fmt(a)) + " ÷ " + fmt(b) + (unit === "%" ? " × 100" : ""),
     tip: metric[5](a,b) };
 }
@@ -60,7 +72,7 @@ export function calculator() {
     }
     form.onsubmit = e => { e.preventDefault(); run(); };
     form.oninput = () => output.replaceChildren();
-    form.replaceChildren(el("p", { class: "muted" }, "Use the same period and currency. Enter amounts without thousands separators."),
+    form.replaceChildren(el("p", { class: "muted" }, metric[0] === "Sell-through" ? "Count sales from this delivery only. For an opening-stock exercise with no deliveries or returns, use opening units as the batch." : "Use one period and currency. Omit thousands separators. Results round to two decimals."),
       ...fields, el("button", { type: "submit", class: "btn primary wide" }, "Calculate"),
       el("button", { type: "button", class: "btn ghost wide", onclick: () => {
         inputs.forEach((field,i) => field.value = metric[3][i]);

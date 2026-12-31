@@ -14,10 +14,16 @@
       "cards": [
         {
           "say": "Occasion — Event connected to a purchase.\n\nMotivation — Reason someone wants to buy.\n\nAssumption — Belief not yet checked.",
-          "src": {
-            "id": "lane",
-            "loc": "31-1 · Terms"
-          }
+          "src": [
+            {
+              "id": "lane",
+              "loc": "31-1 · Terms"
+            },
+            {
+              "id": "os3",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "Sol wants a scarf for a sister starting a new job. A bold house print is popular. Sol says their sister avoids visible logos and loves a blue garden they visited together. Lina asks which memory Sol wants the gift to carry.",
@@ -96,10 +102,16 @@
           "concept": "Luxury Purchase Motivations",
           "q": "What should Lina show first?",
           "explain": "The garden memory and preference for subtle designs both point to the botanical print.",
-          "src": {
-            "id": "lane",
-            "loc": "31-1 · Shift brief"
-          },
+          "src": [
+            {
+              "id": "lane",
+              "loc": "31-1 · Shift brief"
+            },
+            {
+              "id": "os3",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "The largest logo in stock",
             "The most expensive scarf regardless of design",

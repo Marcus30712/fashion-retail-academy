@@ -14,10 +14,16 @@
       "cards": [
         {
           "say": "Authority — Permission to decide.\n\nLimit — Maximum permitted amount.\n\nEscalation — Referral to someone with more authority.",
-          "src": {
-            "id": "lane",
-            "loc": "16-1 · Terms"
-          }
+          "src": [
+            {
+              "id": "lane",
+              "loc": "16-1 · Terms"
+            },
+            {
+              "id": "os67687",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "At Thread Lane, a fictional store, Lina can approve refunds up to $50. A shopper returns an $80 coat with a receipt. Only the manager can approve this amount. The till still lets Lina enter $80.",
@@ -96,10 +102,16 @@
           "concept": "Roles and Responsibilities",
           "q": "Who should approve this return?",
           "explain": "The full $80 exceeds Lina’s $50 limit. Splitting one return bypasses the rule.",
-          "src": {
-            "id": "lane",
-            "loc": "16-1 · Shift brief"
-          },
+          "src": [
+            {
+              "id": "lane",
+              "loc": "16-1 · Shift brief"
+            },
+            {
+              "id": "os67687",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "The manager",
             "Lina at the till",

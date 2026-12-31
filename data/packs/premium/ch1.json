@@ -149,10 +149,16 @@
       "cards": [
         {
           "say": "Feature — Observable product detail.\n\nBenefit — Useful outcome for the wearer.\n\nService — Support supplied by the shop.",
-          "src": {
-            "id": "lane",
-            "loc": "24-2 · Terms"
-          }
+          "src": [
+            {
+              "id": "lane",
+              "loc": "24-2 · Terms"
+            },
+            {
+              "id": "os119",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "Kim compares a $170 jacket with a $220 one. Both have the same fabric. The $220 style has an inside zip pocket and includes one sleeve adjustment within 30 days. Kim often loses a boarding pass and finds standard sleeves too long.",
@@ -231,10 +237,16 @@
           "concept": "Product and Service Differentiation",
           "q": "What explains the extra value for Kim?",
           "explain": "The pocket addresses a travel problem and the adjustment addresses fit. Neither fabric superiority nor lifetime service is documented.",
-          "src": {
-            "id": "lane",
-            "loc": "24-2 · Shift brief"
-          },
+          "src": [
+            {
+              "id": "lane",
+              "loc": "24-2 · Shift brief"
+            },
+            {
+              "id": "os119",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "A more expensive fabric",
             "A secure pocket and an included sleeve adjustment",

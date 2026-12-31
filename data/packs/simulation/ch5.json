@@ -149,10 +149,16 @@
       "cards": [
         {
           "say": "Bottleneck — Factor limiting output.\n\nIncremental profit — Change in profit from a decision.\n\nScenario — Set of assumed conditions.",
-          "src": {
-            "id": "lane",
-            "loc": "48-2 · Terms"
-          }
+          "src": [
+            {
+              "id": "lane",
+              "loc": "48-2 · Terms"
+            },
+            {
+              "id": "os68116",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "Replay the previous shift from 20 opening units. Demand stays at 24. A helper costs $90 and raises capacity from 18 to 24. Each sale contributes $30. A transfer can add four units for a $30 fee, with the same $20 product cost already included in contribution. Compare against the original $240 profit.\n\nThe original $300 shift expense still applies in both plans. The $30 fee is paid once per transfer. The $30 contribution is earned separately on each sale.",
@@ -231,10 +237,16 @@
           "concept": "Strategic Improvement Planning",
           "q": "What does the combined plan earn above the original shift?",
           "explain": "Six extra sales add $180. Deduct $90 for help and $30 for transfer. Total profit becomes $300.",
-          "src": {
-            "id": "lane",
-            "loc": "48-2 · Shift brief"
-          },
+          "src": [
+            {
+              "id": "lane",
+              "loc": "48-2 · Shift brief"
+            },
+            {
+              "id": "os68116",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "$180 more",
             "$30 less",
@@ -284,10 +296,16 @@
       "cards": [
         {
           "say": "Target — Required result.\n\nTrade-off — Benefit sacrificed for another aim.\n\nDebrief — Review after a decision.",
-          "src": {
-            "id": "lane",
-            "loc": "48-3 · Terms"
-          }
+          "src": [
+            {
+              "id": "lane",
+              "loc": "48-3 · Terms"
+            },
+            {
+              "id": "os67686",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "Use the five-shift challenge under Advanced or on the simulation course home screen. Aim for at least $600 profit and scores of at least 75 for guests and team. Practice report A shows $720, 80 and 68. Report B shows $620, 76 and 78. All three targets matter. Your own results will depend on your decisions.",
@@ -366,10 +384,16 @@
           "concept": "Final Management Assessment",
           "q": "Which practice report meets all three targets?",
           "explain": "A misses team health by seven points. B clears all three thresholds despite earning less.",
-          "src": {
-            "id": "lane",
-            "loc": "48-3 · Shift brief"
-          },
+          "src": [
+            {
+              "id": "lane",
+              "loc": "48-3 · Shift brief"
+            },
+            {
+              "id": "os67686",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "B only",
             "A only",

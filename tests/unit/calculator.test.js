@@ -17,3 +17,10 @@ test("retail constraints and exceptional results", () => {
   assert.equal(calculate(metrics[4],["120","100"]).result,"-20%");
   assert.equal(calculate(metrics[0],["120,5","100"]).result,"120.5%");
 });
+
+test("exact half-cent and percentage rounding in both directions", () => {
+  assert.equal(calculate(metrics[4], ["2.47","8"]).result, "69.13%");
+  assert.equal(calculate(metrics[4], ["13.53","8"]).result, "-69.13%");
+  assert.equal(calculate(metrics[5], ["2,47","8"]).result, "69.13%");
+  assert.equal(calculate(metrics[2], ["2.01","2"]).result, "1.01");
+});

@@ -300,10 +300,16 @@
       "cards": [
         {
           "say": "A retail manager organizes the store team. Duties include supervising staff, helping resolve customer concerns, checking inventory and monitoring sales. Inventory means the goods a business holds for sale.",
-          "src": {
-            "id": "roles",
-            "loc": "Tasks · supervision and customer service"
-          }
+          "src": [
+            {
+              "id": "roles",
+              "loc": "Tasks · supervision and customer service"
+            },
+            {
+              "id": "os67687",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "The register is where a teammate takes payments. A queue is a line of waiting customers. A hold sets an item aside for one customer. A display refresh changes how products are arranged.",
@@ -339,10 +345,16 @@
           ],
           "answer": 0,
           "explain": "Assigning and checking tasks provides direction. Leaving a new hire unsupported or ignoring other duties does not.",
-          "src": {
-            "id": "roles",
-            "loc": "Tasks · supervision and customer service"
-          }
+          "src": [
+            {
+              "id": "roles",
+              "loc": "Tasks · supervision and customer service"
+            },
+            {
+              "id": "os67687",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "type": "choice",

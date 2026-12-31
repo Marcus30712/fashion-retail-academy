@@ -539,3 +539,4 @@ button, a { touch-action: manipulation; }
 .learning-report .btn { white-space:normal; overflow-wrap:anywhere }
 .score-line .academy-bar { margin-top:6px }
 .score-line .academy-bar > * { background:var(--accent-ink) }
+.src-url span { min-width:0; overflow-wrap:anywhere }

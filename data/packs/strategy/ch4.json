@@ -14,10 +14,16 @@
       "cards": [
         {
           "say": "Lead time — Time from order to usable stock.\n\nTransit — Movement between locations.\n\nReceiving — Checks before goods become available.",
-          "src": {
-            "id": "lane",
-            "loc": "39-1 · Terms"
-          }
+          "src": [
+            {
+              "id": "lane",
+              "loc": "39-1 · Terms"
+            },
+            {
+              "id": "os117",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "A shirt order starts Monday morning. Sewing takes two full working days, transport takes one and receiving takes one. Each stage starts the following working morning after the previous stage ends. No holidays apply. The shop may sell only after receiving finishes.",
@@ -96,10 +102,16 @@
           "concept": "Fashion Supply Chain Fundamentals",
           "q": "When can the team first release the shirts?",
           "explain": "Sewing occupies Monday and Tuesday. Transport takes Wednesday and receiving takes Thursday.",
-          "src": {
-            "id": "lane",
-            "loc": "39-1 · Shift brief"
-          },
+          "src": [
+            {
+              "id": "lane",
+              "loc": "39-1 · Shift brief"
+            },
+            {
+              "id": "os117",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "Wednesday morning",
             "Thursday at the end of receiving",

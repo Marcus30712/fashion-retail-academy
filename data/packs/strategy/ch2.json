@@ -14,10 +14,16 @@
       "cards": [
         {
           "say": "Population — Group the study aims to understand.\n\nSample — People actually studied.\n\nSelection bias — Systematic distortion from who gets included.",
-          "src": {
-            "id": "lane",
-            "loc": "37-1 · Terms"
-          }
+          "src": [
+            {
+              "id": "lane",
+              "loc": "37-1 · Terms"
+            },
+            {
+              "id": "os36",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "Lina wants to understand all visitors who looked for shirts. A receipt survey reaches only buyers. Visitors who left without finding their size cannot respond. Staff can invite every fifth departing visitor across morning and evening shifts, ask whether they looked for shirts and record anonymous voluntary replies.",
@@ -96,10 +102,16 @@
           "concept": "Market Research",
           "q": "Which change addresses the missing group?",
           "explain": "An exit invitation reaches people who left without paying. More receipts would still miss them.",
-          "src": {
-            "id": "lane",
-            "loc": "37-1 · Shift brief"
-          },
+          "src": [
+            {
+              "id": "lane",
+              "loc": "37-1 · Shift brief"
+            },
+            {
+              "id": "os36",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "Print more receipt surveys",
             "Survey only loyalty members",

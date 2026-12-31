@@ -149,10 +149,16 @@
       "cards": [
         {
           "say": "Contribution — Amount left after variable costs.\n\nFixed cost — Expense unchanged within the planned volume.\n\nBreak-even point — Volume where contribution covers fixed cost.",
-          "src": {
-            "id": "lane",
-            "loc": "36-2 · Terms"
-          }
+          "src": [
+            {
+              "id": "lane",
+              "loc": "36-2 · Terms"
+            },
+            {
+              "id": "os68116",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "Each extra shirt order brings $50. Product and handling cost $35 per order. A pickup station costs $300 per month. Assume every order is additional and capacity is sufficient. Divide monthly fixed cost by contribution per order to find break-even volume.",
@@ -231,10 +237,16 @@
           "concept": "Business Model Development",
           "q": "How many extra orders cover the station each month?",
           "explain": "Each order contributes $15. Dividing $300 by $15 gives 20. Six uses revenue before costs.",
-          "src": {
-            "id": "lane",
-            "loc": "36-2 · Shift brief"
-          },
+          "src": [
+            {
+              "id": "lane",
+              "loc": "36-2 · Shift brief"
+            },
+            {
+              "id": "os68116",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "6",
             "20",

@@ -15,6 +15,18 @@
       "id": "lane",
       "title": "Harbor Hall · fictional shift workbook",
       "kind": "case"
+    },
+    {
+      "id": "os68116",
+      "title": "OpenStax · Contribution and break-even",
+      "kind": "web",
+      "url": "https://github.com/openstax/osbooks-principles-accounting-bundle/blob/main/modules/m68116/index.cnxml"
+    },
+    {
+      "id": "os67686",
+      "title": "OpenStax · Performance standards",
+      "kind": "web",
+      "url": "https://github.com/openstax/osbooks-introduction-business/blob/main/modules/m67686/index.cnxml"
     }
   ],
   "chapters": [

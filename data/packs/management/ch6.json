@@ -149,10 +149,16 @@
       "cards": [
         {
           "say": "Target — Desired result.\n\nActual rate — Measured percentage.\n\nPercentage point — Unit for subtracting percentages.",
-          "src": {
-            "id": "lane",
-            "loc": "21-2 · Terms"
-          }
+          "src": [
+            {
+              "id": "lane",
+              "loc": "21-2 · Terms"
+            },
+            {
+              "id": "os67686",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
         },
         {
           "say": "The conversion target is 25%. On 200 visits the store made 40 sales, or 20%. Subtract 20 from 25 for the gap in points. At fixed traffic the target would require 50 sales. A stock issue is one possible explanation.\n\nPercentage points measure the gap between two rates. Relative change measures the gap against the starting rate. Moving from 20% to 25% adds 5 percentage points and increases the rate by 25% relative to its starting value.",
@@ -231,10 +237,16 @@
           "concept": "Identifying Performance Gaps",
           "q": "How far below target is the result?",
           "explain": "25% minus 20% gives five points. At 200 visits that corresponds to ten purchases.",
-          "src": {
-            "id": "lane",
-            "loc": "21-2 · Shift brief"
-          },
+          "src": [
+            {
+              "id": "lane",
+              "loc": "21-2 · Shift brief"
+            },
+            {
+              "id": "os67686",
+              "loc": "Concept only · case details are fictional"
+            }
+          ],
           "options": [
             "5 percentage points",
             "5 purchases",
