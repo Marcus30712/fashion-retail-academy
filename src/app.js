@@ -96,10 +96,11 @@ function createApp(cfg, index, loaded) {
     },
     replaceSave(next) {
       // 가져온 저장도 앱을 열 때처럼 오늘 날짜로 정리한다(옛 날짜의 퀘스트·연속 기록이 남지 않게)
-      app.commit(startDay(next, app.today()));
+      if (!app.commit(startDay(next, app.today()), true)) return false;
       setLang(next.settings.lang);
       document.documentElement.lang = lang();
       app.show(app.pack() ? "home" : "chooser");
+      return true;
     },
     show(name, params = {}) {
       let screen = SCREENS[name] ? name : "home";

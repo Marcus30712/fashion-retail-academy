@@ -39,7 +39,7 @@ async function importSave(app, file) {
     buttons: [{ label: t`그만두기`, value: false }, { label: t`가져오기`, value: true, kind: "primary" }],
   });
   if (!ok) return;
-  app.replaceSave(res.save);
+  if (!app.replaceSave(res.save)) return;
   toast(t`저장을 가져왔어요.`);
 }
 
