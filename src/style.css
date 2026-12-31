@@ -473,3 +473,14 @@ button, a { touch-action: manipulation; }
 .study .insight { justify-content: space-between; gap: 10px; text-align: left; font-size: .95rem; }
 .insight small { color: var(--accent-ink); text-align: right; }
 .insight:disabled { opacity: 1; }
+
+.lina:is(.lina-measure,.lina-busy,.lina-think,.lina-present,.lina-praise,.lina-rest) {
+  background-image: url("./lina-guidance.webp");
+  background-size: 375% 200%;
+}
+.lina-measure { background-position: 4.55% 0; }
+.lina-busy { background-position: 50% 0; }
+.lina-think { background-position: 95.45% 0; }
+.lina-present { background-position: 4.55% 100%; }
+.lina-praise { background-position: 50% 100%; }
+.lina-rest { background-position: 95.45% 100%; }

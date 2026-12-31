@@ -20,7 +20,7 @@ export function challenge(app) {
     const heading = el("h2", { tabindex: "-1" }, finished ? (success ? "All targets met" : "Review your results") : current.title);
     mount(box,
       el("div", { class: "shift-top" }, el("div", null, el("small", null, finished ? "HARBOR HALL · FINAL REPORT" : "HARBOR HALL · SHIFT " + (picks.length + 1) + " / 5"), heading),
-        lina(finished ? (success ? "joy" : "think") : "present", app.save)),
+        lina(finished ? (success ? "joy" : "think") : "busy", app.save)),
       el("div", { class: "shift-stats" }, stat("Sales", money(sales)), stat("Profit", money(profit)), stat("Stock", stock), stat("Guests", guests + "/100"), stat("Team", team + "/100")),
       el("p", { class: "muted" }, "Targets · $600 profit · Guests 75+ · Team 75+"),
       finished ? [

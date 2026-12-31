@@ -119,7 +119,7 @@ function run(root, app, pack, lesson) {
     const view = renderItem(it, seed + cur.index, (r) => { ready = r; if (check) check.disabled = !r; });
     const q = it.type === "best" ? (it.q || t`고객에게 가장 좋은 안내는 무엇일까요?`) : it.q;
     mount(body, el("article", { class: "item-view", data: { index: cur.index, type: it.type } },
-      character("think"),
+      character(/[0-9].*[%$]|[$][0-9]|calculate|how many|how much/i.test(q) ? "measure" : "think"),
       cur.retry ? el("p", { class: "tag retry" }, icon("review"), t`다시 한 번`) : null,
       el("h1", { class: "q" }, q),
       view.node), notesButton());
