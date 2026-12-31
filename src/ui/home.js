@@ -1,3 +1,4 @@
+import { dailyTip } from "./welcome.js";
 import { tools } from "./academy.js";
 import { challenge } from "./shift.js";
 import { hasLina, moduleOffset } from "../pack/tracks.js";
@@ -28,7 +29,7 @@ function nowPanel(app, pack, curId) {
   const count = lessons.filter((l) => prog.completed_lessons.includes(l.id)).length;
   const label = t`끝낸 레슨 ${count}/${lessons.length}`;
   const head = el("div", { class: "course-progress" },
-    el("h2", { class: "sr" }, t`지금 할 레슨`), el("span", null, label), bar(count, lessons.length, "course-bar", label));
+    el("h2", { class: "sr" }, t`지금 할 레슨`), el("span", null, label), el("b", null, Math.round(100 * count / (lessons.length || 1)) + "%"), bar(count, lessons.length, "course-bar", label));
   if (!curId) {
     const all = pack.chapters.every((c) => c.lessons.every((l) => prog.completed_lessons.includes(l.id)));
     return el("section", { class: "panel now-panel" }, head,
@@ -134,21 +135,38 @@ export function badgePanel(app) {
       el("span", { class: "sr" }, have.has(b.id) ? t`받음` : t`아직`)))));
 }
 
+function recommendations(app, pack) {
+  const due = dueToday(app.progress(pack.id).review, app.today()).length;
+  const practice = app.progress(pack.id).completed_lessons.length > 0;
+  return el("section", { class: "panel daily" },
+    lina("present"),
+    el("h2", null, t`오늘의 리테일 팁`),
+    el("p", null, dailyTip(app.today())),
+    el("button", { class: "btn ghost wide", onclick: () => {
+      if (due) app.show("review");
+      else if (practice) app.show("advanced");
+      else app.show("academy", { back: "home", glossary: true });
+    } }, due ? t`복습하기` : practice ? t`추천 실습 보기` : t`기초 용어 살펴보기`));
+}
+
 export function render(root, app) {
   const pack = app.pack();
   const prog = app.progress(pack.id);
   const curId = nextLesson(pack.chapters, prog.completed_lessons);
   mount(root, el("div", { class: "screen home-screen with-tabs" },
+    app.retail ? el("h1", { class: "academy-name" }, app.cfg.shortName) : null,
     header(app, pack),
     statusBar(app.save, app.today()),
     el("main", null,
-      el("h1", { class: "sr" }, t`학습 길`),
+      !app.retail && el("h1", { class: "sr" }, t`학습 길`),
       nowPanel(app, pack, curId),
+      reviewPanel(app, pack),
+      questPanel(app),
+      app.retail ? recommendations(app, pack) : null,
+      app.retail ? el("h2", { class: "path-heading" }, t`학습 로드맵`) : null,
       app.index.some(p => p.id === "foundations") ? tools(app, "home") : null,
       pack.id === "simulation" ? challenge(app) : null,
       app.index.some(p => p.id === "foundations") ? el("button", { type: "button", class: "btn ghost wide", onclick: () => app.show("chooser") }, t`과정 목록`) : null,
-      reviewPanel(app, pack),
-      chapterList(app, pack, curId),
-      questPanel(app)),
+      chapterList(app, pack, curId)),
     tabBar("home", (id) => app.show(id))));
 }

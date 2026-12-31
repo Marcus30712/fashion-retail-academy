@@ -518,6 +518,7 @@ def test_store_floor_course(open_page):
         p = open_page(url)
         page = p.page
         page.locator("#welcome-start").click()
+        page.locator("#pack-chip").click()
         page.locator('[data-pack="store-floor"]').click()
         select_language(page, "en")
         expect(page.locator(".now-panel .lina-wave")).to_be_visible()
@@ -548,6 +549,7 @@ def test_learning_rewards(open_page):
     with dev_server(os.path.join(ROOT, "data", "packs")) as url:
         page = open_page(url).page
         page.locator("#welcome-start").click()
+        page.locator("#pack-chip").click()
         page.locator('[data-pack="store-floor"]').click()
         page.evaluate("""() => window.__app.commit({...window.__app.save, xp: 50,
             wardrobe: {owned: ['academy'], outfit:'academy', accessory:'none'}})""")
@@ -583,6 +585,7 @@ def test_academy_path(open_page):
     with dev_server(packs) as url:
         page = open_page(url).page
         page.locator("#welcome-start").click()
+        page.locator("#pack-chip").click()
         expect(page.locator(".roadmap details")).to_have_count(7)
         expect(page.locator(".module")).to_have_count(48)
         expect(page.locator(".module p")).to_have_count(144)
@@ -608,6 +611,7 @@ def test_foundations_notes_keep_selection(open_page):
     with dev_server(packs) as url:
         page = open_page(url).page
         page.locator("#welcome-start").click()
+        page.locator("#pack-chip").click()
         page.locator('[data-pack="foundations"]').click()
         page.locator("#now-start").click()
         lesson = load_lesson(packs, "foundations", "1-1")
@@ -629,6 +633,7 @@ def test_affordable_start(open_page):
     with dev_server(packs) as url:
         page = open_page(url).page
         page.locator("#welcome-start").click()
+        page.locator("#pack-chip").click()
         page.locator("summary").nth(1).click()
         page.locator(".module button").nth(7).click()
         home_ready(page)
@@ -650,6 +655,7 @@ def test_management_start(open_page):
     with dev_server(packs) as url:
         page = open_page(url).page
         page.locator("#welcome-start").click()
+        page.locator("#pack-chip").click()
         page.locator("summary").nth(2).click()
         page.locator(".module button").nth(15).click()
         home_ready(page)
@@ -672,6 +678,7 @@ def test_premium_start(open_page):
     with dev_server(packs) as url:
         page = open_page(url).page
         page.locator("#welcome-start").click()
+        page.locator("#pack-chip").click()
         page.locator("summary").nth(3).click()
         page.locator(".module button").nth(23).click()
         home_ready(page)
@@ -694,6 +701,7 @@ def test_luxury_start(open_page):
     with dev_server(packs) as url:
         page = open_page(url).page
         page.locator("#welcome-start").click()
+        page.locator("#pack-chip").click()
         page.locator("summary").nth(4).click()
         page.locator(".module button").nth(29).click()
         home_ready(page)
@@ -716,6 +724,7 @@ def test_strategy_start(open_page):
     with dev_server(packs) as url:
         page = open_page(url).page
         page.locator("#welcome-start").click()
+        page.locator("#pack-chip").click()
         page.locator("summary").nth(5).click()
         page.locator(".module button").nth(35).click()
         home_ready(page)
@@ -738,6 +747,7 @@ def test_simulation_start(open_page):
     with dev_server(packs) as url:
         page = open_page(url).page
         page.locator("#welcome-start").click()
+        page.locator("#pack-chip").click()
         page.locator("summary").nth(6).click()
         page.locator(".module button").nth(43).click()
         home_ready(page)
@@ -759,6 +769,7 @@ def test_harbor_decisions(open_page):
     with dev_server(os.path.join(ROOT, "data", "packs")) as url:
         page = open_page(url).page
         page.locator("#welcome-start").click()
+        page.locator("#pack-chip").click()
         page.locator('[data-pack="simulation"]').click()
         home_ready(page)
         before = save_of(page)
@@ -828,6 +839,7 @@ def test_retail_welcome(open_page):
         page.reload()
         assert page.locator(".welcome-tip p").inner_text() != tip
         page.locator("#welcome-start").click()
+        page.locator("#pack-chip").click()
         page.locator('[data-pack="store-floor"]').click()
         page.locator('[data-go="settings"]').click()
         expect(page.locator(".settings-screen")).to_be_visible()

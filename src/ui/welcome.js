@@ -25,6 +25,11 @@ function pickTip(key) {
   return tips[index];
 }
 
+export function dailyTip(day) {
+  const index = Math.floor(Date.parse(day + "T00:00:00Z") / 86400000) % tips.length;
+  return tips[index][lang() === "ko" ? 1 : 0];
+}
+
 export function render(root, app) {
   const ko = lang() === "ko";
   const tip = pickTip(app.cfg.id + ".lastTip");
@@ -35,5 +40,9 @@ export function render(root, app) {
       el("strong", null, ko ? "리나의 패션 리테일 팁" : "Lina’s retail tip"),
       el("p", null, tip[ko ? 1 : 0])),
     el("button", { id: "welcome-start", class: "btn primary wide",
-      onclick: () => app.show("home") }, ko ? "시작하기" : "Get started")));
+      onclick: () => {
+        if (!app.pack() && app.index.some(p => p.id === "foundations"))
+          app.commit({ ...app.save, currentPack: "foundations" });
+        app.show("home");
+      } }, ko ? "시작하기" : "Get started")));
 }

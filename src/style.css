@@ -484,3 +484,17 @@ button, a { touch-action: manipulation; }
 .lina-present { background-position: 4.55% 100%; }
 .lina-praise { background-position: 50% 100%; }
 .lina-rest { background-position: 95.45% 100%; }
+
+.academy-name { font: bold 1.45rem Georgia,serif; letter-spacing: -.025em; margin: 8px 0 0; color: var(--accent-ink); }
+.academy-name + .top .app-mark { display: none; }
+.academy-name + .top .pack-chip { border: 0; padding: 0; background: transparent; color: var(--ink-2); }
+.home-screen .stats-row { gap: 5px; }
+.home-screen .stat { font-size: .9rem; min-height: 32px; padding: 3px 8px; }
+.home-screen .course-progress { gap: 8px; }
+.course-progress b { order: 1; color: #ebcc92; }
+.daily { background: var(--accent-soft); border: none; }
+.daily .lina { float: right; margin-left: 8px; }
+.daily p { margin: 0 0 14px; line-height: 1.55; }
+.daily .btn { clear: both; }
+.path-heading { margin: 8px 0 0; }
+@media (max-width: 374px) { .home-screen .lv-name { display: none; } }
