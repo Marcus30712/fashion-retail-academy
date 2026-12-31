@@ -173,7 +173,7 @@ function run(root, app, pack, lesson) {
     const prev = app.save;
     const sum = summary(S.flow);
     const mainCount = lesson.items.filter((i) => i.type !== "speak").length;
-    const res = finishLesson(prev, pack.id, { ...info, updated: lesson.updated || null }, new Date(), app.badgeCtx());
+    const res = finishLesson(prev, pack.id, { ...info, correct: sum.firstTryCount, total: mainCount, updated: lesson.updated || null }, new Date(), app.badgeCtx());
     app.commit(res.save);
     app.sound.play(res.gained.level ? "levelup" : "done");
     app.show("done", {

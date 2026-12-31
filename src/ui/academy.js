@@ -1,6 +1,6 @@
 import { el, mount, bar } from "./dom.js";
 import { lina } from "./lina.js";
-import { academyProgress, coaching, starterTerms } from "../pack/academy.js";
+import { learningReport, academyProgress, coaching, starterTerms } from "../pack/academy.js";
 import { tracks } from "../pack/tracks.js";
 
 const button = (text, onclick, id, primary = false) => el("button", {
@@ -78,6 +78,32 @@ function certificate(main, app, row, back) {
   window.scrollTo(0, 0);
 }
 
+function insights(app, areas, practice) {
+  const sum = key => areas.reduce((n, area) => n + area[key], 0);
+  const total = sum("total");
+  const focus = practice[0];
+  return el("section", { class: "panel study learning-report" },
+    el("h2", null, "First-try accuracy"),
+    total ? accuracy(sum("correct"), total, "Overall") : null,
+    el("small", null, "Based on the latest run of each scored core lesson. Retries and speaking cards are excluded. Replay older lessons to add scores."),
+    total ? el("small", null, sum("measured") + " lessons scored") : null,
+    el("div", null, lina(focus ? "notes" : "present"),
+      el("b", null, focus ? "Lina’s review picks" : "Lina’s tip"),
+      el("p", null, focus ? "Start with " + focus.topic + ". " + coaching[focus.level]
+        : total ? "Every recorded answer was right on the first try. Try a case study to apply what you know."
+        : "Finish a lesson to see your first score. I’ll suggest up to three lessons with the lowest accuracy.")),
+    practice.map(item => button("Review " + item.lessonId + " · " + item.title + " (" + item.correct + "/" + item.total + ")", () => {
+      app.commit({ ...app.save, currentPack: item.id });
+      app.show("lesson", { lessonId: item.lessonId });
+    }, "review-" + item.lessonId, item === focus)));
+}
+
+function accuracy(correct, total, name) {
+  const label = "First try · " + correct + "/" + total + " correct · " + Math.round(1000 * correct / total) / 10 + "%";
+  return el("div", { class: "score-line" }, el("small", null, label),
+    bar(correct, total, "academy-bar", name + " accuracy"));
+}
+
 export function render(root, app, { back = "chooser", glossary: showTerms = false } = {}) {
   const main = el("main");
   mount(root, el("div", { class: "screen academy-screen" },
@@ -85,6 +111,7 @@ export function render(root, app, { back = "chooser", glossary: showTerms = fals
       el("b", null, "My academy")), main));
   if (showTerms) return glossary(main, app);
   const { rows, count, total, graduated } = academyProgress(app.save);
+  const { areas, practice } = learningReport(app.save);
   const next = rows.find(r => r.next);
   const open = row => {
     app.commit({ ...app.save, currentPack: row.id });
@@ -99,10 +126,12 @@ export function render(root, app, { back = "chooser", glossary: showTerms = fals
       el("p", null, graduated ? "You finished every core lesson. Choose one decision from your final challenge and explain its impact." : coaching[next.number - 1]),
       graduated ? button("Graduation certificate", () => certificate(main, app, null, back), "graduate", true)
         : button("Continue · " + next.next.id + " " + next.next.title, () => open(next), "continue-course", true)),
+    insights(app, areas, practice),
     el("small", null, "Bonus lessons and challenge replays are separate. Finish a level to unlock its certificate."),
-    ...rows.map(row => el("section", { class: "panel academy-level" },
+    ...rows.map((row, i) => el("section", { class: "panel academy-level" },
       el("small", null, "LEVEL " + row.number + " · " + row.count + " / " + row.total),
       el("h2", null, row.name), bar(row.count, row.total, "academy-bar", row.name),
+      areas[i].total ? accuracy(areas[i].correct, areas[i].total, row.name) : el("small", null, "No scores yet"),
       row.next ? button("Open level " + row.number, () => open(row))
         : button("View certificate", () => certificate(main, app, row, back), "award-" + row.number))),
     el("details", { class: "panel install-help" }, el("summary", null, "Use on iPhone"),

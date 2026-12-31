@@ -35,3 +35,33 @@ export const starterTerms = [
   ["Omnichannel", "Connecting channels so a shopper can order online and collect in a store without buying twice.", "40-1"],
   ["AI", "Artificial intelligence. Compare its forecasts with a simple reference method before acting.", "41-3"]
 ];
+
+// Each completed core lesson contributes its latest first-attempt results once.
+export function learningReport(save) {
+  const practice = [];
+  const areas = levels.map((level, i) => {
+    const id = tracks[i];
+    const pack = save.packs?.[id];
+    const completed = new Set(pack?.completed_lessons);
+    let correct = 0, total = 0, measured = 0;
+    for (const module of level.modules) {
+      module.lessons.forEach((title, j) => {
+        const lessonId = module.id + "-" + (j + 1);
+        const score = pack?.scores?.[lessonId];
+        if (!completed.has(lessonId) || !score || !Number.isSafeInteger(score.total) ||
+            score.total <= 0 || !Number.isSafeInteger(score.correct) ||
+            score.correct < 0 || score.correct > score.total) return;
+        correct += score.correct;
+        total += score.total;
+        measured++;
+        if (score.correct < score.total) practice.push({
+          id, lessonId, title, topic: module.title, level: i,
+          correct: score.correct, total: score.total
+        });
+      });
+    }
+    return { correct, total, measured };
+  });
+  practice.sort((a,b) => a.correct / a.total - b.correct / b.total);
+  return { areas, practice: practice.slice(0,3) };
+}

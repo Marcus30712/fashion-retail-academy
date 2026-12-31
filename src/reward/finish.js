@@ -81,6 +81,9 @@ export function finishLesson(save, packId, info, now = new Date(), ctx = {}) {
     review,
     weak_concepts: weak,
   };
+  if (Number.isSafeInteger(info.total) && info.total > 0 && Number.isSafeInteger(info.correct) && info.correct >= 0 && info.correct <= info.total) {
+    next.scores = { ...prog.scores, [lessonId]: { correct: info.correct, total: info.total } };
+  }
   next = markSeen(next, { id: lessonId, updated: info.updated });
   st.s.packs[packId] = next;
   st.s.stats = {
