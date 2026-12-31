@@ -1,0 +1,187 @@
+{
+  "id": 4,
+  "title": "Shift challenge",
+  "lessons": [
+    {
+      "id": "4-1",
+      "title": "Run the afternoon shift",
+      "goal": "Make a fitting-room decision and explain the day’s results.",
+      "summary": [
+        "Check comfort in the position that matters.",
+        "Separate stock on hand from available stock.",
+        "Calculate daily conversion from total purchases and total visits."
+      ],
+      "cards": [
+        {
+          "say": "A shopper needs trousers for a morning presentation. They want charcoal, a comfortable waist when seated and a maximum price of $85. The straight cut is $79 and the tapered cut is $89.",
+          "src": {
+            "id": "shift",
+            "loc": "Shift challenge · note 1"
+          }
+        },
+        {
+          "say": "The shopper asks for waist 32 and length 30. The tag T7-CH-32-30 gives style, color, waist and length in that order. The screen shows two. One is on hold and one is being tried on. Neither can be promised yet.",
+          "src": {
+            "id": "shift",
+            "loc": "Shift challenge · note 2"
+          }
+        },
+        {
+          "say": "Your afternoon report shows 60 visits, 15 purchases, 24 items sold and $1,080 in sales. No tax, returns or repeat purchases are included. The morning had 40 visits and 12 purchases.",
+          "src": {
+            "id": "shift",
+            "loc": "Shift challenge · note 3"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Price and fit",
+          "explain": "The straight cut is within budget. Trying it seated checks the customer’s main concern.",
+          "src": {
+            "id": "shift",
+            "loc": "Shift challenge · note 1"
+          },
+          "q": "Which option meets the $85 limit and tests comfort?",
+          "options": [
+            "Try the $89 tapered cut while seated",
+            "Try the $79 straight cut while seated",
+            "Choose the $79 straight cut by appearance alone"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "speak",
+          "concept": "Fitting room",
+          "explain": "Give the shopper control over how they check the fit.",
+          "src": {
+            "id": "shift",
+            "loc": "Shift challenge · note 1"
+          },
+          "mode": "customer",
+          "q": "“They feel fine standing up, but I’ll be sitting most of the morning.” What would you say?",
+          "model": [
+            "That sounds like a long morning.",
+            "Is the waistband your main concern?",
+            "There is a chair in the fitting room.",
+            "Would you like to sit for a moment and see how they feel?"
+          ],
+          "keys": [
+            "Acknowledge the occasion",
+            "Check the concern",
+            "Offer a seated trial"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Exact size",
+          "explain": "A reversed waist and length describes a different fit, even with the same two numbers.",
+          "src": {
+            "id": "shift",
+            "loc": "Shift challenge · note 2"
+          },
+          "q": "Which charcoal pair has waist 32 and length 30?",
+          "options": [
+            "T7-CH-30-32",
+            "T7-BK-32-30",
+            "T7-CH-32-30"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Availability",
+          "explain": "One pair is on hold and the other is in a fitting room. Neither is confirmed for this shopper.",
+          "src": {
+            "id": "shift",
+            "loc": "Shift challenge · note 2"
+          },
+          "q": "Two pairs on the screen means you can promise the shopper one immediately.",
+          "answer": false
+        },
+        {
+          "type": "best",
+          "concept": "Customer update",
+          "explain": "This gives an honest update and offers a specific next step without disclosing anyone else’s details.",
+          "src": {
+            "id": "shift",
+            "loc": "Shift challenge · note 2"
+          },
+          "customer": "“I’m in a hurry. Can you guarantee that size?”",
+          "options": [
+            "I can’t confirm a free pair yet. Would you like me to check nearby stores?",
+            "Yes, two are listed, so one must be free.",
+            "That size is sold out everywhere."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "concept": "Afternoon conversion",
+          "explain": "Divide the 15 purchases by 60 visits. The 24 items are not separate purchases.",
+          "src": {
+            "id": "shift",
+            "loc": "Shift challenge · note 3"
+          },
+          "q": "60 visits, 15 purchases and 24 items. What was afternoon conversion?",
+          "options": [
+            "40%",
+            "25%",
+            "15%"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "concept": "Basket size",
+          "explain": "24 divided by 15 is 1.6 items. $1,080 divided by 15 is $72 per transaction.",
+          "src": {
+            "id": "shift",
+            "loc": "Shift challenge · note 3"
+          },
+          "q": "15 purchases included 24 items totaling $1,080. Which report is right?",
+          "options": [
+            "1.6 UPT and $45 ATV",
+            "0.625 UPT and $72 ATV",
+            "1.6 UPT and $72 ATV"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "concept": "Daily conversion",
+          "explain": "Add the purchases and visits first. The two shifts had different visitor counts, so a simple average of their percentages gives the wrong result.",
+          "src": {
+            "id": "shift",
+            "loc": "Shift challenge · note 3"
+          },
+          "q": "Morning: 12 purchases from 40 visits. Afternoon: 15 from 60. What was daily conversion?",
+          "options": [
+            "27%",
+            "27.5%",
+            "30%"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "speak",
+          "concept": "Evidence and action",
+          "explain": "A single size request cannot establish the reason for a change across the shift.",
+          "src": {
+            "id": "shift",
+            "loc": "Shift challenge · note 3"
+          },
+          "mode": "interview",
+          "q": "Morning conversion was 30% and afternoon conversion was 25%. Brief the manager without assuming why.",
+          "model": "Conversion fell five percentage points. We could not immediately confirm one requested trouser size. I would log unfilled size requests across several shifts before attributing the drop to stock.",
+          "keys": [
+            "Five percentage points",
+            "One observation",
+            "A way to check the cause"
+          ]
+        }
+      ]
+    }
+  ]
+}

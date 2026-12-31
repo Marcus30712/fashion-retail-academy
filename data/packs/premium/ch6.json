@@ -1,0 +1,411 @@
+{
+  "id": 6,
+  "title": "Premium Retail Performance",
+  "lessons": [
+    {
+      "id": "29-1",
+      "title": "Customer Retention",
+      "goal": "Measure return visits for one customer group.",
+      "summary": [
+        "15 distinct repeat buyers divided by 50 gives 30%. Counting 22 orders would count some people twice.",
+        "This measure tracks people rather than orders.",
+        "Of 50 January first-time buyers, 15 bought again within 90 days. That is 30%. Their 22 orders include multiple visits."
+      ],
+      "cards": [
+        {
+          "say": "Cohort — Group defined by a shared starting event.\n\nRepeat buyer — Customer making another purchase.\n\nWindow — Fixed period for measurement.",
+          "src": {
+            "id": "lane",
+            "loc": "29-1 · Terms"
+          }
+        },
+        {
+          "say": "In January 50 people made their first Studio purchase. Within 90 days of their own first purchase, 15 of them bought again. Those 15 made 22 additional purchases. Everyone has had a full 90 days of observation. Use unique returning customers divided by the original group as the repeat purchase rate.",
+          "src": {
+            "id": "lane",
+            "loc": "29-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Define the first-purchase group\n2. Count distinct buyers who returned in time\n3. Divide by the original group size",
+          "src": {
+            "id": "lane",
+            "loc": "29-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Customer Retention",
+          "q": "Match each term to its meaning.",
+          "explain": "Cohort — Group defined by a shared starting event.\n\nRepeat buyer — Customer making another purchase.\n\nWindow — Fixed period for measurement.",
+          "src": {
+            "id": "lane",
+            "loc": "29-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Cohort",
+              "Group defined by a shared starting event"
+            ],
+            [
+              "Repeat buyer",
+              "Customer making another purchase"
+            ],
+            [
+              "Window",
+              "Fixed period for measurement"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Customer Retention",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Cohort — Group defined by a shared starting event.",
+          "src": {
+            "id": "lane",
+            "loc": "29-1 · Terms"
+          },
+          "text": "The 50 January first-time buyers form a ___.",
+          "chips": [
+            "Cohort",
+            "Repeat buyer",
+            "Window"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Customer Retention",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Define the first-purchase group → Count distinct buyers who returned in time → Divide by the original group size",
+          "src": {
+            "id": "lane",
+            "loc": "29-1 · Action plan"
+          },
+          "lines": [
+            "Define the first-purchase group",
+            "Count distinct buyers who returned in time",
+            "Divide by the original group size"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Customer Retention",
+          "q": "What is the 90-day repeat purchase rate?",
+          "explain": "15 distinct repeat buyers divided by 50 gives 30%. Counting 22 orders would count some people twice.",
+          "src": {
+            "id": "lane",
+            "loc": "29-1 · Shift brief"
+          },
+          "options": [
+            "30%",
+            "44%",
+            "15%"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Customer Retention",
+          "q": "A customer with three repeat orders counts once in this rate.",
+          "explain": "This measure tracks people rather than orders.",
+          "src": {
+            "id": "lane",
+            "loc": "29-1 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Customer Retention",
+          "q": "Explain the result to the team.",
+          "explain": "Of 50 January first-time buyers, 15 bought again within 90 days. That is 30%. Their 22 orders include multiple visits.",
+          "src": {
+            "id": "lane",
+            "loc": "29-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Group",
+            "Rate",
+            "Orders"
+          ],
+          "model": "Of 50 January first-time buyers, 15 bought again within 90 days. That is 30%. Their 22 orders include multiple visits."
+        }
+      ]
+    },
+    {
+      "id": "29-2",
+      "title": "Customer Lifetime Value",
+      "goal": "Build a simple customer lifetime value estimate.",
+      "summary": [
+        "Each order contributes $45. Six contribute $270 before the single $30 acquisition cost. $720 is revenue.",
+        "Four times $45 less $30 equals $150. Actual behavior can differ from the forecast.",
+        "At six orders we expect $270 contribution before acquisition and $240 after it. Four orders would bring that down to $150. These are estimates before fixed overhead."
+      ],
+      "cards": [
+        {
+          "say": "Contribution — Sales less the variable costs included here.\n\nFrequency — Expected orders per year.\n\nAcquisition cost — One-time expense to win a customer.",
+          "src": {
+            "id": "lane",
+            "loc": "29-2 · Terms"
+          }
+        },
+        {
+          "say": "Assume a two-year relationship with three orders each year. Each $120 order has $75 in product and variable service costs. Acquiring the customer cost $30 once. Multiply contribution per order by expected orders, then subtract acquisition cost once. This simplified forecast ignores discounting and fixed overhead.",
+          "src": {
+            "id": "lane",
+            "loc": "29-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Find contribution per order\n2. Multiply by six expected orders\n3. Deduct acquisition cost once",
+          "src": {
+            "id": "lane",
+            "loc": "29-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Customer Lifetime Value",
+          "q": "Match each term to its meaning.",
+          "explain": "Contribution — Sales less the variable costs included here.\n\nFrequency — Expected orders per year.\n\nAcquisition cost — One-time expense to win a customer.",
+          "src": {
+            "id": "lane",
+            "loc": "29-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Contribution",
+              "Sales less the variable costs included here"
+            ],
+            [
+              "Frequency",
+              "Expected orders per year"
+            ],
+            [
+              "Acquisition cost",
+              "One-time expense to win a customer"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Customer Lifetime Value",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Frequency — Expected orders per year.",
+          "src": {
+            "id": "lane",
+            "loc": "29-2 · Terms"
+          },
+          "text": "Three orders each year describes purchase ___.",
+          "chips": [
+            "Contribution",
+            "Frequency",
+            "Acquisition cost"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Customer Lifetime Value",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Find contribution per order → Multiply by six expected orders → Deduct acquisition cost once",
+          "src": {
+            "id": "lane",
+            "loc": "29-2 · Action plan"
+          },
+          "lines": [
+            "Find contribution per order",
+            "Multiply by six expected orders",
+            "Deduct acquisition cost once"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Customer Lifetime Value",
+          "q": "What is estimated net contribution over two years?",
+          "explain": "Each order contributes $45. Six contribute $270 before the single $30 acquisition cost. $720 is revenue.",
+          "src": {
+            "id": "lane",
+            "loc": "29-2 · Shift brief"
+          },
+          "options": [
+            "$240",
+            "$720",
+            "$270"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Customer Lifetime Value",
+          "q": "If only four orders occur, the estimate falls to $150.",
+          "explain": "Four times $45 less $30 equals $150. Actual behavior can differ from the forecast.",
+          "src": {
+            "id": "lane",
+            "loc": "29-2 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Customer Lifetime Value",
+          "q": "Explain the estimate and its limits.",
+          "explain": "At six orders we expect $270 contribution before acquisition and $240 after it. Four orders would bring that down to $150. These are estimates before fixed overhead.",
+          "src": {
+            "id": "lane",
+            "loc": "29-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Orders",
+            "Net estimate",
+            "Uncertainty"
+          ],
+          "model": "At six orders we expect $270 contribution before acquisition and $240 after it. Four orders would bring that down to $150. These are estimates before fixed overhead."
+        }
+      ]
+    },
+    {
+      "id": "29-3",
+      "title": "Balancing Profitability and Experience",
+      "goal": "Choose a service trial using profit and waiting time.",
+      "summary": [
+        "A earns 6 × $45 − $180 = $90 but fails the wait limit. B earns 5 × $45 − $150 = $75 and meets it.",
+        "The team must also protect the walk-in experience. Recheck both measures during the next trial.",
+        "I recommend another week of B. It gained $75 and kept waits at four minutes. A gained $90 but missed the wait limit. Let’s review both measures next week."
+      ],
+      "cards": [
+        {
+          "say": "Incremental cost — Extra expense caused by a change.\n\nNet gain — Additional contribution after extra expenses.\n\nGuardrail — Condition that limits an acceptable trade-off.",
+          "src": {
+            "id": "lane",
+            "loc": "29-3 · Terms"
+          }
+        },
+        {
+          "say": "In two comparable pilot weeks, each extra order contributed $45 before pilot staffing. Plan A added six orders and cost $180 extra. Plan B added five and cost $150 extra. Walk-in waits averaged nine minutes under A and four under B. Lina requires a positive net gain and waits of five minutes or less. Treat the results as estimates for a new trial.",
+          "src": {
+            "id": "lane",
+            "loc": "29-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Calculate both net gains\n2. Check each wait against the limit\n3. Recommend a trial and a review measure",
+          "src": {
+            "id": "lane",
+            "loc": "29-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Balancing Profitability and Experience",
+          "q": "Match each term to its meaning.",
+          "explain": "Incremental cost — Extra expense caused by a change.\n\nNet gain — Additional contribution after extra expenses.\n\nGuardrail — Condition that limits an acceptable trade-off.",
+          "src": {
+            "id": "lane",
+            "loc": "29-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Incremental cost",
+              "Extra expense caused by a change"
+            ],
+            [
+              "Net gain",
+              "Additional contribution after extra expenses"
+            ],
+            [
+              "Guardrail",
+              "Condition that limits an acceptable trade-off"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Balancing Profitability and Experience",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Guardrail — Condition that limits an acceptable trade-off.",
+          "src": {
+            "id": "lane",
+            "loc": "29-3 · Terms"
+          },
+          "text": "The five-minute wait limit is a ___.",
+          "chips": [
+            "Incremental cost",
+            "Net gain",
+            "Guardrail"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Balancing Profitability and Experience",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Calculate both net gains → Check each wait against the limit → Recommend a trial and a review measure",
+          "src": {
+            "id": "lane",
+            "loc": "29-3 · Action plan"
+          },
+          "lines": [
+            "Calculate both net gains",
+            "Check each wait against the limit",
+            "Recommend a trial and a review measure"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Balancing Profitability and Experience",
+          "q": "Which plan meets both requirements?",
+          "explain": "A earns 6 × $45 − $180 = $90 but fails the wait limit. B earns 5 × $45 − $150 = $75 and meets it.",
+          "src": {
+            "id": "lane",
+            "loc": "29-3 · Shift brief"
+          },
+          "options": [
+            "B with a $75 gain and four-minute wait",
+            "A with a $90 gain and nine-minute wait",
+            "Neither because both add costs"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Balancing Profitability and Experience",
+          "q": "The largest financial gain automatically wins under Lina’s rule.",
+          "explain": "The team must also protect the walk-in experience. Recheck both measures during the next trial.",
+          "src": {
+            "id": "lane",
+            "loc": "29-3 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Balancing Profitability and Experience",
+          "q": "Present your recommendation to Lina.",
+          "explain": "I recommend another week of B. It gained $75 and kept waits at four minutes. A gained $90 but missed the wait limit. Let’s review both measures next week.",
+          "src": {
+            "id": "lane",
+            "loc": "29-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Decision",
+            "Comparison",
+            "Review"
+          ],
+          "model": "I recommend another week of B. It gained $75 and kept waits at four minutes. A gained $90 but missed the wait limit. Let’s review both measures next week."
+        }
+      ]
+    }
+  ]
+}

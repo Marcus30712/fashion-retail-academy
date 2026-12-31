@@ -1,0 +1,411 @@
+{
+  "id": 3,
+  "title": "Luxury Selling & Clienteling",
+  "lessons": [
+    {
+      "id": "32-1",
+      "title": "Relationship-Based Selling",
+      "goal": "Keep trust when the right item is unavailable.",
+      "summary": [
+        "Lina can control the update. The smaller case misses the requirement by 2 cm.",
+        "Missing a promise could jeopardize the next visit.",
+        "Your folder needs 32 cm. This case has only 30. I’ll call at noon tomorrow with the stock result, even if it hasn’t arrived."
+      ],
+      "cards": [
+        {
+          "say": "Relationship selling — Helping a client across visits.\n\nSubstitute — Alternative to the requested item.\n\nCommitment — Action someone promises to take.",
+          "src": {
+            "id": "lane",
+            "loc": "32-1 · Terms"
+          }
+        },
+        {
+          "say": "Ren returns for a slim case that fits a 32 cm folder. The only available model has 30 cm of usable space. The larger model is due for a stock review tomorrow. Ren agrees to a call at noon tomorrow even if there is no delivery.",
+          "src": {
+            "id": "lane",
+            "loc": "32-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Check usable space\n2. Explain the size mismatch\n3. Agree on a specific update",
+          "src": {
+            "id": "lane",
+            "loc": "32-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Relationship-Based Selling",
+          "q": "Match each term to its meaning.",
+          "explain": "Relationship selling — Helping a client across visits.\n\nSubstitute — Alternative to the requested item.\n\nCommitment — Action someone promises to take.",
+          "src": {
+            "id": "lane",
+            "loc": "32-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Relationship selling",
+              "Helping a client across visits"
+            ],
+            [
+              "Substitute",
+              "Alternative to the requested item"
+            ],
+            [
+              "Commitment",
+              "Action someone promises to take"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Relationship-Based Selling",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Substitute — Alternative to the requested item.",
+          "src": {
+            "id": "lane",
+            "loc": "32-1 · Terms"
+          },
+          "text": "A different model offered in place of the original is a ___.",
+          "chips": [
+            "Relationship selling",
+            "Substitute",
+            "Commitment"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Relationship-Based Selling",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Check usable space → Explain the size mismatch → Agree on a specific update",
+          "src": {
+            "id": "lane",
+            "loc": "32-1 · Action plan"
+          },
+          "lines": [
+            "Check usable space",
+            "Explain the size mismatch",
+            "Agree on a specific update"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Relationship-Based Selling",
+          "q": "What should Lina commit to?",
+          "explain": "Lina can control the update. The smaller case misses the requirement by 2 cm.",
+          "src": {
+            "id": "lane",
+            "loc": "32-1 · Shift brief"
+          },
+          "options": [
+            "Delivery of the larger model tomorrow",
+            "A guaranteed fit for the 30 cm case",
+            "A noon update tomorrow"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Relationship-Based Selling",
+          "q": "A sale today is worth promising an unconfirmed delivery.",
+          "explain": "Missing a promise could jeopardize the next visit.",
+          "src": {
+            "id": "lane",
+            "loc": "32-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Relationship-Based Selling",
+          "q": "Explain why you would wait.",
+          "explain": "Your folder needs 32 cm. This case has only 30. I’ll call at noon tomorrow with the stock result, even if it hasn’t arrived.",
+          "src": {
+            "id": "lane",
+            "loc": "32-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Need",
+            "Gap",
+            "Update"
+          ],
+          "model": "Your folder needs 32 cm. This case has only 30. I’ll call at noon tomorrow with the stock result, even if it hasn’t arrived."
+        }
+      ]
+    },
+    {
+      "id": "32-2",
+      "title": "Clienteling Fundamentals",
+      "goal": "Write a minimal and useful clienteling note.",
+      "summary": [
+        "The first note supports the agreed service. Income guesses and recurring messages exceed permission.",
+        "The purpose and contact method are limited to one call.",
+        "Ren agreed to one noon call tomorrow about a case for a 32 cm folder. Please use the approved record and close the task afterward."
+      ],
+      "cards": [
+        {
+          "say": "Clienteling — Personal service based on agreed preferences.\n\nScope — Limits of an agreement.\n\nRetention — How long information is kept.",
+          "src": {
+            "id": "lane",
+            "loc": "32-2 · Terms"
+          }
+        },
+        {
+          "say": "Under the fictional house policy, Ren approves one call about a 32 cm case tomorrow. The approved system already holds the contact details. A colleague suggests adding guesses about Ren’s salary. Staff must close the task after the update and follow the house retention policy.",
+          "src": {
+            "id": "lane",
+            "loc": "32-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Confirm the agreed purpose\n2. Record only the request and timing\n3. Close the task after the call",
+          "src": {
+            "id": "lane",
+            "loc": "32-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Clienteling Fundamentals",
+          "q": "Match each term to its meaning.",
+          "explain": "Clienteling — Personal service based on agreed preferences.\n\nScope — Limits of an agreement.\n\nRetention — How long information is kept.",
+          "src": {
+            "id": "lane",
+            "loc": "32-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Clienteling",
+              "Personal service based on agreed preferences"
+            ],
+            [
+              "Scope",
+              "Limits of an agreement"
+            ],
+            [
+              "Retention",
+              "How long information is kept"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Clienteling Fundamentals",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Scope — Limits of an agreement.",
+          "src": {
+            "id": "lane",
+            "loc": "32-2 · Terms"
+          },
+          "text": "The boundary of Ren’s permission is its ___.",
+          "chips": [
+            "Clienteling",
+            "Scope",
+            "Retention"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Clienteling Fundamentals",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Confirm the agreed purpose → Record only the request and timing → Close the task after the call",
+          "src": {
+            "id": "lane",
+            "loc": "32-2 · Action plan"
+          },
+          "lines": [
+            "Confirm the agreed purpose",
+            "Record only the request and timing",
+            "Close the task after the call"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Clienteling Fundamentals",
+          "q": "Which note belongs in the task?",
+          "explain": "The first note supports the agreed service. Income guesses and recurring messages exceed permission.",
+          "src": {
+            "id": "lane",
+            "loc": "32-2 · Shift brief"
+          },
+          "options": [
+            "Likely wealthy, send all launches",
+            "Call weekly about every collection",
+            "Call tomorrow at noon about a case fitting 32 cm"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Clienteling Fundamentals",
+          "q": "An agreed stock call authorizes promotional texts.",
+          "explain": "The purpose and contact method are limited to one call.",
+          "src": {
+            "id": "lane",
+            "loc": "32-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Clienteling Fundamentals",
+          "q": "Brief a colleague taking the call.",
+          "explain": "Ren agreed to one noon call tomorrow about a case for a 32 cm folder. Please use the approved record and close the task afterward.",
+          "src": {
+            "id": "lane",
+            "loc": "32-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Purpose",
+            "Timing",
+            "Closure"
+          ],
+          "model": "Ren agreed to one noon call tomorrow about a case for a 32 cm folder. Please use the approved record and close the task afterward."
+        }
+      ]
+    },
+    {
+      "id": "32-3",
+      "title": "Managing VIP Relationships",
+      "goal": "Protect privacy while honoring appointments.",
+      "summary": [
+        "The availability time helps the visitor plan while preserving the other guest’s privacy.",
+        "The boutique honors existing reservations for all guests.",
+        "Welcome back. The salon is reserved until three. We have another quiet space now, or I can arrange your visit for three."
+      ],
+      "cards": [
+        {
+          "say": "Appointment — Reserved service time.\n\nConfidentiality — Keeping information from unauthorized people.\n\nEscalation — Referral to an authorized colleague.",
+          "src": {
+            "id": "lane",
+            "loc": "32-3 · Terms"
+          }
+        },
+        {
+          "say": "A frequent client arrives early and requests the private salon. Another client has it booked until three. A second quiet space is free now. House policy protects all bookings and prohibits sharing visitor names. An assistant asks who is inside.",
+          "src": {
+            "id": "lane",
+            "loc": "32-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Check the booking without naming anyone\n2. Offer the available space\n3. Refer unresolved requests to the lead",
+          "src": {
+            "id": "lane",
+            "loc": "32-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Managing VIP Relationships",
+          "q": "Match each term to its meaning.",
+          "explain": "Appointment — Reserved service time.\n\nConfidentiality — Keeping information from unauthorized people.\n\nEscalation — Referral to an authorized colleague.",
+          "src": {
+            "id": "lane",
+            "loc": "32-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Appointment",
+              "Reserved service time"
+            ],
+            [
+              "Confidentiality",
+              "Keeping information from unauthorized people"
+            ],
+            [
+              "Escalation",
+              "Referral to an authorized colleague"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Managing VIP Relationships",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Confidentiality — Keeping information from unauthorized people.",
+          "src": {
+            "id": "lane",
+            "loc": "32-3 · Terms"
+          },
+          "text": "Protecting the other visitor’s identity maintains ___.",
+          "chips": [
+            "Appointment",
+            "Confidentiality",
+            "Escalation"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Managing VIP Relationships",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Check the booking without naming anyone → Offer the available space → Refer unresolved requests to the lead",
+          "src": {
+            "id": "lane",
+            "loc": "32-3 · Action plan"
+          },
+          "lines": [
+            "Check the booking without naming anyone",
+            "Offer the available space",
+            "Refer unresolved requests to the lead"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Managing VIP Relationships",
+          "q": "What may Lina share?",
+          "explain": "The availability time helps the visitor plan while preserving the other guest’s privacy.",
+          "src": {
+            "id": "lane",
+            "loc": "32-3 · Shift brief"
+          },
+          "options": [
+            "The current guest’s name",
+            "The salon is booked until three",
+            "The current guest’s purchases"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Managing VIP Relationships",
+          "q": "Frequent visits automatically override a confirmed appointment.",
+          "explain": "The boutique honors existing reservations for all guests.",
+          "src": {
+            "id": "lane",
+            "loc": "32-3 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Managing VIP Relationships",
+          "q": "Welcome the early arrival.",
+          "explain": "Welcome back. The salon is reserved until three. We have another quiet space now, or I can arrange your visit for three.",
+          "src": {
+            "id": "lane",
+            "loc": "32-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Welcome",
+            "Timing",
+            "Options"
+          ],
+          "model": "Welcome back. The salon is reserved until three. We have another quiet space now, or I can arrange your visit for three."
+        }
+      ]
+    }
+  ]
+}

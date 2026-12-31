@@ -1,0 +1,411 @@
+{
+  "id": 3,
+  "title": "Luxury Retail Simulation",
+  "lessons": [
+    {
+      "id": "46-1",
+      "title": "Managing VIP Customers",
+      "goal": "Respect an existing reservation during a VIP visit.",
+      "summary": [
+        "The hold remains valid and its owner’s identity is private. A sample offers useful service now.",
+        "The first guest can complete the purchase before four.",
+        "This piece is reserved until four. I can show you another color and, with your permission, update you if it becomes available."
+      ],
+      "cards": [
+        {
+          "say": "Hold — Temporary reservation.\n\nDiscretion — Protecting private information.\n\nWaitlist — Queue for future availability.",
+          "src": {
+            "id": "lane",
+            "loc": "46-1 · Terms"
+          }
+        },
+        {
+          "say": "A frequent guest wants a numbered bag held for another visitor until four. It is now three. The boutique honors all confirmed holds. A sample in a different color can be viewed. The guest asks whose name appears on the reservation.",
+          "src": {
+            "id": "lane",
+            "loc": "46-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Verify the expiry privately\n2. Explain availability without names\n3. Offer a sample and an optional update",
+          "src": {
+            "id": "lane",
+            "loc": "46-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Managing VIP Customers",
+          "q": "Match each term to its meaning.",
+          "explain": "Hold — Temporary reservation.\n\nDiscretion — Protecting private information.\n\nWaitlist — Queue for future availability.",
+          "src": {
+            "id": "lane",
+            "loc": "46-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Hold",
+              "Temporary reservation"
+            ],
+            [
+              "Discretion",
+              "Protecting private information"
+            ],
+            [
+              "Waitlist",
+              "Queue for future availability"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Managing VIP Customers",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Discretion — Protecting private information.",
+          "src": {
+            "id": "lane",
+            "loc": "46-1 · Terms"
+          },
+          "text": "Avoiding another guest’s personal details shows ___.",
+          "chips": [
+            "Hold",
+            "Discretion",
+            "Waitlist"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Managing VIP Customers",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Verify the expiry privately → Explain availability without names → Offer a sample and an optional update",
+          "src": {
+            "id": "lane",
+            "loc": "46-1 · Action plan"
+          },
+          "lines": [
+            "Verify the expiry privately",
+            "Explain availability without names",
+            "Offer a sample and an optional update"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Managing VIP Customers",
+          "q": "Which response protects both guests?",
+          "explain": "The hold remains valid and its owner’s identity is private. A sample offers useful service now.",
+          "src": {
+            "id": "lane",
+            "loc": "46-1 · Shift brief"
+          },
+          "options": [
+            "Reveal the other guest’s name",
+            "Cancel the hold for a larger buyer",
+            "Explain the hold and offer a sample"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Managing VIP Customers",
+          "q": "Expiry guarantees the bag will still be unsold.",
+          "explain": "The first guest can complete the purchase before four.",
+          "src": {
+            "id": "lane",
+            "loc": "46-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Managing VIP Customers",
+          "q": "Respond to the visitor.",
+          "explain": "This piece is reserved until four. I can show you another color and, with your permission, update you if it becomes available.",
+          "src": {
+            "id": "lane",
+            "loc": "46-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Hold",
+            "Option",
+            "Permission"
+          ],
+          "model": "This piece is reserved until four. I can show you another color and, with your permission, update you if it becomes available."
+        }
+      ]
+    },
+    {
+      "id": "46-2",
+      "title": "Protecting Brand Value",
+      "goal": "Protect trust when describing a limited collection.",
+      "summary": [
+        "Five minus four leaves one locally. Local sales cannot establish global availability.",
+        "A shopper finding more pieces elsewhere could question an unsupported global claim.",
+        "Say one is available here from an edition of 80. We know our stock and the production total, but other shops may have pieces."
+      ],
+      "cards": [
+        {
+          "say": "Edition size — Total pieces in a defined series.\n\nLocal allocation — Share assigned to one boutique.\n\nEvidence — Information supporting a claim.",
+          "src": {
+            "id": "lane",
+            "loc": "46-2 · Terms"
+          }
+        },
+        {
+          "say": "The workshop record lists 80 numbered pieces. Harbor Hall received five and sold four. Other boutiques have separate systems. A colleague drafts a sign saying the last piece in the world is here. Lina has no worldwide stock report.",
+          "src": {
+            "id": "lane",
+            "loc": "46-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Read the workshop record\n2. Verify local sales and holds\n3. Approve only a supported claim",
+          "src": {
+            "id": "lane",
+            "loc": "46-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Protecting Brand Value",
+          "q": "Match each term to its meaning.",
+          "explain": "Edition size — Total pieces in a defined series.\n\nLocal allocation — Share assigned to one boutique.\n\nEvidence — Information supporting a claim.",
+          "src": {
+            "id": "lane",
+            "loc": "46-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Edition size",
+              "Total pieces in a defined series"
+            ],
+            [
+              "Local allocation",
+              "Share assigned to one boutique"
+            ],
+            [
+              "Evidence",
+              "Information supporting a claim"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Protecting Brand Value",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Edition size — Total pieces in a defined series.",
+          "src": {
+            "id": "lane",
+            "loc": "46-2 · Terms"
+          },
+          "text": "The total of 80 is the ___.",
+          "chips": [
+            "Edition size",
+            "Local allocation",
+            "Evidence"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Protecting Brand Value",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Read the workshop record → Verify local sales and holds → Approve only a supported claim",
+          "src": {
+            "id": "lane",
+            "loc": "46-2 · Action plan"
+          },
+          "lines": [
+            "Read the workshop record",
+            "Verify local sales and holds",
+            "Approve only a supported claim"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Protecting Brand Value",
+          "q": "Which wording is supported if no holds remain?",
+          "explain": "Five minus four leaves one locally. Local sales cannot establish global availability.",
+          "src": {
+            "id": "lane",
+            "loc": "46-2 · Shift brief"
+          },
+          "options": [
+            "Only one left in the world",
+            "Only five were ever made",
+            "One available here from an edition of 80"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Protecting Brand Value",
+          "q": "Scarcity claims can affect trust after the sale.",
+          "explain": "A shopper finding more pieces elsewhere could question an unsupported global claim.",
+          "src": {
+            "id": "lane",
+            "loc": "46-2 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Protecting Brand Value",
+          "q": "Correct the sign and explain why.",
+          "explain": "Say one is available here from an edition of 80. We know our stock and the production total, but other shops may have pieces.",
+          "src": {
+            "id": "lane",
+            "loc": "46-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Local",
+            "Edition",
+            "Limit"
+          ],
+          "model": "Say one is available here from an edition of 80. We know our stock and the production total, but other shops may have pieces."
+        }
+      ]
+    },
+    {
+      "id": "46-3",
+      "title": "Handling Complex Service Situations",
+      "goal": "Resolve a repair complaint without overpromising.",
+      "summary": [
+        "Lina controls the call. The workshop and lead control the other decisions.",
+        "The agreed update remains due even when the answer is pending.",
+        "I understand the wedding is in two days. I’ll request an inspection and ask about a loan. I’ll call at noon tomorrow with an update."
+      ],
+      "cards": [
+        {
+          "say": "Assessment — Specialist examination.\n\nAuthorization — Permission to approve an action.\n\nFollow-up — Agreed next contact.",
+          "src": {
+            "id": "lane",
+            "loc": "46-3 · Terms"
+          }
+        },
+        {
+          "say": "A client needs a clasp repaired before a wedding in two days. The workshop can inspect it tomorrow but has not promised a finish date. Only the lead can approve a loan. A colleague suggests promising both. The client agrees to a private call tomorrow at noon.",
+          "src": {
+            "id": "lane",
+            "loc": "46-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Record the deadline and concern\n2. Request inspection and loan review\n3. Call at noon even if the decision is pending",
+          "src": {
+            "id": "lane",
+            "loc": "46-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Handling Complex Service Situations",
+          "q": "Match each term to its meaning.",
+          "explain": "Assessment — Specialist examination.\n\nAuthorization — Permission to approve an action.\n\nFollow-up — Agreed next contact.",
+          "src": {
+            "id": "lane",
+            "loc": "46-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Assessment",
+              "Specialist examination"
+            ],
+            [
+              "Authorization",
+              "Permission to approve an action"
+            ],
+            [
+              "Follow-up",
+              "Agreed next contact"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Handling Complex Service Situations",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Authorization — Permission to approve an action.",
+          "src": {
+            "id": "lane",
+            "loc": "46-3 · Terms"
+          },
+          "text": "The lead’s permission to lend a piece is ___.",
+          "chips": [
+            "Assessment",
+            "Authorization",
+            "Follow-up"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Handling Complex Service Situations",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Record the deadline and concern → Request inspection and loan review → Call at noon even if the decision is pending",
+          "src": {
+            "id": "lane",
+            "loc": "46-3 · Action plan"
+          },
+          "lines": [
+            "Record the deadline and concern",
+            "Request inspection and loan review",
+            "Call at noon even if the decision is pending"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Handling Complex Service Situations",
+          "q": "Which commitment can Lina safely make?",
+          "explain": "Lina controls the call. The workshop and lead control the other decisions.",
+          "src": {
+            "id": "lane",
+            "loc": "46-3 · Shift brief"
+          },
+          "options": [
+            "A completed repair tomorrow",
+            "A noon update tomorrow",
+            "A guaranteed loan tonight"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Handling Complex Service Situations",
+          "q": "The team should wait silently past noon if no decision is ready.",
+          "explain": "The agreed update remains due even when the answer is pending.",
+          "src": {
+            "id": "lane",
+            "loc": "46-3 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Handling Complex Service Situations",
+          "q": "Set the client’s expectations.",
+          "explain": "I understand the wedding is in two days. I’ll request an inspection and ask about a loan. I’ll call at noon tomorrow with an update.",
+          "src": {
+            "id": "lane",
+            "loc": "46-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Deadline",
+            "Requests",
+            "Time"
+          ],
+          "model": "I understand the wedding is in two days. I’ll request an inspection and ask about a loan. I’ll call at noon tomorrow with an update."
+        }
+      ]
+    }
+  ]
+}

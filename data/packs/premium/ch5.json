@@ -1,0 +1,411 @@
+{
+  "id": 5,
+  "title": "Premium Store Operations",
+  "lessons": [
+    {
+      "id": "28-1",
+      "title": "Premium Store Standards",
+      "goal": "Prepare an appointment space consistently.",
+      "summary": [
+        "The alternate room preserves safe access and the appointment. Room preference cannot justify a blocked path.",
+        "The complete check includes access and garment preparation.",
+        "The first route is blocked. The delivery lead knows. Please use the checked second room and confirm the pieces are ready."
+      ],
+      "cards": [
+        {
+          "say": "Standard — Agreed condition for service.\n\nReadiness check — Inspection before the appointment.\n\nException — Condition outside the agreed standard.",
+          "src": {
+            "id": "lane",
+            "loc": "28-1 · Terms"
+          }
+        },
+        {
+          "say": "Studio appointments require a clear route, a clean mirror and the requested pieces checked before arrival. At 9:45 a delivery cart blocks the route to the fitting room for a 10:00 visit. Lina can ask the delivery lead to move it to the approved bay. A second room is ready.",
+          "src": {
+            "id": "lane",
+            "loc": "28-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Keep people away from the blocked route\n2. Ask the lead to clear it\n3. Verify access or use the checked second room",
+          "src": {
+            "id": "lane",
+            "loc": "28-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Premium Store Standards",
+          "q": "Match each term to its meaning.",
+          "explain": "Standard — Agreed condition for service.\n\nReadiness check — Inspection before the appointment.\n\nException — Condition outside the agreed standard.",
+          "src": {
+            "id": "lane",
+            "loc": "28-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Standard",
+              "Agreed condition for service"
+            ],
+            [
+              "Readiness check",
+              "Inspection before the appointment"
+            ],
+            [
+              "Exception",
+              "Condition outside the agreed standard"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Premium Store Standards",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Exception — Condition outside the agreed standard.",
+          "src": {
+            "id": "lane",
+            "loc": "28-1 · Terms"
+          },
+          "text": "A cart blocking the approved route is an ___.",
+          "chips": [
+            "Standard",
+            "Readiness check",
+            "Exception"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Premium Store Standards",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Keep people away from the blocked route → Ask the lead to clear it → Verify access or use the checked second room",
+          "src": {
+            "id": "lane",
+            "loc": "28-1 · Action plan"
+          },
+          "lines": [
+            "Keep people away from the blocked route",
+            "Ask the lead to clear it",
+            "Verify access or use the checked second room"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Premium Store Standards",
+          "q": "If the first route is still blocked at ten, what should Lina do?",
+          "explain": "The alternate room preserves safe access and the appointment. Room preference cannot justify a blocked path.",
+          "src": {
+            "id": "lane",
+            "loc": "28-1 · Shift brief"
+          },
+          "options": [
+            "Guide the shopper around the cart through a narrow gap",
+            "Prioritize the original room number",
+            "Use the checked room with a clear route"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Premium Store Standards",
+          "q": "A spotless mirror alone makes the room ready.",
+          "explain": "The complete check includes access and garment preparation.",
+          "src": {
+            "id": "lane",
+            "loc": "28-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Premium Store Standards",
+          "q": "Hand the visit over to Jo.",
+          "explain": "The first route is blocked. The delivery lead knows. Please use the checked second room and confirm the pieces are ready.",
+          "src": {
+            "id": "lane",
+            "loc": "28-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Issue",
+            "Action",
+            "Readiness"
+          ],
+          "model": "The first route is blocked. The delivery lead knows. Please use the checked second room and confirm the pieces are ready."
+        }
+      ]
+    },
+    {
+      "id": "28-2",
+      "title": "Experience-Oriented Merchandising",
+      "goal": "Design a display that supports a decision.",
+      "summary": [
+        "The first measure counts the intended behavior among people exposed to the display.",
+        "A fitting count cannot establish the effect on sales.",
+        "These are two cuts of the same jacket. Feel free to try a forward reach in both and compare them in this mirror."
+      ],
+      "cards": [
+        {
+          "say": "Focal point — First feature intended to catch attention.\n\nInteraction — Action a visitor can try.\n\nComparison — Side-by-side evaluation.",
+          "src": {
+            "id": "lane",
+            "loc": "28-2 · Terms"
+          }
+        },
+        {
+          "say": "The Studio tests a travel display with two cuts of the same jacket. A sign invites visitors to try a forward reach. Staff record how many visitors try both cuts without recording names. The mirror must stay accessible and the walkway clear.",
+          "src": {
+            "id": "lane",
+            "loc": "28-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Set the two cuts beside each other\n2. Place the movement prompt near the mirror\n3. Observe how many try both cuts",
+          "src": {
+            "id": "lane",
+            "loc": "28-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Experience-Oriented Merchandising",
+          "q": "Match each term to its meaning.",
+          "explain": "Focal point — First feature intended to catch attention.\n\nInteraction — Action a visitor can try.\n\nComparison — Side-by-side evaluation.",
+          "src": {
+            "id": "lane",
+            "loc": "28-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Focal point",
+              "First feature intended to catch attention"
+            ],
+            [
+              "Interaction",
+              "Action a visitor can try"
+            ],
+            [
+              "Comparison",
+              "Side-by-side evaluation"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Experience-Oriented Merchandising",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Interaction — Action a visitor can try.",
+          "src": {
+            "id": "lane",
+            "loc": "28-2 · Terms"
+          },
+          "text": "Trying a forward reach is an ___.",
+          "chips": [
+            "Focal point",
+            "Interaction",
+            "Comparison"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Experience-Oriented Merchandising",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Set the two cuts beside each other → Place the movement prompt near the mirror → Observe how many try both cuts",
+          "src": {
+            "id": "lane",
+            "loc": "28-2 · Action plan"
+          },
+          "lines": [
+            "Set the two cuts beside each other",
+            "Place the movement prompt near the mirror",
+            "Observe how many try both cuts"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Experience-Oriented Merchandising",
+          "q": "Which measure best answers whether visitors compared fits?",
+          "explain": "The first measure counts the intended behavior among people exposed to the display.",
+          "src": {
+            "id": "lane",
+            "loc": "28-2 · Shift brief"
+          },
+          "options": [
+            "Total shop revenue",
+            "Number of hangers used",
+            "Visitors trying both cuts divided by display visitors"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Experience-Oriented Merchandising",
+          "q": "An increase in comparisons proves the display caused more purchases.",
+          "explain": "A fitting count cannot establish the effect on sales.",
+          "src": {
+            "id": "lane",
+            "loc": "28-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Experience-Oriented Merchandising",
+          "q": "Introduce the display to a visitor.",
+          "explain": "These are two cuts of the same jacket. Feel free to try a forward reach in both and compare them in this mirror.",
+          "src": {
+            "id": "lane",
+            "loc": "28-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Cuts",
+            "Movement",
+            "Mirror"
+          ],
+          "model": "These are two cuts of the same jacket. Feel free to try a forward reach in both and compare them in this mirror."
+        }
+      ]
+    },
+    {
+      "id": "28-3",
+      "title": "Managing Service Quality",
+      "goal": "Recover service after a missed promise.",
+      "summary": [
+        "Lina controls the follow-up time. The tailor and lead still need to confirm the other outcomes.",
+        "Keeping the communication promise prevents another missed commitment.",
+        "I’m sorry we’ll miss noon. I know you need the jacket by three. I’ll check the timing and loan options and call at 12:20."
+      ],
+      "cards": [
+        {
+          "say": "Service recovery — Response after a service failure.\n\nUpdate time — Agreed point for new information.\n\nResolution — Outcome that addresses the issue.",
+          "src": {
+            "id": "lane",
+            "loc": "28-3 · Terms"
+          }
+        },
+        {
+          "say": "A sleeve alteration was promised for noon. At 11:45 the tailor says it will be late and cannot yet confirm completion. Kim needs the jacket by three. Lina can check with the tailor at 12:15 and contact Kim by the agreed channel at 12:20. An approved loan option needs a lead’s confirmation.",
+          "src": {
+            "id": "lane",
+            "loc": "28-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Acknowledge the delay promptly\n2. Check timing and available options\n3. Update Kim at 12:20 even if timing remains uncertain",
+          "src": {
+            "id": "lane",
+            "loc": "28-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Managing Service Quality",
+          "q": "Match each term to its meaning.",
+          "explain": "Service recovery — Response after a service failure.\n\nUpdate time — Agreed point for new information.\n\nResolution — Outcome that addresses the issue.",
+          "src": {
+            "id": "lane",
+            "loc": "28-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Service recovery",
+              "Response after a service failure"
+            ],
+            [
+              "Update time",
+              "Agreed point for new information"
+            ],
+            [
+              "Resolution",
+              "Outcome that addresses the issue"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Managing Service Quality",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Resolution — Outcome that addresses the issue.",
+          "src": {
+            "id": "lane",
+            "loc": "28-3 · Terms"
+          },
+          "text": "An agreed solution that meets Kim’s need is a ___.",
+          "chips": [
+            "Service recovery",
+            "Update time",
+            "Resolution"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Managing Service Quality",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Acknowledge the delay promptly → Check timing and available options → Update Kim at 12:20 even if timing remains uncertain",
+          "src": {
+            "id": "lane",
+            "loc": "28-3 · Action plan"
+          },
+          "lines": [
+            "Acknowledge the delay promptly",
+            "Check timing and available options",
+            "Update Kim at 12:20 even if timing remains uncertain"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Managing Service Quality",
+          "q": "Which promise can Lina make now?",
+          "explain": "Lina controls the follow-up time. The tailor and lead still need to confirm the other outcomes.",
+          "src": {
+            "id": "lane",
+            "loc": "28-3 · Shift brief"
+          },
+          "options": [
+            "An update at 12:20",
+            "Guaranteed completion by three",
+            "A guaranteed free replacement"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Managing Service Quality",
+          "q": "An update is due even if the tailor has no answer.",
+          "explain": "Keeping the communication promise prevents another missed commitment.",
+          "src": {
+            "id": "lane",
+            "loc": "28-3 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Managing Service Quality",
+          "q": "Call Kim with an honest update.",
+          "explain": "I’m sorry we’ll miss noon. I know you need the jacket by three. I’ll check the timing and loan options and call at 12:20.",
+          "src": {
+            "id": "lane",
+            "loc": "28-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Apology",
+            "Need",
+            "Commitment"
+          ],
+          "model": "I’m sorry we’ll miss noon. I know you need the jacket by three. I’ll check the timing and loan options and call at 12:20."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "id": 3,
+  "title": "Understanding Fashion Products",
+  "lessons": [
+    {
+      "id": "3-1",
+      "title": "Fashion Product Categories",
+      "goal": "Locate products by their use and category.",
+      "summary": [
+        "Start with the item’s purpose, then narrow the category and size.",
+        "Categories can be divided into smaller groups to help shoppers find products.",
+        "The T-shirts are in tops under apparel. We can look for a matching belt in accessories."
+      ],
+      "cards": [
+        {
+          "say": "Apparel — Clothing worn on the body.\n\nFootwear — Products worn on the feet.\n\nAccessories — Items that complement an outfit.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.1 · Vocabulary"
+          }
+        },
+        {
+          "say": "A cardigan is a knitted top that opens at the front. A layer is one garment worn over another. Trainers are athletic shoes.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.1 · Worked example"
+          }
+        },
+        {
+          "say": "Lina groups the blue T-shirt with tops, a smaller group within apparel. Trainers are footwear and a belt is an accessory. A customer wants a layer over the shirt for a cool evening.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.1 · Training case"
+          }
+        },
+        {
+          "say": "Lina’s steps for this case\n\n1. Ask what the shopper needs\n2. Find the relevant category\n3. Check the size of a suitable item",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.1 · Walkthrough"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Apparel",
+          "q": "Match the terms to their meanings.",
+          "explain": "Apparel — Clothing worn on the body.\n\nFootwear — Products worn on the feet.\n\nAccessories — Items that complement an outfit.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.1 · Vocabulary"
+          },
+          "pairs": [
+            [
+              "Apparel",
+              "Clothing worn on the body"
+            ],
+            [
+              "Footwear",
+              "Products worn on the feet"
+            ],
+            [
+              "Accessories",
+              "Items that complement an outfit"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Footwear",
+          "q": "Apply the term to this situation.",
+          "explain": "Walking shoes belong in footwear. Apparel covers clothing and accessories include items such as belts.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.1 · Worked example"
+          },
+          "text": "A shopper wants shoes for walking. Start in ___.",
+          "chips": [
+            "Apparel",
+            "Footwear",
+            "Accessories"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Fashion Product Categories",
+          "q": "Rebuild Lina’s sequence for this case.",
+          "explain": "Ask what the shopper needs → Find the relevant category → Check the size of a suitable item",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.1 · Walkthrough"
+          },
+          "lines": [
+            "Ask what the shopper needs",
+            "Find the relevant category",
+            "Check the size of a suitable item"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Fashion Product Categories",
+          "q": "Which item should Lina show first for warmth over the shirt?",
+          "explain": "A cardigan covers the upper body. A belt and trainers have different uses.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.1 · Training case"
+          },
+          "options": [
+            "A belt",
+            "A pair of trainers",
+            "A cardigan"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Fashion Product Categories",
+          "q": "Tops can form a smaller group within apparel.",
+          "explain": "Categories can be divided into smaller groups to help shoppers find products.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.1 · Training case"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Fashion Product Categories",
+          "q": "Guide a shopper to two parts of the store.",
+          "explain": "The T-shirts are in tops under apparel. We can look for a matching belt in accessories.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.1 · Training case"
+          },
+          "mode": "interview",
+          "model": "The T-shirts are in tops under apparel. We can look for a matching belt in accessories.",
+          "keys": [
+            "Tops",
+            "Apparel",
+            "Accessories"
+          ]
+        }
+      ],
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "3-2",
+      "title": "Materials, Quality and Construction",
+      "goal": "Separate fiber content from fabric structure and stitching.",
+      "summary": [
+        "Check the care label and look for faults before offering a garment.",
+        "Fiber content does not describe how carefully a seam was sewn.",
+        "The label says cotton knit and recommends a cold wash. I found an open seam, so I will check a replacement."
+      ],
+      "cards": [
+        {
+          "say": "Fiber — Material such as cotton.\n\nKnit — Fabric made with loops of yarn.\n\nSeam — Join between pieces of fabric.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.2 · Vocabulary"
+          }
+        },
+        {
+          "say": "Fibers can be spun into yarn, a long strand. Looping yarn makes a knit. Sewing two pieces together creates a seam. The care label tells the owner how to wash the garment.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.2 · Worked example"
+          }
+        },
+        {
+          "say": "The blue shirt is a cotton knit. Its care label says to wash cold. Lina spots a gap in a side seam. Cotton tells her the fiber, while the seam shows how the pieces were joined.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.2 · Training case"
+          }
+        },
+        {
+          "say": "Lina’s steps for this case\n\n1. Read the fiber label\n2. Inspect the side seam\n3. Set the faulty unit aside",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.2 · Walkthrough"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Fiber",
+          "q": "Match the terms to their meanings.",
+          "explain": "Fiber — Material such as cotton.\n\nKnit — Fabric made with loops of yarn.\n\nSeam — Join between pieces of fabric.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.2 · Vocabulary"
+          },
+          "pairs": [
+            [
+              "Fiber",
+              "Material such as cotton"
+            ],
+            [
+              "Knit",
+              "Fabric made with loops of yarn"
+            ],
+            [
+              "Seam",
+              "Join between pieces of fabric"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Seam",
+          "q": "Apply the term to this situation.",
+          "explain": "A seam joins pieces. Fiber names the material and knit describes how the fabric was made.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.2 · Worked example"
+          },
+          "text": "The stitching under the arm has come apart. Inspect the ___.",
+          "chips": [
+            "Fiber",
+            "Knit",
+            "Seam"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Materials, Quality and Construction",
+          "q": "Rebuild Lina’s sequence for this case.",
+          "explain": "Read the fiber label → Inspect the side seam → Set the faulty unit aside",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.2 · Walkthrough"
+          },
+          "lines": [
+            "Read the fiber label",
+            "Inspect the side seam",
+            "Set the faulty unit aside"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Materials, Quality and Construction",
+          "q": "A customer asks whether this shirt can go in a hot wash. What can Lina support?",
+          "explain": "The specific care instruction is the best evidence. Neither fiber nor structure guarantees a washing result.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.2 · Training case"
+          },
+          "options": [
+            "The label recommends a cold wash",
+            "All cotton needs hot water",
+            "A knit cannot shrink"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Materials, Quality and Construction",
+          "q": "Two cotton shirts can differ in stitching quality.",
+          "explain": "Fiber content does not describe how carefully a seam was sewn.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.2 · Training case"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Materials, Quality and Construction",
+          "q": "Explain why you would inspect another unit.",
+          "explain": "The label says cotton knit and recommends a cold wash. I found an open seam, so I will check a replacement.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.2 · Training case"
+          },
+          "mode": "interview",
+          "model": "The label says cotton knit and recommends a cold wash. I found an open seam, so I will check a replacement.",
+          "keys": [
+            "Fabric",
+            "Care",
+            "Seam issue"
+          ]
+        }
+      ],
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "3-3",
+      "title": "Seasons, Trends and Product Life Cycles",
+      "goal": "Read changes in demand before ordering more.",
+      "summary": [
+        "Check size availability and display changes before interpreting a dip.",
+        "A short series with a display change cannot establish lasting preferences.",
+        "Sales rose from 5 to 15 and fell to 6. I would check missing sizes and the display before ordering more."
+      ],
+      "cards": [
+        {
+          "say": "Season — Selling period linked to time or weather.\n\nTrend — Change in customer preferences.\n\nLife cycle — Stages from introduction to decline.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.3 · Vocabulary"
+          }
+        },
+        {
+          "say": "Demand means how much people want to buy at a given price. Sales count what they could actually buy. If a popular size runs out, sales can fall even when demand stays high.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.3 · Worked example"
+          }
+        },
+        {
+          "say": "The blue shirt sold 5, then 15, then 6 units in three weeks. A window display ran only in week two. A merchandiser plans which products and quantities to offer. Lina checks whether sizes were missing before recommending a new order.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.3 · Training case"
+          }
+        },
+        {
+          "say": "Lina’s steps for this case\n\n1. Introduce the shirt\n2. Observe the sales peak\n3. Investigate the later drop",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.3 · Walkthrough"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Season",
+          "q": "Match the terms to their meanings.",
+          "explain": "Season — Selling period linked to time or weather.\n\nTrend — Change in customer preferences.\n\nLife cycle — Stages from introduction to decline.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.3 · Vocabulary"
+          },
+          "pairs": [
+            [
+              "Season",
+              "Selling period linked to time or weather"
+            ],
+            [
+              "Trend",
+              "Change in customer preferences"
+            ],
+            [
+              "Life cycle",
+              "Stages from introduction to decline"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Life cycle",
+          "q": "Apply the term to this situation.",
+          "explain": "A life cycle describes stages of a product. A season is a selling period and a trend is a change in preference.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.3 · Worked example"
+          },
+          "text": "The path from a shirt’s launch through its peak and decline is its ___.",
+          "chips": [
+            "Season",
+            "Trend",
+            "Life cycle"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Seasons, Trends and Product Life Cycles",
+          "q": "Rebuild Lina’s sequence for this case.",
+          "explain": "Introduce the shirt → Observe the sales peak → Investigate the later drop",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.3 · Walkthrough"
+          },
+          "lines": [
+            "Introduce the shirt",
+            "Observe the sales peak",
+            "Investigate the later drop"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Seasons, Trends and Product Life Cycles",
+          "q": "What should Lina check before calling the shirt unpopular?",
+          "explain": "Missing sizes or a display change could affect sales. A fixed name or price does not explain the timing on its own.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.3 · Training case"
+          },
+          "options": [
+            "Only the color name",
+            "Size availability and display changes",
+            "Only the original price tag"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Seasons, Trends and Product Life Cycles",
+          "q": "Three weekly figures prove a lasting trend.",
+          "explain": "A short series with a display change cannot establish lasting preferences.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.3 · Training case"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Seasons, Trends and Product Life Cycles",
+          "q": "Report the pattern without guessing the cause.",
+          "explain": "Sales rose from 5 to 15 and fell to 6. I would check missing sizes and the display before ordering more.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 3.3 · Training case"
+          },
+          "mode": "interview",
+          "model": "Sales rose from 5 to 15 and fell to 6. I would check missing sizes and the display before ordering more.",
+          "keys": [
+            "Sales pattern",
+            "Sizes",
+            "Display"
+          ]
+        }
+      ],
+      "updated": "2026-12-31"
+    }
+  ]
+}

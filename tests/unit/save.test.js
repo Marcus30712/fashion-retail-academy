@@ -21,9 +21,10 @@ test("constants and new save shape", () => {
   assert.equal(SAVE_VER, 1);
   const s = newSave();
   assert.deepEqual(Object.keys(s).sort(), [
-    "badges", "currentPack", "levels", "packs", "quests", "saveVer", "settings", "stats", "streak", "xp",
+    "badges", "currentPack", "foundationsRevision", "levels", "packs", "quests", "saveVer", "settings", "stats", "streak", "xp",
   ]);
   assert.equal(s.saveVer, 1);
+  assert.equal(s.foundationsRevision, 2);
   assert.equal(s.xp, 0);
   assert.deepEqual(s.levels, { granted: 1 });
   assert.deepEqual(s.streak, { days: 0, best: 0, lastGoalDate: null, todayDate: null, todayXp: 0 });

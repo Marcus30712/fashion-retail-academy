@@ -1,0 +1,411 @@
+{
+  "id": 3,
+  "title": "Merchandising Strategy",
+  "lessons": [
+    {
+      "id": "38-1",
+      "title": "Merchandise Financial Planning",
+      "goal": "Calculate a buying budget using retail values.",
+      "summary": [
+        "Required receipts are $4,000 + $500 + $3,000 − $5,000 = $2,500. Subtract $1,000 already ordered.",
+        "This retail-value plan needs a conversion to cost before estimating cash payments.",
+        "We need $2,500 in receipts at retail. Existing orders cover $1,000, leaving $1,500 at retail. Check cost before issuing orders."
+      ],
+      "cards": [
+        {
+          "say": "Opening stock — Inventory at the start.\n\nPlanned receipts — Goods expected to arrive.\n\nOpen-to-buy — Remaining budget for new commitments.",
+          "src": {
+            "id": "lane",
+            "loc": "38-1 · Terms"
+          }
+        },
+        {
+          "say": "Use retail dollars throughout. Opening stock is $5,000. Planned sales are $4,000 and planned markdowns reduce stock value by $500. Target ending stock is $3,000. Receipts must replace sales and markdowns and reach the target. Existing orders cover $1,000 of receipts. Ignore other changes.",
+          "src": {
+            "id": "lane",
+            "loc": "38-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Add sales, markdowns and ending target\n2. Subtract opening stock\n3. Deduct existing orders once",
+          "src": {
+            "id": "lane",
+            "loc": "38-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Merchandise Financial Planning",
+          "q": "Match each term to its meaning.",
+          "explain": "Opening stock — Inventory at the start.\n\nPlanned receipts — Goods expected to arrive.\n\nOpen-to-buy — Remaining budget for new commitments.",
+          "src": {
+            "id": "lane",
+            "loc": "38-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Opening stock",
+              "Inventory at the start"
+            ],
+            [
+              "Planned receipts",
+              "Goods expected to arrive"
+            ],
+            [
+              "Open-to-buy",
+              "Remaining budget for new commitments"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Merchandise Financial Planning",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Open-to-buy — Remaining budget for new commitments.",
+          "src": {
+            "id": "lane",
+            "loc": "38-1 · Terms"
+          },
+          "text": "The unused buying allowance is called ___.",
+          "chips": [
+            "Opening stock",
+            "Planned receipts",
+            "Open-to-buy"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Merchandise Financial Planning",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Add sales, markdowns and ending target → Subtract opening stock → Deduct existing orders once",
+          "src": {
+            "id": "lane",
+            "loc": "38-1 · Action plan"
+          },
+          "lines": [
+            "Add sales, markdowns and ending target",
+            "Subtract opening stock",
+            "Deduct existing orders once"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Merchandise Financial Planning",
+          "q": "How much can the buyer still commit at retail value?",
+          "explain": "Required receipts are $4,000 + $500 + $3,000 − $5,000 = $2,500. Subtract $1,000 already ordered.",
+          "src": {
+            "id": "lane",
+            "loc": "38-1 · Shift brief"
+          },
+          "options": [
+            "$2,500",
+            "$3,500",
+            "$1,500"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Merchandise Financial Planning",
+          "q": "The $1,500 is automatically the supplier invoice amount.",
+          "explain": "This retail-value plan needs a conversion to cost before estimating cash payments.",
+          "src": {
+            "id": "lane",
+            "loc": "38-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Merchandise Financial Planning",
+          "q": "Brief the buyer.",
+          "explain": "We need $2,500 in receipts at retail. Existing orders cover $1,000, leaving $1,500 at retail. Check cost before issuing orders.",
+          "src": {
+            "id": "lane",
+            "loc": "38-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Receipts",
+            "Balance",
+            "Basis"
+          ],
+          "model": "We need $2,500 in receipts at retail. Existing orders cover $1,000, leaving $1,500 at retail. Check cost before issuing orders."
+        }
+      ]
+    },
+    {
+      "id": "38-2",
+      "title": "Category Management",
+      "goal": "Choose a measure that fits a category’s job.",
+      "summary": [
+        "20 of 80 shirt baskets included belts. The ten belt-only purchases do not qualify.",
+        "The numerator counts transactions, not units.",
+        "Belts complement shirts. Twenty of 80 shirt baskets included a belt, a 25% rate. Track this alongside belt margin."
+      ],
+      "cards": [
+        {
+          "say": "Category — Group of related products.\n\nDestination category — Range that draws people to the shop.\n\nAttachment rate — Share of qualifying baskets containing an extra item.",
+          "src": {
+            "id": "lane",
+            "loc": "38-2 · Terms"
+          }
+        },
+        {
+          "say": "Northline uses shirts to attract commuters and belts to complement shirts. Of 80 transactions containing shirts, 20 also included belts. Another 10 shoppers bought only belts. To assess cross-selling, divide baskets with both by baskets containing shirts.",
+          "src": {
+            "id": "lane",
+            "loc": "38-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Identify the role of belts\n2. Count baskets containing both\n3. Divide by all shirt baskets",
+          "src": {
+            "id": "lane",
+            "loc": "38-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Category Management",
+          "q": "Match each term to its meaning.",
+          "explain": "Category — Group of related products.\n\nDestination category — Range that draws people to the shop.\n\nAttachment rate — Share of qualifying baskets containing an extra item.",
+          "src": {
+            "id": "lane",
+            "loc": "38-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Category",
+              "Group of related products"
+            ],
+            [
+              "Destination category",
+              "Range that draws people to the shop"
+            ],
+            [
+              "Attachment rate",
+              "Share of qualifying baskets containing an extra item"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Category Management",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Destination category — Range that draws people to the shop.",
+          "src": {
+            "id": "lane",
+            "loc": "38-2 · Terms"
+          },
+          "text": "A range that brings shoppers in is a ___.",
+          "chips": [
+            "Category",
+            "Destination category",
+            "Attachment rate"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Category Management",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Identify the role of belts → Count baskets containing both → Divide by all shirt baskets",
+          "src": {
+            "id": "lane",
+            "loc": "38-2 · Action plan"
+          },
+          "lines": [
+            "Identify the role of belts",
+            "Count baskets containing both",
+            "Divide by all shirt baskets"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Category Management",
+          "q": "What is the belt attachment rate to shirts?",
+          "explain": "20 of 80 shirt baskets included belts. The ten belt-only purchases do not qualify.",
+          "src": {
+            "id": "lane",
+            "loc": "38-2 · Shift brief"
+          },
+          "options": [
+            "37.5%",
+            "20%",
+            "25%"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Category Management",
+          "q": "Selling two belts in one shirt basket counts as two attached baskets.",
+          "explain": "The numerator counts transactions, not units.",
+          "src": {
+            "id": "lane",
+            "loc": "38-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Category Management",
+          "q": "Explain the belt result.",
+          "explain": "Belts complement shirts. Twenty of 80 shirt baskets included a belt, a 25% rate. Track this alongside belt margin.",
+          "src": {
+            "id": "lane",
+            "loc": "38-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Role",
+            "Rate",
+            "Check"
+          ],
+          "model": "Belts complement shirts. Twenty of 80 shirt baskets included a belt, a 25% rate. Track this alongside belt margin."
+        }
+      ]
+    },
+    {
+      "id": "38-3",
+      "title": "Assortment Optimization",
+      "goal": "Avoid dropping a style just because it sold out early.",
+      "summary": [
+        "18 divided by three is six. White sold more units over the week but averaged four per available day.",
+        "The three days may differ from the rest of the week and demand can change.",
+        "Navy averaged six per available day versus four for white. Keep both stocked for a week and track switching before dropping a color."
+      ],
+      "cards": [
+        {
+          "say": "Stockout — Period when an item is unavailable.\n\nSales velocity — Units sold per available day here.\n\nSubstitution — Choosing another option when the first is missing.",
+          "src": {
+            "id": "lane",
+            "loc": "38-3 · Terms"
+          }
+        },
+        {
+          "say": "The navy shirt sold 18 units in three available days then ran out. White sold 28 in seven available days. Compare units per available day. Some shoppers accepted white after navy ran out. A short trial with both colors stocked can clarify demand.",
+          "src": {
+            "id": "lane",
+            "loc": "38-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Check days in stock\n2. Compare daily sales\n3. Test both colors together",
+          "src": {
+            "id": "lane",
+            "loc": "38-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Assortment Optimization",
+          "q": "Match each term to its meaning.",
+          "explain": "Stockout — Period when an item is unavailable.\n\nSales velocity — Units sold per available day here.\n\nSubstitution — Choosing another option when the first is missing.",
+          "src": {
+            "id": "lane",
+            "loc": "38-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Stockout",
+              "Period when an item is unavailable"
+            ],
+            [
+              "Sales velocity",
+              "Units sold per available day here"
+            ],
+            [
+              "Substitution",
+              "Choosing another option when the first is missing"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Assortment Optimization",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Substitution — Choosing another option when the first is missing.",
+          "src": {
+            "id": "lane",
+            "loc": "38-3 · Terms"
+          },
+          "text": "Accepting white because navy sold out is ___.",
+          "chips": [
+            "Stockout",
+            "Sales velocity",
+            "Substitution"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Assortment Optimization",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Check days in stock → Compare daily sales → Test both colors together",
+          "src": {
+            "id": "lane",
+            "loc": "38-3 · Action plan"
+          },
+          "lines": [
+            "Check days in stock",
+            "Compare daily sales",
+            "Test both colors together"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Assortment Optimization",
+          "q": "Which color sold faster while available?",
+          "explain": "18 divided by three is six. White sold more units over the week but averaged four per available day.",
+          "src": {
+            "id": "lane",
+            "loc": "38-3 · Shift brief"
+          },
+          "options": [
+            "White at four units a day",
+            "Navy at six units a day",
+            "White at seven units a day"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Assortment Optimization",
+          "q": "Six units a day guarantees 42 navy sales next week.",
+          "explain": "The three days may differ from the rest of the week and demand can change.",
+          "src": {
+            "id": "lane",
+            "loc": "38-3 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Assortment Optimization",
+          "q": "Recommend a range test.",
+          "explain": "Navy averaged six per available day versus four for white. Keep both stocked for a week and track switching before dropping a color.",
+          "src": {
+            "id": "lane",
+            "loc": "38-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Rates",
+            "Risk",
+            "Trial"
+          ],
+          "model": "Navy averaged six per available day versus four for white. Keep both stocked for a week and track switching before dropping a color."
+        }
+      ]
+    }
+  ]
+}

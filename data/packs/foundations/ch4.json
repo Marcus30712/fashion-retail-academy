@@ -1,0 +1,435 @@
+{
+  "id": 4,
+  "title": "Understanding Customers",
+  "lessons": [
+    {
+      "id": "4-1",
+      "title": "Why Customers Buy",
+      "goal": "Distinguish practical needs from personal preferences.",
+      "summary": [
+        "Ask about both the intended use and the spending limit.",
+        "Comfort during travel and confidence at work can both matter.",
+        "You want comfort on the commute and a confident look for work. Let’s try this option within $30."
+      ],
+      "cards": [
+        {
+          "say": "Functional need — A task the product must perform.\n\nEmotional motive — A feeling the buyer wants.\n\nConstraint — A limit on the decision.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.1 · Vocabulary"
+          }
+        },
+        {
+          "say": "A commute is a regular trip to work. Breathable fabric lets air or moisture pass through. Wanting comfort is a practical need. Wanting confidence is an emotional motive.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.1 · Worked example"
+          }
+        },
+        {
+          "say": "A shopper wants a breathable shirt for a commute and wants to feel confident at a first job. The limit is $30. Lina can check fit and price, but cannot promise how someone will feel.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.1 · Training case"
+          }
+        },
+        {
+          "say": "Lina’s steps for this case\n\n1. Ask about the occasion\n2. Confirm the budget\n3. Offer a suitable trial",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.1 · Walkthrough"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Functional need",
+          "q": "Match the terms to their meanings.",
+          "explain": "Functional need — A task the product must perform.\n\nEmotional motive — A feeling the buyer wants.\n\nConstraint — A limit on the decision.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.1 · Vocabulary"
+          },
+          "pairs": [
+            [
+              "Functional need",
+              "A task the product must perform"
+            ],
+            [
+              "Emotional motive",
+              "A feeling the buyer wants"
+            ],
+            [
+              "Constraint",
+              "A limit on the decision"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Constraint",
+          "q": "Apply the term to this situation.",
+          "explain": "A budget restricts the choice. Comfort and confidence explain what the shopper hopes to gain.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.1 · Worked example"
+          },
+          "text": "The shopper cannot spend more than $30. That limit is a ___.",
+          "chips": [
+            "Functional need",
+            "Emotional motive",
+            "Constraint"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Why Customers Buy",
+          "q": "Rebuild Lina’s sequence for this case.",
+          "explain": "Ask about the occasion → Confirm the budget → Offer a suitable trial",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.1 · Walkthrough"
+          },
+          "lines": [
+            "Ask about the occasion",
+            "Confirm the budget",
+            "Offer a suitable trial"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Why Customers Buy",
+          "q": "The shopper already likes the color. What should Lina ask next?",
+          "explain": "The first question explores comfort. The expensive option violates the limit and checkout assumes a decision.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.1 · Training case"
+          },
+          "options": [
+            "Shall I bring the $60 one?",
+            "Can I ring it up immediately?",
+            "How should it feel on your commute?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Why Customers Buy",
+          "q": "One purchase can have practical and emotional motives.",
+          "explain": "Comfort during travel and confidence at work can both matter.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.1 · Training case"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Why Customers Buy",
+          "q": "Reflect the shopper’s priorities back to them.",
+          "explain": "You want comfort on the commute and a confident look for work. Let’s try this option within $30.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.1 · Training case"
+          },
+          "mode": "interview",
+          "model": "You want comfort on the commute and a confident look for work. Let’s try this option within $30.",
+          "keys": [
+            "Comfort",
+            "Confidence",
+            "Budget"
+          ]
+        }
+      ],
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "4-2",
+      "title": "Customer Needs and Expectations",
+      "goal": "Confirm requirements before making a recommendation.",
+      "summary": [
+        "Separate a stock listing from a confirmed promise.",
+        "It can be answered yes or no. Asking what the customer needs for Friday invites more detail.",
+        "You need a medium blue shirt by Friday. Our unit is reserved. May I call the other store to verify theirs?"
+      ],
+      "cards": [
+        {
+          "say": "Open question — Invites a detailed answer.\n\nConfirmation — Checks your understanding.\n\nExpectation — What a shopper believes will happen.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.2 · Vocabulary"
+          }
+        },
+        {
+          "say": "An open question asks for detail, such as “How would you like it to fit?” A closed question can take a yes or no. A reserved item is being held for someone else.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.2 · Worked example"
+          }
+        },
+        {
+          "say": "A shopper asks for a blue shirt by Friday. Size M is reserved. A second store lists one but has not confirmed it. Lina asks about fit and checks whether another color would work.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.2 · Training case"
+          }
+        },
+        {
+          "say": "Lina’s steps for this case\n\n1. Explore the request\n2. Repeat the key requirements\n3. Verify availability before promising",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.2 · Walkthrough"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Open question",
+          "q": "Match the terms to their meanings.",
+          "explain": "Open question — Invites a detailed answer.\n\nConfirmation — Checks your understanding.\n\nExpectation — What a shopper believes will happen.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.2 · Vocabulary"
+          },
+          "pairs": [
+            [
+              "Open question",
+              "Invites a detailed answer"
+            ],
+            [
+              "Confirmation",
+              "Checks your understanding"
+            ],
+            [
+              "Expectation",
+              "What a shopper believes will happen"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Confirmation",
+          "q": "Apply the term to this situation.",
+          "explain": "Confirmation checks what was said. An open question invites more detail. An expectation concerns what will happen.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.2 · Worked example"
+          },
+          "text": "Lina repeats the size and deadline to check she heard correctly. This is ___.",
+          "chips": [
+            "Open question",
+            "Confirmation",
+            "Expectation"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Customer Needs and Expectations",
+          "q": "Rebuild Lina’s sequence for this case.",
+          "explain": "Explore the request → Repeat the key requirements → Verify availability before promising",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.2 · Walkthrough"
+          },
+          "lines": [
+            "Explore the request",
+            "Repeat the key requirements",
+            "Verify availability before promising"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Customer Needs and Expectations",
+          "q": "What can Lina safely say about the second store?",
+          "explain": "A listing is a lead. Neither availability nor release of a reservation is confirmed.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.2 · Training case"
+          },
+          "options": [
+            "I can call to check that medium now",
+            "Your shirt is guaranteed",
+            "The reserved shirt is yours"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Customer Needs and Expectations",
+          "q": "“Is Friday your deadline?” is an open question.",
+          "explain": "It can be answered yes or no. Asking what the customer needs for Friday invites more detail.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.2 · Training case"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Customer Needs and Expectations",
+          "q": "Confirm the request and propose a next step.",
+          "explain": "You need a medium blue shirt by Friday. Our unit is reserved. May I call the other store to verify theirs?",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.2 · Training case"
+          },
+          "mode": "interview",
+          "model": "You need a medium blue shirt by Friday. Our unit is reserved. May I call the other store to verify theirs?",
+          "keys": [
+            "Size and color",
+            "Deadline",
+            "Stock check"
+          ]
+        }
+      ],
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "4-3",
+      "title": "The Customer Journey",
+      "goal": "Find and resolve a problem across shopping channels.",
+      "summary": [
+        "Follow the same item across channels and resolve conflicting advice.",
+        "Discovery took place online and the fitting happened in store.",
+        "The shopper bought the blue shirt in store after seeing it online. Its label differs from the web page. Please check the matching code and confirm the correct advice."
+      ],
+      "cards": [
+        {
+          "say": "Discovery — First encounter with a product.\n\nTouchpoint — Any interaction with the shop.\n\nAfter-sales service — Help following a purchase.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.3 · Vocabulary"
+          }
+        },
+        {
+          "say": "A channel is a way of shopping, such as a website or store. A product code identifies an item. When care instructions conflict, check the code and ask the responsible team before recommending a wash.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.3 · Worked example"
+          }
+        },
+        {
+          "say": "A shopper sees Lina’s shirt online, tries it in store and buys it. Later the shopper asks how to wash it. The online page and care label disagree. Lina checks the exact product code and asks the product team to resolve the discrepancy.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.3 · Training case"
+          }
+        },
+        {
+          "say": "Lina’s steps for this case\n\n1. Discover the shirt online\n2. Try and buy in store\n3. Ask for care advice",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.3 · Walkthrough"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Discovery",
+          "q": "Match the terms to their meanings.",
+          "explain": "Discovery — First encounter with a product.\n\nTouchpoint — Any interaction with the shop.\n\nAfter-sales service — Help following a purchase.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.3 · Vocabulary"
+          },
+          "pairs": [
+            [
+              "Discovery",
+              "First encounter with a product"
+            ],
+            [
+              "Touchpoint",
+              "Any interaction with the shop"
+            ],
+            [
+              "After-sales service",
+              "Help following a purchase"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "After-sales service",
+          "q": "Apply the term to this situation.",
+          "explain": "The timing makes this after-sales service. Discovery comes earlier. A touchpoint is the broader term for any interaction.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.3 · Worked example"
+          },
+          "text": "The shopper asks about washing after taking the shirt home. This is ___.",
+          "chips": [
+            "Discovery",
+            "Touchpoint",
+            "After-sales service"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "The Customer Journey",
+          "q": "Rebuild Lina’s sequence for this case.",
+          "explain": "Discover the shirt online → Try and buy in store → Ask for care advice",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.3 · Walkthrough"
+          },
+          "lines": [
+            "Discover the shirt online",
+            "Try and buy in store",
+            "Ask for care advice"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "The Customer Journey",
+          "q": "Which response best handles the conflicting instructions?",
+          "explain": "Checking the item prevents a mistaken match. Guessing risks damage and payment does not end customer support.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.3 · Training case"
+          },
+          "options": [
+            "Guess from a similar shirt",
+            "Check the product code and ask the product team",
+            "Ignore the question after payment"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "The Customer Journey",
+          "q": "One journey can include both digital and physical touchpoints.",
+          "explain": "Discovery took place online and the fitting happened in store.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.3 · Training case"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "The Customer Journey",
+          "q": "Give a handover to the product team.",
+          "explain": "The shopper bought the blue shirt in store after seeing it online. Its label differs from the web page. Please check the matching code and confirm the correct advice.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 4.3 · Training case"
+          },
+          "mode": "interview",
+          "model": "The shopper bought the blue shirt in store after seeing it online. Its label differs from the web page. Please check the matching code and confirm the correct advice.",
+          "keys": [
+            "Purchase channel",
+            "Label conflict",
+            "Verification"
+          ]
+        }
+      ],
+      "updated": "2026-12-31"
+    }
+  ]
+}

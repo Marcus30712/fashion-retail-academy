@@ -1,0 +1,47 @@
+{
+  "id": "simulation",
+  "name": "Retail Management Simulation",
+  "role": "Level 7 · Modules 44–48",
+  "summary": "Join Lina at Harbor Hall. Run five shifts, respond to a crisis and balance profit with guest and team scores.",
+  "lang": "en",
+  "version": "1.0.0",
+  "focus": [
+    "Strategy",
+    "Operations",
+    "Leadership"
+  ],
+  "sources": [
+    {
+      "id": "lane",
+      "title": "Harbor Hall · fictional shift workbook",
+      "kind": "case"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Affordable Retail Simulation",
+      "file": "ch1.json"
+    },
+    {
+      "id": 2,
+      "title": "Premium Retail Simulation",
+      "file": "ch2.json"
+    },
+    {
+      "id": 3,
+      "title": "Luxury Retail Simulation",
+      "file": "ch3.json"
+    },
+    {
+      "id": 4,
+      "title": "Retail Crisis Management",
+      "file": "ch4.json"
+    },
+    {
+      "id": 5,
+      "title": "Final Management Challenge",
+      "file": "ch5.json"
+    }
+  ]
+}

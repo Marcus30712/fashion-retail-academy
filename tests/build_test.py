@@ -348,3 +348,17 @@ def test_redeploy_keeps_old_chapters_and_reloads(tmp_path):
             browser.close()
             httpd.shutdown()
             httpd.server_close()
+
+
+def test_standalone_lesson_without_server(tmp_path):
+    out = tmp_path / "Local download"
+    subprocess.run([sys.executable, BUILD, "--standalone", "--out", str(out),
+                    "--packs-dir", EXAMPLE, "--config", CONFIG], check=True)
+    assert list(out.iterdir()) == [out / "index.html"]
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch()
+        page = browser.new_page(offline=True)
+        page.goto((out / "index.html").as_uri())
+        page.locator("#now-start").click(timeout=5000)
+        page.wait_for_selector(".card-view", timeout=5000)
+        browser.close()

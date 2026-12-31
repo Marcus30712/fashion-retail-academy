@@ -50,7 +50,7 @@ const esbuild = (await import(esbuildPath)).default;
 const a = JSON.parse(argsJson);
 const common = { bundle: true, minify: true, write: false, target: a.target, legalComments: "none", logLevel: "warning", charset: "utf8" };
 const app = await esbuild.build({ ...common, entryPoints: [a.app], format: "iife" });
-const css = await esbuild.build({ ...common, entryPoints: [a.css], loader: { ".css": "css" } });
+const css = await esbuild.build({ ...common, entryPoints: [a.css], loader: { ".css": "css", ".webp": "dataurl" } });
 process.stdout.write(JSON.stringify({ app: app.outputFiles[0].text, css: css.outputFiles[0].text }));
 """
 
@@ -271,7 +271,7 @@ def clean(out):
             os.remove(p)
 
 
-def build(out, packs_dir, config_path):
+def build(out, packs_dir, config_path, standalone=False):
     need_node()
     icon.find_font()  # Resolve the brand mark font before writing output.
     config_raw = read_json(config_path, "설정 파일")
@@ -291,6 +291,18 @@ def build(out, packs_dir, config_path):
         fail("레슨 목록에서 빠진 회사가 있어요(pack.json의 id·name을 확인해 주세요)")
     b = bundle()
     html = make_html(config_raw, cfg, version, index, files, en, b)
+
+    if standalone:
+        # Local files cannot reliably fetch sibling JSON files in browsers.
+        chapters = {name: json.loads(body) for name, body in bodies.items()}
+        html = html.replace(HEAD_LINKS, '<link rel="icon" href="data:,">', 1)
+        html = html.replace("window.APP_CONFIG =", "window.APP_LOCAL_CHAPTERS = " +
+                            js_value(chapters) + ";\nwindow.APP_CONFIG =", 1)
+        check_output(html)
+        os.makedirs(out, exist_ok=True)
+        with open(os.path.join(out, "index.html"), "wb") as f:
+            f.write(html.encode("utf-8"))
+        return
 
     os.makedirs(out, exist_ok=True)
     clean(out)
@@ -346,8 +358,9 @@ def main():
     ap.add_argument("--out", default=os.path.join(ROOT, "dist"))
     ap.add_argument("--packs-dir", default=os.path.join(ROOT, "data", "packs"), help="회사 자료 폴더(기본 data/packs)")
     ap.add_argument("--config", default=os.path.join(ROOT, "app.config.json"), help="설정 파일(기본 app.config.json)")
+    ap.add_argument("--standalone", action="store_true", help="Embed lessons for direct offline use")
     a = ap.parse_args()
-    build(os.path.abspath(a.out), os.path.abspath(a.packs_dir), os.path.abspath(a.config))
+    build(os.path.abspath(a.out), os.path.abspath(a.packs_dir), os.path.abspath(a.config), standalone=a.standalone)
 
 
 if __name__ == "__main__":

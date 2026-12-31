@@ -22,11 +22,12 @@ export function installHintKind({ ua, maxTouchPoints = 0, standalone = false, sh
 }
 
 /** 이 기기에서 지금 안내할 종류(이미 보였으면 null) */
-export function hintKindHere(key) {
+export function hintKindHere(key, manual = false) {
+  if (!/^https?:$/.test(location.protocol) || !window.isSecureContext) return null;
   let shown = false;
   try { shown = localStorage.getItem(key) === "1"; } catch { shown = false; }
   const standalone = (globalThis.matchMedia && globalThis.matchMedia("(display-mode: standalone)").matches) || navigator.standalone === true;
-  return installHintKind({ ua: navigator.userAgent, maxTouchPoints: navigator.maxTouchPoints, standalone, shown });
+  return installHintKind({ ua: navigator.userAgent, maxTouchPoints: navigator.maxTouchPoints, standalone, shown: shown && !manual });
 }
 
 /** 안내 시트. 닫히면 resolve. 열면 「보였음」을 기록한다 */

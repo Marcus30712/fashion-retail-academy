@@ -1,0 +1,411 @@
+{
+  "id": 6,
+  "title": "KPI & Performance Management",
+  "lessons": [
+    {
+      "id": "21-1",
+      "title": "Building a KPI Dashboard",
+      "goal": "Build a dashboard with a clear denominator.",
+      "summary": [
+        "40 ÷ 200 gives 20%. $1,200 ÷ 40 gives $30. Six dollars is sales per visit.",
+        "Both counts must cover Saturday.",
+        "We had 200 visits and 40 purchases. That is 20 purchases per 100 visits, averaging $30 per purchase."
+      ],
+      "cards": [
+        {
+          "say": "Traffic — Count of visits.\n\nTransactions — Completed purchases.\n\nConversion — Purchases divided by visits in this case.",
+          "src": {
+            "id": "lane",
+            "loc": "21-1 · Terms"
+          }
+        },
+        {
+          "say": "For Saturday, the door counter records 200 visits and the till records 40 purchases totaling $1,200. Use one period for both counts. Show purchases per 100 visits and dollars per purchase separately.",
+          "src": {
+            "id": "lane",
+            "loc": "21-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Select Saturday records\n2. Check the visit and purchase counts\n3. Compute and label both measures",
+          "src": {
+            "id": "lane",
+            "loc": "21-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Building a KPI Dashboard",
+          "q": "Match each term to its meaning.",
+          "explain": "Traffic — Count of visits.\n\nTransactions — Completed purchases.\n\nConversion — Purchases divided by visits in this case.",
+          "src": {
+            "id": "lane",
+            "loc": "21-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Traffic",
+              "Count of visits"
+            ],
+            [
+              "Transactions",
+              "Completed purchases"
+            ],
+            [
+              "Conversion",
+              "Purchases divided by visits in this case"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Building a KPI Dashboard",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Traffic — Count of visits.",
+          "src": {
+            "id": "lane",
+            "loc": "21-1 · Terms"
+          },
+          "text": "The door counter provides ___.",
+          "chips": [
+            "Traffic",
+            "Transactions",
+            "Conversion"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Building a KPI Dashboard",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Select Saturday records → Check the visit and purchase counts → Compute and label both measures",
+          "src": {
+            "id": "lane",
+            "loc": "21-1 · Action plan"
+          },
+          "lines": [
+            "Select Saturday records",
+            "Check the visit and purchase counts",
+            "Compute and label both measures"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Building a KPI Dashboard",
+          "q": "Which pair belongs on the dashboard?",
+          "explain": "40 ÷ 200 gives 20%. $1,200 ÷ 40 gives $30. Six dollars is sales per visit.",
+          "src": {
+            "id": "lane",
+            "loc": "21-1 · Shift brief"
+          },
+          "options": [
+            "20% conversion and $30 per purchase",
+            "30% conversion and $20 per purchase",
+            "20% conversion and $6 per purchase"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Building a KPI Dashboard",
+          "q": "Using Sunday traffic with Saturday purchases is valid here.",
+          "explain": "Both counts must cover Saturday.",
+          "src": {
+            "id": "lane",
+            "loc": "21-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Building a KPI Dashboard",
+          "q": "Present Saturday in plain English.",
+          "explain": "We had 200 visits and 40 purchases. That is 20 purchases per 100 visits, averaging $30 per purchase.",
+          "src": {
+            "id": "lane",
+            "loc": "21-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Counts",
+            "Conversion",
+            "Average"
+          ],
+          "model": "We had 200 visits and 40 purchases. That is 20 purchases per 100 visits, averaging $30 per purchase."
+        }
+      ]
+    },
+    {
+      "id": "21-2",
+      "title": "Identifying Performance Gaps",
+      "goal": "Describe a gap in percentage points.",
+      "summary": [
+        "25% minus 20% gives five points. At 200 visits that corresponds to ten purchases.",
+        "A gap measures the difference without establishing why it occurred.",
+        "We are five points below target, equivalent to ten purchases at this traffic. I’ll check availability records next."
+      ],
+      "cards": [
+        {
+          "say": "Target — Desired result.\n\nActual rate — Measured percentage.\n\nPercentage point — Unit for subtracting percentages.",
+          "src": {
+            "id": "lane",
+            "loc": "21-2 · Terms"
+          }
+        },
+        {
+          "say": "The conversion target is 25%. On 200 visits the store made 40 sales, or 20%. Subtract 20 from 25 for the gap in points. At fixed traffic the target would require 50 sales. A stock issue is one possible explanation.",
+          "src": {
+            "id": "lane",
+            "loc": "21-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Verify the measured rate\n2. Compare with target\n3. Check evidence for possible causes",
+          "src": {
+            "id": "lane",
+            "loc": "21-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Identifying Performance Gaps",
+          "q": "Match each term to its meaning.",
+          "explain": "Target — Desired result.\n\nActual rate — Measured percentage.\n\nPercentage point — Unit for subtracting percentages.",
+          "src": {
+            "id": "lane",
+            "loc": "21-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Target",
+              "Desired result"
+            ],
+            [
+              "Actual rate",
+              "Measured percentage"
+            ],
+            [
+              "Percentage point",
+              "Unit for subtracting percentages"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Identifying Performance Gaps",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Actual rate — Measured percentage.",
+          "src": {
+            "id": "lane",
+            "loc": "21-2 · Terms"
+          },
+          "text": "The observed 20% is the ___.",
+          "chips": [
+            "Target",
+            "Actual rate",
+            "Percentage point"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Identifying Performance Gaps",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Verify the measured rate → Compare with target → Check evidence for possible causes",
+          "src": {
+            "id": "lane",
+            "loc": "21-2 · Action plan"
+          },
+          "lines": [
+            "Verify the measured rate",
+            "Compare with target",
+            "Check evidence for possible causes"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Identifying Performance Gaps",
+          "q": "How far below target is the result?",
+          "explain": "25% minus 20% gives five points. At 200 visits that corresponds to ten purchases.",
+          "src": {
+            "id": "lane",
+            "loc": "21-2 · Shift brief"
+          },
+          "options": [
+            "5 percentage points",
+            "5 purchases",
+            "25 percentage points"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Identifying Performance Gaps",
+          "q": "The gap proves stock caused every missed sale.",
+          "explain": "A gap measures the difference without establishing why it occurred.",
+          "src": {
+            "id": "lane",
+            "loc": "21-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Identifying Performance Gaps",
+          "q": "Describe the shortfall without assigning blame.",
+          "explain": "We are five points below target, equivalent to ten purchases at this traffic. I’ll check availability records next.",
+          "src": {
+            "id": "lane",
+            "loc": "21-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Points",
+            "Purchases",
+            "Evidence"
+          ],
+          "model": "We are five points below target, equivalent to ten purchases at this traffic. I’ll check availability records next."
+        }
+      ]
+    },
+    {
+      "id": "21-3",
+      "title": "Developing Action Plans",
+      "goal": "Turn a gap into a testable action.",
+      "summary": [
+        "The goal is at most 20%. Six of forty is 15%, while the others are 25% and 30%.",
+        "The team could improve availability while slowing checkout.",
+        "Jo will check sizes hourly next Saturday. We want misses at or below 20%. I’ll compare waits and misses at closing."
+      ],
+      "cards": [
+        {
+          "say": "Baseline — Result before a change.\n\nIntervention — Change being tried.\n\nGuardrail — Measure watched for side effects.",
+          "src": {
+            "id": "lane",
+            "loc": "21-3 · Terms"
+          }
+        },
+        {
+          "say": "Last Saturday 8 of 20 size requests went unfilled. Next Saturday Jo will check the size rail hourly. Aim for at most 4 misses per 20 requests. Track checkout waits too. Compare equivalent hours and record request totals if demand changes.",
+          "src": {
+            "id": "lane",
+            "loc": "21-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Log the starting miss rate\n2. Run Jo’s hourly check\n3. Compare misses and waits after the shift",
+          "src": {
+            "id": "lane",
+            "loc": "21-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Developing Action Plans",
+          "q": "Match each term to its meaning.",
+          "explain": "Baseline — Result before a change.\n\nIntervention — Change being tried.\n\nGuardrail — Measure watched for side effects.",
+          "src": {
+            "id": "lane",
+            "loc": "21-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Baseline",
+              "Result before a change"
+            ],
+            [
+              "Intervention",
+              "Change being tried"
+            ],
+            [
+              "Guardrail",
+              "Measure watched for side effects"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Developing Action Plans",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Guardrail — Measure watched for side effects.",
+          "src": {
+            "id": "lane",
+            "loc": "21-3 · Terms"
+          },
+          "text": "Queue time is a ___ for this trial.",
+          "chips": [
+            "Baseline",
+            "Intervention",
+            "Guardrail"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Developing Action Plans",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Log the starting miss rate → Run Jo’s hourly check → Compare misses and waits after the shift",
+          "src": {
+            "id": "lane",
+            "loc": "21-3 · Action plan"
+          },
+          "lines": [
+            "Log the starting miss rate",
+            "Run Jo’s hourly check",
+            "Compare misses and waits after the shift"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Developing Action Plans",
+          "q": "What result meets the miss-rate goal?",
+          "explain": "The goal is at most 20%. Six of forty is 15%, while the others are 25% and 30%.",
+          "src": {
+            "id": "lane",
+            "loc": "21-3 · Shift brief"
+          },
+          "options": [
+            "6 misses in 40 requests",
+            "5 misses in 20 requests",
+            "3 misses in 10 requests"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Developing Action Plans",
+          "q": "Checkout waits help detect a cost of moving staff.",
+          "explain": "The team could improve availability while slowing checkout.",
+          "src": {
+            "id": "lane",
+            "loc": "21-3 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Developing Action Plans",
+          "q": "Propose the trial.",
+          "explain": "Jo will check sizes hourly next Saturday. We want misses at or below 20%. I’ll compare waits and misses at closing.",
+          "src": {
+            "id": "lane",
+            "loc": "21-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Owner",
+            "Goal",
+            "Review"
+          ],
+          "model": "Jo will check sizes hourly next Saturday. We want misses at or below 20%. I’ll compare waits and misses at closing."
+        }
+      ]
+    }
+  ]
+}

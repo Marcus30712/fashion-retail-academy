@@ -1,0 +1,411 @@
+{
+  "id": 8,
+  "title": "Multi-Store Management",
+  "lessons": [
+    {
+      "id": "43-1",
+      "title": "Area and Regional Management",
+      "goal": "Decide what to standardize across branches.",
+      "summary": [
+        "Verification protects every customer. A fixed desk position may create access problems in a different layout.",
+        "All branches can measure verified readiness even with different layouts.",
+        "Verify each order before sending a notice. Each manager should approve a safe local collection point. We’ll check readiness each week."
+      ],
+      "cards": [
+        {
+          "say": "Regional standard — Shared requirement across locations.\n\nLocal discretion — Choice left to each shop.\n\nAccountability — Responsibility for an outcome.",
+          "src": {
+            "id": "lane",
+            "loc": "43-1 · Terms"
+          }
+        },
+        {
+          "say": "Central has a wide entrance, Riverside has two floors and Hill has a narrow front desk. Every site must verify the order before sending a ready notice. Each manager may choose an accessible collection point after a safety review. Lina needs one owner per site and a weekly check.",
+          "src": {
+            "id": "lane",
+            "loc": "43-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Define the shared verification step\n2. Assign each manager a local layout review\n3. Check compliance weekly",
+          "src": {
+            "id": "lane",
+            "loc": "43-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Area and Regional Management",
+          "q": "Match each term to its meaning.",
+          "explain": "Regional standard — Shared requirement across locations.\n\nLocal discretion — Choice left to each shop.\n\nAccountability — Responsibility for an outcome.",
+          "src": {
+            "id": "lane",
+            "loc": "43-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Regional standard",
+              "Shared requirement across locations"
+            ],
+            [
+              "Local discretion",
+              "Choice left to each shop"
+            ],
+            [
+              "Accountability",
+              "Responsibility for an outcome"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Area and Regional Management",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Local discretion — Choice left to each shop.",
+          "src": {
+            "id": "lane",
+            "loc": "43-1 · Terms"
+          },
+          "text": "Choosing a suitable desk within agreed rules is an example of ___.",
+          "chips": [
+            "Regional standard",
+            "Local discretion",
+            "Accountability"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Area and Regional Management",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Define the shared verification step → Assign each manager a local layout review → Check compliance weekly",
+          "src": {
+            "id": "lane",
+            "loc": "43-1 · Action plan"
+          },
+          "lines": [
+            "Define the shared verification step",
+            "Assign each manager a local layout review",
+            "Check compliance weekly"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Area and Regional Management",
+          "q": "Which instruction fits all three sites?",
+          "explain": "Verification protects every customer. A fixed desk position may create access problems in a different layout.",
+          "src": {
+            "id": "lane",
+            "loc": "43-1 · Shift brief"
+          },
+          "options": [
+            "Install every desk at the entrance",
+            "Use the same verification rule and approve a suitable desk locally",
+            "Let each site decide whether to verify"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Area and Regional Management",
+          "q": "Local flexibility can coexist with one shared service measure.",
+          "explain": "All branches can measure verified readiness even with different layouts.",
+          "src": {
+            "id": "lane",
+            "loc": "43-1 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Area and Regional Management",
+          "q": "Brief the managers.",
+          "explain": "Verify each order before sending a notice. Each manager should approve a safe local collection point. We’ll check readiness each week.",
+          "src": {
+            "id": "lane",
+            "loc": "43-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Standard",
+            "Local action",
+            "Review"
+          ],
+          "model": "Verify each order before sending a notice. Each manager should approve a safe local collection point. We’ll check readiness each week."
+        }
+      ]
+    },
+    {
+      "id": "43-2",
+      "title": "Multi-Store Performance Analysis",
+      "goal": "Calculate the chain rate without giving small stores extra weight.",
+      "summary": [
+        "145 ÷ 170 is about 85.3%. Averaging 90%, 90% and 50% gives 76.7%, which weights each store equally.",
+        "Hill missed 20 − 10 and Central missed 100 − 90. Their volumes differ sharply.",
+        "We prepared 145 of 170 orders on time, or 85.3%. Hill met only half its deadlines. Let’s investigate the handoff there."
+      ],
+      "cards": [
+        {
+          "say": "Numerator — Count above the fraction bar.\n\nDenominator — Total eligible count below it.\n\nWeighted rate — Combined rate reflecting group sizes.",
+          "src": {
+            "id": "lane",
+            "loc": "43-2 · Terms"
+          }
+        },
+        {
+          "say": "Central prepared 90 of 100 orders on time, Riverside 45 of 50 and Hill 10 of 20. All use the same definition and week. To describe the experience of a randomly chosen order, sum the timely counts and divide by all orders. Round to one decimal place.",
+          "src": {
+            "id": "lane",
+            "loc": "43-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Add timely orders\n2. Add eligible orders\n3. Divide the two totals and round",
+          "src": {
+            "id": "lane",
+            "loc": "43-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Multi-Store Performance Analysis",
+          "q": "Match each term to its meaning.",
+          "explain": "Numerator — Count above the fraction bar.\n\nDenominator — Total eligible count below it.\n\nWeighted rate — Combined rate reflecting group sizes.",
+          "src": {
+            "id": "lane",
+            "loc": "43-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Numerator",
+              "Count above the fraction bar"
+            ],
+            [
+              "Denominator",
+              "Total eligible count below it"
+            ],
+            [
+              "Weighted rate",
+              "Combined rate reflecting group sizes"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Multi-Store Performance Analysis",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Denominator — Total eligible count below it.",
+          "src": {
+            "id": "lane",
+            "loc": "43-2 · Terms"
+          },
+          "text": "The 170 eligible orders are the ___.",
+          "chips": [
+            "Numerator",
+            "Denominator",
+            "Weighted rate"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Multi-Store Performance Analysis",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Add timely orders → Add eligible orders → Divide the two totals and round",
+          "src": {
+            "id": "lane",
+            "loc": "43-2 · Action plan"
+          },
+          "lines": [
+            "Add timely orders",
+            "Add eligible orders",
+            "Divide the two totals and round"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Multi-Store Performance Analysis",
+          "q": "What was the chain’s on-time rate per order?",
+          "explain": "145 ÷ 170 is about 85.3%. Averaging 90%, 90% and 50% gives 76.7%, which weights each store equally.",
+          "src": {
+            "id": "lane",
+            "loc": "43-2 · Shift brief"
+          },
+          "options": [
+            "76.7%",
+            "85.3%",
+            "90.0%"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Multi-Store Performance Analysis",
+          "q": "Hill alone had ten late orders, the same number as Central.",
+          "explain": "Hill missed 20 − 10 and Central missed 100 − 90. Their volumes differ sharply.",
+          "src": {
+            "id": "lane",
+            "loc": "43-2 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Multi-Store Performance Analysis",
+          "q": "Report the chain result and a priority.",
+          "explain": "We prepared 145 of 170 orders on time, or 85.3%. Hill met only half its deadlines. Let’s investigate the handoff there.",
+          "src": {
+            "id": "lane",
+            "loc": "43-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Totals",
+            "Rate",
+            "Priority"
+          ],
+          "model": "We prepared 145 of 170 orders on time, or 85.3%. Hill met only half its deadlines. Let’s investigate the handoff there."
+        }
+      ]
+    },
+    {
+      "id": "43-3",
+      "title": "Strategic Leadership",
+      "goal": "Choose a regional action and set a review rule.",
+      "summary": [
+        "90% of 170 requires 153 timely orders. With 135 elsewhere Hill needs 18 of 20, eight more than its current ten.",
+        "Seven exceeds the five-minute limit. Review the staffing trade-off before expanding.",
+        "Test a dedicated picker at Hill for one week. Aim for 18 of 20 on time and waits no longer than five minutes. Lina will review both on Friday."
+      ],
+      "cards": [
+        {
+          "say": "Pilot — Small trial before wider adoption.\n\nSuccess criterion — Condition for judging a result.\n\nDecision owner — Person responsible for the next decision.",
+          "src": {
+            "id": "lane",
+            "loc": "43-3 · Terms"
+          }
+        },
+        {
+          "say": "The chain wants at least 90% on time. Central and Riverside together delivered 135 of 150. Hill delivered 10 of 20. Hold volumes and other sites fixed for this scenario. Hill can test a dedicated picker for one week. Keep walk-in waits at five minutes or less. Lina reviews both results on Friday.",
+          "src": {
+            "id": "lane",
+            "loc": "43-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Calculate the chain target in orders\n2. Set Hill’s required improvement\n3. Assign the trial and review both outcomes",
+          "src": {
+            "id": "lane",
+            "loc": "43-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Strategic Leadership",
+          "q": "Match each term to its meaning.",
+          "explain": "Pilot — Small trial before wider adoption.\n\nSuccess criterion — Condition for judging a result.\n\nDecision owner — Person responsible for the next decision.",
+          "src": {
+            "id": "lane",
+            "loc": "43-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Pilot",
+              "Small trial before wider adoption"
+            ],
+            [
+              "Success criterion",
+              "Condition for judging a result"
+            ],
+            [
+              "Decision owner",
+              "Person responsible for the next decision"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Strategic Leadership",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Decision owner — Person responsible for the next decision.",
+          "src": {
+            "id": "lane",
+            "loc": "43-3 · Terms"
+          },
+          "text": "Lina makes the expansion decision, so she is the ___.",
+          "chips": [
+            "Pilot",
+            "Success criterion",
+            "Decision owner"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Strategic Leadership",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Calculate the chain target in orders → Set Hill’s required improvement → Assign the trial and review both outcomes",
+          "src": {
+            "id": "lane",
+            "loc": "43-3 · Action plan"
+          },
+          "lines": [
+            "Calculate the chain target in orders",
+            "Set Hill’s required improvement",
+            "Assign the trial and review both outcomes"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Strategic Leadership",
+          "q": "How many more Hill orders must be timely to reach 90% chain-wide?",
+          "explain": "90% of 170 requires 153 timely orders. With 135 elsewhere Hill needs 18 of 20, eight more than its current ten.",
+          "src": {
+            "id": "lane",
+            "loc": "43-3 · Shift brief"
+          },
+          "options": [
+            "Eight",
+            "Five",
+            "Ten"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Strategic Leadership",
+          "q": "Meeting the pickup target alone is enough to expand if walk-in waits reach seven minutes.",
+          "explain": "Seven exceeds the five-minute limit. Review the staffing trade-off before expanding.",
+          "src": {
+            "id": "lane",
+            "loc": "43-3 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Strategic Leadership",
+          "q": "Present your regional plan.",
+          "explain": "Test a dedicated picker at Hill for one week. Aim for 18 of 20 on time and waits no longer than five minutes. Lina will review both on Friday.",
+          "src": {
+            "id": "lane",
+            "loc": "43-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Action",
+            "Targets",
+            "Owner"
+          ],
+          "model": "Test a dedicated picker at Hill for one week. Aim for 18 of 20 on time and waits no longer than five minutes. Lina will review both on Friday."
+        }
+      ]
+    }
+  ]
+}

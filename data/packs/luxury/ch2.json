@@ -1,0 +1,411 @@
+{
+  "id": 2,
+  "title": "Luxury Customer Psychology",
+  "lessons": [
+    {
+      "id": "31-1",
+      "title": "Luxury Purchase Motivations",
+      "goal": "Discover the reason behind a purchase.",
+      "summary": [
+        "The garden memory and preference for subtle designs both point to the botanical print.",
+        "Here the shared memory matters more to Sol than visible branding.",
+        "You mentioned the blue garden and her love of quiet patterns. Shall we start with this botanical scarf?"
+      ],
+      "cards": [
+        {
+          "say": "Occasion — Event connected to a purchase.\n\nMotivation — Reason someone wants to buy.\n\nAssumption — Belief not yet checked.",
+          "src": {
+            "id": "lane",
+            "loc": "31-1 · Terms"
+          }
+        },
+        {
+          "say": "Sol wants a scarf for a sister starting a new job. A bold house print is popular. Sol says their sister avoids visible logos and loves a blue garden they visited together. Lina asks which memory Sol wants the gift to carry.",
+          "src": {
+            "id": "lane",
+            "loc": "31-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Ask about the recipient\n2. Listen for the personal meaning\n3. Offer a relevant comparison",
+          "src": {
+            "id": "lane",
+            "loc": "31-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Luxury Purchase Motivations",
+          "q": "Match each term to its meaning.",
+          "explain": "Occasion — Event connected to a purchase.\n\nMotivation — Reason someone wants to buy.\n\nAssumption — Belief not yet checked.",
+          "src": {
+            "id": "lane",
+            "loc": "31-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Occasion",
+              "Event connected to a purchase"
+            ],
+            [
+              "Motivation",
+              "Reason someone wants to buy"
+            ],
+            [
+              "Assumption",
+              "Belief not yet checked"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Luxury Purchase Motivations",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Occasion — Event connected to a purchase.",
+          "src": {
+            "id": "lane",
+            "loc": "31-1 · Terms"
+          },
+          "text": "The new job is the ___ for this gift.",
+          "chips": [
+            "Occasion",
+            "Motivation",
+            "Assumption"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Luxury Purchase Motivations",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Ask about the recipient → Listen for the personal meaning → Offer a relevant comparison",
+          "src": {
+            "id": "lane",
+            "loc": "31-1 · Action plan"
+          },
+          "lines": [
+            "Ask about the recipient",
+            "Listen for the personal meaning",
+            "Offer a relevant comparison"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Luxury Purchase Motivations",
+          "q": "What should Lina show first?",
+          "explain": "The garden memory and preference for subtle designs both point to the botanical print.",
+          "src": {
+            "id": "lane",
+            "loc": "31-1 · Shift brief"
+          },
+          "options": [
+            "The largest logo in stock",
+            "The most expensive scarf regardless of design",
+            "A subtle blue botanical print"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Luxury Purchase Motivations",
+          "q": "Buying a luxury gift always signals a desire for public recognition.",
+          "explain": "Here the shared memory matters more to Sol than visible branding.",
+          "src": {
+            "id": "lane",
+            "loc": "31-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Luxury Purchase Motivations",
+          "q": "Recommend a starting point.",
+          "explain": "You mentioned the blue garden and her love of quiet patterns. Shall we start with this botanical scarf?",
+          "src": {
+            "id": "lane",
+            "loc": "31-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Memory",
+            "Preference",
+            "Invitation"
+          ],
+          "model": "You mentioned the blue garden and her love of quiet patterns. Shall we start with this botanical scarf?"
+        }
+      ]
+    },
+    {
+      "id": "31-2",
+      "title": "Customer Expectations",
+      "goal": "Set expectations before accepting a request.",
+      "summary": [
+        "The lettering takes an hour longer than Sol has. The blank card leaves time to write.",
+        "No faster service has been confirmed.",
+        "Lettering takes three hours. We can wrap the scarf and prepare a blank card in 15 minutes. Would you like to write it here?"
+      ],
+      "cards": [
+        {
+          "say": "Deadline — Latest acceptable time.\n\nLead time — Time required to complete work.\n\nFallback — Alternative if the first plan fails.",
+          "src": {
+            "id": "lane",
+            "loc": "31-2 · Terms"
+          }
+        },
+        {
+          "say": "Sol leaves in two hours. Hand lettering a gift card takes three hours from approval. A blank card and standard wrap are ready in 15 minutes. Sol would enjoy writing a personal message if lettering is impossible.",
+          "src": {
+            "id": "lane",
+            "loc": "31-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Confirm departure time\n2. Compare the two preparation times\n3. Ask which workable option Sol prefers",
+          "src": {
+            "id": "lane",
+            "loc": "31-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Customer Expectations",
+          "q": "Match each term to its meaning.",
+          "explain": "Deadline — Latest acceptable time.\n\nLead time — Time required to complete work.\n\nFallback — Alternative if the first plan fails.",
+          "src": {
+            "id": "lane",
+            "loc": "31-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Deadline",
+              "Latest acceptable time"
+            ],
+            [
+              "Lead time",
+              "Time required to complete work"
+            ],
+            [
+              "Fallback",
+              "Alternative if the first plan fails"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Customer Expectations",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Fallback — Alternative if the first plan fails.",
+          "src": {
+            "id": "lane",
+            "loc": "31-2 · Terms"
+          },
+          "text": "The blank card serves as a ___.",
+          "chips": [
+            "Deadline",
+            "Lead time",
+            "Fallback"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Customer Expectations",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Confirm departure time → Compare the two preparation times → Ask which workable option Sol prefers",
+          "src": {
+            "id": "lane",
+            "loc": "31-2 · Action plan"
+          },
+          "lines": [
+            "Confirm departure time",
+            "Compare the two preparation times",
+            "Ask which workable option Sol prefers"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Customer Expectations",
+          "q": "What can be delivered before departure?",
+          "explain": "The lettering takes an hour longer than Sol has. The blank card leaves time to write.",
+          "src": {
+            "id": "lane",
+            "loc": "31-2 · Shift brief"
+          },
+          "options": [
+            "Standard wrap with a blank card",
+            "The three-hour lettering service",
+            "Both options in one hour"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Customer Expectations",
+          "q": "A premium fee automatically shortens the stated preparation time.",
+          "explain": "No faster service has been confirmed.",
+          "src": {
+            "id": "lane",
+            "loc": "31-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Customer Expectations",
+          "q": "Set a realistic expectation.",
+          "explain": "Lettering takes three hours. We can wrap the scarf and prepare a blank card in 15 minutes. Would you like to write it here?",
+          "src": {
+            "id": "lane",
+            "loc": "31-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Limit",
+            "Alternative",
+            "Choice"
+          ],
+          "model": "Lettering takes three hours. We can wrap the scarf and prepare a blank card in 15 minutes. Would you like to write it here?"
+        }
+      ]
+    },
+    {
+      "id": "31-3",
+      "title": "Emotional Value",
+      "goal": "Support a meaningful moment without pressure.",
+      "summary": [
+        "Sol can complete the gesture without disclosing the message or appearing in a photo.",
+        "The personal message is unnecessary for the transaction.",
+        "I’ll leave the box open at this quiet desk. Take your time with the note and let me know if you need ribbon."
+      ],
+      "cards": [
+        {
+          "say": "Emotional value — Meaning an item holds for someone.\n\nRitual — Small act marking an occasion.\n\nDiscretion — Care in protecting private matters.",
+          "src": {
+            "id": "lane",
+            "loc": "31-3 · Terms"
+          }
+        },
+        {
+          "say": "Sol wants to tuck a private note inside the gift. The boutique offers a public gift photo, but Sol declines. A quiet writing desk is free. The team can leave the box open until Sol seals it.",
+          "src": {
+            "id": "lane",
+            "loc": "31-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Acknowledge the preference\n2. Offer the quiet desk\n3. Let Sol finish the gift privately",
+          "src": {
+            "id": "lane",
+            "loc": "31-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Emotional Value",
+          "q": "Match each term to its meaning.",
+          "explain": "Emotional value — Meaning an item holds for someone.\n\nRitual — Small act marking an occasion.\n\nDiscretion — Care in protecting private matters.",
+          "src": {
+            "id": "lane",
+            "loc": "31-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Emotional value",
+              "Meaning an item holds for someone"
+            ],
+            [
+              "Ritual",
+              "Small act marking an occasion"
+            ],
+            [
+              "Discretion",
+              "Care in protecting private matters"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Emotional Value",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Discretion — Care in protecting private matters.",
+          "src": {
+            "id": "lane",
+            "loc": "31-3 · Terms"
+          },
+          "text": "Keeping the note private shows ___.",
+          "chips": [
+            "Emotional value",
+            "Ritual",
+            "Discretion"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Emotional Value",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Acknowledge the preference → Offer the quiet desk → Let Sol finish the gift privately",
+          "src": {
+            "id": "lane",
+            "loc": "31-3 · Action plan"
+          },
+          "lines": [
+            "Acknowledge the preference",
+            "Offer the quiet desk",
+            "Let Sol finish the gift privately"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Emotional Value",
+          "q": "Which action best supports the occasion?",
+          "explain": "Sol can complete the gesture without disclosing the message or appearing in a photo.",
+          "src": {
+            "id": "lane",
+            "loc": "31-3 · Shift brief"
+          },
+          "options": [
+            "Leave the box open for Sol to add the note",
+            "Read the note to check spelling",
+            "Take a team photo anyway"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Emotional Value",
+          "q": "The team needs a copy of the note for future service.",
+          "explain": "The personal message is unnecessary for the transaction.",
+          "src": {
+            "id": "lane",
+            "loc": "31-3 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Emotional Value",
+          "q": "Offer help without intruding.",
+          "explain": "I’ll leave the box open at this quiet desk. Take your time with the note and let me know if you need ribbon.",
+          "src": {
+            "id": "lane",
+            "loc": "31-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Privacy",
+            "Choice",
+            "Help"
+          ],
+          "model": "I’ll leave the box open at this quiet desk. Take your time with the note and let me know if you need ribbon."
+        }
+      ]
+    }
+  ]
+}

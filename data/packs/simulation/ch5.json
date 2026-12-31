@@ -1,0 +1,411 @@
+{
+  "id": 5,
+  "title": "Final Management Challenge",
+  "lessons": [
+    {
+      "id": "48-1",
+      "title": "Retail Business Diagnosis",
+      "goal": "Reconstruct a shift result from a stock and sales report.",
+      "summary": [
+        "18 sales bring $900. Subtract $360 product cost and $300 expenses. Two pieces remain in stock.",
+        "Staff could still handle only 18 sales.",
+        "Capacity limited us to 18 sales. We earned $240 and have two units left. Review staffing before ordering more."
+      ],
+      "cards": [
+        {
+          "say": "Demand — Units shoppers request.\n\nFulfilled sales — Units actually supplied.\n\nOperating profit — Revenue less sold product cost and operating expenses here.",
+          "src": {
+            "id": "lane",
+            "loc": "48-1 · Terms"
+          }
+        },
+        {
+          "say": "Harbor Hall’s challenge counter starts with 20 pieces costing $20 each. Customers request 24. Staff can serve 18 and no replenishment arrives. Each sale earns $50 revenue. Shift expenses are $300. Sales are limited by the smallest of demand, stock and capacity. Expense only sold units in this model.",
+          "src": {
+            "id": "lane",
+            "loc": "48-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Find the limiting quantity\n2. Calculate sales revenue and remaining stock\n3. Subtract sold product cost and shift expenses",
+          "src": {
+            "id": "lane",
+            "loc": "48-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Retail Business Diagnosis",
+          "q": "Match each term to its meaning.",
+          "explain": "Demand — Units shoppers request.\n\nFulfilled sales — Units actually supplied.\n\nOperating profit — Revenue less sold product cost and operating expenses here.",
+          "src": {
+            "id": "lane",
+            "loc": "48-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Demand",
+              "Units shoppers request"
+            ],
+            [
+              "Fulfilled sales",
+              "Units actually supplied"
+            ],
+            [
+              "Operating profit",
+              "Revenue less sold product cost and operating expenses here"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Retail Business Diagnosis",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Demand — Units shoppers request.",
+          "src": {
+            "id": "lane",
+            "loc": "48-1 · Terms"
+          },
+          "text": "The 24 units requested represent ___.",
+          "chips": [
+            "Demand",
+            "Fulfilled sales",
+            "Operating profit"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Retail Business Diagnosis",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Find the limiting quantity → Calculate sales revenue and remaining stock → Subtract sold product cost and shift expenses",
+          "src": {
+            "id": "lane",
+            "loc": "48-1 · Action plan"
+          },
+          "lines": [
+            "Find the limiting quantity",
+            "Calculate sales revenue and remaining stock",
+            "Subtract sold product cost and shift expenses"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Retail Business Diagnosis",
+          "q": "What is the closing position?",
+          "explain": "18 sales bring $900. Subtract $360 product cost and $300 expenses. Two pieces remain in stock.",
+          "src": {
+            "id": "lane",
+            "loc": "48-1 · Shift brief"
+          },
+          "options": [
+            "Zero left and $300 profit",
+            "Two left and $600 profit",
+            "Two left and $240 profit"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Retail Business Diagnosis",
+          "q": "Buying more stock alone would solve this shift’s capacity problem.",
+          "explain": "Staff could still handle only 18 sales.",
+          "src": {
+            "id": "lane",
+            "loc": "48-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Retail Business Diagnosis",
+          "q": "Diagnose the constraint.",
+          "explain": "Capacity limited us to 18 sales. We earned $240 and have two units left. Review staffing before ordering more.",
+          "src": {
+            "id": "lane",
+            "loc": "48-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Limit",
+            "Profit",
+            "Stock"
+          ],
+          "model": "Capacity limited us to 18 sales. We earned $240 and have two units left. Review staffing before ordering more."
+        }
+      ]
+    },
+    {
+      "id": "48-2",
+      "title": "Strategic Improvement Planning",
+      "goal": "Choose an improvement with enough stock to support it.",
+      "summary": [
+        "Six extra sales add $180. Deduct $90 for help and $30 for transfer. Total profit becomes $300.",
+        "Stock limits sales to 20. Two extra sales add $60 against a $90 fee, reducing profit by $30.",
+        "Pair the helper with four extra pieces. At 24 sales we gain $60 after both fees. Confirm demand before committing."
+      ],
+      "cards": [
+        {
+          "say": "Bottleneck — Factor limiting output.\n\nIncremental profit — Change in profit from a decision.\n\nScenario — Set of assumed conditions.",
+          "src": {
+            "id": "lane",
+            "loc": "48-2 · Terms"
+          }
+        },
+        {
+          "say": "Replay the previous shift from 20 opening units. Demand stays at 24. A helper costs $90 and raises capacity from 18 to 24. Each sale contributes $30. A transfer can add four units for a $30 fee, with the same $20 product cost already included in contribution. Compare against the original $240 profit.",
+          "src": {
+            "id": "lane",
+            "loc": "48-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Check sales with help alone\n2. Add transfer capacity and costs\n3. Compare each change with the original result",
+          "src": {
+            "id": "lane",
+            "loc": "48-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Strategic Improvement Planning",
+          "q": "Match each term to its meaning.",
+          "explain": "Bottleneck — Factor limiting output.\n\nIncremental profit — Change in profit from a decision.\n\nScenario — Set of assumed conditions.",
+          "src": {
+            "id": "lane",
+            "loc": "48-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Bottleneck",
+              "Factor limiting output"
+            ],
+            [
+              "Incremental profit",
+              "Change in profit from a decision"
+            ],
+            [
+              "Scenario",
+              "Set of assumed conditions"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Strategic Improvement Planning",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Bottleneck — Factor limiting output.",
+          "src": {
+            "id": "lane",
+            "loc": "48-2 · Terms"
+          },
+          "text": "After adding staff alone, stock becomes the ___.",
+          "chips": [
+            "Bottleneck",
+            "Incremental profit",
+            "Scenario"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Strategic Improvement Planning",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Check sales with help alone → Add transfer capacity and costs → Compare each change with the original result",
+          "src": {
+            "id": "lane",
+            "loc": "48-2 · Action plan"
+          },
+          "lines": [
+            "Check sales with help alone",
+            "Add transfer capacity and costs",
+            "Compare each change with the original result"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Strategic Improvement Planning",
+          "q": "What does the combined plan earn above the original shift?",
+          "explain": "Six extra sales add $180. Deduct $90 for help and $30 for transfer. Total profit becomes $300.",
+          "src": {
+            "id": "lane",
+            "loc": "48-2 · Shift brief"
+          },
+          "options": [
+            "$180 more",
+            "$30 less",
+            "$60 more"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Strategic Improvement Planning",
+          "q": "The helper alone would increase profit.",
+          "explain": "Stock limits sales to 20. Two extra sales add $60 against a $90 fee, reducing profit by $30.",
+          "src": {
+            "id": "lane",
+            "loc": "48-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Strategic Improvement Planning",
+          "q": "Propose an improvement.",
+          "explain": "Pair the helper with four extra pieces. At 24 sales we gain $60 after both fees. Confirm demand before committing.",
+          "src": {
+            "id": "lane",
+            "loc": "48-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Plan",
+            "Gain",
+            "Risk"
+          ],
+          "model": "Pair the helper with four extra pieces. At 24 sales we gain $60 after both fees. Confirm demand before committing."
+        }
+      ]
+    },
+    {
+      "id": "48-3",
+      "title": "Final Management Assessment",
+      "goal": "Defend a final decision across profit, service and team health.",
+      "summary": [
+        "A misses team health by seven points. B clears all three thresholds despite earning less.",
+        "The final assessment includes guest satisfaction and team health as separate requirements.",
+        "I choose B. It clears $600 profit and both scores exceed 75. For A I would protect breaks and reassess staffing before the next rush."
+      ],
+      "cards": [
+        {
+          "say": "Target — Required result.\n\nTrade-off — Benefit sacrificed for another aim.\n\nDebrief — Review after a decision.",
+          "src": {
+            "id": "lane",
+            "loc": "48-3 · Terms"
+          }
+        },
+        {
+          "say": "Use the five-shift challenge on the course home screen. Aim for at least $600 profit and scores of at least 75 for guests and team. Practice report A shows $720, 80 and 68. Report B shows $620, 76 and 78. All three targets matter. Your own results will depend on your decisions.",
+          "src": {
+            "id": "lane",
+            "loc": "48-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Check profit against target\n2. Check both people scores\n3. Name one decision to change on replay",
+          "src": {
+            "id": "lane",
+            "loc": "48-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Final Management Assessment",
+          "q": "Match each term to its meaning.",
+          "explain": "Target — Required result.\n\nTrade-off — Benefit sacrificed for another aim.\n\nDebrief — Review after a decision.",
+          "src": {
+            "id": "lane",
+            "loc": "48-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Target",
+              "Required result"
+            ],
+            [
+              "Trade-off",
+              "Benefit sacrificed for another aim"
+            ],
+            [
+              "Debrief",
+              "Review after a decision"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Final Management Assessment",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Debrief — Review after a decision.",
+          "src": {
+            "id": "lane",
+            "loc": "48-3 · Terms"
+          },
+          "text": "Reviewing results with the team after closing is a ___.",
+          "chips": [
+            "Target",
+            "Trade-off",
+            "Debrief"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Final Management Assessment",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Check profit against target → Check both people scores → Name one decision to change on replay",
+          "src": {
+            "id": "lane",
+            "loc": "48-3 · Action plan"
+          },
+          "lines": [
+            "Check profit against target",
+            "Check both people scores",
+            "Name one decision to change on replay"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Final Management Assessment",
+          "q": "Which practice report meets all three targets?",
+          "explain": "A misses team health by seven points. B clears all three thresholds despite earning less.",
+          "src": {
+            "id": "lane",
+            "loc": "48-3 · Shift brief"
+          },
+          "options": [
+            "B only",
+            "A only",
+            "Both"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Final Management Assessment",
+          "q": "A strong profit alone guarantees success in this challenge.",
+          "explain": "The final assessment includes guest satisfaction and team health as separate requirements.",
+          "src": {
+            "id": "lane",
+            "loc": "48-3 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Final Management Assessment",
+          "q": "Give your final recommendation using the sample reports.",
+          "explain": "I choose B. It clears $600 profit and both scores exceed 75. For A I would protect breaks and reassess staffing before the next rush.",
+          "src": {
+            "id": "lane",
+            "loc": "48-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Decision",
+            "Evidence",
+            "Improvement"
+          ],
+          "model": "I choose B. It clears $600 profit and both scores exceed 75. For A I would protect breaks and reassess staffing before the next rush."
+        }
+      ]
+    }
+  ]
+}

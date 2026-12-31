@@ -1,0 +1,411 @@
+{
+  "id": 1,
+  "title": "Store Manager Responsibilities",
+  "lessons": [
+    {
+      "id": "16-1",
+      "title": "Roles and Responsibilities",
+      "goal": "Assign a refund decision to the right person.",
+      "summary": [
+        "The full $80 exceeds Lina’s $50 limit. Splitting one return bypasses the rule.",
+        "System access and decision rights can differ.",
+        "I checked your receipt. For an $80 return I need my manager’s approval. I’ll call them now."
+      ],
+      "cards": [
+        {
+          "say": "Authority — Permission to decide.\n\nLimit — Maximum permitted amount.\n\nEscalation — Referral to someone with more authority.",
+          "src": {
+            "id": "lane",
+            "loc": "16-1 · Terms"
+          }
+        },
+        {
+          "say": "At Thread Lane, a fictional store, Lina can approve refunds up to $50. A shopper returns an $80 coat with a receipt. Only the manager can approve this amount. The till still lets Lina enter $80.",
+          "src": {
+            "id": "lane",
+            "loc": "16-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Verify the receipt\n2. Compare $80 with the limit\n3. Call the manager",
+          "src": {
+            "id": "lane",
+            "loc": "16-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Roles and Responsibilities",
+          "q": "Match each term to its meaning.",
+          "explain": "Authority — Permission to decide.\n\nLimit — Maximum permitted amount.\n\nEscalation — Referral to someone with more authority.",
+          "src": {
+            "id": "lane",
+            "loc": "16-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Authority",
+              "Permission to decide"
+            ],
+            [
+              "Limit",
+              "Maximum permitted amount"
+            ],
+            [
+              "Escalation",
+              "Referral to someone with more authority"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Roles and Responsibilities",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Escalation — Referral to someone with more authority.",
+          "src": {
+            "id": "lane",
+            "loc": "16-1 · Terms"
+          },
+          "text": "Calling the manager about an exception is an ___.",
+          "chips": [
+            "Authority",
+            "Limit",
+            "Escalation"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Roles and Responsibilities",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Verify the receipt → Compare $80 with the limit → Call the manager",
+          "src": {
+            "id": "lane",
+            "loc": "16-1 · Action plan"
+          },
+          "lines": [
+            "Verify the receipt",
+            "Compare $80 with the limit",
+            "Call the manager"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Roles and Responsibilities",
+          "q": "Who should approve this return?",
+          "explain": "The full $80 exceeds Lina’s $50 limit. Splitting one return bypasses the rule.",
+          "src": {
+            "id": "lane",
+            "loc": "16-1 · Shift brief"
+          },
+          "options": [
+            "The manager",
+            "Lina at the till",
+            "Two assistants splitting the refund"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Roles and Responsibilities",
+          "q": "A working refund button gives Lina permission.",
+          "explain": "System access and decision rights can differ.",
+          "src": {
+            "id": "lane",
+            "loc": "16-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Roles and Responsibilities",
+          "q": "Explain the wait to the shopper.",
+          "explain": "I checked your receipt. For an $80 return I need my manager’s approval. I’ll call them now.",
+          "src": {
+            "id": "lane",
+            "loc": "16-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Receipt",
+            "Amount",
+            "Next step"
+          ],
+          "model": "I checked your receipt. For an $80 return I need my manager’s approval. I’ll call them now."
+        }
+      ]
+    },
+    {
+      "id": "16-2",
+      "title": "Daily Management Routines",
+      "goal": "Get a shop ready to open.",
+      "summary": [
+        "A note cannot protect shoppers from an unstable fixture. Isolate the area under store procedure.",
+        "Lina must verify readiness before entry.",
+        "The rail passed our check. Jo takes the entrance and I’ll handle the till. Report any movement immediately."
+      ],
+      "cards": [
+        {
+          "say": "Opening check — Pre-entry readiness review.\n\nHuddle — Brief team meeting.\n\nHandover — Transfer of unfinished work.",
+          "src": {
+            "id": "lane",
+            "loc": "16-2 · Terms"
+          }
+        },
+        {
+          "say": "The closing team left a note about a loose rail. At 8:45 the supervisor confirms it was repaired. Lina checks the area before gathering staff to assign stations. Doors open at nine only after clearance.",
+          "src": {
+            "id": "lane",
+            "loc": "16-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Read the overnight note\n2. Verify the repair on site\n3. Brief the team",
+          "src": {
+            "id": "lane",
+            "loc": "16-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Daily Management Routines",
+          "q": "Match each term to its meaning.",
+          "explain": "Opening check — Pre-entry readiness review.\n\nHuddle — Brief team meeting.\n\nHandover — Transfer of unfinished work.",
+          "src": {
+            "id": "lane",
+            "loc": "16-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Opening check",
+              "Pre-entry readiness review"
+            ],
+            [
+              "Huddle",
+              "Brief team meeting"
+            ],
+            [
+              "Handover",
+              "Transfer of unfinished work"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Daily Management Routines",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Huddle — Brief team meeting.",
+          "src": {
+            "id": "lane",
+            "loc": "16-2 · Terms"
+          },
+          "text": "A two-minute discussion of opening roles is a ___.",
+          "chips": [
+            "Opening check",
+            "Huddle",
+            "Handover"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Daily Management Routines",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Read the overnight note → Verify the repair on site → Brief the team",
+          "src": {
+            "id": "lane",
+            "loc": "16-2 · Action plan"
+          },
+          "lines": [
+            "Read the overnight note",
+            "Verify the repair on site",
+            "Brief the team"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Daily Management Routines",
+          "q": "What should Lina do if the rail is still unstable?",
+          "explain": "A note cannot protect shoppers from an unstable fixture. Isolate the area under store procedure.",
+          "src": {
+            "id": "lane",
+            "loc": "16-2 · Shift brief"
+          },
+          "options": [
+            "Cover it with coats",
+            "Keep people away and notify the supervisor",
+            "Leave the note for tonight"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Daily Management Routines",
+          "q": "A signed repair note replaces the floor check.",
+          "explain": "Lina must verify readiness before entry.",
+          "src": {
+            "id": "lane",
+            "loc": "16-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Daily Management Routines",
+          "q": "Brief the opening team.",
+          "explain": "The rail passed our check. Jo takes the entrance and I’ll handle the till. Report any movement immediately.",
+          "src": {
+            "id": "lane",
+            "loc": "16-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Check",
+            "Roles",
+            "Report"
+          ],
+          "model": "The rail passed our check. Jo takes the entrance and I’ll handle the till. Report any movement immediately."
+        }
+      ]
+    },
+    {
+      "id": "16-3",
+      "title": "Operational Decision-Making",
+      "goal": "Make a reversible decision during a rush.",
+      "summary": [
+        "Pausing folding protects service while retaining floor cover.",
+        "Five is above the four-person trigger.",
+        "Jo, please open till two. Folding can wait. I’ll check the line again in ten minutes."
+      ],
+      "cards": [
+        {
+          "say": "Trigger — Signal to take action.\n\nTrade-off — What one choice sacrifices.\n\nReview point — Time to reassess.",
+          "src": {
+            "id": "lane",
+            "loc": "16-3 · Terms"
+          }
+        },
+        {
+          "say": "Five shoppers are waiting. At four or more, a trained stock assistant may open a second till for ten minutes if the floor stays covered. Jo is trained and the floor is covered. Folding can wait.",
+          "src": {
+            "id": "lane",
+            "loc": "16-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Check queue and cover\n2. Move Jo to the till\n3. Count again in ten minutes",
+          "src": {
+            "id": "lane",
+            "loc": "16-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Operational Decision-Making",
+          "q": "Match each term to its meaning.",
+          "explain": "Trigger — Signal to take action.\n\nTrade-off — What one choice sacrifices.\n\nReview point — Time to reassess.",
+          "src": {
+            "id": "lane",
+            "loc": "16-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Trigger",
+              "Signal to take action"
+            ],
+            [
+              "Trade-off",
+              "What one choice sacrifices"
+            ],
+            [
+              "Review point",
+              "Time to reassess"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Operational Decision-Making",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Review point — Time to reassess.",
+          "src": {
+            "id": "lane",
+            "loc": "16-3 · Terms"
+          },
+          "text": "The scheduled recount at 10:10 is a ___.",
+          "chips": [
+            "Trigger",
+            "Trade-off",
+            "Review point"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Operational Decision-Making",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Check queue and cover → Move Jo to the till → Count again in ten minutes",
+          "src": {
+            "id": "lane",
+            "loc": "16-3 · Action plan"
+          },
+          "lines": [
+            "Check queue and cover",
+            "Move Jo to the till",
+            "Count again in ten minutes"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Operational Decision-Making",
+          "q": "What work should pause?",
+          "explain": "Pausing folding protects service while retaining floor cover.",
+          "src": {
+            "id": "lane",
+            "loc": "16-3 · Shift brief"
+          },
+          "options": [
+            "Folding",
+            "Floor supervision",
+            "Handling payments"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Operational Decision-Making",
+          "q": "A queue of five meets the local threshold.",
+          "explain": "Five is above the four-person trigger.",
+          "src": {
+            "id": "lane",
+            "loc": "16-3 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Operational Decision-Making",
+          "q": "Explain the temporary move.",
+          "explain": "Jo, please open till two. Folding can wait. I’ll check the line again in ten minutes.",
+          "src": {
+            "id": "lane",
+            "loc": "16-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Task",
+            "Trade-off",
+            "Time"
+          ],
+          "model": "Jo, please open till two. Folding can wait. I’ll check the line again in ten minutes."
+        }
+      ]
+    }
+  ]
+}

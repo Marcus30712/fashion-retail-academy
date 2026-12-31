@@ -1,0 +1,411 @@
+{
+  "id": 4,
+  "title": "Retail Crisis Management",
+  "lessons": [
+    {
+      "id": "47-1",
+      "title": "Declining Sales",
+      "goal": "Locate the driver of a sales decline.",
+      "summary": [
+        "Ten fewer transactions at $40 explain $400. Visits and average purchase value stayed fixed.",
+        "Investigate waiting times alongside other possible causes.",
+        "Sales fell $400. Visits and ticket size held steady, but conversion dropped five points. Let’s examine waits and ask about missed purchases."
+      ],
+      "cards": [
+        {
+          "say": "Traffic — Number of visits.\n\nConversion — Purchases divided by visits.\n\nAverage ticket — Sales divided by transactions.",
+          "src": {
+            "id": "lane",
+            "loc": "47-1 · Terms"
+          }
+        },
+        {
+          "say": "Last week 200 visits produced 50 purchases averaging $40. This week 200 visits produced 40 purchases averaging $40. The till log also shows longer queues, but no exit survey has been run. Compare traffic, conversion and ticket separately.",
+          "src": {
+            "id": "lane",
+            "loc": "47-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Compare visit counts\n2. Calculate each conversion rate\n3. Check ticket size and investigate causes",
+          "src": {
+            "id": "lane",
+            "loc": "47-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Declining Sales",
+          "q": "Match each term to its meaning.",
+          "explain": "Traffic — Number of visits.\n\nConversion — Purchases divided by visits.\n\nAverage ticket — Sales divided by transactions.",
+          "src": {
+            "id": "lane",
+            "loc": "47-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Traffic",
+              "Number of visits"
+            ],
+            [
+              "Conversion",
+              "Purchases divided by visits"
+            ],
+            [
+              "Average ticket",
+              "Sales divided by transactions"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Declining Sales",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Average ticket — Sales divided by transactions.",
+          "src": {
+            "id": "lane",
+            "loc": "47-1 · Terms"
+          },
+          "text": "The $40 spent per transaction is the ___.",
+          "chips": [
+            "Traffic",
+            "Conversion",
+            "Average ticket"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Declining Sales",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Compare visit counts → Calculate each conversion rate → Check ticket size and investigate causes",
+          "src": {
+            "id": "lane",
+            "loc": "47-1 · Action plan"
+          },
+          "lines": [
+            "Compare visit counts",
+            "Calculate each conversion rate",
+            "Check ticket size and investigate causes"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Declining Sales",
+          "q": "Which measured change explains the $400 sales gap?",
+          "explain": "Ten fewer transactions at $40 explain $400. Visits and average purchase value stayed fixed.",
+          "src": {
+            "id": "lane",
+            "loc": "47-1 · Shift brief"
+          },
+          "options": [
+            "Traffic fell by 20%",
+            "Conversion fell from 25% to 20%",
+            "Average ticket fell by $10"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Declining Sales",
+          "q": "The numbers prove queues caused every missed purchase.",
+          "explain": "Investigate waiting times alongside other possible causes.",
+          "src": {
+            "id": "lane",
+            "loc": "47-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Declining Sales",
+          "q": "Give a diagnosis without blaming staff.",
+          "explain": "Sales fell $400. Visits and ticket size held steady, but conversion dropped five points. Let’s examine waits and ask about missed purchases.",
+          "src": {
+            "id": "lane",
+            "loc": "47-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Gap",
+            "Driver",
+            "Check"
+          ],
+          "model": "Sales fell $400. Visits and ticket size held steady, but conversion dropped five points. Let’s examine waits and ask about missed purchases."
+        }
+      ]
+    },
+    {
+      "id": "47-2",
+      "title": "Staffing and Inventory Crises",
+      "goal": "Protect minimum coverage during a delivery delay.",
+      "summary": [
+        "Seven units are verified. Ten minus seven leaves three uncertain. Both workers are needed on the floor.",
+        "Late goods may still be delayed or short.",
+        "Both of you stay on the floor. We have seven confirmed units and three unresolved requests. I’ll call the relief lead and check the delivery."
+      ],
+      "cards": [
+        {
+          "say": "Minimum cover — Required people on duty.\n\nShortfall — Amount missing from a requirement.\n\nContingency — Backup plan for disruption.",
+          "src": {
+            "id": "lane",
+            "loc": "47-2 · Terms"
+          }
+        },
+        {
+          "say": "Two trained staff are present and both must remain on the floor during the rush. A delivery of 12 units is late. Only seven are verified for ten requested purchases. An approved relief lead can arrive in 20 minutes. Do not promise unreceived stock.",
+          "src": {
+            "id": "lane",
+            "loc": "47-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Maintain two-person cover\n2. Confirm the stock gap\n3. Request relief and update shoppers",
+          "src": {
+            "id": "lane",
+            "loc": "47-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Staffing and Inventory Crises",
+          "q": "Match each term to its meaning.",
+          "explain": "Minimum cover — Required people on duty.\n\nShortfall — Amount missing from a requirement.\n\nContingency — Backup plan for disruption.",
+          "src": {
+            "id": "lane",
+            "loc": "47-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Minimum cover",
+              "Required people on duty"
+            ],
+            [
+              "Shortfall",
+              "Amount missing from a requirement"
+            ],
+            [
+              "Contingency",
+              "Backup plan for disruption"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Staffing and Inventory Crises",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Shortfall — Amount missing from a requirement.",
+          "src": {
+            "id": "lane",
+            "loc": "47-2 · Terms"
+          },
+          "text": "The three missing units are a ___.",
+          "chips": [
+            "Minimum cover",
+            "Shortfall",
+            "Contingency"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Staffing and Inventory Crises",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Maintain two-person cover → Confirm the stock gap → Request relief and update shoppers",
+          "src": {
+            "id": "lane",
+            "loc": "47-2 · Action plan"
+          },
+          "lines": [
+            "Maintain two-person cover",
+            "Confirm the stock gap",
+            "Request relief and update shoppers"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Staffing and Inventory Crises",
+          "q": "What is safe to offer now?",
+          "explain": "Seven units are verified. Ten minus seven leaves three uncertain. Both workers are needed on the floor.",
+          "src": {
+            "id": "lane",
+            "loc": "47-2 · Shift brief"
+          },
+          "options": [
+            "Ten units with guaranteed immediate pickup",
+            "Seven units and an update on three",
+            "Send one floor worker away while the other covers both roles"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Staffing and Inventory Crises",
+          "q": "A scheduled delivery is the same as verified stock.",
+          "explain": "Late goods may still be delayed or short.",
+          "src": {
+            "id": "lane",
+            "loc": "47-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Staffing and Inventory Crises",
+          "q": "Brief the floor team.",
+          "explain": "Both of you stay on the floor. We have seven confirmed units and three unresolved requests. I’ll call the relief lead and check the delivery.",
+          "src": {
+            "id": "lane",
+            "loc": "47-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Cover",
+            "Gap",
+            "Action"
+          ],
+          "model": "Both of you stay on the floor. We have seven confirmed units and three unresolved requests. I’ll call the relief lead and check the delivery."
+        }
+      ]
+    },
+    {
+      "id": "47-3",
+      "title": "Customer Experience Failures",
+      "goal": "Recover from incorrect pickup messages.",
+      "summary": [
+        "A controlled test checks the failing sequence. An empty line does not demonstrate a repair.",
+        "A private update should refer only to that guest’s order.",
+        "We paused early notices and are checking each order privately. We’ll test the scan sequence before restarting messages."
+      ],
+      "cards": [
+        {
+          "say": "Incident — Event disrupting service.\n\nContainment — Action limiting further harm.\n\nRoot cause — Underlying reason for a failure.",
+          "src": {
+            "id": "lane",
+            "loc": "47-3 · Terms"
+          }
+        },
+        {
+          "say": "The system sent ready notices before the final scan. Six guests have arrived without prepared orders. The authorized lead can pause new notices. Staff can verify orders individually and offer private updates. Resume only after a test order passes the corrected sequence.",
+          "src": {
+            "id": "lane",
+            "loc": "47-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Ask the lead to pause faulty notices\n2. Verify affected orders and update guests\n3. Test the corrected process before restarting",
+          "src": {
+            "id": "lane",
+            "loc": "47-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Customer Experience Failures",
+          "q": "Match each term to its meaning.",
+          "explain": "Incident — Event disrupting service.\n\nContainment — Action limiting further harm.\n\nRoot cause — Underlying reason for a failure.",
+          "src": {
+            "id": "lane",
+            "loc": "47-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Incident",
+              "Event disrupting service"
+            ],
+            [
+              "Containment",
+              "Action limiting further harm"
+            ],
+            [
+              "Root cause",
+              "Underlying reason for a failure"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Customer Experience Failures",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Containment — Action limiting further harm.",
+          "src": {
+            "id": "lane",
+            "loc": "47-3 · Terms"
+          },
+          "text": "Pausing the faulty messages is an example of ___.",
+          "chips": [
+            "Incident",
+            "Containment",
+            "Root cause"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Customer Experience Failures",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Ask the lead to pause faulty notices → Verify affected orders and update guests → Test the corrected process before restarting",
+          "src": {
+            "id": "lane",
+            "loc": "47-3 · Action plan"
+          },
+          "lines": [
+            "Ask the lead to pause faulty notices",
+            "Verify affected orders and update guests",
+            "Test the corrected process before restarting"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Customer Experience Failures",
+          "q": "Which check supports reopening?",
+          "explain": "A controlled test checks the failing sequence. An empty line does not demonstrate a repair.",
+          "src": {
+            "id": "lane",
+            "loc": "47-3 · Shift brief"
+          },
+          "options": [
+            "All guests have left the queue",
+            "A test notice appears only after the final scan",
+            "The team sent a general apology"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Customer Experience Failures",
+          "q": "Each affected guest should receive everyone’s order details.",
+          "explain": "A private update should refer only to that guest’s order.",
+          "src": {
+            "id": "lane",
+            "loc": "47-3 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Customer Experience Failures",
+          "q": "Give a recovery update.",
+          "explain": "We paused early notices and are checking each order privately. We’ll test the scan sequence before restarting messages.",
+          "src": {
+            "id": "lane",
+            "loc": "47-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Pause",
+            "Privacy",
+            "Test"
+          ],
+          "model": "We paused early notices and are checking each order privately. We’ll test the scan sequence before restarting messages."
+        }
+      ]
+    }
+  ]
+}

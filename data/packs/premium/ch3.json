@@ -1,0 +1,411 @@
+{
+  "id": 3,
+  "title": "Premium Pricing Strategy",
+  "lessons": [
+    {
+      "id": "26-1",
+      "title": "Value-Based Pricing",
+      "goal": "Compare value using a realistic wear estimate.",
+      "summary": [
+        "A is $200 ÷ 40. B is $280 ÷ 80. Comparing purchase prices alone omits care.",
+        "The same $280 spread across 40 wears gives $7.",
+        "At 80 wears B costs about $3.50 each time including care. At 40 wears that doubles to $7, so your routine matters."
+      ],
+      "cards": [
+        {
+          "say": "Cost per wear — Total estimated cost divided by expected wears.\n\nUpkeep — Care costs during use.\n\nAssumption — Estimate that could change.",
+          "src": {
+            "id": "lane",
+            "loc": "26-1 · Terms"
+          }
+        },
+        {
+          "say": "Across two years Kim expects to wear jacket A 40 times and jacket B 80 times. A costs $160 plus $40 care. B costs $220 plus $60 care. Divide each combined cost by its own expected wears. Ignore resale. Kim’s $240 cap applies to the purchase today.",
+          "src": {
+            "id": "lane",
+            "loc": "26-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Add care to each price\n2. Divide by expected wears\n3. Check a lower-use scenario",
+          "src": {
+            "id": "lane",
+            "loc": "26-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Value-Based Pricing",
+          "q": "Match each term to its meaning.",
+          "explain": "Cost per wear — Total estimated cost divided by expected wears.\n\nUpkeep — Care costs during use.\n\nAssumption — Estimate that could change.",
+          "src": {
+            "id": "lane",
+            "loc": "26-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Cost per wear",
+              "Total estimated cost divided by expected wears"
+            ],
+            [
+              "Upkeep",
+              "Care costs during use"
+            ],
+            [
+              "Assumption",
+              "Estimate that could change"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Value-Based Pricing",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Assumption — Estimate that could change.",
+          "src": {
+            "id": "lane",
+            "loc": "26-1 · Terms"
+          },
+          "text": "The prediction that B will get 80 wears is an ___.",
+          "chips": [
+            "Cost per wear",
+            "Upkeep",
+            "Assumption"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Value-Based Pricing",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Add care to each price → Divide by expected wears → Check a lower-use scenario",
+          "src": {
+            "id": "lane",
+            "loc": "26-1 · Action plan"
+          },
+          "lines": [
+            "Add care to each price",
+            "Divide by expected wears",
+            "Check a lower-use scenario"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Value-Based Pricing",
+          "q": "Which estimate is correct?",
+          "explain": "A is $200 ÷ 40. B is $280 ÷ 80. Comparing purchase prices alone omits care.",
+          "src": {
+            "id": "lane",
+            "loc": "26-1 · Shift brief"
+          },
+          "options": [
+            "A costs $4 and B costs $2.75 including care",
+            "B costs $7 at 80 wears",
+            "A costs $5 per wear and B costs $3.50"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Value-Based Pricing",
+          "q": "If B is worn only 40 times, its estimated cost rises to $7 per wear.",
+          "explain": "The same $280 spread across 40 wears gives $7.",
+          "src": {
+            "id": "lane",
+            "loc": "26-1 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Value-Based Pricing",
+          "q": "Explain why the result could change.",
+          "explain": "At 80 wears B costs about $3.50 each time including care. At 40 wears that doubles to $7, so your routine matters.",
+          "src": {
+            "id": "lane",
+            "loc": "26-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Estimate",
+            "Care",
+            "Uncertainty"
+          ],
+          "model": "At 80 wears B costs about $3.50 each time including care. At 40 wears that doubles to $7, so your routine matters."
+        }
+      ]
+    },
+    {
+      "id": "26-2",
+      "title": "Price Perception",
+      "goal": "Compare complete prices for the same need.",
+      "summary": [
+        "C totals $230. B totals $220. The lower initial tag can draw attention away from the extra fee.",
+        "At $200 the unaltered C is $20 below B.",
+        "With sleeve work C comes to $230. B includes it at $220, saving $10 if you need the adjustment."
+      ],
+      "cards": [
+        {
+          "say": "Reference price — Number used as a comparison point.\n\nAdd-on — Separately priced extra.\n\nTotal price — Combined amount payable.",
+          "src": {
+            "id": "lane",
+            "loc": "26-2 · Terms"
+          }
+        },
+        {
+          "say": "Kim needs one sleeve adjustment. Jacket C is marked $200 and the required adjustment costs $30. Jacket B is $220 including the same adjustment. Both fit the purchase budget. No other charges apply. The first tag Kim saw was $200.",
+          "src": {
+            "id": "lane",
+            "loc": "26-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Identify the required service\n2. Add each applicable fee\n3. Compare the complete offers",
+          "src": {
+            "id": "lane",
+            "loc": "26-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Price Perception",
+          "q": "Match each term to its meaning.",
+          "explain": "Reference price — Number used as a comparison point.\n\nAdd-on — Separately priced extra.\n\nTotal price — Combined amount payable.",
+          "src": {
+            "id": "lane",
+            "loc": "26-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Reference price",
+              "Number used as a comparison point"
+            ],
+            [
+              "Add-on",
+              "Separately priced extra"
+            ],
+            [
+              "Total price",
+              "Combined amount payable"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Price Perception",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Add-on — Separately priced extra.",
+          "src": {
+            "id": "lane",
+            "loc": "26-2 · Terms"
+          },
+          "text": "The separately billed adjustment on C is an ___.",
+          "chips": [
+            "Reference price",
+            "Add-on",
+            "Total price"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Price Perception",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Identify the required service → Add each applicable fee → Compare the complete offers",
+          "src": {
+            "id": "lane",
+            "loc": "26-2 · Action plan"
+          },
+          "lines": [
+            "Identify the required service",
+            "Add each applicable fee",
+            "Compare the complete offers"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Price Perception",
+          "q": "Which option costs less for this need?",
+          "explain": "C totals $230. B totals $220. The lower initial tag can draw attention away from the extra fee.",
+          "src": {
+            "id": "lane",
+            "loc": "26-2 · Shift brief"
+          },
+          "options": [
+            "C by $20",
+            "Both cost $220",
+            "B by $10"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Price Perception",
+          "q": "Without an adjustment C would cost less.",
+          "explain": "At $200 the unaltered C is $20 below B.",
+          "src": {
+            "id": "lane",
+            "loc": "26-2 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Price Perception",
+          "q": "Explain the checkout amounts.",
+          "explain": "With sleeve work C comes to $230. B includes it at $220, saving $10 if you need the adjustment.",
+          "src": {
+            "id": "lane",
+            "loc": "26-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Fee",
+            "Totals",
+            "Difference"
+          ],
+          "model": "With sleeve work C comes to $230. B includes it at $220, saving $10 if you need the adjustment."
+        }
+      ]
+    },
+    {
+      "id": "26-3",
+      "title": "Protecting Product Value",
+      "goal": "Respond to a discount request transparently.",
+      "summary": [
+        "The offer is limited to scarves. A review addresses the confusing display without inventing urgency or terms.",
+        "The same placement could confuse another shopper.",
+        "I see why that sign was confusing. It covers marked scarves. The jacket is $220. I can ask our lead to review the sign or show you another option."
+      ],
+      "cards": [
+        {
+          "say": "Price integrity — Applying stated prices and terms consistently.\n\nEligibility — Conditions for receiving an offer.\n\nAlternative — Another suitable choice.",
+          "src": {
+            "id": "lane",
+            "loc": "26-3 · Terms"
+          }
+        },
+        {
+          "say": "A weekend offer covers marked scarves only. Kim asks for 15% off jacket B after seeing a sign near the rack. Lina has no authority to change the jacket price. Studio policy requires reporting confusing signs and referring disputed terms to the lead.",
+          "src": {
+            "id": "lane",
+            "loc": "26-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Read the posted terms together\n2. Explain what qualifies\n3. Offer a lead review or another option",
+          "src": {
+            "id": "lane",
+            "loc": "26-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Protecting Product Value",
+          "q": "Match each term to its meaning.",
+          "explain": "Price integrity — Applying stated prices and terms consistently.\n\nEligibility — Conditions for receiving an offer.\n\nAlternative — Another suitable choice.",
+          "src": {
+            "id": "lane",
+            "loc": "26-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Price integrity",
+              "Applying stated prices and terms consistently"
+            ],
+            [
+              "Eligibility",
+              "Conditions for receiving an offer"
+            ],
+            [
+              "Alternative",
+              "Another suitable choice"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Protecting Product Value",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Eligibility — Conditions for receiving an offer.",
+          "src": {
+            "id": "lane",
+            "loc": "26-3 · Terms"
+          },
+          "text": "Whether an item qualifies is a question of ___.",
+          "chips": [
+            "Price integrity",
+            "Eligibility",
+            "Alternative"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Protecting Product Value",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Read the posted terms together → Explain what qualifies → Offer a lead review or another option",
+          "src": {
+            "id": "lane",
+            "loc": "26-3 · Action plan"
+          },
+          "lines": [
+            "Read the posted terms together",
+            "Explain what qualifies",
+            "Offer a lead review or another option"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Protecting Product Value",
+          "q": "What is the appropriate response?",
+          "explain": "The offer is limited to scarves. A review addresses the confusing display without inventing urgency or terms.",
+          "src": {
+            "id": "lane",
+            "loc": "26-3 · Shift brief"
+          },
+          "options": [
+            "Invent a one-day jacket discount",
+            "Explain the scarf offer and flag the sign for review",
+            "Claim the jacket will sell out tonight"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Protecting Product Value",
+          "q": "Lina should report the sign even if Kim buys the jacket.",
+          "explain": "The same placement could confuse another shopper.",
+          "src": {
+            "id": "lane",
+            "loc": "26-3 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Protecting Product Value",
+          "q": "Answer Kim’s request politely.",
+          "explain": "I see why that sign was confusing. It covers marked scarves. The jacket is $220. I can ask our lead to review the sign or show you another option.",
+          "src": {
+            "id": "lane",
+            "loc": "26-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Acknowledge",
+            "Terms",
+            "Choice"
+          ],
+          "model": "I see why that sign was confusing. It covers marked scarves. The jacket is $220. I can ask our lead to review the sign or show you another option."
+        }
+      ]
+    }
+  ]
+}

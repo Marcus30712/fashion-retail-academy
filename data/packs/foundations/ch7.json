@@ -1,0 +1,435 @@
+{
+  "id": 7,
+  "title": "Retail Terminology & Communication",
+  "lessons": [
+    {
+      "id": "7-1",
+      "title": "Essential Retail Terminology",
+      "goal": "Use three common abbreviations in a stock request.",
+      "summary": [
+        "Read the whole product code before scanning an item.",
+        "This shop tracks the medium and large separately.",
+        "Check the stock keeping unit BL-M for blue medium. Record the sale at the point of sale. Ask the visual merchandising team about the display."
+      ],
+      "cards": [
+        {
+          "say": "SKU — Stock keeping unit.\n\nPOS — Point of sale.\n\nVMD — Visual merchandising.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.1 · Vocabulary"
+          }
+        },
+        {
+          "say": "A variant is one specific combination of style, color and size. Shops set their own codes. Here BL means blue, M means medium and L means large. A visual merchandiser plans displays.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.1 · Worked example"
+          }
+        },
+        {
+          "say": "A stock keeping unit (SKU) identifies a distinct product variant in this shop. The point of sale (POS) system records purchases. Visual merchandising (VMD) means arranging products to communicate an offer. Lina’s blue medium is BL-M and the large is BL-L.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.1 · Training case"
+          }
+        },
+        {
+          "say": "Lina’s steps for this case\n\n1. Identify the requested variant\n2. Check its SKU against the tag\n3. Scan the confirmed item at the POS",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.1 · Walkthrough"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "SKU",
+          "q": "Match the terms to their meanings.",
+          "explain": "SKU — Stock keeping unit.\n\nPOS — Point of sale.\n\nVMD — Visual merchandising.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.1 · Vocabulary"
+          },
+          "pairs": [
+            [
+              "SKU",
+              "Stock keeping unit"
+            ],
+            [
+              "POS",
+              "Point of sale"
+            ],
+            [
+              "VMD",
+              "Visual merchandising"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "POS",
+          "q": "Apply the term to this situation.",
+          "explain": "POS means point of sale. SKU identifies a variant and VMD relates to the display.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.1 · Worked example"
+          },
+          "text": "Which abbreviation names the system Lina uses to record payment? ___",
+          "chips": [
+            "SKU",
+            "POS",
+            "VMD"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Essential Retail Terminology",
+          "q": "Rebuild Lina’s sequence for this case.",
+          "explain": "Identify the requested variant → Check its SKU against the tag → Scan the confirmed item at the POS",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.1 · Walkthrough"
+          },
+          "lines": [
+            "Identify the requested variant",
+            "Check its SKU against the tag",
+            "Scan the confirmed item at the POS"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Essential Retail Terminology",
+          "q": "A shopper requests blue medium. Which code matches?",
+          "explain": "BL-M combines blue and medium. BL-L is large and POS names a checkout system.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.1 · Training case"
+          },
+          "options": [
+            "BL-L",
+            "BL-M",
+            "POS"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Essential Retail Terminology",
+          "q": "A change of size can require a different SKU.",
+          "explain": "This shop tracks the medium and large separately.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.1 · Training case"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Essential Retail Terminology",
+          "q": "Brief a new teammate using the full terms.",
+          "explain": "Check the stock keeping unit BL-M for blue medium. Record the sale at the point of sale. Ask the visual merchandising team about the display.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.1 · Training case"
+          },
+          "mode": "interview",
+          "model": "Check the stock keeping unit BL-M for blue medium. Record the sale at the point of sale. Ask the visual merchandising team about the display.",
+          "keys": [
+            "Stock keeping unit",
+            "Point of sale",
+            "Visual merchandising"
+          ]
+        }
+      ],
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "7-2",
+      "title": "Professional Retail Communication",
+      "goal": "Give a precise update when stock is uncertain.",
+      "summary": [
+        "Give a time for the next update without promising an uncertain result.",
+        "The item may be reserved or damaged. Verify it before confirming availability.",
+        "I see one medium listed, but the shelf is empty. I will call the stockroom and update you in five minutes, even if I am still waiting."
+      ],
+      "cards": [
+        {
+          "say": "Observation — A fact you checked.\n\nEstimate — An informed prediction.\n\nCommitment — An action you agree to take.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.2 · Vocabulary"
+          }
+        },
+        {
+          "say": "A screen count is evidence of what the system shows. It cannot tell you whether a unit is damaged or reserved. Promise an action you control, such as returning with an update.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.2 · Worked example"
+          }
+        },
+        {
+          "say": "The screen lists one BL-M, but the shelf is empty. Lina can call the stockroom now and update the shopper in five minutes. A five-minute update is different from promising the shirt will arrive in five minutes.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.2 · Training case"
+          }
+        },
+        {
+          "say": "Lina’s steps for this case\n\n1. State what you checked\n2. Explain the next action\n3. Return at the agreed time",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.2 · Walkthrough"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Observation",
+          "q": "Match the terms to their meanings.",
+          "explain": "Observation — A fact you checked.\n\nEstimate — An informed prediction.\n\nCommitment — An action you agree to take.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.2 · Vocabulary"
+          },
+          "pairs": [
+            [
+              "Observation",
+              "A fact you checked"
+            ],
+            [
+              "Estimate",
+              "An informed prediction"
+            ],
+            [
+              "Commitment",
+              "An action you agree to take"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Commitment",
+          "q": "Apply the term to this situation.",
+          "explain": "A commitment is an action Lina agrees to take. An estimate predicts an outcome and an observation describes a checked fact.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.2 · Worked example"
+          },
+          "text": "Lina says, “I will come back in five minutes with an update.” This is a ___.",
+          "chips": [
+            "Observation",
+            "Estimate",
+            "Commitment"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Professional Retail Communication",
+          "q": "Rebuild Lina’s sequence for this case.",
+          "explain": "State what you checked → Explain the next action → Return at the agreed time",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.2 · Walkthrough"
+          },
+          "lines": [
+            "State what you checked",
+            "Explain the next action",
+            "Return at the agreed time"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Professional Retail Communication",
+          "q": "Which update can Lina promise?",
+          "explain": "Lina controls the update. Arrival and the reason for the empty shelf are unknown.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.2 · Training case"
+          },
+          "options": [
+            "It will arrive in five minutes",
+            "Our last shirt was stolen",
+            "I will update you in five minutes"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Professional Retail Communication",
+          "q": "A stock screen alone proves that an item is ready to sell.",
+          "explain": "The item may be reserved or damaged. Verify it before confirming availability.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.2 · Training case"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Professional Retail Communication",
+          "q": "Respond to the waiting shopper.",
+          "explain": "I see one medium listed, but the shelf is empty. I will call the stockroom and update you in five minutes, even if I am still waiting.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.2 · Training case"
+          },
+          "mode": "interview",
+          "model": "I see one medium listed, but the shelf is empty. I will call the stockroom and update you in five minutes, even if I am still waiting.",
+          "keys": [
+            "Known facts",
+            "Next action",
+            "Update time"
+          ]
+        }
+      ],
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "7-3",
+      "title": "Your First Day in Fashion Retail",
+      "goal": "Combine customer service, stock checks and a shift report.",
+      "summary": [
+        "Check every condition, ask before substituting and report only confirmed outcomes.",
+        "Divide 8 by 40 and multiply by 100. One in five visits led to a sale.",
+        "The blue medium was reserved. I offered navy at $22 and asked for approval. We recorded 8 purchases from 40 visits, or 20% conversion."
+      ],
+      "cards": [
+        {
+          "say": "Requirement — A condition the purchase must meet.\n\nAvailability — Whether a unit can be offered now.\n\nFollow-up — An action to complete after an initial check.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.3 · Vocabulary"
+          }
+        },
+        {
+          "say": "Navy is a dark shade of blue. In this shop it has its own product code. When offering a different shade, ask for permission before treating it as an acceptable substitute.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.3 · Worked example"
+          }
+        },
+        {
+          "say": "A shopper needs a blue medium today for at most $25. The $20 blue medium is reserved. A $22 navy medium is available. Ask whether navy works. At close Lina records 40 visits and 8 purchases, at most one per visit. Conversion is 8 ÷ 40 = 20%.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.3 · Training case"
+          }
+        },
+        {
+          "say": "Lina’s steps for this case\n\n1. Confirm the size and budget\n2. Check which units are available\n3. Offer navy and ask for agreement",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.3 · Walkthrough"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Requirement",
+          "q": "Match the terms to their meanings.",
+          "explain": "Requirement — A condition the purchase must meet.\n\nAvailability — Whether a unit can be offered now.\n\nFollow-up — An action to complete after an initial check.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.3 · Vocabulary"
+          },
+          "pairs": [
+            [
+              "Requirement",
+              "A condition the purchase must meet"
+            ],
+            [
+              "Availability",
+              "Whether a unit can be offered now"
+            ],
+            [
+              "Follow-up",
+              "An action to complete after an initial check"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Requirement",
+          "q": "Apply the term to this situation.",
+          "explain": "A requirement sets a condition. Availability describes stock and follow-up is a later action.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.3 · Worked example"
+          },
+          "text": "The customer must have the shirt today. This deadline is a ___.",
+          "chips": [
+            "Requirement",
+            "Availability",
+            "Follow-up"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Your First Day in Fashion Retail",
+          "q": "Rebuild Lina’s sequence for this case.",
+          "explain": "Confirm the size and budget → Check which units are available → Offer navy and ask for agreement",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.3 · Walkthrough"
+          },
+          "lines": [
+            "Confirm the size and budget",
+            "Check which units are available",
+            "Offer navy and ask for agreement"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Your First Day in Fashion Retail",
+          "q": "What should Lina say?",
+          "explain": "Navy is within budget but changes the requested color. Ask first and respect the existing reservation.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.3 · Training case"
+          },
+          "options": [
+            "The blue is reserved. Would navy at $22 work?",
+            "I will sell you the reserved blue",
+            "I chose navy for you because it is close enough"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Your First Day in Fashion Retail",
+          "q": "Eight purchases from 40 visits means 20% conversion.",
+          "explain": "Divide 8 by 40 and multiply by 100. One in five visits led to a sale.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.3 · Training case"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Your First Day in Fashion Retail",
+          "q": "Report the shift without assuming the shopper accepted navy.",
+          "explain": "The blue medium was reserved. I offered navy at $22 and asked for approval. We recorded 8 purchases from 40 visits, or 20% conversion.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 7.3 · Training case"
+          },
+          "mode": "interview",
+          "model": "The blue medium was reserved. I offered navy at $22 and asked for approval. We recorded 8 purchases from 40 visits, or 20% conversion.",
+          "keys": [
+            "Reservation",
+            "Alternative",
+            "Conversion"
+          ]
+        }
+      ],
+      "updated": "2026-12-31"
+    }
+  ]
+}

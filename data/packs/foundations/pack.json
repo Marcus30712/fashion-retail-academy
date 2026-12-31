@@ -1,0 +1,65 @@
+{
+  "id": "foundations",
+  "name": "Retail Foundations",
+  "role": "Level 1 · 7 modules",
+  "summary": "Follow a blue T-shirt from design to checkout. Learn how products, people and money move through a store.",
+  "lang": "en",
+  "version": "2.0.0",
+  "focus": [
+    "Fashion industry",
+    "Customers",
+    "Products",
+    "Retail math",
+    "Operations"
+  ],
+  "sources": [
+    {
+      "id": "studio",
+      "title": "Lina’s shop · original training case",
+      "kind": "case"
+    },
+    {
+      "id": "roles",
+      "title": "O*NET OnLine · First-Line Supervisors of Retail Sales Workers",
+      "kind": "web",
+      "url": "https://www.onetonline.org/link/summary/41-1011.00"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Introduction to Fashion Retail",
+      "file": "ch1.json"
+    },
+    {
+      "id": 2,
+      "title": "Understanding the Fashion Retail Industry",
+      "file": "ch2.json"
+    },
+    {
+      "id": 3,
+      "title": "Understanding Fashion Products",
+      "file": "ch3.json"
+    },
+    {
+      "id": 4,
+      "title": "Understanding Customers",
+      "file": "ch4.json"
+    },
+    {
+      "id": 5,
+      "title": "Understanding Money in Retail",
+      "file": "ch5.json"
+    },
+    {
+      "id": 6,
+      "title": "Introduction to Store Operations",
+      "file": "ch6.json"
+    },
+    {
+      "id": 7,
+      "title": "Retail Terminology & Communication",
+      "file": "ch7.json"
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "id": 6,
+  "title": "Introduction to Store Operations",
+  "lessons": [
+    {
+      "id": "6-1",
+      "title": "How a Retail Store Works",
+      "goal": "Connect the stockroom, selling area and checkout.",
+      "summary": [
+        "Check availability before moving a shirt to the display.",
+        "The stockroom may contain more units.",
+        "We verify a free unit in the stockroom, replenish the sales floor and record the sale at checkout."
+      ],
+      "cards": [
+        {
+          "say": "Stockroom — Space for stored goods.\n\nSales floor — Area where customers browse.\n\nCheckout — Point where payment is completed.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.1 · Vocabulary"
+          }
+        },
+        {
+          "say": "A unit is a single item. An available unit can be sold now. A unit on hold is reserved, so it can be physically present without being available.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.1 · Worked example"
+          }
+        },
+        {
+          "say": "A medium shirt is missing from the display. Lina finds a matching unit in the stockroom and checks it is available. Replenishment means bringing available stock to the sales floor. At checkout the team records the sale.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.1 · Training case"
+          }
+        },
+        {
+          "say": "Lina’s steps for this case\n\n1. Verify the stockroom unit\n2. Refill the display\n3. Record the shopper’s purchase",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.1 · Walkthrough"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Stockroom",
+          "q": "Match the terms to their meanings.",
+          "explain": "Stockroom — Space for stored goods.\n\nSales floor — Area where customers browse.\n\nCheckout — Point where payment is completed.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.1 · Vocabulary"
+          },
+          "pairs": [
+            [
+              "Stockroom",
+              "Space for stored goods"
+            ],
+            [
+              "Sales floor",
+              "Area where customers browse"
+            ],
+            [
+              "Checkout",
+              "Point where payment is completed"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Checkout",
+          "q": "Apply the term to this situation.",
+          "explain": "Payment happens at checkout. The floor is for browsing and the stockroom holds goods.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.1 · Worked example"
+          },
+          "text": "A shopper is ready to pay. Direct them to the ___.",
+          "chips": [
+            "Stockroom",
+            "Sales floor",
+            "Checkout"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "How a Retail Store Works",
+          "q": "Rebuild Lina’s sequence for this case.",
+          "explain": "Verify the stockroom unit → Refill the display → Record the shopper’s purchase",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.1 · Walkthrough"
+          },
+          "lines": [
+            "Verify the stockroom unit",
+            "Refill the display",
+            "Record the shopper’s purchase"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "How a Retail Store Works",
+          "q": "One medium is on hold. What should Lina do before refilling the display?",
+          "explain": "A held item is set aside, not sold. An available unit can be displayed without breaking the hold.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.1 · Training case"
+          },
+          "options": [
+            "Use the held shirt",
+            "Report the hold as a sale",
+            "Find a different unreserved unit"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "How a Retail Store Works",
+          "q": "An empty display always means the store has no stock.",
+          "explain": "The stockroom may contain more units.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.1 · Training case"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "How a Retail Store Works",
+          "q": "Explain the route of one shirt through the store.",
+          "explain": "We verify a free unit in the stockroom, replenish the sales floor and record the sale at checkout.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.1 · Training case"
+          },
+          "mode": "interview",
+          "model": "We verify a free unit in the stockroom, replenish the sales floor and record the sale at checkout.",
+          "keys": [
+            "Stockroom",
+            "Sales floor",
+            "Checkout"
+          ]
+        }
+      ],
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "6-2",
+      "title": "Daily Store Operations",
+      "goal": "Choose safe priorities at opening, during trade and at close.",
+      "summary": [
+        "Keep people away from a hazard and name who will confirm it is safe.",
+        "Naming the next responsible person helps the team act on the report.",
+        "The fitting room is closed because of a spill. The floor lead will confirm it is safe before reopening. Please keep the barrier in place until then."
+      ],
+      "cards": [
+        {
+          "say": "Opening check — Readiness review before customers enter.\n\nTrading hours — Time the store serves customers.\n\nHandover — Transfer of information to the next team.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.2 · Vocabulary"
+          }
+        },
+        {
+          "say": "A hazard is something that could cause harm. In this shop the floor lead supervises the selling area. The lead must check that a spill is cleared before reopening the area.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.2 · Worked example"
+          }
+        },
+        {
+          "say": "Before opening, Lina checks walkways. At noon a spill blocks a fitting room. The shop’s policy is to keep people away and call a trained colleague. At close, Lina records unresolved issues for the next team.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.2 · Training case"
+          }
+        },
+        {
+          "say": "Lina’s steps for this case\n\n1. Check walkways before opening\n2. Protect shoppers during the noon spill\n3. Record outstanding work at close",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.2 · Walkthrough"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Opening check",
+          "q": "Match the terms to their meanings.",
+          "explain": "Opening check — Readiness review before customers enter.\n\nTrading hours — Time the store serves customers.\n\nHandover — Transfer of information to the next team.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.2 · Vocabulary"
+          },
+          "pairs": [
+            [
+              "Opening check",
+              "Readiness review before customers enter"
+            ],
+            [
+              "Trading hours",
+              "Time the store serves customers"
+            ],
+            [
+              "Handover",
+              "Transfer of information to the next team"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Handover",
+          "q": "Apply the term to this situation.",
+          "explain": "The handover transfers responsibility and information. An opening check happens earlier and trading hours describe a period.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.2 · Worked example"
+          },
+          "text": "Lina tells the evening team which area is closed and who will inspect it. This is a ___.",
+          "chips": [
+            "Opening check",
+            "Trading hours",
+            "Handover"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Daily Store Operations",
+          "q": "Rebuild Lina’s sequence for this case.",
+          "explain": "Check walkways before opening → Protect shoppers during the noon spill → Record outstanding work at close",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.2 · Walkthrough"
+          },
+          "lines": [
+            "Check walkways before opening",
+            "Protect shoppers during the noon spill",
+            "Record outstanding work at close"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Daily Store Operations",
+          "q": "A shopper approaches the spill while a delivery arrives. What comes first?",
+          "explain": "Protect people immediately. A delivery or later report cannot address the immediate risk.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.2 · Training case"
+          },
+          "options": [
+            "Keep people away and request help",
+            "Finish counting shirts first",
+            "Wait for the closing report"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Daily Store Operations",
+          "q": "An unresolved issue needs an owner in the handover.",
+          "explain": "Naming the next responsible person helps the team act on the report.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.2 · Training case"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Daily Store Operations",
+          "q": "Give the evening team a safety handover.",
+          "explain": "The fitting room is closed because of a spill. The floor lead will confirm it is safe before reopening. Please keep the barrier in place until then.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.2 · Training case"
+          },
+          "mode": "interview",
+          "model": "The fitting room is closed because of a spill. The floor lead will confirm it is safe before reopening. Please keep the barrier in place until then.",
+          "keys": [
+            "Hazard",
+            "Owner",
+            "Reopening condition"
+          ]
+        }
+      ],
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "6-3",
+      "title": "What Does a Retail Manager Do?",
+      "goal": "Assign sales, service and stock tasks during a busy shift.",
+      "summary": [
+        "Managers coordinate people and priorities.",
+        "Check stock before promising availability.",
+        "Follow up on both customer outcomes and sales."
+      ],
+      "cards": [
+        {
+          "say": "A retail manager organizes the store team. Duties include supervising staff, helping resolve customer concerns, checking inventory and monitoring sales. Inventory means the goods a business holds for sale.",
+          "src": {
+            "id": "roles",
+            "loc": "Tasks · supervision and customer service"
+          }
+        },
+        {
+          "say": "The register is where a teammate takes payments. A queue is a line of waiting customers. A hold sets an item aside for one customer. A display refresh changes how products are arranged.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.3 · Worked example"
+          }
+        },
+        {
+          "say": "A sales target is a goal for a period. Lina’s team has sold $420 toward a $600 daily target. The gap is $180. A target helps the manager plan, but it never justifies misleading a shopper. To update the gap after another sale, first add the sale to the running total, then subtract that total from the target.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.3 · note 2"
+          }
+        },
+        {
+          "say": "Two shoppers are waiting to pay. A third needs a medium coat. The screen lists one, but it may be reserved. Lina can handle the register. Jo knows the stockroom. A display refresh can wait until the queue clears.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.3 · note 3"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Responsibility",
+          "q": "Which action shows a manager coordinating the team?",
+          "options": [
+            "Assign roles and check the results",
+            "Leave all decisions to the newest hire",
+            "Focus only on window colors"
+          ],
+          "answer": 0,
+          "explain": "Assigning and checking tasks provides direction. Leaving a new hire unsupported or ignoring other duties does not.",
+          "src": {
+            "id": "roles",
+            "loc": "Tasks · supervision and customer service"
+          }
+        },
+        {
+          "type": "choice",
+          "concept": "Inventory",
+          "q": "Which figure describes inventory?",
+          "options": [
+            "Number of visitors",
+            "Number of coats held for sale",
+            "Daily sales goal"
+          ],
+          "answer": 1,
+          "explain": "Coats held for sale are inventory. Visitors measure traffic and a goal describes a target.",
+          "src": {
+            "id": "roles",
+            "loc": "Tasks · supervision and customer service"
+          }
+        },
+        {
+          "type": "choice",
+          "concept": "Sales target",
+          "q": "Another $50 sale brings sales to $470. What remains to reach $600?",
+          "options": [
+            "$180",
+            "$470",
+            "$130"
+          ],
+          "answer": 2,
+          "explain": "Subtract $470 from $600. The $180 gap was before the sale and $470 is the new total.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.3 · note 2"
+          }
+        },
+        {
+          "type": "choice",
+          "concept": "Priorities",
+          "q": "What is the best immediate plan?",
+          "options": [
+            "Both staff refresh the display",
+            "Lina takes payments and Jo checks the coat",
+            "Both search for the coat"
+          ],
+          "answer": 1,
+          "explain": "Split the tasks to serve both needs. The display can wait and sending both staff away leaves the queue unattended.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.3 · note 3"
+          }
+        },
+        {
+          "type": "choice",
+          "concept": "Follow-up",
+          "q": "Jo finds the coat on hold. What should Lina do?",
+          "options": [
+            "Explain the hold and offer to check alternatives",
+            "Cancel the hold without permission",
+            "Promise delivery today without checking"
+          ],
+          "answer": 0,
+          "explain": "Explain what is known. Canceling the hold disregards a commitment and delivery timing is unverified.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.3 · note 3"
+          }
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Give Jo a short briefing and say how you will follow up.",
+          "model": "I will take payments. Please check the medium coat and its reservation status. Tell me what you find so we can offer a confirmed option. Then we will check the queue and sales gap.",
+          "keys": [
+            "Roles",
+            "Reservation check",
+            "Follow-up"
+          ],
+          "explain": "An actionable briefing names an owner, a verification step and a follow-up.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 6.3 · note 3"
+          }
+        }
+      ],
+      "updated": "2026-12-31"
+    }
+  ]
+}

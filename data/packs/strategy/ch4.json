@@ -1,0 +1,411 @@
+{
+  "id": 4,
+  "title": "Supply Chain Management",
+  "lessons": [
+    {
+      "id": "39-1",
+      "title": "Fashion Supply Chain Fundamentals",
+      "goal": "Find the earliest realistic delivery date.",
+      "summary": [
+        "Sewing occupies Monday and Tuesday. Transport takes Wednesday and receiving takes Thursday.",
+        "The receiving team must still check quantities and sizes.",
+        "Sewing ends Tuesday. Wednesday is for transport and Thursday for checks. Release the shirts only after Thursday’s checks pass."
+      ],
+      "cards": [
+        {
+          "say": "Lead time — Time from order to usable stock.\n\nTransit — Movement between locations.\n\nReceiving — Checks before goods become available.",
+          "src": {
+            "id": "lane",
+            "loc": "39-1 · Terms"
+          }
+        },
+        {
+          "say": "A shirt order starts Monday morning. Sewing takes two full working days, transport takes one and receiving takes one. Each stage starts the following working morning after the previous stage ends. No holidays apply. The shop may sell only after receiving finishes.",
+          "src": {
+            "id": "lane",
+            "loc": "39-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Complete sewing\n2. Move cartons to the shop\n3. Check and release the shipment",
+          "src": {
+            "id": "lane",
+            "loc": "39-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Fashion Supply Chain Fundamentals",
+          "q": "Match each term to its meaning.",
+          "explain": "Lead time — Time from order to usable stock.\n\nTransit — Movement between locations.\n\nReceiving — Checks before goods become available.",
+          "src": {
+            "id": "lane",
+            "loc": "39-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Lead time",
+              "Time from order to usable stock"
+            ],
+            [
+              "Transit",
+              "Movement between locations"
+            ],
+            [
+              "Receiving",
+              "Checks before goods become available"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Fashion Supply Chain Fundamentals",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Transit — Movement between locations.",
+          "src": {
+            "id": "lane",
+            "loc": "39-1 · Terms"
+          },
+          "text": "Wednesday’s movement between locations is ___.",
+          "chips": [
+            "Lead time",
+            "Transit",
+            "Receiving"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Fashion Supply Chain Fundamentals",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Complete sewing → Move cartons to the shop → Check and release the shipment",
+          "src": {
+            "id": "lane",
+            "loc": "39-1 · Action plan"
+          },
+          "lines": [
+            "Complete sewing",
+            "Move cartons to the shop",
+            "Check and release the shipment"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Fashion Supply Chain Fundamentals",
+          "q": "When can the team first release the shirts?",
+          "explain": "Sewing occupies Monday and Tuesday. Transport takes Wednesday and receiving takes Thursday.",
+          "src": {
+            "id": "lane",
+            "loc": "39-1 · Shift brief"
+          },
+          "options": [
+            "Wednesday morning",
+            "Thursday at the end of receiving",
+            "Tuesday evening"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Fashion Supply Chain Fundamentals",
+          "q": "Arrival at the dock automatically means the sizes have been verified.",
+          "explain": "The receiving team must still check quantities and sizes.",
+          "src": {
+            "id": "lane",
+            "loc": "39-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Fashion Supply Chain Fundamentals",
+          "q": "Set a safe launch expectation.",
+          "explain": "Sewing ends Tuesday. Wednesday is for transport and Thursday for checks. Release the shirts only after Thursday’s checks pass.",
+          "src": {
+            "id": "lane",
+            "loc": "39-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Production",
+            "Transport",
+            "Release"
+          ],
+          "model": "Sewing ends Tuesday. Wednesday is for transport and Thursday for checks. Release the shirts only after Thursday’s checks pass."
+        }
+      ]
+    },
+    {
+      "id": "39-2",
+      "title": "Demand Forecasting",
+      "goal": "Create a baseline forecast and measure its error.",
+      "summary": [
+        "The first three weeks total 90. Divide by three to forecast 30. Actual demand was four higher.",
+        "A forecast must use information available before the period being predicted.",
+        "Our three-week average predicted 30. We saw 34, so we were four short. Check the festival calendar before the next forecast."
+      ],
+      "cards": [
+        {
+          "say": "Forecast — Estimate of future demand.\n\nMoving average — Mean of a recent rolling window.\n\nAbsolute error — Size of a miss regardless of direction.",
+          "src": {
+            "id": "lane",
+            "loc": "39-2 · Terms"
+          }
+        },
+        {
+          "say": "Central sold 24, 30 and 36 shirts in three fully stocked weeks. Use their simple average as the next forecast. Actual demand in week four was 34. Absolute error is the positive distance between forecast and actual. A festival may change next week’s demand.",
+          "src": {
+            "id": "lane",
+            "loc": "39-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Sum the three observed weeks\n2. Divide by three\n3. Compare the forecast with week four",
+          "src": {
+            "id": "lane",
+            "loc": "39-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Demand Forecasting",
+          "q": "Match each term to its meaning.",
+          "explain": "Forecast — Estimate of future demand.\n\nMoving average — Mean of a recent rolling window.\n\nAbsolute error — Size of a miss regardless of direction.",
+          "src": {
+            "id": "lane",
+            "loc": "39-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Forecast",
+              "Estimate of future demand"
+            ],
+            [
+              "Moving average",
+              "Mean of a recent rolling window"
+            ],
+            [
+              "Absolute error",
+              "Size of a miss regardless of direction"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Demand Forecasting",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Moving average — Mean of a recent rolling window.",
+          "src": {
+            "id": "lane",
+            "loc": "39-2 · Terms"
+          },
+          "text": "A three-week rolling mean is a ___.",
+          "chips": [
+            "Forecast",
+            "Moving average",
+            "Absolute error"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Demand Forecasting",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Sum the three observed weeks → Divide by three → Compare the forecast with week four",
+          "src": {
+            "id": "lane",
+            "loc": "39-2 · Action plan"
+          },
+          "lines": [
+            "Sum the three observed weeks",
+            "Divide by three",
+            "Compare the forecast with week four"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Demand Forecasting",
+          "q": "What were the forecast and absolute error?",
+          "explain": "The first three weeks total 90. Divide by three to forecast 30. Actual demand was four higher.",
+          "src": {
+            "id": "lane",
+            "loc": "39-2 · Shift brief"
+          },
+          "options": [
+            "36 units and 2 units",
+            "30 units and 4 units",
+            "34 units and 0 units"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Demand Forecasting",
+          "q": "Using week four to predict itself would be a fair advance test.",
+          "explain": "A forecast must use information available before the period being predicted.",
+          "src": {
+            "id": "lane",
+            "loc": "39-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Demand Forecasting",
+          "q": "Explain the forecast to Lina.",
+          "explain": "Our three-week average predicted 30. We saw 34, so we were four short. Check the festival calendar before the next forecast.",
+          "src": {
+            "id": "lane",
+            "loc": "39-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Estimate",
+            "Miss",
+            "Event"
+          ],
+          "model": "Our three-week average predicted 30. We saw 34, so we were four short. Check the festival calendar before the next forecast."
+        }
+      ]
+    },
+    {
+      "id": "39-3",
+      "title": "Inventory Optimization",
+      "goal": "Decide when to reorder without counting incoming goods twice.",
+      "summary": [
+        "Five times four plus six gives 26. Position is 22 + 8 − 2 = 28. The incoming eight already count.",
+        "With no incoming units, 22 minus two is below 26.",
+        "Our trigger is 26 and position is 28, so wait. Confirm the delivery because a cancellation would bring us down to 20."
+      ],
+      "cards": [
+        {
+          "say": "Safety stock — Buffer for unexpected demand or delay.\n\nReorder point — Stock position that triggers replenishment.\n\nInventory position — On hand plus confirmed incoming less backorders.",
+          "src": {
+            "id": "lane",
+            "loc": "39-3 · Terms"
+          }
+        },
+        {
+          "say": "The shop expects five units daily over four days of lead time and keeps six extra units. Reorder when inventory position reaches or falls below expected lead-time demand plus the buffer. There are 22 on hand, eight confirmed incoming and two backordered. Ignore other commitments.",
+          "src": {
+            "id": "lane",
+            "loc": "39-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Calculate lead-time demand plus buffer\n2. Calculate inventory position\n3. Compare the position with the trigger",
+          "src": {
+            "id": "lane",
+            "loc": "39-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Inventory Optimization",
+          "q": "Match each term to its meaning.",
+          "explain": "Safety stock — Buffer for unexpected demand or delay.\n\nReorder point — Stock position that triggers replenishment.\n\nInventory position — On hand plus confirmed incoming less backorders.",
+          "src": {
+            "id": "lane",
+            "loc": "39-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Safety stock",
+              "Buffer for unexpected demand or delay"
+            ],
+            [
+              "Reorder point",
+              "Stock position that triggers replenishment"
+            ],
+            [
+              "Inventory position",
+              "On hand plus confirmed incoming less backorders"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Inventory Optimization",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Safety stock — Buffer for unexpected demand or delay.",
+          "src": {
+            "id": "lane",
+            "loc": "39-3 · Terms"
+          },
+          "text": "The six extra units are ___.",
+          "chips": [
+            "Safety stock",
+            "Reorder point",
+            "Inventory position"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Inventory Optimization",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Calculate lead-time demand plus buffer → Calculate inventory position → Compare the position with the trigger",
+          "src": {
+            "id": "lane",
+            "loc": "39-3 · Action plan"
+          },
+          "lines": [
+            "Calculate lead-time demand plus buffer",
+            "Calculate inventory position",
+            "Compare the position with the trigger"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Inventory Optimization",
+          "q": "Should the shop reorder under this rule?",
+          "explain": "Five times four plus six gives 26. Position is 22 + 8 − 2 = 28. The incoming eight already count.",
+          "src": {
+            "id": "lane",
+            "loc": "39-3 · Shift brief"
+          },
+          "options": [
+            "Yes, on hand is only 22",
+            "No, position 28 is above 26",
+            "Yes, the trigger is 30"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Inventory Optimization",
+          "q": "If the incoming eight are canceled, the position falls to 20 and triggers a reorder.",
+          "explain": "With no incoming units, 22 minus two is below 26.",
+          "src": {
+            "id": "lane",
+            "loc": "39-3 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Inventory Optimization",
+          "q": "Give the replenishment decision.",
+          "explain": "Our trigger is 26 and position is 28, so wait. Confirm the delivery because a cancellation would bring us down to 20.",
+          "src": {
+            "id": "lane",
+            "loc": "39-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Trigger",
+            "Position",
+            "Risk"
+          ],
+          "model": "Our trigger is 26 and position is 28, so wait. Confirm the delivery because a cancellation would bring us down to 20."
+        }
+      ]
+    }
+  ]
+}

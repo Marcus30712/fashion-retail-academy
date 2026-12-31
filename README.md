@@ -12,7 +12,9 @@
 
 ## 현재 콘텐츠 상태
 
-M1 단계에서는 `data/packs/example-co/`의 기존 한국어 가상 SaaS 면접·고객지원 예시 팩을 그대로 유지합니다. 이 팩은 템플릿 샘플이며 Fashion Retail Academy 교육과정이 아닙니다. 학습자에게 완성된 Academy를 제공하기 전에 교육과정 단계에서 승인된 영어 패션 리테일 관리 콘텐츠로 교체하거나 제거해야 합니다.
+**Retail Foundations**에서 산업 기초 21개 수업을 배우고, **Affordable Fashion Retail**에서 가상 매장 실무 24개 수업을 진행할 수 있습니다. 이어서 **Store Management**에서 점장 업무를 24개 수업으로 익힙니다. 이후 **Premium Fashion Retail**에서 프리미엄 상품과 고객 서비스를 18개 수업으로 학습합니다. **Luxury Fashion Retail**에서는 럭셔리 매장의 고객 응대와 운영을 18개 수업으로 익힙니다. **Retail Strategy & Leadership**에서 세 매장의 운영 전략을 24개 수업으로 실습합니다. **Retail Management Simulation**에서는 15개 수업과 5회 경영 의사결정을 실습합니다. 아래 과정은 별도 보너스입니다.
+
+**Your first shift**는 영어로 진행하는 매장 운영 입문 과정입니다. 재킷을 찾는 고객의 요구 파악, 사이즈별 재고 확인, 전환율·거래당 판매 수량·객단가 계산을 종합 실습과 할인·교환 사례를 포함한 6개 수업과 39개 활동으로 연습합니다. 매장 사례와 수치는 가상입니다. 기본 빌드에는 정규 과정 `foundations`(7개 모듈 21개 수업)와 보너스 실습 `store-floor`를 포함하며 `example-co`는 형식 참고용으로 보관합니다.
 
 ## 미리 보기 및 개발
 

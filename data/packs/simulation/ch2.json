@@ -1,0 +1,411 @@
+{
+  "id": 2,
+  "title": "Premium Retail Simulation",
+  "lessons": [
+    {
+      "id": "45-1",
+      "title": "Managing Customer Experience",
+      "goal": "Repair an appointment delay with an honest choice.",
+      "summary": [
+        "Waiting plus fitting takes 35 minutes. Immediate cover leaves five minutes spare.",
+        "Offer a choice and respect the customer’s preference.",
+        "I’m sorry about the delay. Waiting would take your visit to 35 minutes. A colleague can fit you now in 20, or we can rebook."
+      ],
+      "cards": [
+        {
+          "say": "Wait estimate — Expected delay.\n\nAlternative — Another workable option.\n\nService recovery — Response to a missed promise.",
+          "src": {
+            "id": "lane",
+            "loc": "45-1 · Terms"
+          }
+        },
+        {
+          "say": "At Harbor Hall’s premium studio, Kai has 25 minutes before leaving. The booked stylist will be free in 15 minutes. A fitting takes 20 minutes. A qualified colleague is free now. Kai values the original stylist but cannot stay late.",
+          "src": {
+            "id": "lane",
+            "loc": "45-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Confirm the departure time\n2. Calculate the full visit with the delay\n3. Offer immediate cover or rebooking",
+          "src": {
+            "id": "lane",
+            "loc": "45-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Managing Customer Experience",
+          "q": "Match each term to its meaning.",
+          "explain": "Wait estimate — Expected delay.\n\nAlternative — Another workable option.\n\nService recovery — Response to a missed promise.",
+          "src": {
+            "id": "lane",
+            "loc": "45-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Wait estimate",
+              "Expected delay"
+            ],
+            [
+              "Alternative",
+              "Another workable option"
+            ],
+            [
+              "Service recovery",
+              "Response to a missed promise"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Managing Customer Experience",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Wait estimate — Expected delay.",
+          "src": {
+            "id": "lane",
+            "loc": "45-1 · Terms"
+          },
+          "text": "“About 15 minutes until the stylist is free” is a ___.",
+          "chips": [
+            "Wait estimate",
+            "Alternative",
+            "Service recovery"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Managing Customer Experience",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Confirm the departure time → Calculate the full visit with the delay → Offer immediate cover or rebooking",
+          "src": {
+            "id": "lane",
+            "loc": "45-1 · Action plan"
+          },
+          "lines": [
+            "Confirm the departure time",
+            "Calculate the full visit with the delay",
+            "Offer immediate cover or rebooking"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Managing Customer Experience",
+          "q": "What fits today’s time limit?",
+          "explain": "Waiting plus fitting takes 35 minutes. Immediate cover leaves five minutes spare.",
+          "src": {
+            "id": "lane",
+            "loc": "45-1 · Shift brief"
+          },
+          "options": [
+            "A full fitting after waiting",
+            "A guaranteed 35-minute visit in 25 minutes",
+            "A 20-minute fitting with the colleague now"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Managing Customer Experience",
+          "q": "Kai must accept the replacement stylist.",
+          "explain": "Offer a choice and respect the customer’s preference.",
+          "src": {
+            "id": "lane",
+            "loc": "45-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Managing Customer Experience",
+          "q": "Speak to Kai.",
+          "explain": "I’m sorry about the delay. Waiting would take your visit to 35 minutes. A colleague can fit you now in 20, or we can rebook.",
+          "src": {
+            "id": "lane",
+            "loc": "45-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Apology",
+            "Timing",
+            "Choice"
+          ],
+          "model": "I’m sorry about the delay. Waiting would take your visit to 35 minutes. A colleague can fit you now in 20, or we can rebook."
+        }
+      ]
+    },
+    {
+      "id": "45-2",
+      "title": "Improving Product Performance",
+      "goal": "Diagnose why a jacket gets trials but few sales.",
+      "summary": [
+        "Eight sales divided by 40 trials gives 20%. Twelve comments are not twelve purchases.",
+        "Price, timing and other factors could also matter.",
+        "Eight of 40 trials converted. Let’s compare a roomier cut during similar shifts and track purchase rates and comments."
+      ],
+      "cards": [
+        {
+          "say": "Trial — Customer trying a product.\n\nFit conversion — Share of trials leading to purchase.\n\nHypothesis — Explanation to test.",
+          "src": {
+            "id": "lane",
+            "loc": "45-2 · Terms"
+          }
+        },
+        {
+          "say": "Of 40 jacket trials, eight led to purchase. In voluntary comments 12 shoppers mention tight sleeves. A different cut is available. Compare both cuts under similar conditions and record trials, sales and fit feedback. Comments are a clue, not proof.",
+          "src": {
+            "id": "lane",
+            "loc": "45-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Measure current fit conversion\n2. Identify the reported barrier\n3. Compare cuts during similar shifts",
+          "src": {
+            "id": "lane",
+            "loc": "45-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Improving Product Performance",
+          "q": "Match each term to its meaning.",
+          "explain": "Trial — Customer trying a product.\n\nFit conversion — Share of trials leading to purchase.\n\nHypothesis — Explanation to test.",
+          "src": {
+            "id": "lane",
+            "loc": "45-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Trial",
+              "Customer trying a product"
+            ],
+            [
+              "Fit conversion",
+              "Share of trials leading to purchase"
+            ],
+            [
+              "Hypothesis",
+              "Explanation to test"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Improving Product Performance",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Hypothesis — Explanation to test.",
+          "src": {
+            "id": "lane",
+            "loc": "45-2 · Terms"
+          },
+          "text": "The idea that a roomier sleeve could improve sales is a ___.",
+          "chips": [
+            "Trial",
+            "Fit conversion",
+            "Hypothesis"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Improving Product Performance",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Measure current fit conversion → Identify the reported barrier → Compare cuts during similar shifts",
+          "src": {
+            "id": "lane",
+            "loc": "45-2 · Action plan"
+          },
+          "lines": [
+            "Measure current fit conversion",
+            "Identify the reported barrier",
+            "Compare cuts during similar shifts"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Improving Product Performance",
+          "q": "What is the current trial-to-sale rate?",
+          "explain": "Eight sales divided by 40 trials gives 20%. Twelve comments are not twelve purchases.",
+          "src": {
+            "id": "lane",
+            "loc": "45-2 · Shift brief"
+          },
+          "options": [
+            "20%",
+            "30%",
+            "80%"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Improving Product Performance",
+          "q": "Tight sleeves explain every lost sale.",
+          "explain": "Price, timing and other factors could also matter.",
+          "src": {
+            "id": "lane",
+            "loc": "45-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Improving Product Performance",
+          "q": "Propose a controlled comparison.",
+          "explain": "Eight of 40 trials converted. Let’s compare a roomier cut during similar shifts and track purchase rates and comments.",
+          "src": {
+            "id": "lane",
+            "loc": "45-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Baseline",
+            "Change",
+            "Evidence"
+          ],
+          "model": "Eight of 40 trials converted. Let’s compare a roomier cut during similar shifts and track purchase rates and comments."
+        }
+      ]
+    },
+    {
+      "id": "45-3",
+      "title": "Balancing Service and Profit",
+      "goal": "Decide if an extra stylist is worth the cost.",
+      "summary": [
+        "Four times $40 less $120 gives $40. A six-minute wait also meets the limit.",
+        "Three cover the $120 fee exactly.",
+        "Book the stylist for one shift. Four added purchases would leave $40 and the wait should fall to six minutes. Check both afterward."
+      ],
+      "cards": [
+        {
+          "say": "Incremental sale — Sale added by the change.\n\nBreak-even — Point where gains cover costs.\n\nService limit — Maximum acceptable wait here.",
+          "src": {
+            "id": "lane",
+            "loc": "45-3 · Terms"
+          }
+        },
+        {
+          "say": "An extra stylist costs $120. Each additional purchase contributes $40 before that fee. Expect four extra purchases and a six-minute average wait with help. Without help the wait is 14 minutes. The studio requires no more than eight minutes and a positive incremental result.",
+          "src": {
+            "id": "lane",
+            "loc": "45-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Calculate added contribution\n2. Deduct the stylist fee\n3. Check the wait limit",
+          "src": {
+            "id": "lane",
+            "loc": "45-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Balancing Service and Profit",
+          "q": "Match each term to its meaning.",
+          "explain": "Incremental sale — Sale added by the change.\n\nBreak-even — Point where gains cover costs.\n\nService limit — Maximum acceptable wait here.",
+          "src": {
+            "id": "lane",
+            "loc": "45-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Incremental sale",
+              "Sale added by the change"
+            ],
+            [
+              "Break-even",
+              "Point where gains cover costs"
+            ],
+            [
+              "Service limit",
+              "Maximum acceptable wait here"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Balancing Service and Profit",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Break-even — Point where gains cover costs.",
+          "src": {
+            "id": "lane",
+            "loc": "45-3 · Terms"
+          },
+          "text": "Covering the fee exactly is called ___.",
+          "chips": [
+            "Incremental sale",
+            "Break-even",
+            "Service limit"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Balancing Service and Profit",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Calculate added contribution → Deduct the stylist fee → Check the wait limit",
+          "src": {
+            "id": "lane",
+            "loc": "45-3 · Action plan"
+          },
+          "lines": [
+            "Calculate added contribution",
+            "Deduct the stylist fee",
+            "Check the wait limit"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Balancing Service and Profit",
+          "q": "Which result is expected with the stylist?",
+          "explain": "Four times $40 less $120 gives $40. A six-minute wait also meets the limit.",
+          "src": {
+            "id": "lane",
+            "loc": "45-3 · Shift brief"
+          },
+          "options": [
+            "$40 gain and a six-minute wait",
+            "$160 gain after the fee",
+            "$40 loss and a 14-minute wait"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Balancing Service and Profit",
+          "q": "Three extra purchases would produce a positive net gain.",
+          "explain": "Three cover the $120 fee exactly.",
+          "src": {
+            "id": "lane",
+            "loc": "45-3 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Balancing Service and Profit",
+          "q": "Recommend a staffing trial.",
+          "explain": "Book the stylist for one shift. Four added purchases would leave $40 and the wait should fall to six minutes. Check both afterward.",
+          "src": {
+            "id": "lane",
+            "loc": "45-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Staffing",
+            "Gain",
+            "Wait"
+          ],
+          "model": "Book the stylist for one shift. Four added purchases would leave $40 and the wait should fall to six minutes. Check both afterward."
+        }
+      ]
+    }
+  ]
+}

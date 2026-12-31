@@ -1,0 +1,411 @@
+{
+  "id": 1,
+  "title": "Affordable Retail Simulation",
+  "lessons": [
+    {
+      "id": "44-1",
+      "title": "Managing a High-Volume Store",
+      "goal": "Keep a rush moving without abandoning floor cover.",
+      "summary": [
+        "Thirty arrive and twenty finish. Ten remain. With relief the team could serve four per minute while demand lasts.",
+        "Extra capacity helps only when shoppers need it.",
+        "Our line grows by one per minute. Please open the relief till while Jo covers the floor. We’ll recount in ten minutes."
+      ],
+      "cards": [
+        {
+          "say": "Arrival rate — Customers joining per minute.\n\nCapacity — Customers served per minute here.\n\nBacklog — People still waiting.",
+          "src": {
+            "id": "lane",
+            "loc": "44-1 · Terms"
+          }
+        },
+        {
+          "say": "Lina opens the value floor at fictional Harbor Hall. Three shoppers join the line every minute. Two tills together serve two per minute. Start with no queue. A trained relief cashier can serve two more per minute while another colleague covers the floor. Assume steady flows.",
+          "src": {
+            "id": "lane",
+            "loc": "44-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Compare arrivals and capacity\n2. Estimate the queue after ten minutes\n3. Call relief while keeping floor cover",
+          "src": {
+            "id": "lane",
+            "loc": "44-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Managing a High-Volume Store",
+          "q": "Match each term to its meaning.",
+          "explain": "Arrival rate — Customers joining per minute.\n\nCapacity — Customers served per minute here.\n\nBacklog — People still waiting.",
+          "src": {
+            "id": "lane",
+            "loc": "44-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Arrival rate",
+              "Customers joining per minute"
+            ],
+            [
+              "Capacity",
+              "Customers served per minute here"
+            ],
+            [
+              "Backlog",
+              "People still waiting"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Managing a High-Volume Store",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Backlog — People still waiting.",
+          "src": {
+            "id": "lane",
+            "loc": "44-1 · Terms"
+          },
+          "text": "The ten shoppers left waiting form a ___.",
+          "chips": [
+            "Arrival rate",
+            "Capacity",
+            "Backlog"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Managing a High-Volume Store",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Compare arrivals and capacity → Estimate the queue after ten minutes → Call relief while keeping floor cover",
+          "src": {
+            "id": "lane",
+            "loc": "44-1 · Action plan"
+          },
+          "lines": [
+            "Compare arrivals and capacity",
+            "Estimate the queue after ten minutes",
+            "Call relief while keeping floor cover"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Managing a High-Volume Store",
+          "q": "How many wait after ten minutes without relief?",
+          "explain": "Thirty arrive and twenty finish. Ten remain. With relief the team could serve four per minute while demand lasts.",
+          "src": {
+            "id": "lane",
+            "loc": "44-1 · Shift brief"
+          },
+          "options": [
+            "10",
+            "20",
+            "30"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Managing a High-Volume Store",
+          "q": "Opening an extra till guarantees more sales even when there is no queue.",
+          "explain": "Extra capacity helps only when shoppers need it.",
+          "src": {
+            "id": "lane",
+            "loc": "44-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Managing a High-Volume Store",
+          "q": "Brief the relief cashier.",
+          "explain": "Our line grows by one per minute. Please open the relief till while Jo covers the floor. We’ll recount in ten minutes.",
+          "src": {
+            "id": "lane",
+            "loc": "44-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Rate",
+            "Cover",
+            "Review"
+          ],
+          "model": "Our line grows by one per minute. Please open the relief till while Jo covers the floor. We’ll recount in ten minutes."
+        }
+      ]
+    },
+    {
+      "id": "44-2",
+      "title": "Solving Inventory Problems",
+      "goal": "Recover a missing size without double selling.",
+      "summary": [
+        "Six counted minus two damaged minus three reserved leaves one available. Four requested minus one gives three.",
+        "A count gap needs investigation before a promise.",
+        "I have one ready and need three more. I’ll check the other branch and confirm the transfer time before you decide."
+      ],
+      "cards": [
+        {
+          "say": "Recorded stock — Units shown in the system.\n\nQuarantine — Separation of suspect goods.\n\nTransfer — Movement between locations.",
+          "src": {
+            "id": "lane",
+            "loc": "44-2 · Terms"
+          }
+        },
+        {
+          "say": "The till lists eight medium tees. Lina counts six, including two with torn seams. Three undamaged tees are reserved for pickup. A group wants four tees. Another branch can confirm a transfer. Keep damaged items separate and report the count gap.",
+          "src": {
+            "id": "lane",
+            "loc": "44-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Verify the six units\n2. Exclude damaged and reserved pieces\n3. Request confirmed cover for the shortfall",
+          "src": {
+            "id": "lane",
+            "loc": "44-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Solving Inventory Problems",
+          "q": "Match each term to its meaning.",
+          "explain": "Recorded stock — Units shown in the system.\n\nQuarantine — Separation of suspect goods.\n\nTransfer — Movement between locations.",
+          "src": {
+            "id": "lane",
+            "loc": "44-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Recorded stock",
+              "Units shown in the system"
+            ],
+            [
+              "Quarantine",
+              "Separation of suspect goods"
+            ],
+            [
+              "Transfer",
+              "Movement between locations"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Solving Inventory Problems",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Quarantine — Separation of suspect goods.",
+          "src": {
+            "id": "lane",
+            "loc": "44-2 · Terms"
+          },
+          "text": "Keeping the damaged tees away from sellable stock is ___.",
+          "chips": [
+            "Recorded stock",
+            "Quarantine",
+            "Transfer"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Solving Inventory Problems",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Verify the six units → Exclude damaged and reserved pieces → Request confirmed cover for the shortfall",
+          "src": {
+            "id": "lane",
+            "loc": "44-2 · Action plan"
+          },
+          "lines": [
+            "Verify the six units",
+            "Exclude damaged and reserved pieces",
+            "Request confirmed cover for the shortfall"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Solving Inventory Problems",
+          "q": "How many additional tees does the group need?",
+          "explain": "Six counted minus two damaged minus three reserved leaves one available. Four requested minus one gives three.",
+          "src": {
+            "id": "lane",
+            "loc": "44-2 · Shift brief"
+          },
+          "options": [
+            "Two",
+            "Three",
+            "None"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Solving Inventory Problems",
+          "q": "The two missing units can be promised because the system lists them.",
+          "explain": "A count gap needs investigation before a promise.",
+          "src": {
+            "id": "lane",
+            "loc": "44-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Solving Inventory Problems",
+          "q": "Explain the next step to the group.",
+          "explain": "I have one ready and need three more. I’ll check the other branch and confirm the transfer time before you decide.",
+          "src": {
+            "id": "lane",
+            "loc": "44-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Available",
+            "Gap",
+            "Confirmation"
+          ],
+          "model": "I have one ready and need three more. I’ll check the other branch and confirm the transfer time before you decide."
+        }
+      ]
+    },
+    {
+      "id": "44-3",
+      "title": "Improving Store Profitability",
+      "goal": "Choose a price using contribution rather than volume.",
+      "summary": [
+        "Regular gives 40 × $10 − $300 = $100. Markdown gives 50 × $7 − $300 = $50.",
+        "Fifty at $17 gives $850 versus $800. Revenue and profit point in different directions.",
+        "I’d keep $20. We expect $100 profit instead of $50, even though the lower price could sell ten more tees."
+      ],
+      "cards": [
+        {
+          "say": "Unit contribution — Price less variable cost.\n\nVolume — Number sold.\n\nOperating result — Total contribution less shift expenses here.",
+          "src": {
+            "id": "lane",
+            "loc": "44-3 · Terms"
+          }
+        },
+        {
+          "say": "A tee costs $10 per sale. At $20 the team expects 40 sales. At $17 it expects 50. Either shift costs $300 to run. Assume enough stock and no other costs. Multiply price less unit cost by sales and deduct shift expenses once.",
+          "src": {
+            "id": "lane",
+            "loc": "44-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Find each unit contribution\n2. Multiply by expected sales\n3. Deduct shift expenses",
+          "src": {
+            "id": "lane",
+            "loc": "44-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Improving Store Profitability",
+          "q": "Match each term to its meaning.",
+          "explain": "Unit contribution — Price less variable cost.\n\nVolume — Number sold.\n\nOperating result — Total contribution less shift expenses here.",
+          "src": {
+            "id": "lane",
+            "loc": "44-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Unit contribution",
+              "Price less variable cost"
+            ],
+            [
+              "Volume",
+              "Number sold"
+            ],
+            [
+              "Operating result",
+              "Total contribution less shift expenses here"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Improving Store Profitability",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Volume — Number sold.",
+          "src": {
+            "id": "lane",
+            "loc": "44-3 · Terms"
+          },
+          "text": "The 50 items sold describe sales ___.",
+          "chips": [
+            "Unit contribution",
+            "Volume",
+            "Operating result"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Improving Store Profitability",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Find each unit contribution → Multiply by expected sales → Deduct shift expenses",
+          "src": {
+            "id": "lane",
+            "loc": "44-3 · Action plan"
+          },
+          "lines": [
+            "Find each unit contribution",
+            "Multiply by expected sales",
+            "Deduct shift expenses"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Improving Store Profitability",
+          "q": "Which plan earns more for this shift?",
+          "explain": "Regular gives 40 × $10 − $300 = $100. Markdown gives 50 × $7 − $300 = $50.",
+          "src": {
+            "id": "lane",
+            "loc": "44-3 · Shift brief"
+          },
+          "options": [
+            "Regular price by $50",
+            "Markdown by $10",
+            "Both earn $100"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Improving Store Profitability",
+          "q": "The markdown plan has higher revenue.",
+          "explain": "Fifty at $17 gives $850 versus $800. Revenue and profit point in different directions.",
+          "src": {
+            "id": "lane",
+            "loc": "44-3 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Improving Store Profitability",
+          "q": "Defend your pricing choice.",
+          "explain": "I’d keep $20. We expect $100 profit instead of $50, even though the lower price could sell ten more tees.",
+          "src": {
+            "id": "lane",
+            "loc": "44-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Price",
+            "Profit",
+            "Volume"
+          ],
+          "model": "I’d keep $20. We expect $100 profit instead of $50, even though the lower price could sell ten more tees."
+        }
+      ]
+    }
+  ]
+}

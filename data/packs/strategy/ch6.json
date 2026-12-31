@@ -1,0 +1,411 @@
+{
+  "id": 6,
+  "title": "Retail Technology & AI",
+  "lessons": [
+    {
+      "id": "41-1",
+      "title": "Retail Information Systems",
+      "goal": "Find the right record for an order problem.",
+      "summary": [
+        "The order record connects a purchase to its assigned branch. A local till can lack an online payment.",
+        "The shop still has to locate and verify the item.",
+        "Your order is assigned to Riverside. I’ll ask them to verify the pick and confirm when it’s ready. No second payment is needed."
+      ],
+      "cards": [
+        {
+          "say": "Point of sale — System recording till transactions.\n\nOrder management system — System tracking order status and routing.\n\nStock ledger — Record of inventory movements.",
+          "src": {
+            "id": "lane",
+            "loc": "41-1 · Terms"
+          }
+        },
+        {
+          "say": "A shopper shows a paid online receipt but has no ready notice. The till contains no new payment. The order system shows a pick request at Riverside. The ledger still shows the unit there. Northline checks routing before contacting the assigned shop. Never request another payment simply because a branch till is blank.",
+          "src": {
+            "id": "lane",
+            "loc": "41-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Find the approved order record\n2. Check the assigned branch and status\n3. Ask that branch to verify the pick",
+          "src": {
+            "id": "lane",
+            "loc": "41-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Retail Information Systems",
+          "q": "Match each term to its meaning.",
+          "explain": "Point of sale — System recording till transactions.\n\nOrder management system — System tracking order status and routing.\n\nStock ledger — Record of inventory movements.",
+          "src": {
+            "id": "lane",
+            "loc": "41-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Point of sale",
+              "System recording till transactions"
+            ],
+            [
+              "Order management system",
+              "System tracking order status and routing"
+            ],
+            [
+              "Stock ledger",
+              "Record of inventory movements"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Retail Information Systems",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Stock ledger — Record of inventory movements.",
+          "src": {
+            "id": "lane",
+            "loc": "41-1 · Terms"
+          },
+          "text": "A transfer between stores changes the ___.",
+          "chips": [
+            "Point of sale",
+            "Order management system",
+            "Stock ledger"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Retail Information Systems",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Find the approved order record → Check the assigned branch and status → Ask that branch to verify the pick",
+          "src": {
+            "id": "lane",
+            "loc": "41-1 · Action plan"
+          },
+          "lines": [
+            "Find the approved order record",
+            "Check the assigned branch and status",
+            "Ask that branch to verify the pick"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Retail Information Systems",
+          "q": "Where should Lina check routing first?",
+          "explain": "The order record connects a purchase to its assigned branch. A local till can lack an online payment.",
+          "src": {
+            "id": "lane",
+            "loc": "41-1 · Shift brief"
+          },
+          "options": [
+            "The order management system",
+            "The local cash drawer",
+            "A staff rota"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Retail Information Systems",
+          "q": "A pick request alone confirms that an order is ready.",
+          "explain": "The shop still has to locate and verify the item.",
+          "src": {
+            "id": "lane",
+            "loc": "41-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Retail Information Systems",
+          "q": "Explain the status without requesting payment again.",
+          "explain": "Your order is assigned to Riverside. I’ll ask them to verify the pick and confirm when it’s ready. No second payment is needed.",
+          "src": {
+            "id": "lane",
+            "loc": "41-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Branch",
+            "Action",
+            "Payment"
+          ],
+          "model": "Your order is assigned to Riverside. I’ll ask them to verify the pick and confirm when it’s ready. No second payment is needed."
+        }
+      ]
+    },
+    {
+      "id": "41-2",
+      "title": "Data Analytics in Retail",
+      "goal": "Remove duplicate events before measuring service.",
+      "summary": [
+        "45 divided by 50 equals 90%. The denominator counts orders, not the 52 messages.",
+        "Each repeated order still needs its first valid event in the analysis.",
+        "We saw 52 messages for 50 orders. Using the first valid notice for each order gives 45 on time, or 90%."
+      ],
+      "cards": [
+        {
+          "say": "Event — Recorded action at a specific time.\n\nUnique key — Field identifying one record of interest.\n\nDuplicate — Extra record of the same occurrence.",
+          "src": {
+            "id": "lane",
+            "loc": "41-2 · Terms"
+          }
+        },
+        {
+          "say": "A dashboard shows 52 ready messages for 50 orders. Two reminders repeat order numbers already counted. For the readiness rate, use the first valid ready time per order. Forty-five distinct orders met the deadline. All 50 confirmed orders are eligible.",
+          "src": {
+            "id": "lane",
+            "loc": "41-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Group messages by order number\n2. Keep the first valid ready time\n3. Divide timely orders by eligible orders",
+          "src": {
+            "id": "lane",
+            "loc": "41-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Data Analytics in Retail",
+          "q": "Match each term to its meaning.",
+          "explain": "Event — Recorded action at a specific time.\n\nUnique key — Field identifying one record of interest.\n\nDuplicate — Extra record of the same occurrence.",
+          "src": {
+            "id": "lane",
+            "loc": "41-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Event",
+              "Recorded action at a specific time"
+            ],
+            [
+              "Unique key",
+              "Field identifying one record of interest"
+            ],
+            [
+              "Duplicate",
+              "Extra record of the same occurrence"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Data Analytics in Retail",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Unique key — Field identifying one record of interest.",
+          "src": {
+            "id": "lane",
+            "loc": "41-2 · Terms"
+          },
+          "text": "For a one-row-per-order table the order number is the ___.",
+          "chips": [
+            "Event",
+            "Unique key",
+            "Duplicate"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Data Analytics in Retail",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Group messages by order number → Keep the first valid ready time → Divide timely orders by eligible orders",
+          "src": {
+            "id": "lane",
+            "loc": "41-2 · Action plan"
+          },
+          "lines": [
+            "Group messages by order number",
+            "Keep the first valid ready time",
+            "Divide timely orders by eligible orders"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Data Analytics in Retail",
+          "q": "What is the on-time readiness rate?",
+          "explain": "45 divided by 50 equals 90%. The denominator counts orders, not the 52 messages.",
+          "src": {
+            "id": "lane",
+            "loc": "41-2 · Shift brief"
+          },
+          "options": [
+            "90%",
+            "About 86.5%",
+            "104%"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Data Analytics in Retail",
+          "q": "Deleting all records for any repeated order would preserve the correct count.",
+          "explain": "Each repeated order still needs its first valid event in the analysis.",
+          "src": {
+            "id": "lane",
+            "loc": "41-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Data Analytics in Retail",
+          "q": "Correct the dashboard explanation.",
+          "explain": "We saw 52 messages for 50 orders. Using the first valid notice for each order gives 45 on time, or 90%.",
+          "src": {
+            "id": "lane",
+            "loc": "41-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Messages",
+            "Method",
+            "Rate"
+          ],
+          "model": "We saw 52 messages for 50 orders. Using the first valid notice for each order gives 45 on time, or 90%."
+        }
+      ]
+    },
+    {
+      "id": "41-3",
+      "title": "AI Applications in Retail Management",
+      "goal": "Test an AI forecast against a simple baseline.",
+      "summary": [
+        "AI misses by one and five, averaging three. The baseline misses by four twice, averaging four.",
+        "A short test cannot cover unusual events or branch differences. Continue testing and retain approval controls.",
+        "AI averaged three units of error versus four for our baseline. Test more weeks and have the planner check festival demand before approving orders."
+      ],
+      "cards": [
+        {
+          "say": "Baseline — Simple reference method.\n\nMean absolute error — Average size of forecast misses.\n\nHuman review — Person checking a proposed decision.",
+          "src": {
+            "id": "lane",
+            "loc": "41-3 · Terms"
+          }
+        },
+        {
+          "say": "An AI tool and a moving average predict two unseen weeks. Actual demand is 30 then 40. AI predicts 31 then 35. The baseline predicts 26 then 36. Average the absolute misses for each. A festival is coming. Use only approved aggregate data and have the planner review exceptions before ordering.",
+          "src": {
+            "id": "lane",
+            "loc": "41-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Compare predictions with unseen results\n2. Average absolute misses for each method\n3. Review special events before approval",
+          "src": {
+            "id": "lane",
+            "loc": "41-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "AI Applications in Retail Management",
+          "q": "Match each term to its meaning.",
+          "explain": "Baseline — Simple reference method.\n\nMean absolute error — Average size of forecast misses.\n\nHuman review — Person checking a proposed decision.",
+          "src": {
+            "id": "lane",
+            "loc": "41-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Baseline",
+              "Simple reference method"
+            ],
+            [
+              "Mean absolute error",
+              "Average size of forecast misses"
+            ],
+            [
+              "Human review",
+              "Person checking a proposed decision"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "AI Applications in Retail Management",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Baseline — Simple reference method.",
+          "src": {
+            "id": "lane",
+            "loc": "41-3 · Terms"
+          },
+          "text": "The moving average used for comparison is a ___.",
+          "chips": [
+            "Baseline",
+            "Mean absolute error",
+            "Human review"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "AI Applications in Retail Management",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Compare predictions with unseen results → Average absolute misses for each method → Review special events before approval",
+          "src": {
+            "id": "lane",
+            "loc": "41-3 · Action plan"
+          },
+          "lines": [
+            "Compare predictions with unseen results",
+            "Average absolute misses for each method",
+            "Review special events before approval"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "AI Applications in Retail Management",
+          "q": "Which method had the smaller average error?",
+          "explain": "AI misses by one and five, averaging three. The baseline misses by four twice, averaging four.",
+          "src": {
+            "id": "lane",
+            "loc": "41-3 · Shift brief"
+          },
+          "options": [
+            "AI at three units",
+            "Baseline at two units",
+            "Both at four units"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "AI Applications in Retail Management",
+          "q": "Two weeks of lower error justify automatic purchasing in every branch.",
+          "explain": "A short test cannot cover unusual events or branch differences. Continue testing and retain approval controls.",
+          "src": {
+            "id": "lane",
+            "loc": "41-3 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "AI Applications in Retail Management",
+          "q": "Recommend a cautious next step.",
+          "explain": "AI averaged three units of error versus four for our baseline. Test more weeks and have the planner check festival demand before approving orders.",
+          "src": {
+            "id": "lane",
+            "loc": "41-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Comparison",
+            "Limit",
+            "Oversight"
+          ],
+          "model": "AI averaged three units of error versus four for our baseline. Test more weeks and have the planner check festival demand before approving orders."
+        }
+      ]
+    }
+  ]
+}

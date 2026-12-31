@@ -1,3 +1,4 @@
+import * as academy from "./ui/academy.js";
 // 앱 시작과 화면 전환. 저장·회사 목록·장 파일 불러오기를 한곳에서 맡고, 화면 파일에 app 객체를 넘긴다.
 import { loadConfig, saveKey, themeKey } from "./config.js";
 import { localDate } from "./core/today.js";
@@ -16,10 +17,13 @@ import * as review from "./ui/review.js";
 import * as done from "./ui/done.js";
 import * as settings from "./ui/settings.js";
 
-const SCREENS = { chooser, home, lesson, review, done, settings };
+import * as wardrobe from "./ui/wardrobe.js";
+const SCREENS = { academy, wardrobe, chooser, home, lesson, review, done, settings };
 const root = document.getElementById("app");
 
 async function fetchJson(url) {
+  const local = window.APP_LOCAL_CHAPTERS;
+  if (local && Object.prototype.hasOwnProperty.call(local, url)) return local[url];
   const r = await fetch(url, { cache: "no-cache" });
   if (!r.ok) throw new Error(`${r.status} ${url}`);
   return r.json();
@@ -51,19 +55,22 @@ function createApp(cfg, index, loaded) {
     /** 지금 회사(없으면 null) */
     pack() {
       const id = pickPack(app.save, index.map((p) => p.id));
-      return index.find((p) => p.id === id) || null;
+      // Single-course releases could save progress without an explicit course selection.
+      const legacy = !id && app.save.packs?.["store-floor"] ? "store-floor" : null;
+      return index.find((p) => p.id === (id || legacy)) || null;
     },
     /** 지금 회사의 진도(읽기용, 없으면 빈 진도) */
     progress(packId = app.pack() && app.pack().id) {
       const p = app.save.packs && Object.hasOwn(app.save.packs, packId) ? app.save.packs[packId] : null;
       return p || newPackProgress();
     },
-    commit(next) {
+    commit(next, requireStorage = false) {
+      const saved = storage && store(storage, next, saveKey(cfg));
+      if (!saved && (storage || requireStorage)) toast(t`저장하지 못했어요. 저장 공간을 확인해 주세요.`, "bad");
+      if (!saved && requireStorage) return false;
       app.save = next;
-      if (storage) {
-        if (!store(storage, next, saveKey(cfg))) toast(t`저장하지 못했어요. 저장 공간을 확인해 주세요.`, "bad");
-      }
       persist();
+      return true;
     },
     badgeCtx() { return badgeCtx(index, app.pack() && app.pack().id); },
     /** 장 하나(한 번 받은 것은 다시 쓰고, 실패한 것은 다음에 다시 받는다) */

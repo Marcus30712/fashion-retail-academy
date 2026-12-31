@@ -1,0 +1,52 @@
+{
+  "id": "luxury",
+  "name": "Luxury Fashion Retail",
+  "role": "Level 5 · Modules 30–35",
+  "summary": "Join Lina at House Vale. Explore craftsmanship, private appointments and the cost of breaking a promise.",
+  "lang": "en",
+  "version": "1.0.0",
+  "focus": [
+    "Craftsmanship",
+    "Clienteling",
+    "Brand equity"
+  ],
+  "sources": [
+    {
+      "id": "lane",
+      "title": "House Vale · fictional shift workbook",
+      "kind": "case"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Luxury Retail Fundamentals",
+      "file": "ch1.json"
+    },
+    {
+      "id": 2,
+      "title": "Luxury Customer Psychology",
+      "file": "ch2.json"
+    },
+    {
+      "id": 3,
+      "title": "Luxury Selling & Clienteling",
+      "file": "ch3.json"
+    },
+    {
+      "id": 4,
+      "title": "Luxury Product & Merchandising",
+      "file": "ch4.json"
+    },
+    {
+      "id": 5,
+      "title": "Luxury Store Management",
+      "file": "ch5.json"
+    },
+    {
+      "id": 6,
+      "title": "Luxury Business Performance",
+      "file": "ch6.json"
+    }
+  ]
+}

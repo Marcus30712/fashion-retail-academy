@@ -1,3 +1,5 @@
+import { hasLina } from "../pack/tracks.js";
+import { lina } from "./lina.js";
 // 복습: 오늘 다시 볼 말해 보기 카드. 열 때 복습 목록이 가리키는 장을 불러와 목록을 정리한다
 // (없는 레슨·범위 밖 번호·말해 보기가 아닌 자리는 버리고, 못 불러온 장의 항목은 남김).
 import { el, mount, icon, bar, dialog } from "./dom.js";
@@ -74,6 +76,7 @@ function run(root, app, pack, cards) {
       step();
     }, `${c.lesson.id} ${c.lesson.title}`);
     card.dataset.index = String(c.entry.index);
+    if (hasLina(pack.id)) card.prepend(lina("notes", app.save));
     mount(body, card);
   }
 

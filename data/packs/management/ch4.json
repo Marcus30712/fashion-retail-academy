@@ -1,0 +1,411 @@
+{
+  "id": 4,
+  "title": "Training & Coaching",
+  "lessons": [
+    {
+      "id": "19-1",
+      "title": "Employee Onboarding",
+      "goal": "Plan safe first-day practice.",
+      "summary": [
+        "Watching the task cannot establish that Eli can complete it independently.",
+        "The store requires two consecutive successes.",
+        "Let’s repeat the order check together. I’ll watch two complete runs before signing you off."
+      ],
+      "cards": [
+        {
+          "say": "Demonstration — Trainer shows a task.\n\nGuided practice — Trainee tries with support.\n\nSign-off — Recorded permission to work alone.",
+          "src": {
+            "id": "lane",
+            "loc": "19-1 · Terms"
+          }
+        },
+        {
+          "say": "Eli watches Lina process a mock pickup. Under supervision Eli skips the order check. Thread Lane requires two consecutive correct practice runs before solo pickups. Use fictional orders for practice.",
+          "src": {
+            "id": "lane",
+            "loc": "19-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Show the check again\n2. Observe two new attempts\n3. Record approval only after both pass",
+          "src": {
+            "id": "lane",
+            "loc": "19-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Employee Onboarding",
+          "q": "Match each term to its meaning.",
+          "explain": "Demonstration — Trainer shows a task.\n\nGuided practice — Trainee tries with support.\n\nSign-off — Recorded permission to work alone.",
+          "src": {
+            "id": "lane",
+            "loc": "19-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Demonstration",
+              "Trainer shows a task"
+            ],
+            [
+              "Guided practice",
+              "Trainee tries with support"
+            ],
+            [
+              "Sign-off",
+              "Recorded permission to work alone"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Employee Onboarding",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Demonstration — Trainer shows a task.",
+          "src": {
+            "id": "lane",
+            "loc": "19-1 · Terms"
+          },
+          "text": "Lina showing the pickup sequence is a ___.",
+          "chips": [
+            "Demonstration",
+            "Guided practice",
+            "Sign-off"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Employee Onboarding",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Show the check again → Observe two new attempts → Record approval only after both pass",
+          "src": {
+            "id": "lane",
+            "loc": "19-1 · Action plan"
+          },
+          "lines": [
+            "Show the check again",
+            "Observe two new attempts",
+            "Record approval only after both pass"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Employee Onboarding",
+          "q": "What follows the missed check?",
+          "explain": "Watching the task cannot establish that Eli can complete it independently.",
+          "src": {
+            "id": "lane",
+            "loc": "19-1 · Shift brief"
+          },
+          "options": [
+            "Assign solo orders",
+            "Repeat supervised practice",
+            "Approve based on attendance"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Employee Onboarding",
+          "q": "One correct run after the error is enough.",
+          "explain": "The store requires two consecutive successes.",
+          "src": {
+            "id": "lane",
+            "loc": "19-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Employee Onboarding",
+          "q": "Explain the next step to Eli.",
+          "explain": "Let’s repeat the order check together. I’ll watch two complete runs before signing you off.",
+          "src": {
+            "id": "lane",
+            "loc": "19-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Check",
+            "Two runs",
+            "Approval"
+          ],
+          "model": "Let’s repeat the order check together. I’ll watch two complete runs before signing you off."
+        }
+      ]
+    },
+    {
+      "id": "19-2",
+      "title": "Performance Coaching",
+      "goal": "Coach a specific performance gap.",
+      "summary": [
+        "The sequence of questions directly reflects the skill being practiced.",
+        "A practice conversation lets Jo try different wording.",
+        "I noticed sizing came first in three chats. What makes asking about fit tricky? Let’s practice and review the next three."
+      ],
+      "cards": [
+        {
+          "say": "Observation — Behavior seen directly.\n\nBarrier — Obstacle to success.\n\nFollow-up — Later check of progress.",
+          "src": {
+            "id": "lane",
+            "loc": "19-2 · Terms"
+          }
+        },
+        {
+          "say": "In three consultations Jo offered a size before asking about fit. Jo says the opening question feels awkward. Lina suggests practicing one question and watching the next three conversations.",
+          "src": {
+            "id": "lane",
+            "loc": "19-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Describe the pattern privately\n2. Ask what feels difficult\n3. Practice and set a review",
+          "src": {
+            "id": "lane",
+            "loc": "19-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Performance Coaching",
+          "q": "Match each term to its meaning.",
+          "explain": "Observation — Behavior seen directly.\n\nBarrier — Obstacle to success.\n\nFollow-up — Later check of progress.",
+          "src": {
+            "id": "lane",
+            "loc": "19-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Observation",
+              "Behavior seen directly"
+            ],
+            [
+              "Barrier",
+              "Obstacle to success"
+            ],
+            [
+              "Follow-up",
+              "Later check of progress"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Performance Coaching",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Barrier — Obstacle to success.",
+          "src": {
+            "id": "lane",
+            "loc": "19-2 · Terms"
+          },
+          "text": "Jo’s discomfort with the opening question is a ___.",
+          "chips": [
+            "Observation",
+            "Barrier",
+            "Follow-up"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Performance Coaching",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Describe the pattern privately → Ask what feels difficult → Practice and set a review",
+          "src": {
+            "id": "lane",
+            "loc": "19-2 · Action plan"
+          },
+          "lines": [
+            "Describe the pattern privately",
+            "Ask what feels difficult",
+            "Practice and set a review"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Performance Coaching",
+          "q": "What should Lina track next?",
+          "explain": "The sequence of questions directly reflects the skill being practiced.",
+          "src": {
+            "id": "lane",
+            "loc": "19-2 · Shift brief"
+          },
+          "options": [
+            "Total store revenue",
+            "How often Jo asks about fit first",
+            "Jo’s years in retail"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Performance Coaching",
+          "q": "A role-play can help Jo rehearse the question.",
+          "explain": "A practice conversation lets Jo try different wording.",
+          "src": {
+            "id": "lane",
+            "loc": "19-2 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Performance Coaching",
+          "q": "Model a coaching invitation.",
+          "explain": "I noticed sizing came first in three chats. What makes asking about fit tricky? Let’s practice and review the next three.",
+          "src": {
+            "id": "lane",
+            "loc": "19-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Pattern",
+            "Question",
+            "Review"
+          ],
+          "model": "I noticed sizing came first in three chats. What makes asking about fit tricky? Let’s practice and review the next three."
+        }
+      ]
+    },
+    {
+      "id": "19-3",
+      "title": "Giving Effective Feedback",
+      "goal": "Give feedback someone can act on.",
+      "summary": [
+        "The first comment identifies a repeatable action and its effect.",
+        "A personality label leaves the useful action unclear.",
+        "During Friday pickup you marked each collection window. We found all six parcels without opening bags. Please use those labels again."
+      ],
+      "cards": [
+        {
+          "say": "Situation — When and where it happened.\n\nBehavior — Specific observable action.\n\nImpact — Effect on people or work.",
+          "src": {
+            "id": "lane",
+            "loc": "19-3 · Terms"
+          }
+        },
+        {
+          "say": "During Friday pickup, Min labeled every parcel by collection window. The next team found all six orders without reopening bags. Lina wants to reinforce the action in private with a precise example.",
+          "src": {
+            "id": "lane",
+            "loc": "19-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Name Friday pickup\n2. Describe the labels\n3. Explain the benefit",
+          "src": {
+            "id": "lane",
+            "loc": "19-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Giving Effective Feedback",
+          "q": "Match each term to its meaning.",
+          "explain": "Situation — When and where it happened.\n\nBehavior — Specific observable action.\n\nImpact — Effect on people or work.",
+          "src": {
+            "id": "lane",
+            "loc": "19-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Situation",
+              "When and where it happened"
+            ],
+            [
+              "Behavior",
+              "Specific observable action"
+            ],
+            [
+              "Impact",
+              "Effect on people or work"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Giving Effective Feedback",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Impact — Effect on people or work.",
+          "src": {
+            "id": "lane",
+            "loc": "19-3 · Terms"
+          },
+          "text": "Faster parcel retrieval is the ___.",
+          "chips": [
+            "Situation",
+            "Behavior",
+            "Impact"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Giving Effective Feedback",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Name Friday pickup → Describe the labels → Explain the benefit",
+          "src": {
+            "id": "lane",
+            "loc": "19-3 · Action plan"
+          },
+          "lines": [
+            "Name Friday pickup",
+            "Describe the labels",
+            "Explain the benefit"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Giving Effective Feedback",
+          "q": "Which comment is most useful?",
+          "explain": "The first comment identifies a repeatable action and its effect.",
+          "src": {
+            "id": "lane",
+            "loc": "19-3 · Shift brief"
+          },
+          "options": [
+            "You are naturally gifted.",
+            "Your time labels helped us find six orders quickly.",
+            "Keep doing everything exactly the same."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Giving Effective Feedback",
+          "q": "Calling Min gifted explains which action to repeat.",
+          "explain": "A personality label leaves the useful action unclear.",
+          "src": {
+            "id": "lane",
+            "loc": "19-3 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Giving Effective Feedback",
+          "q": "Give Min concise feedback.",
+          "explain": "During Friday pickup you marked each collection window. We found all six parcels without opening bags. Please use those labels again.",
+          "src": {
+            "id": "lane",
+            "loc": "19-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Situation",
+            "Action",
+            "Effect"
+          ],
+          "model": "During Friday pickup you marked each collection window. We found all six parcels without opening bags. Please use those labels again."
+        }
+      ]
+    }
+  ]
+}

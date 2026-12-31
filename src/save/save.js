@@ -12,6 +12,7 @@ const BAD_KEYS = new Set(["__proto__", "constructor", "prototype"]);
 export function newSave() {
   return {
     saveVer: SAVE_VER,
+    foundationsRevision: 2,
     xp: 0,
     levels: newLevels(),
     streak: { days: 0, best: 0, lastGoalDate: null, todayDate: null, todayXp: 0 },
@@ -161,6 +162,18 @@ export function migrate(raw) {
   const rawSet = isPlainObject(raw.settings) ? raw.settings : {};
   const chosen = Object.hasOwn(rawSet, "langChosen") ? rawSet.langChosen !== false : true;
   const s = clean(fill(newSave(), structuredClone(raw)));
+  // In the first Foundations release, 1-3 was the manager lesson.
+  const f = s.packs.foundations;
+  if (f && !(raw.foundationsRevision >= 2)) {
+    const move = id => id === "1-3" ? "6-3" : id;
+    f.completed_lessons = [...new Set(f.completed_lessons.map(move))];
+    f.current_lesson = move(f.current_lesson);
+    for (const entry of f.review) entry.lessonId = move(entry.lessonId);
+    if (Object.hasOwn(f.seen_updates, "1-3")) {
+      f.seen_updates["6-3"] = f.seen_updates["1-3"];
+      delete f.seen_updates["1-3"];
+    }
+  }
   s.settings.langChosen = chosen;
   s.levels = cleanLevels(raw.levels, s.xp);
   // 앞으로 판이 바뀌면 여기서 ver 보다 오래된 저장을 옮긴다. 지금은 옮길 것이 없다.

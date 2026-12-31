@@ -1,0 +1,411 @@
+{
+  "id": 7,
+  "title": "Retail Promotions",
+  "lessons": [
+    {
+      "id": "14-1",
+      "title": "Promotional Strategies",
+      "goal": "Pick a promotion that fits a clear objective.",
+      "summary": [
+        "Count eligible shoe purchases with socks and divide by all eligible shoe purchases. Posters and visits do not measure paired purchases.",
+        "It saves $2 compared with buying both at regular prices. It still costs $4 more than shoes alone.",
+        "The shoes are $30. If you want matching socks, both cost $34 instead of $36. You can buy just the shoes."
+      ],
+      "cards": [
+        {
+          "say": "Promotion — Temporary offer intended to change demand.\n\nBundle — Items offered together.\n\nEligibility — Conditions for receiving an offer.",
+          "src": {
+            "id": "lane",
+            "loc": "14-1 · Terms"
+          }
+        },
+        {
+          "say": "Lina wants more shoppers to buy matching socks with shoes. The offer takes $2 off one pair of socks when bought with eligible shoes. Shoes cost $30 and socks $6. Together they cost $30 + $6 − $2 = $34. Shoes alone remain $30.",
+          "src": {
+            "id": "lane",
+            "loc": "14-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Define the sales goal\n2. Specify qualifying products\n3. Test the combined checkout price",
+          "src": {
+            "id": "lane",
+            "loc": "14-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Promotional Strategies",
+          "q": "Match each term to its meaning.",
+          "explain": "Promotion — Temporary offer intended to change demand.\n\nBundle — Items offered together.\n\nEligibility — Conditions for receiving an offer.",
+          "src": {
+            "id": "lane",
+            "loc": "14-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Promotion",
+              "Temporary offer intended to change demand"
+            ],
+            [
+              "Bundle",
+              "Items offered together"
+            ],
+            [
+              "Eligibility",
+              "Conditions for receiving an offer"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Promotional Strategies",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Bundle — Items offered together.",
+          "src": {
+            "id": "lane",
+            "loc": "14-1 · Terms"
+          },
+          "text": "Offering shoes and socks together at one combined price creates a ___.",
+          "chips": [
+            "Promotion",
+            "Bundle",
+            "Eligibility"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Promotional Strategies",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Define the sales goal → Specify qualifying products → Test the combined checkout price",
+          "src": {
+            "id": "lane",
+            "loc": "14-1 · Action plan"
+          },
+          "lines": [
+            "Define the sales goal",
+            "Specify qualifying products",
+            "Test the combined checkout price"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Promotional Strategies",
+          "q": "Which measure directly tracks the goal?",
+          "explain": "Count eligible shoe purchases with socks and divide by all eligible shoe purchases. Posters and visits do not measure paired purchases.",
+          "src": {
+            "id": "lane",
+            "loc": "14-1 · Shift brief"
+          },
+          "options": [
+            "Number of posters printed",
+            "All visitors entering the shop",
+            "Share of eligible shoe purchases including matching socks"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Promotional Strategies",
+          "q": "The bundle saves money compared with buying shoes alone.",
+          "explain": "It saves $2 compared with buying both at regular prices. It still costs $4 more than shoes alone.",
+          "src": {
+            "id": "lane",
+            "loc": "14-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Promotional Strategies",
+          "q": "Explain the optional offer without pressure.",
+          "explain": "The shoes are $30. If you want matching socks, both cost $34 instead of $36. You can buy just the shoes.",
+          "src": {
+            "id": "lane",
+            "loc": "14-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Base price",
+            "Bundle saving",
+            "Choice"
+          ],
+          "model": "The shoes are $30. If you want matching socks, both cost $34 instead of $36. You can buy just the shoes."
+        }
+      ]
+    },
+    {
+      "id": "14-2",
+      "title": "Discount and Markdown Management",
+      "goal": "Apply two permitted reductions in the correct order.",
+      "summary": [
+        "The coupon saves $4 against $40. Adding the two percentages incorrectly gives $35. Stopping at the ticket misses the coupon.",
+        "The total saving is $14. Dividing by $50 gives 0.28, or 28%.",
+        "The markdown takes $50 to $40. The allowed coupon takes another $4 off that amount. The final charge is $36."
+      ],
+      "cards": [
+        {
+          "say": "Markdown — Reduction to the ticket price.\n\nDiscount — Reduction applied under offer terms.\n\nStacking — Using multiple reductions on one item.",
+          "src": {
+            "id": "lane",
+            "loc": "14-2 · Terms"
+          }
+        },
+        {
+          "say": "The original price is $50. The new ticket is 20% lower. This weekend a coupon also takes 10% off the reduced ticket. Thread Lane explicitly allows both. First subtract $50 × 0.20 = $10. Next subtract $40 × 0.10 = $4. Ignore tax here.",
+          "src": {
+            "id": "lane",
+            "loc": "14-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Read the stacking rule\n2. Calculate the reduced ticket\n3. Apply the coupon to that ticket",
+          "src": {
+            "id": "lane",
+            "loc": "14-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Discount and Markdown Management",
+          "q": "Match each term to its meaning.",
+          "explain": "Markdown — Reduction to the ticket price.\n\nDiscount — Reduction applied under offer terms.\n\nStacking — Using multiple reductions on one item.",
+          "src": {
+            "id": "lane",
+            "loc": "14-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Markdown",
+              "Reduction to the ticket price"
+            ],
+            [
+              "Discount",
+              "Reduction applied under offer terms"
+            ],
+            [
+              "Stacking",
+              "Using multiple reductions on one item"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Discount and Markdown Management",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Stacking — Using multiple reductions on one item.",
+          "src": {
+            "id": "lane",
+            "loc": "14-2 · Terms"
+          },
+          "text": "Applying both permitted reductions to one purchase is ___.",
+          "chips": [
+            "Markdown",
+            "Discount",
+            "Stacking"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Discount and Markdown Management",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Read the stacking rule → Calculate the reduced ticket → Apply the coupon to that ticket",
+          "src": {
+            "id": "lane",
+            "loc": "14-2 · Action plan"
+          },
+          "lines": [
+            "Read the stacking rule",
+            "Calculate the reduced ticket",
+            "Apply the coupon to that ticket"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Discount and Markdown Management",
+          "q": "What should the shopper pay?",
+          "explain": "The coupon saves $4 against $40. Adding the two percentages incorrectly gives $35. Stopping at the ticket misses the coupon.",
+          "src": {
+            "id": "lane",
+            "loc": "14-2 · Shift brief"
+          },
+          "options": [
+            "$35",
+            "$40",
+            "$36"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Discount and Markdown Management",
+          "q": "The shopper saves 28% of the original price.",
+          "explain": "The total saving is $14. Dividing by $50 gives 0.28, or 28%.",
+          "src": {
+            "id": "lane",
+            "loc": "14-2 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Discount and Markdown Management",
+          "q": "Walk the cashier through the calculation.",
+          "explain": "The markdown takes $50 to $40. The allowed coupon takes another $4 off that amount. The final charge is $36.",
+          "src": {
+            "id": "lane",
+            "loc": "14-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Order",
+            "Coupon base",
+            "Final price"
+          ],
+          "model": "The markdown takes $50 to $40. The allowed coupon takes another $4 off that amount. The final charge is $36."
+        }
+      ]
+    },
+    {
+      "id": "14-3",
+      "title": "Evaluating Promotion Performance",
+      "goal": "Judge a promotion using both units and gross profit.",
+      "summary": [
+        "Each discounted hat contributes $5 gross profit. $200 ÷ $5 = 40. Thirty earn $150 and twenty earn $100.",
+        "Revenue rose from $400 to $450. Gross profit fell by $50 because each hat earned less.",
+        "We sold ten more hats and took $50 more revenue, but gross profit fell by $50. At that price we need 40 sales to match the original profit."
+      ],
+      "cards": [
+        {
+          "say": "Baseline sales — Sales before the test.\n\nUnit gross profit — Selling price minus item cost.\n\nTotal gross profit — Unit gross profit times units sold here.",
+          "src": {
+            "id": "lane",
+            "loc": "14-3 · Terms"
+          }
+        },
+        {
+          "say": "In a regular week 20 hats sold at $20. In a promotion week 30 sold at $15. Cost stayed $10 per hat. Regular gross profit was 20 × $10 = $200. Promotional gross profit was 30 × $5 = $150. Exclude other expenses and returns.",
+          "src": {
+            "id": "lane",
+            "loc": "14-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Find profit per hat in each week\n2. Multiply by each week’s units\n3. Compare the two totals",
+          "src": {
+            "id": "lane",
+            "loc": "14-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Evaluating Promotion Performance",
+          "q": "Match each term to its meaning.",
+          "explain": "Baseline sales — Sales before the test.\n\nUnit gross profit — Selling price minus item cost.\n\nTotal gross profit — Unit gross profit times units sold here.",
+          "src": {
+            "id": "lane",
+            "loc": "14-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Baseline sales",
+              "Sales before the test"
+            ],
+            [
+              "Unit gross profit",
+              "Selling price minus item cost"
+            ],
+            [
+              "Total gross profit",
+              "Unit gross profit times units sold here"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Evaluating Promotion Performance",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Unit gross profit — Selling price minus item cost.",
+          "src": {
+            "id": "lane",
+            "loc": "14-3 · Terms"
+          },
+          "text": "Subtracting the cost of one hat from its price gives ___.",
+          "chips": [
+            "Baseline sales",
+            "Unit gross profit",
+            "Total gross profit"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Evaluating Promotion Performance",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Find profit per hat in each week → Multiply by each week’s units → Compare the two totals",
+          "src": {
+            "id": "lane",
+            "loc": "14-3 · Action plan"
+          },
+          "lines": [
+            "Find profit per hat in each week",
+            "Multiply by each week’s units",
+            "Compare the two totals"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Evaluating Promotion Performance",
+          "q": "How many $15 hats would match the regular $200 gross profit?",
+          "explain": "Each discounted hat contributes $5 gross profit. $200 ÷ $5 = 40. Thirty earn $150 and twenty earn $100.",
+          "src": {
+            "id": "lane",
+            "loc": "14-3 · Shift brief"
+          },
+          "options": [
+            "40",
+            "30",
+            "20"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Evaluating Promotion Performance",
+          "q": "Sales revenue rose even though gross profit fell.",
+          "explain": "Revenue rose from $400 to $450. Gross profit fell by $50 because each hat earned less.",
+          "src": {
+            "id": "lane",
+            "loc": "14-3 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Evaluating Promotion Performance",
+          "q": "Brief Lina before repeating the offer.",
+          "explain": "We sold ten more hats and took $50 more revenue, but gross profit fell by $50. At that price we need 40 sales to match the original profit.",
+          "src": {
+            "id": "lane",
+            "loc": "14-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Units",
+            "Profit",
+            "Threshold"
+          ],
+          "model": "We sold ten more hats and took $50 more revenue, but gross profit fell by $50. At that price we need 40 sales to match the original profit."
+        }
+      ]
+    }
+  ]
+}

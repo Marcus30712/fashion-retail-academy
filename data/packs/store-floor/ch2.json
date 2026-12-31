@@ -1,0 +1,205 @@
+{
+  "id": 2,
+  "title": "At the stockroom",
+  "lessons": [
+    {
+      "id": "2-1",
+      "title": "Check the last size",
+      "goal": "Verify the exact variant and offer a realistic next step.",
+      "summary": [
+        "Read style, color and size together.",
+        "Verify the item before promising it.",
+        "Record missing stock and offer a confirmed next step."
+      ],
+      "cards": [
+        {
+          "say": "The shopper asks for the relaxed navy jacket in M. In this fictional store the code is J4-NV-M. J4 identifies the style, NV means navy and M is the size. J4-BK-M is black.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "At the stockroom · briefing"
+            },
+            {
+              "id": "onet",
+              "loc": "Tasks · locate merchandise and maintain inventory records"
+            }
+          ]
+        },
+        {
+          "say": "The screen shows one J4-NV-M. Treat that count as a lead. Check the tag on the floor, then the stockroom and the fitting-room return rail before promising availability.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "At the stockroom · briefing"
+            },
+            {
+              "id": "onet",
+              "loc": "Tasks · locate merchandise and maintain inventory records"
+            }
+          ]
+        },
+        {
+          "say": "If you cannot locate it, flag the discrepancy to the shift lead. Ask whether the shopper prefers a nearby store check or a different cut. A transfer is unconfirmed until the other store agrees.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "At the stockroom · briefing"
+            },
+            {
+              "id": "onet",
+              "loc": "Tasks · locate merchandise and maintain inventory records"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Variant",
+          "explain": "Style, color and size must all match. The last letter alone cannot identify the item.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "At the stockroom · briefing"
+            },
+            {
+              "id": "onet",
+              "loc": "Tasks · locate merchandise and maintain inventory records"
+            }
+          ],
+          "q": "Which tag matches the relaxed navy jacket in medium?",
+          "options": [
+            "J4-NV-M",
+            "J4-BK-M",
+            "J4-NV-L"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "match",
+          "concept": "Tag reading",
+          "explain": "The three fields identify one sellable variant in this exercise.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "At the stockroom · briefing"
+            },
+            {
+              "id": "onet",
+              "loc": "Tasks · locate merchandise and maintain inventory records"
+            }
+          ],
+          "q": "Match the case codes to their meanings.",
+          "pairs": [
+            [
+              "J4",
+              "Jacket style"
+            ],
+            [
+              "NV",
+              "Navy"
+            ],
+            [
+              "M",
+              "Medium"
+            ]
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Stock count",
+          "explain": "The count is useful, but neither a sale nor physical availability is confirmed.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "At the stockroom · briefing"
+            },
+            {
+              "id": "onet",
+              "loc": "Tasks · locate merchandise and maintain inventory records"
+            }
+          ],
+          "q": "The screen shows one jacket, but its hanger is empty. What do you say?",
+          "options": [
+            "It has sold out.",
+            "I see one listed. Let me check for it.",
+            "I can reserve it for you now."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Stock check",
+          "explain": "The case calls for a physical search before reporting a missing unit.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "At the stockroom · briefing"
+            },
+            {
+              "id": "onet",
+              "loc": "Tasks · locate merchandise and maintain inventory records"
+            }
+          ],
+          "q": "The floor check is complete. Follow this store’s search sequence.",
+          "lines": [
+            "Check the stockroom",
+            "Check the fitting-room return rail",
+            "Report the unresolved discrepancy"
+          ]
+        },
+        {
+          "type": "speak",
+          "concept": "Handoff",
+          "explain": "A clear report separates recorded quantity from physical findings.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "At the stockroom · briefing"
+            },
+            {
+              "id": "onet",
+              "loc": "Tasks · locate merchandise and maintain inventory records"
+            }
+          ],
+          "q": "The navy M is missing. Brief the shift lead.",
+          "mode": "interview",
+          "model": "J4-NV-M shows one unit. I checked the floor, stockroom and return rail without finding it. Could you review the count?",
+          "keys": [
+            "Exact code",
+            "Search completed",
+            "Request a count review"
+          ]
+        },
+        {
+          "type": "speak",
+          "concept": "Alternatives",
+          "explain": "A check is an action you can offer without guaranteeing the outcome.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "At the stockroom · briefing"
+            },
+            {
+              "id": "onet",
+              "loc": "Tasks · locate merchandise and maintain inventory records"
+            }
+          ],
+          "q": "“Can I have the navy M by tomorrow?” You could not find it.",
+          "mode": "customer",
+          "model": [
+            "I understand you need it tomorrow.",
+            "Would another location work for you?",
+            "I can ask the nearby store to check the exact size.",
+            "I’ll confirm availability before you travel."
+          ],
+          "keys": [
+            "Recognize timing",
+            "Ask permission",
+            "Avoid a delivery promise"
+          ]
+        }
+      ]
+    }
+  ]
+}

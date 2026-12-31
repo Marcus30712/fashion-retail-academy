@@ -1,0 +1,435 @@
+{
+  "id": 5,
+  "title": "Understanding Money in Retail",
+  "lessons": [
+    {
+      "id": "5-1",
+      "title": "Revenue, Cost and Profit",
+      "goal": "Calculate what remains after the cost of sold goods and other expenses.",
+      "summary": [
+        "Gross profit and operating profit answer different questions.",
+        "If costs exceed revenue, the difference is a loss.",
+        "Ten shirts earned $200. The shirts cost $80, leaving $120 gross profit. After $50 of operating expenses, $70 remains."
+      ],
+      "cards": [
+        {
+          "say": "Cost of goods sold means what the store paid for the items it sold. Operating expenses are other costs of running the shop, such as rent and staff wages. A negative result is a loss.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.1 · Worked example"
+          }
+        },
+        {
+          "say": "Revenue — Sales before costs in this case.\n\nGross profit — Revenue less the cost of goods sold.\n\nOperating profit — Gross profit less operating expenses.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.1 · Vocabulary"
+          }
+        },
+        {
+          "say": "The shop sells 10 shirts at $20 each. Each shirt cost $8. Other operating expenses total $50. Ignore taxes and returns.\n\nSales = 10 × $20 = $200\nCost of shirts sold = 10 × $8 = $80\nGross profit = $200 − $80 = $120\nOperating profit = $120 − $50 = $70",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.1 · Training case"
+          }
+        },
+        {
+          "say": "Lina’s steps for this case\n\n1. Total the sales\n2. Subtract the cost of shirts sold\n3. Subtract other operating expenses",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.1 · Walkthrough"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Revenue",
+          "q": "Match the terms to their meanings.",
+          "explain": "Revenue — Sales before costs in this case.\n\nGross profit — Revenue less the cost of goods sold.\n\nOperating profit — Gross profit less operating expenses.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.1 · Vocabulary"
+          },
+          "pairs": [
+            [
+              "Revenue",
+              "Sales before costs in this case"
+            ],
+            [
+              "Gross profit",
+              "Revenue less the cost of goods sold"
+            ],
+            [
+              "Operating profit",
+              "Gross profit less operating expenses"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Gross profit",
+          "q": "Apply the term to this situation.",
+          "explain": "Gross profit still has to cover operating expenses. Revenue comes before either deduction.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.1 · Vocabulary"
+          },
+          "text": "After deducting only the cost of the shirts sold from revenue, Lina has ___.",
+          "chips": [
+            "Revenue",
+            "Gross profit",
+            "Operating profit"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Revenue, Cost and Profit",
+          "q": "Rebuild Lina’s sequence for this case.",
+          "explain": "Total the sales → Subtract the cost of shirts sold → Subtract other operating expenses",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.1 · Walkthrough"
+          },
+          "lines": [
+            "Total the sales",
+            "Subtract the cost of shirts sold",
+            "Subtract other operating expenses"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Revenue, Cost and Profit",
+          "q": "If operating expenses rise to $60 with sales and shirt costs unchanged, what is operating profit?",
+          "explain": "Gross profit stays at $120. Subtract $60 from that, not from revenue alone.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.1 · Training case"
+          },
+          "options": [
+            "$120",
+            "$140",
+            "$60"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Revenue, Cost and Profit",
+          "q": "A shop can have sales revenue but still lose money.",
+          "explain": "If costs exceed revenue, the difference is a loss.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.1 · Training case"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Revenue, Cost and Profit",
+          "q": "Walk a trainee through the original shift figures.",
+          "explain": "Ten shirts earned $200. The shirts cost $80, leaving $120 gross profit. After $50 of operating expenses, $70 remains.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.1 · Training case"
+          },
+          "mode": "interview",
+          "model": "Ten shirts earned $200. The shirts cost $80, leaving $120 gross profit. After $50 of operating expenses, $70 remains.",
+          "keys": [
+            "Revenue",
+            "Gross profit",
+            "Operating profit"
+          ]
+        }
+      ],
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "5-2",
+      "title": "Understanding Retail Pricing",
+      "goal": "Distinguish a markup on cost from a margin on sales.",
+      "summary": [
+        "Choose the base first. Markup uses cost and margin uses sales.",
+        "Markup compares gross profit with cost. Margin compares it with the selling price.",
+        "At $20 the shirt earns $10 gross profit. That is 100% of the $10 cost but 50% of the $20 selling price."
+      ],
+      "cards": [
+        {
+          "say": "A percentage tells you how many parts per hundred. Divide the part by the base, then multiply by 100. For a price reduction, 20% means 20 ÷ 100 = 0.20. Multiply the original price by 0.20 to find the saving.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.2 · Worked example"
+          }
+        },
+        {
+          "say": "Markup rate — Gross profit divided by cost.\n\nGross margin rate — Gross profit divided by sales.\n\nMarkdown — Reduction from an earlier selling price.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.2 · Vocabulary"
+          }
+        },
+        {
+          "say": "One shirt costs $10 and sells for $20. Gross profit is $20 − $10 = $10.\n\nMarkup = $10 ÷ $10 × 100 = 100%\nGross margin = $10 ÷ $20 × 100 = 50%\n\nFor a 20% markdown, the saving is $20 × 0.20 = $4. The new price is $20 − $4 = $16.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.2 · Training case"
+          }
+        },
+        {
+          "say": "Lina’s steps for this case\n\n1. Read the original $20 price\n2. Calculate the $4 reduction\n3. Subtract to get the $16 selling price",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.2 · Walkthrough"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Markup rate",
+          "q": "Match the terms to their meanings.",
+          "explain": "Markup rate — Gross profit divided by cost.\n\nGross margin rate — Gross profit divided by sales.\n\nMarkdown — Reduction from an earlier selling price.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.2 · Vocabulary"
+          },
+          "pairs": [
+            [
+              "Markup rate",
+              "Gross profit divided by cost"
+            ],
+            [
+              "Gross margin rate",
+              "Gross profit divided by sales"
+            ],
+            [
+              "Markdown",
+              "Reduction from an earlier selling price"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Markdown",
+          "q": "Apply the term to this situation.",
+          "explain": "A markdown lowers a selling price. Markup and margin compare profit with cost or sales.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.2 · Vocabulary"
+          },
+          "text": "The shop reduces a ticket price from $20 to $16. The $4 reduction is a ___.",
+          "chips": [
+            "Markup rate",
+            "Gross margin rate",
+            "Markdown"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Understanding Retail Pricing",
+          "q": "Rebuild Lina’s sequence for this case.",
+          "explain": "Read the original $20 price → Calculate the $4 reduction → Subtract to get the $16 selling price",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.2 · Walkthrough"
+          },
+          "lines": [
+            "Read the original $20 price",
+            "Calculate the $4 reduction",
+            "Subtract to get the $16 selling price"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Understanding Retail Pricing",
+          "q": "What is gross profit per shirt after that markdown?",
+          "explain": "The customer pays $16 and the shirt cost $10. The $4 is the reduction and $10 was the previous profit.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.2 · Training case"
+          },
+          "options": [
+            "$6",
+            "$4",
+            "$10"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Understanding Retail Pricing",
+          "q": "Markup and gross margin both use the selling price as their base.",
+          "explain": "Markup compares gross profit with cost. Margin compares it with the selling price.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.2 · Training case"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Understanding Retail Pricing",
+          "q": "Explain the two percentages to a colleague.",
+          "explain": "At $20 the shirt earns $10 gross profit. That is 100% of the $10 cost but 50% of the $20 selling price.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.2 · Training case"
+          },
+          "mode": "interview",
+          "model": "At $20 the shirt earns $10 gross profit. That is 100% of the $10 cost but 50% of the $20 selling price.",
+          "keys": [
+            "Unit profit",
+            "Markup base",
+            "Margin base"
+          ]
+        }
+      ],
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "5-3",
+      "title": "Introduction to Retail KPIs",
+      "goal": "Calculate three key performance indicators (KPIs) from one shift.",
+      "summary": [
+        "Check whether the question asks for people’s visits, purchases, items or money.",
+        "Dividing $300 by 15 gives average item price. Divide by 10 purchases to get $30 per transaction.",
+        "One in five visits led to a purchase. Each purchase averaged 1.5 items and $30."
+      ],
+      "cards": [
+        {
+          "say": "A key performance indicator is a number used to judge a specific result. A visit is one trip to the store. A transaction is one purchase, even if it contains several items. One unit is one item.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.3 · Worked example"
+          }
+        },
+        {
+          "say": "Conversion rate — Share of visits that lead to a purchase.\n\nUnits per transaction — Items sold divided by purchases.\n\nAverage transaction value — Sales divided by purchases.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.3 · Vocabulary"
+          }
+        },
+        {
+          "say": "Lina counts 50 visits, 10 purchases, 15 items and $300 in sales. Each visit has at most one purchase.\n\nConversion = 10 ÷ 50 × 100 = 20%\nUnits per transaction (UPT) = 15 ÷ 10 = 1.5 items\nAverage transaction value (ATV) = $300 ÷ 10 = $30\n\nIf there are no purchases, neither average can be calculated.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.3 · Training case"
+          }
+        },
+        {
+          "say": "Lina’s steps for this case\n\n1. Count visits and purchases\n2. Divide purchases by visits\n3. Multiply by 100 for a percentage",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.3 · Walkthrough"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Conversion rate",
+          "q": "Match the terms to their meanings.",
+          "explain": "Conversion rate — Share of visits that lead to a purchase.\n\nUnits per transaction — Items sold divided by purchases.\n\nAverage transaction value — Sales divided by purchases.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.3 · Vocabulary"
+          },
+          "pairs": [
+            [
+              "Conversion rate",
+              "Share of visits that lead to a purchase"
+            ],
+            [
+              "Units per transaction",
+              "Items sold divided by purchases"
+            ],
+            [
+              "Average transaction value",
+              "Sales divided by purchases"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Units per transaction",
+          "q": "Apply the term to this situation.",
+          "explain": "Units per transaction counts items. Average transaction value measures money. Conversion measures how often visits lead to purchases.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.3 · Vocabulary"
+          },
+          "text": "Which measure answers “How many items were in the average purchase?” ___",
+          "chips": [
+            "Conversion rate",
+            "Units per transaction",
+            "Average transaction value"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Introduction to Retail KPIs",
+          "q": "Rebuild Lina’s sequence for this case.",
+          "explain": "Count visits and purchases → Divide purchases by visits → Multiply by 100 for a percentage",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.3 · Walkthrough"
+          },
+          "lines": [
+            "Count visits and purchases",
+            "Divide purchases by visits",
+            "Multiply by 100 for a percentage"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Introduction to Retail KPIs",
+          "q": "A second shift has 60 visits, 12 purchases and 24 items. What is UPT?",
+          "explain": "Divide 24 items by 12 purchases. Five is visits per purchase and 0.2 is the conversion fraction.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.3 · Training case"
+          },
+          "options": [
+            "5",
+            "2",
+            "0.2"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Introduction to Retail KPIs",
+          "q": "The first shift had an average transaction value of $20.",
+          "explain": "Dividing $300 by 15 gives average item price. Divide by 10 purchases to get $30 per transaction.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.3 · Training case"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Introduction to Retail KPIs",
+          "q": "Brief the team on the first shift.",
+          "explain": "One in five visits led to a purchase. Each purchase averaged 1.5 items and $30.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.3 · Training case"
+          },
+          "mode": "interview",
+          "model": "One in five visits led to a purchase. Each purchase averaged 1.5 items and $30.",
+          "keys": [
+            "Conversion",
+            "Items per purchase",
+            "Value per purchase"
+          ]
+        }
+      ],
+      "updated": "2026-12-31"
+    }
+  ]
+}

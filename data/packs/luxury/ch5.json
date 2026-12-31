@@ -1,0 +1,411 @@
+{
+  "id": 5,
+  "title": "Luxury Store Management",
+  "lessons": [
+    {
+      "id": "34-1",
+      "title": "Luxury Service Standards",
+      "goal": "Provide consistent attention during a busy visit.",
+      "summary": [
+        "Only the item and size are needed to continue this task.",
+        "The visitor knows they have been seen while the team arranges support.",
+        "Jo, the client agreed to your help with the navy jacket in size 40. Can you confirm you’ll bring it to the fitting room?"
+      ],
+      "cards": [
+        {
+          "say": "Acknowledgment — Signal that a visitor has been noticed.\n\nHandoff — Transfer of service to a colleague.\n\nContinuity — Keeping service connected across staff.",
+          "src": {
+            "id": "lane",
+            "loc": "34-1 · Terms"
+          }
+        },
+        {
+          "say": "Lina is guiding a fitting when another visitor arrives. Jo is free. The first visitor wants a different size and has agreed that Jo may help with it. Lina can greet the new arrival briefly without discussing the fitting in front of them. Jo confirms the size privately.",
+          "src": {
+            "id": "lane",
+            "loc": "34-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Greet the arrival discreetly\n2. Confirm the handoff with Jo in private\n3. Check both visitors have support",
+          "src": {
+            "id": "lane",
+            "loc": "34-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Luxury Service Standards",
+          "q": "Match each term to its meaning.",
+          "explain": "Acknowledgment — Signal that a visitor has been noticed.\n\nHandoff — Transfer of service to a colleague.\n\nContinuity — Keeping service connected across staff.",
+          "src": {
+            "id": "lane",
+            "loc": "34-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Acknowledgment",
+              "Signal that a visitor has been noticed"
+            ],
+            [
+              "Handoff",
+              "Transfer of service to a colleague"
+            ],
+            [
+              "Continuity",
+              "Keeping service connected across staff"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Luxury Service Standards",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Handoff — Transfer of service to a colleague.",
+          "src": {
+            "id": "lane",
+            "loc": "34-1 · Terms"
+          },
+          "text": "Passing an agreed task to Jo is a ___.",
+          "chips": [
+            "Acknowledgment",
+            "Handoff",
+            "Continuity"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Luxury Service Standards",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Greet the arrival discreetly → Confirm the handoff with Jo in private → Check both visitors have support",
+          "src": {
+            "id": "lane",
+            "loc": "34-1 · Action plan"
+          },
+          "lines": [
+            "Greet the arrival discreetly",
+            "Confirm the handoff with Jo in private",
+            "Check both visitors have support"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Luxury Service Standards",
+          "q": "What information does Jo need for the fitting?",
+          "explain": "Only the item and size are needed to continue this task.",
+          "src": {
+            "id": "lane",
+            "loc": "34-1 · Shift brief"
+          },
+          "options": [
+            "The visitor’s full purchase history",
+            "The other visitor’s identity",
+            "The requested item and size"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Luxury Service Standards",
+          "q": "A brief greeting can acknowledge someone before full service begins.",
+          "explain": "The visitor knows they have been seen while the team arranges support.",
+          "src": {
+            "id": "lane",
+            "loc": "34-1 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Luxury Service Standards",
+          "q": "Give the private handoff.",
+          "explain": "Jo, the client agreed to your help with the navy jacket in size 40. Can you confirm you’ll bring it to the fitting room?",
+          "src": {
+            "id": "lane",
+            "loc": "34-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Consent",
+            "Item",
+            "Confirmation"
+          ],
+          "model": "Jo, the client agreed to your help with the navy jacket in size 40. Can you confirm you’ll bring it to the fitting room?"
+        }
+      ]
+    },
+    {
+      "id": "34-2",
+      "title": "Boutique Operations",
+      "goal": "Reconcile boutique items at closing.",
+      "summary": [
+        "Five on the floor plus one verified on site accounts for all six. The second check is still required.",
+        "Quantity alone cannot establish that all six distinct pieces are present.",
+        "Five cases are on the floor. I matched the sixth in the photo room. Please verify the numbers with me before sign-off."
+      ],
+      "cards": [
+        {
+          "say": "Register — Record of item movements.\n\nIdentifier — Unique code for one piece.\n\nDiscrepancy — Difference between expected and observed records.",
+          "src": {
+            "id": "lane",
+            "loc": "34-2 · Terms"
+          }
+        },
+        {
+          "say": "The register lists six numbered cases in the boutique. Five are on the floor. One is documented in the photo room on site. Lina checks that its number matches the sixth record. House rules require a second colleague to confirm the reconciliation before sign-off.",
+          "src": {
+            "id": "lane",
+            "loc": "34-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Count the floor items\n2. Match the photo room number to the record\n3. Obtain the second check",
+          "src": {
+            "id": "lane",
+            "loc": "34-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Boutique Operations",
+          "q": "Match each term to its meaning.",
+          "explain": "Register — Record of item movements.\n\nIdentifier — Unique code for one piece.\n\nDiscrepancy — Difference between expected and observed records.",
+          "src": {
+            "id": "lane",
+            "loc": "34-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Register",
+              "Record of item movements"
+            ],
+            [
+              "Identifier",
+              "Unique code for one piece"
+            ],
+            [
+              "Discrepancy",
+              "Difference between expected and observed records"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Boutique Operations",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Identifier — Unique code for one piece.",
+          "src": {
+            "id": "lane",
+            "loc": "34-2 · Terms"
+          },
+          "text": "The unique number on each case is an ___.",
+          "chips": [
+            "Register",
+            "Identifier",
+            "Discrepancy"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Boutique Operations",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Count the floor items → Match the photo room number to the record → Obtain the second check",
+          "src": {
+            "id": "lane",
+            "loc": "34-2 · Action plan"
+          },
+          "lines": [
+            "Count the floor items",
+            "Match the photo room number to the record",
+            "Obtain the second check"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Boutique Operations",
+          "q": "How many pieces remain unaccounted for after the match?",
+          "explain": "Five on the floor plus one verified on site accounts for all six. The second check is still required.",
+          "src": {
+            "id": "lane",
+            "loc": "34-2 · Shift brief"
+          },
+          "options": [
+            "One",
+            "Two",
+            "Zero"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Boutique Operations",
+          "q": "Six pieces with one duplicated number would be enough to close the register.",
+          "explain": "Quantity alone cannot establish that all six distinct pieces are present.",
+          "src": {
+            "id": "lane",
+            "loc": "34-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Boutique Operations",
+          "q": "Report the closing count.",
+          "explain": "Five cases are on the floor. I matched the sixth in the photo room. Please verify the numbers with me before sign-off.",
+          "src": {
+            "id": "lane",
+            "loc": "34-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Floor",
+            "Match",
+            "Check"
+          ],
+          "model": "Five cases are on the floor. I matched the sixth in the photo room. Please verify the numbers with me before sign-off."
+        }
+      ]
+    },
+    {
+      "id": "34-3",
+      "title": "Managing Sensitive Customer Situations",
+      "goal": "Handle a sensitive gift inquiry discreetly.",
+      "summary": [
+        "A private review addresses the practical need while protecting the purchaser’s information.",
+        "Privacy of location does not establish entitlement to another person’s information.",
+        "I can help you explore an exchange privately. We can check a gift receipt or ask our lead about another option. I can’t share another person’s purchase details."
+      ],
+      "cards": [
+        {
+          "say": "Verification — Approved check of entitlement.\n\nDisclosure — Sharing information with another person.\n\nReferral — Directing a case to an appropriate person.",
+          "src": {
+            "id": "lane",
+            "loc": "34-3 · Terms"
+          }
+        },
+        {
+          "say": "A visitor brings a gift scarf without paperwork and asks who paid and how much. The boutique offers a private review with a gift receipt or an approved alternative check. Staff may explain exchange options without revealing another person’s purchase details. The lead handles exceptions.",
+          "src": {
+            "id": "lane",
+            "loc": "34-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Offer a quiet conversation\n2. Explain the approved checks\n3. Refer an unresolved request to the lead",
+          "src": {
+            "id": "lane",
+            "loc": "34-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Managing Sensitive Customer Situations",
+          "q": "Match each term to its meaning.",
+          "explain": "Verification — Approved check of entitlement.\n\nDisclosure — Sharing information with another person.\n\nReferral — Directing a case to an appropriate person.",
+          "src": {
+            "id": "lane",
+            "loc": "34-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Verification",
+              "Approved check of entitlement"
+            ],
+            [
+              "Disclosure",
+              "Sharing information with another person"
+            ],
+            [
+              "Referral",
+              "Directing a case to an appropriate person"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Managing Sensitive Customer Situations",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Verification — Approved check of entitlement.",
+          "src": {
+            "id": "lane",
+            "loc": "34-3 · Terms"
+          },
+          "text": "Checking a valid gift receipt is a form of ___.",
+          "chips": [
+            "Verification",
+            "Disclosure",
+            "Referral"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Managing Sensitive Customer Situations",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Offer a quiet conversation → Explain the approved checks → Refer an unresolved request to the lead",
+          "src": {
+            "id": "lane",
+            "loc": "34-3 · Action plan"
+          },
+          "lines": [
+            "Offer a quiet conversation",
+            "Explain the approved checks",
+            "Refer an unresolved request to the lead"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Managing Sensitive Customer Situations",
+          "q": "What is the best first response?",
+          "explain": "A private review addresses the practical need while protecting the purchaser’s information.",
+          "src": {
+            "id": "lane",
+            "loc": "34-3 · Shift brief"
+          },
+          "options": [
+            "Offer a private review of exchange options",
+            "Read out the purchaser’s name",
+            "Confirm the transaction amount in front of the queue"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Managing Sensitive Customer Situations",
+          "q": "Moving to a private room automatically authorizes sharing a buyer’s identity.",
+          "explain": "Privacy of location does not establish entitlement to another person’s information.",
+          "src": {
+            "id": "lane",
+            "loc": "34-3 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Managing Sensitive Customer Situations",
+          "q": "Respond to the visitor.",
+          "explain": "I can help you explore an exchange privately. We can check a gift receipt or ask our lead about another option. I can’t share another person’s purchase details.",
+          "src": {
+            "id": "lane",
+            "loc": "34-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Privacy",
+            "Check",
+            "Boundary"
+          ],
+          "model": "I can help you explore an exchange privately. We can check a gift receipt or ask our lead about another option. I can’t share another person’s purchase details."
+        }
+      ]
+    }
+  ]
+}

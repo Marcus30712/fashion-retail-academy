@@ -1,0 +1,411 @@
+{
+  "id": 2,
+  "title": "Market & Consumer Analysis",
+  "lessons": [
+    {
+      "id": "37-1",
+      "title": "Market Research",
+      "goal": "Choose a sample that includes missed customers.",
+      "summary": [
+        "An exit invitation reaches people who left without paying. More receipts would still miss them.",
+        "People can decline and some visit times may remain underrepresented.",
+        "Receipt surveys miss nonbuyers. Invite every fifth visitor leaving across shifts and ask who looked for shirts. Track refusals without names."
+      ],
+      "cards": [
+        {
+          "say": "Population — Group the study aims to understand.\n\nSample — People actually studied.\n\nSelection bias — Systematic distortion from who gets included.",
+          "src": {
+            "id": "lane",
+            "loc": "37-1 · Terms"
+          }
+        },
+        {
+          "say": "Lina wants to understand all visitors who looked for shirts. A receipt survey reaches only buyers. Visitors who left without finding their size cannot respond. Staff can invite every fifth departing visitor across morning and evening shifts, ask whether they looked for shirts and record anonymous voluntary replies.",
+          "src": {
+            "id": "lane",
+            "loc": "37-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Define eligible visitors\n2. Invite people across shifts\n3. Compare buyer and nonbuyer responses",
+          "src": {
+            "id": "lane",
+            "loc": "37-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Market Research",
+          "q": "Match each term to its meaning.",
+          "explain": "Population — Group the study aims to understand.\n\nSample — People actually studied.\n\nSelection bias — Systematic distortion from who gets included.",
+          "src": {
+            "id": "lane",
+            "loc": "37-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Population",
+              "Group the study aims to understand"
+            ],
+            [
+              "Sample",
+              "People actually studied"
+            ],
+            [
+              "Selection bias",
+              "Systematic distortion from who gets included"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Market Research",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Sample — People actually studied.",
+          "src": {
+            "id": "lane",
+            "loc": "37-1 · Terms"
+          },
+          "text": "The 60 people who answered form the ___.",
+          "chips": [
+            "Population",
+            "Sample",
+            "Selection bias"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Market Research",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Define eligible visitors → Invite people across shifts → Compare buyer and nonbuyer responses",
+          "src": {
+            "id": "lane",
+            "loc": "37-1 · Action plan"
+          },
+          "lines": [
+            "Define eligible visitors",
+            "Invite people across shifts",
+            "Compare buyer and nonbuyer responses"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Market Research",
+          "q": "Which change addresses the missing group?",
+          "explain": "An exit invitation reaches people who left without paying. More receipts would still miss them.",
+          "src": {
+            "id": "lane",
+            "loc": "37-1 · Shift brief"
+          },
+          "options": [
+            "Print more receipt surveys",
+            "Survey only loyalty members",
+            "Invite departing shoppers regardless of purchase"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Market Research",
+          "q": "An exit survey guarantees a perfectly representative sample.",
+          "explain": "People can decline and some visit times may remain underrepresented.",
+          "src": {
+            "id": "lane",
+            "loc": "37-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Market Research",
+          "q": "Explain the revised research plan.",
+          "explain": "Receipt surveys miss nonbuyers. Invite every fifth visitor leaving across shifts and ask who looked for shirts. Track refusals without names.",
+          "src": {
+            "id": "lane",
+            "loc": "37-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Gap",
+            "Method",
+            "Limit"
+          ],
+          "model": "Receipt surveys miss nonbuyers. Invite every fifth visitor leaving across shifts and ask who looked for shirts. Track refusals without names."
+        }
+      ]
+    },
+    {
+      "id": "37-2",
+      "title": "Consumer Trends",
+      "goal": "Distinguish rising interest from rising traffic.",
+      "summary": [
+        "30 divided by 200 and 36 divided by 240 both give 15%. The larger counts reflect a larger sample too.",
+        "Requests increased from 20 to 30 to 36 even though the share fell and then stayed flat.",
+        "Requests rose to 36, but their share fell from 20% to 15% and stayed there. Let’s collect more weeks before expanding the range."
+      ],
+      "cards": [
+        {
+          "say": "Count — Number of observed events.\n\nShare — Part divided by the total.\n\nTrend — Pattern across several periods.",
+          "src": {
+            "id": "lane",
+            "loc": "37-2 · Terms"
+          }
+        },
+        {
+          "say": "In the same survey, requests for easy-care shirts rose from 20 of 100 to 30 of 200, then 36 of 240. Compare requests as a share of respondents each week. Keep the question and visit times consistent. Three weeks give limited evidence about next season.",
+          "src": {
+            "id": "lane",
+            "loc": "37-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Align weekly questions\n2. Divide requests by responses\n3. Compare the weekly shares",
+          "src": {
+            "id": "lane",
+            "loc": "37-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Consumer Trends",
+          "q": "Match each term to its meaning.",
+          "explain": "Count — Number of observed events.\n\nShare — Part divided by the total.\n\nTrend — Pattern across several periods.",
+          "src": {
+            "id": "lane",
+            "loc": "37-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Count",
+              "Number of observed events"
+            ],
+            [
+              "Share",
+              "Part divided by the total"
+            ],
+            [
+              "Trend",
+              "Pattern across several periods"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Consumer Trends",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Count — Number of observed events.",
+          "src": {
+            "id": "lane",
+            "loc": "37-2 · Terms"
+          },
+          "text": "The raw number of requests is a ___.",
+          "chips": [
+            "Count",
+            "Share",
+            "Trend"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Consumer Trends",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Align weekly questions → Divide requests by responses → Compare the weekly shares",
+          "src": {
+            "id": "lane",
+            "loc": "37-2 · Action plan"
+          },
+          "lines": [
+            "Align weekly questions",
+            "Divide requests by responses",
+            "Compare the weekly shares"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Consumer Trends",
+          "q": "What happened to the shares?",
+          "explain": "30 divided by 200 and 36 divided by 240 both give 15%. The larger counts reflect a larger sample too.",
+          "src": {
+            "id": "lane",
+            "loc": "37-2 · Shift brief"
+          },
+          "options": [
+            "20% to 15% to 15%",
+            "20% to 30% to 36%",
+            "20% to 15% to 10%"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Consumer Trends",
+          "q": "The count rose every week.",
+          "explain": "Requests increased from 20 to 30 to 36 even though the share fell and then stayed flat.",
+          "src": {
+            "id": "lane",
+            "loc": "37-2 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Consumer Trends",
+          "q": "Advise the buyer.",
+          "explain": "Requests rose to 36, but their share fell from 20% to 15% and stayed there. Let’s collect more weeks before expanding the range.",
+          "src": {
+            "id": "lane",
+            "loc": "37-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Count",
+            "Share",
+            "Next step"
+          ],
+          "model": "Requests rose to 36, but their share fell from 20% to 15% and stayed there. Let’s collect more weeks before expanding the range."
+        }
+      ]
+    },
+    {
+      "id": "37-3",
+      "title": "Competitive Analysis",
+      "goal": "Compare competing offers on equal terms.",
+      "summary": [
+        "Eastrail totals $52 for today. Its $46 option misses the deadline.",
+        "The comparison covers one size, item and collection date.",
+        "For this size today Central costs $50 and Eastrail costs $52 with pickup. Tomorrow’s free option could change the result."
+      ],
+      "cards": [
+        {
+          "say": "Benchmark — Reference used for comparison.\n\nMandatory fee — Charge the buyer cannot avoid.\n\nComparable offer — Option meeting the same requirements.",
+          "src": {
+            "id": "lane",
+            "loc": "37-3 · Terms"
+          }
+        },
+        {
+          "say": "A traveler needs a shirt today. Central lists $50 with free pickup today. Eastrail lists $46 plus a required $6 for today. Its free option is tomorrow. Both shops have the size. Lina records public terms at the same time.",
+          "src": {
+            "id": "lane",
+            "loc": "37-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Fix the deadline and size\n2. Add required charges\n3. Compare the eligible totals",
+          "src": {
+            "id": "lane",
+            "loc": "37-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Competitive Analysis",
+          "q": "Match each term to its meaning.",
+          "explain": "Benchmark — Reference used for comparison.\n\nMandatory fee — Charge the buyer cannot avoid.\n\nComparable offer — Option meeting the same requirements.",
+          "src": {
+            "id": "lane",
+            "loc": "37-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Benchmark",
+              "Reference used for comparison"
+            ],
+            [
+              "Mandatory fee",
+              "Charge the buyer cannot avoid"
+            ],
+            [
+              "Comparable offer",
+              "Option meeting the same requirements"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Competitive Analysis",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Mandatory fee — Charge the buyer cannot avoid.",
+          "src": {
+            "id": "lane",
+            "loc": "37-3 · Terms"
+          },
+          "text": "The required $6 is a ___.",
+          "chips": [
+            "Benchmark",
+            "Mandatory fee",
+            "Comparable offer"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Competitive Analysis",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Fix the deadline and size → Add required charges → Compare the eligible totals",
+          "src": {
+            "id": "lane",
+            "loc": "37-3 · Action plan"
+          },
+          "lines": [
+            "Fix the deadline and size",
+            "Add required charges",
+            "Compare the eligible totals"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Competitive Analysis",
+          "q": "Which same-day option costs less?",
+          "explain": "Eastrail totals $52 for today. Its $46 option misses the deadline.",
+          "src": {
+            "id": "lane",
+            "loc": "37-3 · Shift brief"
+          },
+          "options": [
+            "Central by $2",
+            "Eastrail by $4",
+            "Both cost $50"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Competitive Analysis",
+          "q": "A single price check proves Central is cheapest for every item.",
+          "explain": "The comparison covers one size, item and collection date.",
+          "src": {
+            "id": "lane",
+            "loc": "37-3 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Competitive Analysis",
+          "q": "Report the comparison fairly.",
+          "explain": "For this size today Central costs $50 and Eastrail costs $52 with pickup. Tomorrow’s free option could change the result.",
+          "src": {
+            "id": "lane",
+            "loc": "37-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Scope",
+            "Totals",
+            "Caveat"
+          ],
+          "model": "For this size today Central costs $50 and Eastrail costs $52 with pickup. Tomorrow’s free option could change the result."
+        }
+      ]
+    }
+  ]
+}

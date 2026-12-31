@@ -1,0 +1,411 @@
+{
+  "id": 2,
+  "title": "Product & Assortment Management",
+  "lessons": [
+    {
+      "id": "9-1",
+      "title": "Product Assortment Planning",
+      "goal": "Distinguish more styles from more units of one style.",
+      "summary": [
+        "Eight per style is more than four. Equal total space does not mean equal depth.",
+        "Eight units could all be one size. Inspect the size breakdown.",
+        "Try three styles with eight units each. Allocate sizes using actual requests and check whether fewer shoppers leave without their size."
+      ],
+      "cards": [
+        {
+          "say": "Assortment — Selection of goods offered.\n\nBreadth — Number of styles in this exercise.\n\nDepth — Units held per style in this exercise.",
+          "src": {
+            "id": "lane",
+            "loc": "9-1 · Terms"
+          }
+        },
+        {
+          "say": "Lina gives you space for 24 shirts. Plan A has six styles with four units each. Plan B has three styles with eight each. Both use 24 spaces. Shoppers often ask for missing sizes in three established styles.",
+          "src": {
+            "id": "lane",
+            "loc": "9-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Count the available spaces\n2. Compare the styles and units per style\n3. Check the proposed size mix against requests",
+          "src": {
+            "id": "lane",
+            "loc": "9-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Product Assortment Planning",
+          "q": "Match each term to its meaning.",
+          "explain": "Assortment — Selection of goods offered.\n\nBreadth — Number of styles in this exercise.\n\nDepth — Units held per style in this exercise.",
+          "src": {
+            "id": "lane",
+            "loc": "9-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Assortment",
+              "Selection of goods offered"
+            ],
+            [
+              "Breadth",
+              "Number of styles in this exercise"
+            ],
+            [
+              "Depth",
+              "Units held per style in this exercise"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Product Assortment Planning",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Breadth — Number of styles in this exercise.",
+          "src": {
+            "id": "lane",
+            "loc": "9-1 · Terms"
+          },
+          "text": "Moving from three styles to six increases ___.",
+          "chips": [
+            "Assortment",
+            "Breadth",
+            "Depth"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Product Assortment Planning",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Count the available spaces → Compare the styles and units per style → Check the proposed size mix against requests",
+          "src": {
+            "id": "lane",
+            "loc": "9-1 · Action plan"
+          },
+          "lines": [
+            "Count the available spaces",
+            "Compare the styles and units per style",
+            "Check the proposed size mix against requests"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Product Assortment Planning",
+          "q": "Which plan gives each of the three established styles more depth?",
+          "explain": "Eight per style is more than four. Equal total space does not mean equal depth.",
+          "src": {
+            "id": "lane",
+            "loc": "9-1 · Shift brief"
+          },
+          "options": [
+            "Plan A",
+            "Both have the same depth",
+            "Plan B"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Product Assortment Planning",
+          "q": "More units per style guarantee the requested sizes are present.",
+          "explain": "Eight units could all be one size. Inspect the size breakdown.",
+          "src": {
+            "id": "lane",
+            "loc": "9-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Product Assortment Planning",
+          "q": "Recommend a trial to Lina.",
+          "explain": "Try three styles with eight units each. Allocate sizes using actual requests and check whether fewer shoppers leave without their size.",
+          "src": {
+            "id": "lane",
+            "loc": "9-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Breadth",
+            "Depth",
+            "Size mix"
+          ],
+          "model": "Try three styles with eight units each. Allocate sizes using actual requests and check whether fewer shoppers leave without their size."
+        }
+      ]
+    },
+    {
+      "id": "9-2",
+      "title": "Core and Seasonal Products",
+      "goal": "Set different reorder rules for year-round and short-season items.",
+      "summary": [
+        "The shipment arrives four days late. A transfer may help only if another shop can confirm a suitable arrival.",
+        "Regular demand does not tell you how many units are already available.",
+        "Check current sock stock against steady demand. The scarf shipment would miss the festival, so I would ask about a faster transfer."
+      ],
+      "cards": [
+        {
+          "say": "Core item — Product expected to sell regularly.\n\nSeasonal item — Product linked to a limited period.\n\nLead time — Time from ordering to receiving goods.",
+          "src": {
+            "id": "lane",
+            "loc": "9-2 · Terms"
+          }
+        },
+        {
+          "say": "Plain socks sell every week. A festival scarf has ten selling days left. Both take fourteen days to arrive. Leftover scarves have little use after the festival. Lina asks whether to order more today.",
+          "src": {
+            "id": "lane",
+            "loc": "9-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Estimate the remaining selling days\n2. Check the expected delivery date\n3. Compare arrival with the end of demand",
+          "src": {
+            "id": "lane",
+            "loc": "9-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Core and Seasonal Products",
+          "q": "Match each term to its meaning.",
+          "explain": "Core item — Product expected to sell regularly.\n\nSeasonal item — Product linked to a limited period.\n\nLead time — Time from ordering to receiving goods.",
+          "src": {
+            "id": "lane",
+            "loc": "9-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Core item",
+              "Product expected to sell regularly"
+            ],
+            [
+              "Seasonal item",
+              "Product linked to a limited period"
+            ],
+            [
+              "Lead time",
+              "Time from ordering to receiving goods"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Core and Seasonal Products",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Lead time — Time from ordering to receiving goods.",
+          "src": {
+            "id": "lane",
+            "loc": "9-2 · Terms"
+          },
+          "text": "The fourteen days between order and receipt are the ___.",
+          "chips": [
+            "Core item",
+            "Seasonal item",
+            "Lead time"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Core and Seasonal Products",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Estimate the remaining selling days → Check the expected delivery date → Compare arrival with the end of demand",
+          "src": {
+            "id": "lane",
+            "loc": "9-2 · Action plan"
+          },
+          "lines": [
+            "Estimate the remaining selling days",
+            "Check the expected delivery date",
+            "Compare arrival with the end of demand"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Core and Seasonal Products",
+          "q": "Which action avoids a late delivery of scarves?",
+          "explain": "The shipment arrives four days late. A transfer may help only if another shop can confirm a suitable arrival.",
+          "src": {
+            "id": "lane",
+            "loc": "9-2 · Shift brief"
+          },
+          "options": [
+            "Check nearby stock for a timely transfer",
+            "Order a new fourteen-day shipment",
+            "Assume delivery takes ten days"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Core and Seasonal Products",
+          "q": "A core item still needs a stock check before reordering.",
+          "explain": "Regular demand does not tell you how many units are already available.",
+          "src": {
+            "id": "lane",
+            "loc": "9-2 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Core and Seasonal Products",
+          "q": "Give separate recommendations for socks and scarves.",
+          "explain": "Check current sock stock against steady demand. The scarf shipment would miss the festival, so I would ask about a faster transfer.",
+          "src": {
+            "id": "lane",
+            "loc": "9-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Core demand",
+            "Season deadline",
+            "Transfer"
+          ],
+          "model": "Check current sock stock against steady demand. The scarf shipment would miss the festival, so I would ask about a faster transfer."
+        }
+      ]
+    },
+    {
+      "id": "9-3",
+      "title": "Understanding Product Performance",
+      "goal": "Compare sales against stock available for the same period.",
+      "summary": [
+        "15 ÷ 20 is 75%. Blue sold more units but only 24 ÷ 40, or 60%.",
+        "Profit also depends on price and cost. Neither is supplied here.",
+        "Blue sold 24 units against 15 for Sand. Sand sold a larger share at 75% versus 60%. I would check prices and costs before comparing profit."
+      ],
+      "cards": [
+        {
+          "say": "Sell-through — Percentage of starting units sold here.\n\nOpening stock — Units at the start.\n\nUnits sold — Items purchased in the period.",
+          "src": {
+            "id": "lane",
+            "loc": "9-3 · Terms"
+          }
+        },
+        {
+          "say": "No deliveries or returns occurred this week. Blue sold 24 of 40 shirts. Sand sold 15 of 20. Divide units sold by opening units and multiply by 100. Blue reached 60% and Sand reached 75%.",
+          "src": {
+            "id": "lane",
+            "loc": "9-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Confirm matching dates\n2. Divide sales units by opening units\n3. Compare percentages alongside units sold",
+          "src": {
+            "id": "lane",
+            "loc": "9-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Understanding Product Performance",
+          "q": "Match each term to its meaning.",
+          "explain": "Sell-through — Percentage of starting units sold here.\n\nOpening stock — Units at the start.\n\nUnits sold — Items purchased in the period.",
+          "src": {
+            "id": "lane",
+            "loc": "9-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Sell-through",
+              "Percentage of starting units sold here"
+            ],
+            [
+              "Opening stock",
+              "Units at the start"
+            ],
+            [
+              "Units sold",
+              "Items purchased in the period"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Understanding Product Performance",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Sell-through — Percentage of starting units sold here.",
+          "src": {
+            "id": "lane",
+            "loc": "9-3 · Terms"
+          },
+          "text": "The percentage of starting stock sold this week is ___.",
+          "chips": [
+            "Sell-through",
+            "Opening stock",
+            "Units sold"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Understanding Product Performance",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Confirm matching dates → Divide sales units by opening units → Compare percentages alongside units sold",
+          "src": {
+            "id": "lane",
+            "loc": "9-3 · Action plan"
+          },
+          "lines": [
+            "Confirm matching dates",
+            "Divide sales units by opening units",
+            "Compare percentages alongside units sold"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Understanding Product Performance",
+          "q": "Which color had higher sell-through?",
+          "explain": "15 ÷ 20 is 75%. Blue sold more units but only 24 ÷ 40, or 60%.",
+          "src": {
+            "id": "lane",
+            "loc": "9-3 · Shift brief"
+          },
+          "options": [
+            "Sand",
+            "Blue",
+            "Both were equal"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Understanding Product Performance",
+          "q": "The higher sell-through proves Sand earned more profit.",
+          "explain": "Profit also depends on price and cost. Neither is supplied here.",
+          "src": {
+            "id": "lane",
+            "loc": "9-3 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Understanding Product Performance",
+          "q": "Give Lina both sides of the comparison.",
+          "explain": "Blue sold 24 units against 15 for Sand. Sand sold a larger share at 75% versus 60%. I would check prices and costs before comparing profit.",
+          "src": {
+            "id": "lane",
+            "loc": "9-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Units",
+            "Percentages",
+            "Missing information"
+          ],
+          "model": "Blue sold 24 units against 15 for Sand. Sand sold a larger share at 75% versus 60%. I would check prices and costs before comparing profit."
+        }
+      ]
+    }
+  ]
+}

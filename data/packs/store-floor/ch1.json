@@ -1,0 +1,192 @@
+{
+  "id": 1,
+  "title": "On the floor",
+  "lessons": [
+    {
+      "id": "1-1",
+      "title": "Find the right jacket",
+      "goal": "Turn a vague request into a recommendation that fits three constraints.",
+      "summary": [
+        "Ask about the occasion before selecting a style.",
+        "Confirm color, layering and budget.",
+        "Test movement in the intended layers."
+      ],
+      "cards": [
+        {
+          "say": "“I need a jacket for Friday.” Before pulling styles, ask what Friday looks like. An outdoor ceremony and a train commute call for different features.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "On the floor · briefing"
+            },
+            {
+              "id": "onet",
+              "loc": "Tasks · determine customer needs and recommend merchandise"
+            }
+          ]
+        },
+        {
+          "say": "In this practice shift the shopper wants a navy jacket for a long train ride, room for a sweater and a price of $120 or less. Confirm those details in one sentence.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "On the floor · briefing"
+            },
+            {
+              "id": "onet",
+              "loc": "Tasks · determine customer needs and recommend merchandise"
+            }
+          ]
+        },
+        {
+          "say": "Compare the rack: a slim navy blazer costs $115, a relaxed navy jacket costs $110 and a relaxed black jacket costs $95. Start with the relaxed navy jacket. Ask the shopper to try it over the sweater and reach forward to check movement.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "On the floor · briefing"
+            },
+            {
+              "id": "onet",
+              "loc": "Tasks · determine customer needs and recommend merchandise"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Discovery",
+          "explain": "The occasion tells you what the garment needs to do before you narrow the selection.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "On the floor · briefing"
+            },
+            {
+              "id": "onet",
+              "loc": "Tasks · determine customer needs and recommend merchandise"
+            }
+          ],
+          "q": "“I need a jacket for Friday.” What would you ask first?",
+          "options": [
+            "What size do you usually buy?",
+            "What will you be doing on Friday?",
+            "Would you like to see our newest blazer?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "concept": "Budget",
+          "explain": "The $110 option meets both stated constraints. A lower price alone does not settle the choice.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "On the floor · briefing"
+            },
+            {
+              "id": "onet",
+              "loc": "Tasks · determine customer needs and recommend merchandise"
+            }
+          ],
+          "q": "The shopper says $120 is the limit. Which option respects that limit and the navy preference?",
+          "options": [
+            "Black jacket, $95",
+            "Navy coat, $125",
+            "Navy jacket, $110"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Fit",
+          "explain": "The label describes a cut. Checking movement over the actual layer tests the fit.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "On the floor · briefing"
+            },
+            {
+              "id": "onet",
+              "loc": "Tasks · determine customer needs and recommend merchandise"
+            }
+          ],
+          "q": "A relaxed label guarantees enough room for this shopper’s sweater.",
+          "answer": false
+        },
+        {
+          "type": "order",
+          "concept": "Consultation",
+          "explain": "First uncover the use, then check your understanding before offering a trial.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "On the floor · briefing"
+            },
+            {
+              "id": "onet",
+              "loc": "Tasks · determine customer needs and recommend merchandise"
+            }
+          ],
+          "q": "Arrange the steps for this consultation.",
+          "lines": [
+            "Ask about the journey",
+            "Confirm the shopper’s priorities",
+            "Offer a jacket to try over the sweater"
+          ]
+        },
+        {
+          "type": "speak",
+          "concept": "Confirm the brief",
+          "explain": "A precise handoff saves the shopper from repeating the request.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "On the floor · briefing"
+            },
+            {
+              "id": "onet",
+              "loc": "Tasks · determine customer needs and recommend merchandise"
+            }
+          ],
+          "q": "Repeat the shopper’s priorities to a colleague.",
+          "mode": "interview",
+          "model": "They want a navy jacket for the train, with space for a sweater, up to $120.",
+          "keys": [
+            "Navy for travel",
+            "Room for a sweater",
+            "$120 maximum"
+          ]
+        },
+        {
+          "type": "speak",
+          "concept": "Recommend",
+          "explain": "Invite the shopper to test the feature they care about.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "On the floor · briefing"
+            },
+            {
+              "id": "onet",
+              "loc": "Tasks · determine customer needs and recommend merchandise"
+            }
+          ],
+          "q": "“I like navy, but I hate feeling restricted when I sit.” Respond to the shopper.",
+          "mode": "customer",
+          "model": [
+            "Comfort matters on a long ride.",
+            "Will you wear that sweater underneath?",
+            "This relaxed navy jacket is $110.",
+            "Would you like to try sitting and reaching in it?"
+          ],
+          "keys": [
+            "Acknowledge comfort",
+            "Explain the choice",
+            "Offer a movement check"
+          ]
+        }
+      ]
+    }
+  ]
+}

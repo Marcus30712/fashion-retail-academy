@@ -1,0 +1,411 @@
+{
+  "id": 5,
+  "title": "Sales Management",
+  "lessons": [
+    {
+      "id": "12-1",
+      "title": "Understanding Sales Targets",
+      "goal": "Turn a daily target into a realistic hourly pace.",
+      "summary": [
+        "The remaining gap is $240. Divide it by two hours. Dividing sales so far by two answers a different question.",
+        "Demand may change. Recalculate at each check.",
+        "We have $960 against $1,200. That leaves $240 in two hours, or $120 per hour. Let’s check sizes on the busiest rack."
+      ],
+      "cards": [
+        {
+          "say": "Target — Sales goal for a period.\n\nGap — Amount still needed.\n\nRequired pace — Remaining gap divided by time left.",
+          "src": {
+            "id": "lane",
+            "loc": "12-1 · Terms"
+          }
+        },
+        {
+          "say": "Your daily goal is $1,200. The shop has sold $840 with three hours left. The gap is $1,200 − $840 = $360. Dividing by three gives $120 per hour. This is a planning guide, not a reason to pressure customers.",
+          "src": {
+            "id": "lane",
+            "loc": "12-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Check sales to date\n2. Subtract from the target\n3. Divide the gap by hours remaining",
+          "src": {
+            "id": "lane",
+            "loc": "12-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Understanding Sales Targets",
+          "q": "Match each term to its meaning.",
+          "explain": "Target — Sales goal for a period.\n\nGap — Amount still needed.\n\nRequired pace — Remaining gap divided by time left.",
+          "src": {
+            "id": "lane",
+            "loc": "12-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Target",
+              "Sales goal for a period"
+            ],
+            [
+              "Gap",
+              "Amount still needed"
+            ],
+            [
+              "Required pace",
+              "Remaining gap divided by time left"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Understanding Sales Targets",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Required pace — Remaining gap divided by time left.",
+          "src": {
+            "id": "lane",
+            "loc": "12-1 · Terms"
+          },
+          "text": "The dollars needed per remaining hour give the ___.",
+          "chips": [
+            "Target",
+            "Gap",
+            "Required pace"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Understanding Sales Targets",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Check sales to date → Subtract from the target → Divide the gap by hours remaining",
+          "src": {
+            "id": "lane",
+            "loc": "12-1 · Action plan"
+          },
+          "lines": [
+            "Check sales to date",
+            "Subtract from the target",
+            "Divide the gap by hours remaining"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Understanding Sales Targets",
+          "q": "An hour later sales total $960. What pace is needed for the last two hours?",
+          "explain": "The remaining gap is $240. Divide it by two hours. Dividing sales so far by two answers a different question.",
+          "src": {
+            "id": "lane",
+            "loc": "12-1 · Shift brief"
+          },
+          "options": [
+            "$240 per hour",
+            "$480 per hour",
+            "$120 per hour"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Understanding Sales Targets",
+          "q": "Meeting the hourly pace once guarantees the daily goal.",
+          "explain": "Demand may change. Recalculate at each check.",
+          "src": {
+            "id": "lane",
+            "loc": "12-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Understanding Sales Targets",
+          "q": "Give the team a two-hour update.",
+          "explain": "We have $960 against $1,200. That leaves $240 in two hours, or $120 per hour. Let’s check sizes on the busiest rack.",
+          "src": {
+            "id": "lane",
+            "loc": "12-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Sales",
+            "Pace",
+            "Action"
+          ],
+          "model": "We have $960 against $1,200. That leaves $240 in two hours, or $120 per hour. Let’s check sizes on the busiest rack."
+        }
+      ]
+    },
+    {
+      "id": "12-2",
+      "title": "Conversion Rate and Average Transaction Value",
+      "goal": "Separate the share of visits that buy from the amount spent.",
+      "summary": [
+        "25 of 100 visits converted. $625 divided by 25 is $25. Dividing by visits gives revenue per visit.",
+        "Conversion rose from 20% to 25%, but average spend fell from $30 to $25.",
+        "Five more visits converted. Average spend fell by $5, but 25 purchases at $25 still produced $625, up $25."
+      ],
+      "cards": [
+        {
+          "say": "Visit — One shopping trip.\n\nConversion rate — Percentage of visits with a purchase.\n\nAverage transaction value — Revenue per completed purchase.",
+          "src": {
+            "id": "lane",
+            "loc": "12-2 · Terms"
+          }
+        },
+        {
+          "say": "One purchase at most per visit. Yesterday 100 visits led to 20 purchases and $600. Conversion was 20 ÷ 100 × 100 = 20%. Average transaction value (ATV) was $600 ÷ 20 = $30. Today 100 visits led to 25 purchases and $625.",
+          "src": {
+            "id": "lane",
+            "loc": "12-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Count visits and purchases\n2. Calculate the buying percentage\n3. Divide sales by purchases for ATV",
+          "src": {
+            "id": "lane",
+            "loc": "12-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Conversion Rate and Average Transaction Value",
+          "q": "Match each term to its meaning.",
+          "explain": "Visit — One shopping trip.\n\nConversion rate — Percentage of visits with a purchase.\n\nAverage transaction value — Revenue per completed purchase.",
+          "src": {
+            "id": "lane",
+            "loc": "12-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Visit",
+              "One shopping trip"
+            ],
+            [
+              "Conversion rate",
+              "Percentage of visits with a purchase"
+            ],
+            [
+              "Average transaction value",
+              "Revenue per completed purchase"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Conversion Rate and Average Transaction Value",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Average transaction value — Revenue per completed purchase.",
+          "src": {
+            "id": "lane",
+            "loc": "12-2 · Terms"
+          },
+          "text": "Dividing sales by completed purchases gives the ___.",
+          "chips": [
+            "Visit",
+            "Conversion rate",
+            "Average transaction value"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Conversion Rate and Average Transaction Value",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Count visits and purchases → Calculate the buying percentage → Divide sales by purchases for ATV",
+          "src": {
+            "id": "lane",
+            "loc": "12-2 · Action plan"
+          },
+          "lines": [
+            "Count visits and purchases",
+            "Calculate the buying percentage",
+            "Divide sales by purchases for ATV"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Conversion Rate and Average Transaction Value",
+          "q": "Which figures describe today?",
+          "explain": "25 of 100 visits converted. $625 divided by 25 is $25. Dividing by visits gives revenue per visit.",
+          "src": {
+            "id": "lane",
+            "loc": "12-2 · Shift brief"
+          },
+          "options": [
+            "25% conversion and $6.25 ATV",
+            "20% conversion and $25 ATV",
+            "25% conversion and $25 ATV"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Conversion Rate and Average Transaction Value",
+          "q": "Both conversion and average transaction value rose.",
+          "explain": "Conversion rose from 20% to 25%, but average spend fell from $30 to $25.",
+          "src": {
+            "id": "lane",
+            "loc": "12-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Conversion Rate and Average Transaction Value",
+          "q": "Explain how sales rose despite smaller baskets.",
+          "explain": "Five more visits converted. Average spend fell by $5, but 25 purchases at $25 still produced $625, up $25.",
+          "src": {
+            "id": "lane",
+            "loc": "12-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Purchases",
+            "Average spend",
+            "Sales"
+          ],
+          "model": "Five more visits converted. Average spend fell by $5, but 25 purchases at $25 still produced $625, up $25."
+        }
+      ]
+    },
+    {
+      "id": "12-3",
+      "title": "Improving Sales Performance",
+      "goal": "Choose a small test instead of guessing why sales changed.",
+      "summary": [
+        "The relative increase is 4 ÷ 20 × 100 = 20%. Two observations show a difference but cannot rule out other causes.",
+        "Either change or their combination could affect the result.",
+        "Conversion rose from 20% to 24% during the refill trial. Let’s repeat it at comparable times and log missing sizes before deciding."
+      ],
+      "cards": [
+        {
+          "say": "Baseline — Starting figure for comparison.\n\nIntervention — Change being tested.\n\nPercentage point — Unit of difference between percentages.",
+          "src": {
+            "id": "lane",
+            "loc": "12-3 · Terms"
+          }
+        },
+        {
+          "say": "Last Saturday 20 of 100 visitors bought something. Shoppers mentioned empty size slots. This Saturday Lina tests hourly refills with the same prices and observes 24 purchases from 100 visits. The difference is 24% − 20% = four percentage points.",
+          "src": {
+            "id": "lane",
+            "loc": "12-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Record the baseline\n2. Try hourly refills\n3. Compare conversion and size gaps",
+          "src": {
+            "id": "lane",
+            "loc": "12-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Improving Sales Performance",
+          "q": "Match each term to its meaning.",
+          "explain": "Baseline — Starting figure for comparison.\n\nIntervention — Change being tested.\n\nPercentage point — Unit of difference between percentages.",
+          "src": {
+            "id": "lane",
+            "loc": "12-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Baseline",
+              "Starting figure for comparison"
+            ],
+            [
+              "Intervention",
+              "Change being tested"
+            ],
+            [
+              "Percentage point",
+              "Unit of difference between percentages"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Improving Sales Performance",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Baseline — Starting figure for comparison.",
+          "src": {
+            "id": "lane",
+            "loc": "12-3 · Terms"
+          },
+          "text": "Last Saturday’s 20% is the ___ for this test.",
+          "chips": [
+            "Baseline",
+            "Intervention",
+            "Percentage point"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Improving Sales Performance",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Record the baseline → Try hourly refills → Compare conversion and size gaps",
+          "src": {
+            "id": "lane",
+            "loc": "12-3 · Action plan"
+          },
+          "lines": [
+            "Record the baseline",
+            "Try hourly refills",
+            "Compare conversion and size gaps"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Improving Sales Performance",
+          "q": "What is the most defensible report?",
+          "explain": "The relative increase is 4 ÷ 20 × 100 = 20%. Two observations show a difference but cannot rule out other causes.",
+          "src": {
+            "id": "lane",
+            "loc": "12-3 · Shift brief"
+          },
+          "options": [
+            "Conversion rose four percentage points during the test",
+            "Refills certainly caused every extra sale",
+            "Conversion rose by four percent relative to baseline"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Improving Sales Performance",
+          "q": "Changing prices and refills together makes it harder to isolate their effects.",
+          "explain": "Either change or their combination could affect the result.",
+          "src": {
+            "id": "lane",
+            "loc": "12-3 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Improving Sales Performance",
+          "q": "Recommend what to do next.",
+          "explain": "Conversion rose from 20% to 24% during the refill trial. Let’s repeat it at comparable times and log missing sizes before deciding.",
+          "src": {
+            "id": "lane",
+            "loc": "12-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Baseline",
+            "Change",
+            "Next test"
+          ],
+          "model": "Conversion rose from 20% to 24% during the refill trial. Let’s repeat it at comparable times and log missing sizes before deciding."
+        }
+      ]
+    }
+  ]
+}

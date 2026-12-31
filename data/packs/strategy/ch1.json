@@ -1,0 +1,411 @@
+{
+  "id": 1,
+  "title": "Retail Business Strategy",
+  "lessons": [
+    {
+      "id": "36-1",
+      "title": "Competitive Advantage",
+      "goal": "Identify a service advantage worth testing.",
+      "summary": [
+        "Fast collection fits the need and uses an existing skill. There is no evidence for the price or tailoring claims.",
+        "A reason to choose a shop depends partly on available alternatives.",
+        "Commuters have little time. Central can prepare confirmed stock in 20 minutes while nearby rivals take a day. Let’s measure pickup demand."
+      ],
+      "cards": [
+        {
+          "say": "Segment — Group with a shared need.\n\nCapability — Something a business can do reliably.\n\nAdvantage — Reason to choose one offer over another.",
+          "src": {
+            "id": "lane",
+            "loc": "36-1 · Terms"
+          }
+        },
+        {
+          "say": "Lina joins Northline, a fictional three-store chain near train stations. Commuters want work shirts before their train. Nearby rivals offer similar prices but next-day collection. Northline can set aside verified stock in 20 minutes at Central. Test whether people actually choose this service.",
+          "src": {
+            "id": "lane",
+            "loc": "36-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Name the commuter need\n2. Compare collection times\n3. Test the promise at Central",
+          "src": {
+            "id": "lane",
+            "loc": "36-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Competitive Advantage",
+          "q": "Match each term to its meaning.",
+          "explain": "Segment — Group with a shared need.\n\nCapability — Something a business can do reliably.\n\nAdvantage — Reason to choose one offer over another.",
+          "src": {
+            "id": "lane",
+            "loc": "36-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Segment",
+              "Group with a shared need"
+            ],
+            [
+              "Capability",
+              "Something a business can do reliably"
+            ],
+            [
+              "Advantage",
+              "Reason to choose one offer over another"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Competitive Advantage",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Segment — Group with a shared need.",
+          "src": {
+            "id": "lane",
+            "loc": "36-1 · Terms"
+          },
+          "text": "Commuters needing shirts before departure form a ___.",
+          "chips": [
+            "Segment",
+            "Capability",
+            "Advantage"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Competitive Advantage",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Name the commuter need → Compare collection times → Test the promise at Central",
+          "src": {
+            "id": "lane",
+            "loc": "36-1 · Action plan"
+          },
+          "lines": [
+            "Name the commuter need",
+            "Compare collection times",
+            "Test the promise at Central"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Competitive Advantage",
+          "q": "What should Central test first?",
+          "explain": "Fast collection fits the need and uses an existing skill. There is no evidence for the price or tailoring claims.",
+          "src": {
+            "id": "lane",
+            "loc": "36-1 · Shift brief"
+          },
+          "options": [
+            "Pickup within 20 minutes for confirmed stock",
+            "Lowest prices in the city",
+            "Same-day tailoring at every branch"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Competitive Advantage",
+          "q": "A feature can lose its advantage if rivals match it.",
+          "explain": "A reason to choose a shop depends partly on available alternatives.",
+          "src": {
+            "id": "lane",
+            "loc": "36-1 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Competitive Advantage",
+          "q": "Pitch the test to Lina.",
+          "explain": "Commuters have little time. Central can prepare confirmed stock in 20 minutes while nearby rivals take a day. Let’s measure pickup demand.",
+          "src": {
+            "id": "lane",
+            "loc": "36-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Need",
+            "Difference",
+            "Test"
+          ],
+          "model": "Commuters have little time. Central can prepare confirmed stock in 20 minutes while nearby rivals take a day. Let’s measure pickup demand."
+        }
+      ]
+    },
+    {
+      "id": "36-2",
+      "title": "Business Model Development",
+      "goal": "Check whether a service can cover its setup cost.",
+      "summary": [
+        "Each order contributes $15. Dividing $300 by $15 gives 20. Six uses revenue before costs.",
+        "A transferred sale may have earned contribution through the original channel.",
+        "Each extra order leaves $15. We need 20 additional orders a month to cover $300. Check how many orders are genuinely new."
+      ],
+      "cards": [
+        {
+          "say": "Contribution — Amount left after variable costs.\n\nFixed cost — Expense unchanged within the planned volume.\n\nBreak-even point — Volume where contribution covers fixed cost.",
+          "src": {
+            "id": "lane",
+            "loc": "36-2 · Terms"
+          }
+        },
+        {
+          "say": "Each extra shirt order brings $50. Product and handling cost $35 per order. A pickup station costs $300 per month. Assume every order is additional and capacity is sufficient. Divide monthly fixed cost by contribution per order to find break-even volume.",
+          "src": {
+            "id": "lane",
+            "loc": "36-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Subtract variable cost\n2. Divide monthly setup cost by contribution\n3. Round up to a whole order if needed",
+          "src": {
+            "id": "lane",
+            "loc": "36-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Business Model Development",
+          "q": "Match each term to its meaning.",
+          "explain": "Contribution — Amount left after variable costs.\n\nFixed cost — Expense unchanged within the planned volume.\n\nBreak-even point — Volume where contribution covers fixed cost.",
+          "src": {
+            "id": "lane",
+            "loc": "36-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Contribution",
+              "Amount left after variable costs"
+            ],
+            [
+              "Fixed cost",
+              "Expense unchanged within the planned volume"
+            ],
+            [
+              "Break-even point",
+              "Volume where contribution covers fixed cost"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Business Model Development",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Fixed cost — Expense unchanged within the planned volume.",
+          "src": {
+            "id": "lane",
+            "loc": "36-2 · Terms"
+          },
+          "text": "The monthly station charge is a ___.",
+          "chips": [
+            "Contribution",
+            "Fixed cost",
+            "Break-even point"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Business Model Development",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Subtract variable cost → Divide monthly setup cost by contribution → Round up to a whole order if needed",
+          "src": {
+            "id": "lane",
+            "loc": "36-2 · Action plan"
+          },
+          "lines": [
+            "Subtract variable cost",
+            "Divide monthly setup cost by contribution",
+            "Round up to a whole order if needed"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Business Model Development",
+          "q": "How many extra orders cover the station each month?",
+          "explain": "Each order contributes $15. Dividing $300 by $15 gives 20. Six uses revenue before costs.",
+          "src": {
+            "id": "lane",
+            "loc": "36-2 · Shift brief"
+          },
+          "options": [
+            "6",
+            "20",
+            "15"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Business Model Development",
+          "q": "Moving an existing order to pickup always adds $15 to chain profit.",
+          "explain": "A transferred sale may have earned contribution through the original channel.",
+          "src": {
+            "id": "lane",
+            "loc": "36-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Business Model Development",
+          "q": "Explain the decision threshold.",
+          "explain": "Each extra order leaves $15. We need 20 additional orders a month to cover $300. Check how many orders are genuinely new.",
+          "src": {
+            "id": "lane",
+            "loc": "36-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Contribution",
+            "Volume",
+            "Assumption"
+          ],
+          "model": "Each extra order leaves $15. We need 20 additional orders a month to cover $300. Check how many orders are genuinely new."
+        }
+      ]
+    },
+    {
+      "id": "36-3",
+      "title": "Strategic Planning",
+      "goal": "Write a pilot decision rule before launch.",
+      "summary": [
+        "44 of 50 is 88%. Demand cleared its threshold but service missed 90% by two percentage points.",
+        "45 divided by 50 equals 90%.",
+        "We estimate 28 extra orders, but only 88% were ready on time. Jo will investigate delays before we expand."
+      ],
+      "cards": [
+        {
+          "say": "Objective — Result the team wants.\n\nMilestone — Scheduled checkpoint.\n\nGuardrail — Condition protecting another priority.",
+          "src": {
+            "id": "lane",
+            "loc": "36-3 · Terms"
+          }
+        },
+        {
+          "say": "Central will test pickup for one month. Continue only if the team estimates at least 25 additional orders and prepares at least 90% of confirmed orders within 20 minutes. Jo checks the figures weekly. At month end the team estimates 28 extra orders and 44 of 50 were on time.",
+          "src": {
+            "id": "lane",
+            "loc": "36-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Set both thresholds\n2. Review weekly with Jo\n3. Apply both rules at month end",
+          "src": {
+            "id": "lane",
+            "loc": "36-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Strategic Planning",
+          "q": "Match each term to its meaning.",
+          "explain": "Objective — Result the team wants.\n\nMilestone — Scheduled checkpoint.\n\nGuardrail — Condition protecting another priority.",
+          "src": {
+            "id": "lane",
+            "loc": "36-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Objective",
+              "Result the team wants"
+            ],
+            [
+              "Milestone",
+              "Scheduled checkpoint"
+            ],
+            [
+              "Guardrail",
+              "Condition protecting another priority"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Strategic Planning",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Milestone — Scheduled checkpoint.",
+          "src": {
+            "id": "lane",
+            "loc": "36-3 · Terms"
+          },
+          "text": "The end of week two is a scheduled ___.",
+          "chips": [
+            "Objective",
+            "Milestone",
+            "Guardrail"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Strategic Planning",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Set both thresholds → Review weekly with Jo → Apply both rules at month end",
+          "src": {
+            "id": "lane",
+            "loc": "36-3 · Action plan"
+          },
+          "lines": [
+            "Set both thresholds",
+            "Review weekly with Jo",
+            "Apply both rules at month end"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Strategic Planning",
+          "q": "What should Lina recommend?",
+          "explain": "44 of 50 is 88%. Demand cleared its threshold but service missed 90% by two percentage points.",
+          "src": {
+            "id": "lane",
+            "loc": "36-3 · Shift brief"
+          },
+          "options": [
+            "Investigate delays before expansion",
+            "Expand because 28 exceeds 25",
+            "Expand because 44 exceeds 25"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Strategic Planning",
+          "q": "One more on-time order out of 50 would meet the timing threshold.",
+          "explain": "45 divided by 50 equals 90%.",
+          "src": {
+            "id": "lane",
+            "loc": "36-3 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Strategic Planning",
+          "q": "Give a pilot update.",
+          "explain": "We estimate 28 extra orders, but only 88% were ready on time. Jo will investigate delays before we expand.",
+          "src": {
+            "id": "lane",
+            "loc": "36-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Demand",
+            "Timing",
+            "Decision"
+          ],
+          "model": "We estimate 28 extra orders, but only 88% were ready on time. Jo will investigate delays before we expand."
+        }
+      ]
+    }
+  ]
+}

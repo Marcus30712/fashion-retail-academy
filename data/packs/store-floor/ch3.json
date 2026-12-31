@@ -1,0 +1,201 @@
+{
+  "id": 3,
+  "title": "At close",
+  "lessons": [
+    {
+      "id": "3-1",
+      "title": "Read the shift report",
+      "goal": "Calculate conversion, units per transaction and average transaction value.",
+      "summary": [
+        "Conversion = purchases ÷ visits × 100%.",
+        "UPT = units ÷ transactions.",
+        "ATV = sales ÷ transactions."
+      ],
+      "cards": [
+        {
+          "say": "Fictional shift report: 80 shopper visits, 20 purchase transactions, 30 units sold and $1,200 in sales. There were no returns, taxes or repeat purchases in this exercise.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "At close · briefing"
+            },
+            {
+              "id": "math",
+              "loc": "5.6 · Ratios and Rate"
+            }
+          ]
+        },
+        {
+          "say": "Conversion measures how often visits became purchases. Divide 20 transactions by 80 visits and multiply by 100 to get 25%. Count purchases, not garments.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "At close · briefing"
+            },
+            {
+              "id": "math",
+              "loc": "5.6 · Ratios and Rate"
+            }
+          ]
+        },
+        {
+          "say": "Units per transaction (UPT) = 30 units ÷ 20 transactions = 1.5. Average transaction value (ATV) = $1,200 ÷ 20 transactions = $60. The same denominator answers two different questions.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "At close · briefing"
+            },
+            {
+              "id": "math",
+              "loc": "5.6 · Ratios and Rate"
+            }
+          ]
+        },
+        {
+          "say": "Compare like periods. A change in conversion alone cannot tell you why shoppers left. If no transactions occurred, report UPT and ATV as unavailable because division by zero is undefined.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "At close · briefing"
+            },
+            {
+              "id": "math",
+              "loc": "5.6 · Ratios and Rate"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Conversion",
+          "explain": "20 ÷ 80 × 100 = 25%. The 30 units include multiple items in some purchases.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "At close · briefing"
+            },
+            {
+              "id": "math",
+              "loc": "5.6 · Ratios and Rate"
+            }
+          ],
+          "q": "80 visits produced 20 purchases and 30 units sold. What was conversion?",
+          "options": [
+            "37.5%",
+            "20%",
+            "25%"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "concept": "UPT",
+          "explain": "30 ÷ 20 = 1.5 units per purchase. Averages can include fractions.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "At close · briefing"
+            },
+            {
+              "id": "math",
+              "loc": "5.6 · Ratios and Rate"
+            }
+          ],
+          "q": "30 units were sold across 20 transactions. What was UPT?",
+          "options": [
+            "1.5",
+            "0.67",
+            "2.5"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "concept": "ATV",
+          "explain": "$1,200 ÷ 20 = $60 per purchase. Dividing by 30 gives the average price per unit.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "At close · briefing"
+            },
+            {
+              "id": "math",
+              "loc": "5.6 · Ratios and Rate"
+            }
+          ],
+          "q": "Sales totaled $1,200 over 20 transactions and 30 units. What was ATV?",
+          "options": [
+            "$40",
+            "$60",
+            "$15"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Zero transactions",
+          "explain": "With no purchases there is no basket to average. Use an unavailable value for ATV.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "At close · briefing"
+            },
+            {
+              "id": "math",
+              "loc": "5.6 · Ratios and Rate"
+            }
+          ],
+          "q": "If a shift has ten visits and no transactions, its ATV is $0.",
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Shift recap",
+          "explain": "Include the unit of each number so a reader can distinguish items from money.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "At close · briefing"
+            },
+            {
+              "id": "math",
+              "loc": "5.6 · Ratios and Rate"
+            }
+          ],
+          "q": "Summarize the three metrics for the next shift lead.",
+          "mode": "interview",
+          "model": "One in four visits converted, or 25%. Each purchase averaged 1.5 items and $60.",
+          "keys": [
+            "25% conversion",
+            "1.5 UPT",
+            "$60 ATV"
+          ]
+        },
+        {
+          "type": "speak",
+          "concept": "Investigate",
+          "explain": "20 ÷ 100 = 20%. The difference suggests a question to investigate, not a proven cause.",
+          "src": [
+            {
+              "id": "shift",
+              "loc": "At close · briefing"
+            },
+            {
+              "id": "math",
+              "loc": "5.6 · Ratios and Rate"
+            }
+          ],
+          "q": "The next shift has 100 visits and 20 purchases. Explain the change from 25% and suggest a check.",
+          "mode": "interview",
+          "model": "Conversion fell to 20%, down five percentage points. I would check requests for missing sizes before drawing conclusions.",
+          "keys": [
+            "20% conversion",
+            "Five percentage points",
+            "Test a possible cause"
+          ]
+        }
+      ]
+    }
+  ]
+}

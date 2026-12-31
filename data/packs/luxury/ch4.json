@@ -1,0 +1,411 @@
+{
+  "id": 4,
+  "title": "Luxury Product & Merchandising",
+  "lessons": [
+    {
+      "id": "33-1",
+      "title": "Craftsmanship and Product Knowledge",
+      "goal": "Translate workshop evidence into product advice.",
+      "summary": [
+        "The card describes two different techniques. The care guide gives no permission to soak the case.",
+        "A claim about one step cannot establish the method for every step.",
+        "The edges are painted by hand and the panels are machine stitched. Use a soft dry cloth. We can arrange an assessment for stains."
+      ],
+      "cards": [
+        {
+          "say": "Edge finish — Treatment of a cut edge.\n\nStitching — Thread joining or decorating parts.\n\nCare guide — Approved instructions for upkeep.",
+          "src": {
+            "id": "lane",
+            "loc": "33-1 · Terms"
+          }
+        },
+        {
+          "say": "Ren examines the larger case. Its workshop card says the edges are painted by hand and the panels are machine stitched. The care guide recommends a soft dry cloth and specialist assessment for stains. Ren asks whether the entire case is handmade and washable.",
+          "src": {
+            "id": "lane",
+            "loc": "33-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Check the workshop card\n2. Distinguish the two techniques\n3. Read the approved care advice",
+          "src": {
+            "id": "lane",
+            "loc": "33-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Craftsmanship and Product Knowledge",
+          "q": "Match each term to its meaning.",
+          "explain": "Edge finish — Treatment of a cut edge.\n\nStitching — Thread joining or decorating parts.\n\nCare guide — Approved instructions for upkeep.",
+          "src": {
+            "id": "lane",
+            "loc": "33-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Edge finish",
+              "Treatment of a cut edge"
+            ],
+            [
+              "Stitching",
+              "Thread joining or decorating parts"
+            ],
+            [
+              "Care guide",
+              "Approved instructions for upkeep"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Craftsmanship and Product Knowledge",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Edge finish — Treatment of a cut edge.",
+          "src": {
+            "id": "lane",
+            "loc": "33-1 · Terms"
+          },
+          "text": "The paint applied to the cut border is an ___.",
+          "chips": [
+            "Edge finish",
+            "Stitching",
+            "Care guide"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Craftsmanship and Product Knowledge",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Check the workshop card → Distinguish the two techniques → Read the approved care advice",
+          "src": {
+            "id": "lane",
+            "loc": "33-1 · Action plan"
+          },
+          "lines": [
+            "Check the workshop card",
+            "Distinguish the two techniques",
+            "Read the approved care advice"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Craftsmanship and Product Knowledge",
+          "q": "Which description is accurate?",
+          "explain": "The card describes two different techniques. The care guide gives no permission to soak the case.",
+          "src": {
+            "id": "lane",
+            "loc": "33-1 · Shift brief"
+          },
+          "options": [
+            "Entirely hand stitched",
+            "Hand-painted edges and machine-stitched panels",
+            "Safe to soak in water"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Craftsmanship and Product Knowledge",
+          "q": "Hand finishing on one part proves all components are handmade.",
+          "explain": "A claim about one step cannot establish the method for every step.",
+          "src": {
+            "id": "lane",
+            "loc": "33-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Craftsmanship and Product Knowledge",
+          "q": "Describe the case and its care.",
+          "explain": "The edges are painted by hand and the panels are machine stitched. Use a soft dry cloth. We can arrange an assessment for stains.",
+          "src": {
+            "id": "lane",
+            "loc": "33-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Edges",
+            "Panels",
+            "Care"
+          ],
+          "model": "The edges are painted by hand and the panels are machine stitched. Use a soft dry cloth. We can arrange an assessment for stains."
+        }
+      ]
+    },
+    {
+      "id": "33-2",
+      "title": "Exclusive Product Assortments",
+      "goal": "Allocate limited pieces under a clear rule.",
+      "summary": [
+        "The held piece remains reserved. The second follows the published queue regardless of the size of past purchases.",
+        "Availability and the response window determine whether an offer becomes a sale.",
+        "We offer pieces in request order. Each offer has a two-hour window. I can confirm your place privately but cannot promise stock."
+      ],
+      "cards": [
+        {
+          "say": "Waitlist — Ordered list of interested clients.\n\nHold — Temporary reservation.\n\nRelease — Return of a reserved item to availability.",
+          "src": {
+            "id": "lane",
+            "loc": "33-2 · Terms"
+          }
+        },
+        {
+          "say": "Two numbered cases arrive. One is on a confirmed hold until four. The other goes to the first eligible person on the waitlist for a two-hour decision window. An established client farther down the list offers to pay immediately. The boutique follows request order.",
+          "src": {
+            "id": "lane",
+            "loc": "33-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Verify the active hold\n2. Contact the first eligible person\n3. Record the decision deadline",
+          "src": {
+            "id": "lane",
+            "loc": "33-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Exclusive Product Assortments",
+          "q": "Match each term to its meaning.",
+          "explain": "Waitlist — Ordered list of interested clients.\n\nHold — Temporary reservation.\n\nRelease — Return of a reserved item to availability.",
+          "src": {
+            "id": "lane",
+            "loc": "33-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Waitlist",
+              "Ordered list of interested clients"
+            ],
+            [
+              "Hold",
+              "Temporary reservation"
+            ],
+            [
+              "Release",
+              "Return of a reserved item to availability"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Exclusive Product Assortments",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Release — Return of a reserved item to availability.",
+          "src": {
+            "id": "lane",
+            "loc": "33-2 · Terms"
+          },
+          "text": "Returning a declined item to available stock is a ___.",
+          "chips": [
+            "Waitlist",
+            "Hold",
+            "Release"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Exclusive Product Assortments",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Verify the active hold → Contact the first eligible person → Record the decision deadline",
+          "src": {
+            "id": "lane",
+            "loc": "33-2 · Action plan"
+          },
+          "lines": [
+            "Verify the active hold",
+            "Contact the first eligible person",
+            "Record the decision deadline"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Exclusive Product Assortments",
+          "q": "How many pieces can Lina offer to the next eligible person now?",
+          "explain": "The held piece remains reserved. The second follows the published queue regardless of the size of past purchases.",
+          "src": {
+            "id": "lane",
+            "loc": "33-2 · Shift brief"
+          },
+          "options": [
+            "Two",
+            "One",
+            "None because a regular client called"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Exclusive Product Assortments",
+          "q": "A place on the list guarantees a purchase.",
+          "explain": "Availability and the response window determine whether an offer becomes a sale.",
+          "src": {
+            "id": "lane",
+            "loc": "33-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Exclusive Product Assortments",
+          "q": "Explain the process to a waiting client.",
+          "explain": "We offer pieces in request order. Each offer has a two-hour window. I can confirm your place privately but cannot promise stock.",
+          "src": {
+            "id": "lane",
+            "loc": "33-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Order",
+            "Window",
+            "Limit"
+          ],
+          "model": "We offer pieces in request order. Each offer has a two-hour window. I can confirm your place privately but cannot promise stock."
+        }
+      ]
+    },
+    {
+      "id": "33-3",
+      "title": "Luxury Visual Presentation",
+      "goal": "Make a design detail easy to see.",
+      "summary": [
+        "A low label preserves price access while the open space emphasizes the arch.",
+        "A display that works from behind the counter may be blocked from the door.",
+        "Please make the clasp the first detail visible from the door. Keep a low price label and check the view after moving the accessories."
+      ],
+      "cards": [
+        {
+          "say": "Focal point — Feature intended to attract attention first.\n\nNegative space — Open area around a displayed object.\n\nSightline — Clear path from the viewer to an object.",
+          "src": {
+            "id": "lane",
+            "loc": "33-3 · Terms"
+          }
+        },
+        {
+          "say": "Lina wants the arch of the clasp to be noticed from the entrance. A tall sign blocks it. Several accessories crowd the stand. The price must remain easy to find. The approved stand allows a low label and space on both sides.",
+          "src": {
+            "id": "lane",
+            "loc": "33-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Check the view from the entrance\n2. Move the sign and separate accessories\n3. Check clasp visibility and price access again",
+          "src": {
+            "id": "lane",
+            "loc": "33-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Luxury Visual Presentation",
+          "q": "Match each term to its meaning.",
+          "explain": "Focal point — Feature intended to attract attention first.\n\nNegative space — Open area around a displayed object.\n\nSightline — Clear path from the viewer to an object.",
+          "src": {
+            "id": "lane",
+            "loc": "33-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Focal point",
+              "Feature intended to attract attention first"
+            ],
+            [
+              "Negative space",
+              "Open area around a displayed object"
+            ],
+            [
+              "Sightline",
+              "Clear path from the viewer to an object"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Luxury Visual Presentation",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Negative space — Open area around a displayed object.",
+          "src": {
+            "id": "lane",
+            "loc": "33-3 · Terms"
+          },
+          "text": "The open area around the case is called ___.",
+          "chips": [
+            "Focal point",
+            "Negative space",
+            "Sightline"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Luxury Visual Presentation",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Check the view from the entrance → Move the sign and separate accessories → Check clasp visibility and price access again",
+          "src": {
+            "id": "lane",
+            "loc": "33-3 · Action plan"
+          },
+          "lines": [
+            "Check the view from the entrance",
+            "Move the sign and separate accessories",
+            "Check clasp visibility and price access again"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Luxury Visual Presentation",
+          "q": "Which change meets both goals?",
+          "explain": "A low label preserves price access while the open space emphasizes the arch.",
+          "src": {
+            "id": "lane",
+            "loc": "33-3 · Shift brief"
+          },
+          "options": [
+            "Hide the price entirely",
+            "Use a low readable label and clear space around the case",
+            "Put a larger sign in front of the clasp"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Luxury Visual Presentation",
+          "q": "The display should be checked from the visitor’s approach.",
+          "explain": "A display that works from behind the counter may be blocked from the door.",
+          "src": {
+            "id": "lane",
+            "loc": "33-3 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Luxury Visual Presentation",
+          "q": "Brief a visual merchandiser.",
+          "explain": "Please make the clasp the first detail visible from the door. Keep a low price label and check the view after moving the accessories.",
+          "src": {
+            "id": "lane",
+            "loc": "33-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Focus",
+            "Price",
+            "Check"
+          ],
+          "model": "Please make the clasp the first detail visible from the door. Keep a low price label and check the view after moving the accessories."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,411 @@
+{
+  "id": 1,
+  "title": "Affordable Retail Business Models",
+  "lessons": [
+    {
+      "id": "8-1",
+      "title": "Understanding Value-Oriented Retail",
+      "goal": "Recommend a useful outfit within a spending limit.",
+      "summary": [
+        "Two machine-washable shirts cost $28. The cheaper option needs hand washing and three shirts cost $36.",
+        "A low price cannot make up for a care requirement Sam cannot meet.",
+        "You want two shirts you can machine wash. These are $14 each, so the pair costs $28. Would you like to check the fit?"
+      ],
+      "cards": [
+        {
+          "say": "Value — Benefit compared with price.\n\nBudget — Maximum planned spend.\n\nUnit price — Cost to buy one item.",
+          "src": {
+            "id": "lane",
+            "loc": "8-1 · Terms"
+          }
+        },
+        {
+          "say": "Welcome to Thread Lane, our fictional neighborhood shop. On your first morning Lina asks you to help Sam find two washable work shirts for $30 total. The $12 shirt needs hand washing. The $14 shirt can go in a machine. Sam only uses a machine.",
+          "src": {
+            "id": "lane",
+            "loc": "8-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Ask how Sam washes clothes\n2. Check each care label\n3. Compare the cost of two shirts",
+          "src": {
+            "id": "lane",
+            "loc": "8-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Understanding Value-Oriented Retail",
+          "q": "Match each term to its meaning.",
+          "explain": "Value — Benefit compared with price.\n\nBudget — Maximum planned spend.\n\nUnit price — Cost to buy one item.",
+          "src": {
+            "id": "lane",
+            "loc": "8-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Value",
+              "Benefit compared with price"
+            ],
+            [
+              "Budget",
+              "Maximum planned spend"
+            ],
+            [
+              "Unit price",
+              "Cost to buy one item"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Understanding Value-Oriented Retail",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Budget — Maximum planned spend.",
+          "src": {
+            "id": "lane",
+            "loc": "8-1 · Terms"
+          },
+          "text": "Sam’s $30 spending limit is the ___.",
+          "chips": [
+            "Value",
+            "Budget",
+            "Unit price"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Understanding Value-Oriented Retail",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Ask how Sam washes clothes → Check each care label → Compare the cost of two shirts",
+          "src": {
+            "id": "lane",
+            "loc": "8-1 · Action plan"
+          },
+          "lines": [
+            "Ask how Sam washes clothes",
+            "Check each care label",
+            "Compare the cost of two shirts"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Understanding Value-Oriented Retail",
+          "q": "What should you offer?",
+          "explain": "Two machine-washable shirts cost $28. The cheaper option needs hand washing and three shirts cost $36.",
+          "src": {
+            "id": "lane",
+            "loc": "8-1 · Shift brief"
+          },
+          "options": [
+            "Two $14 shirts",
+            "Two $12 shirts",
+            "Three $12 shirts"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Understanding Value-Oriented Retail",
+          "q": "The cheapest shirt always offers Sam the best value.",
+          "explain": "A low price cannot make up for a care requirement Sam cannot meet.",
+          "src": {
+            "id": "lane",
+            "loc": "8-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Understanding Value-Oriented Retail",
+          "q": "Explain your recommendation to Sam.",
+          "explain": "You want two shirts you can machine wash. These are $14 each, so the pair costs $28. Would you like to check the fit?",
+          "src": {
+            "id": "lane",
+            "loc": "8-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Care",
+            "Quantity",
+            "Total"
+          ],
+          "model": "You want two shirts you can machine wash. These are $14 each, so the pair costs $28. Would you like to check the fit?"
+        }
+      ]
+    },
+    {
+      "id": "8-2",
+      "title": "High-Volume Retail Operations",
+      "goal": "Compare the flow of shoppers with checkout capacity.",
+      "summary": [
+        "18 joined and 12 were served. The difference is six waiting.",
+        "Three tills serve six per minute. That stops growth but leaves the existing backlog.",
+        "Six arrive per minute and we can serve four. The line grows by two each minute. Can a trained colleague open another till?"
+      ],
+      "cards": [
+        {
+          "say": "Arrival rate — People joining a line per minute.\n\nCapacity — Most people that can be served per minute.\n\nQueue — People still waiting.",
+          "src": {
+            "id": "lane",
+            "loc": "8-2 · Terms"
+          }
+        },
+        {
+          "say": "At lunch, six shoppers join the line each minute. Two staffed tills each serve two per minute. A till is a checkout station. With no one leaving early, the queue grows by 6 − 4 = 2 per minute. A trained backup can open a third till.",
+          "src": {
+            "id": "lane",
+            "loc": "8-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Count arrivals\n2. Add the capacity of staffed tills\n3. Request trained backup if arrivals exceed capacity",
+          "src": {
+            "id": "lane",
+            "loc": "8-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "High-Volume Retail Operations",
+          "q": "Match each term to its meaning.",
+          "explain": "Arrival rate — People joining a line per minute.\n\nCapacity — Most people that can be served per minute.\n\nQueue — People still waiting.",
+          "src": {
+            "id": "lane",
+            "loc": "8-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Arrival rate",
+              "People joining a line per minute"
+            ],
+            [
+              "Capacity",
+              "Most people that can be served per minute"
+            ],
+            [
+              "Queue",
+              "People still waiting"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "High-Volume Retail Operations",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Arrival rate — People joining a line per minute.",
+          "src": {
+            "id": "lane",
+            "loc": "8-2 · Terms"
+          },
+          "text": "Six new shoppers per minute describes the ___.",
+          "chips": [
+            "Arrival rate",
+            "Capacity",
+            "Queue"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "High-Volume Retail Operations",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Count arrivals → Add the capacity of staffed tills → Request trained backup if arrivals exceed capacity",
+          "src": {
+            "id": "lane",
+            "loc": "8-2 · Action plan"
+          },
+          "lines": [
+            "Count arrivals",
+            "Add the capacity of staffed tills",
+            "Request trained backup if arrivals exceed capacity"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "High-Volume Retail Operations",
+          "q": "Starting with no queue, how many are still waiting after three minutes at the original rates?",
+          "explain": "18 joined and 12 were served. The difference is six waiting.",
+          "src": {
+            "id": "lane",
+            "loc": "8-2 · Shift brief"
+          },
+          "options": [
+            "12",
+            "6",
+            "18"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "High-Volume Retail Operations",
+          "q": "A third identical till immediately clears an existing line at six arrivals per minute.",
+          "explain": "Three tills serve six per minute. That stops growth but leaves the existing backlog.",
+          "src": {
+            "id": "lane",
+            "loc": "8-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "High-Volume Retail Operations",
+          "q": "Ask Lina for support using the numbers.",
+          "explain": "Six arrive per minute and we can serve four. The line grows by two each minute. Can a trained colleague open another till?",
+          "src": {
+            "id": "lane",
+            "loc": "8-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Arrivals",
+            "Capacity",
+            "Action"
+          ],
+          "model": "Six arrive per minute and we can serve four. The line grows by two each minute. Can a trained colleague open another till?"
+        }
+      ]
+    },
+    {
+      "id": "8-3",
+      "title": "Balancing Price, Quality and Accessibility",
+      "goal": "Balance price, usable quality and access to sizes.",
+      "summary": [
+        "Only the $22 option meets size, price and condition requirements.",
+        "A shortage does not remove the shop’s inspection rule.",
+        "I found a medium in good condition for $22. The other medium has a damaged seam. Would you like to try this one?"
+      ],
+      "cards": [
+        {
+          "say": "Defect — Fault that affects an item.\n\nAvailability — Whether a customer can obtain an item.\n\nAlternative — Another option the shopper may accept.",
+          "src": {
+            "id": "lane",
+            "loc": "8-3 · Terms"
+          }
+        },
+        {
+          "say": "A customer needs a medium layer today for $25 or less. A $17 medium has an open seam. A $22 medium passes inspection. The $24 style is available only in small. At Thread Lane, damaged units must be set aside.",
+          "src": {
+            "id": "lane",
+            "loc": "8-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Confirm the required size\n2. Separate damaged units\n3. Offer the suitable medium",
+          "src": {
+            "id": "lane",
+            "loc": "8-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Balancing Price, Quality and Accessibility",
+          "q": "Match each term to its meaning.",
+          "explain": "Defect — Fault that affects an item.\n\nAvailability — Whether a customer can obtain an item.\n\nAlternative — Another option the shopper may accept.",
+          "src": {
+            "id": "lane",
+            "loc": "8-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Defect",
+              "Fault that affects an item"
+            ],
+            [
+              "Availability",
+              "Whether a customer can obtain an item"
+            ],
+            [
+              "Alternative",
+              "Another option the shopper may accept"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Balancing Price, Quality and Accessibility",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Defect — Fault that affects an item.",
+          "src": {
+            "id": "lane",
+            "loc": "8-3 · Terms"
+          },
+          "text": "A split seam on an unworn jacket is a ___.",
+          "chips": [
+            "Defect",
+            "Availability",
+            "Alternative"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Balancing Price, Quality and Accessibility",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Confirm the required size → Separate damaged units → Offer the suitable medium",
+          "src": {
+            "id": "lane",
+            "loc": "8-3 · Action plan"
+          },
+          "lines": [
+            "Confirm the required size",
+            "Separate damaged units",
+            "Offer the suitable medium"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Balancing Price, Quality and Accessibility",
+          "q": "Which option meets all three conditions?",
+          "explain": "Only the $22 option meets size, price and condition requirements.",
+          "src": {
+            "id": "lane",
+            "loc": "8-3 · Shift brief"
+          },
+          "options": [
+            "The inspected $22 medium",
+            "The damaged $17 medium",
+            "The $24 small"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Balancing Price, Quality and Accessibility",
+          "q": "A cheaper faulty unit should stay on display while stock is low.",
+          "explain": "A shortage does not remove the shop’s inspection rule.",
+          "src": {
+            "id": "lane",
+            "loc": "8-3 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Balancing Price, Quality and Accessibility",
+          "q": "Explain the choice without pressuring the customer.",
+          "explain": "I found a medium in good condition for $22. The other medium has a damaged seam. Would you like to try this one?",
+          "src": {
+            "id": "lane",
+            "loc": "8-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Size",
+            "Condition",
+            "Price"
+          ],
+          "model": "I found a medium in good condition for $22. The other medium has a damaged seam. Would you like to try this one?"
+        }
+      ]
+    }
+  ]
+}

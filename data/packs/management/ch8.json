@@ -1,0 +1,411 @@
+{
+  "id": 8,
+  "title": "Store Leadership",
+  "lessons": [
+    {
+      "id": "23-1",
+      "title": "Leadership Fundamentals",
+      "goal": "Model accountability after a mistake.",
+      "summary": [
+        "Acknowledging the report encourages others to speak up and helps everyone find the correct sheet.",
+        "Responsibility can include arranging a second check.",
+        "I sent yesterday’s sheet. Thank you for catching it, Jo. Use today’s approved file and I’ll verify dates before sending future updates."
+      ],
+      "cards": [
+        {
+          "say": "Accountability — Taking responsibility for decisions.\n\nTransparency — Sharing relevant facts openly.\n\nCommitment — Specific promise to act.",
+          "src": {
+            "id": "lane",
+            "loc": "23-1 · Terms"
+          }
+        },
+        {
+          "say": "Lina sent an old price sheet to the team. Jo catches the error before opening. Lina thanks Jo, withdraws the file and confirms the approved version with everyone. Tomorrow she will check the date before sending prices.",
+          "src": {
+            "id": "lane",
+            "loc": "23-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Acknowledge the error\n2. Replace and confirm the sheet\n3. Add a date check",
+          "src": {
+            "id": "lane",
+            "loc": "23-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Leadership Fundamentals",
+          "q": "Match each term to its meaning.",
+          "explain": "Accountability — Taking responsibility for decisions.\n\nTransparency — Sharing relevant facts openly.\n\nCommitment — Specific promise to act.",
+          "src": {
+            "id": "lane",
+            "loc": "23-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Accountability",
+              "Taking responsibility for decisions"
+            ],
+            [
+              "Transparency",
+              "Sharing relevant facts openly"
+            ],
+            [
+              "Commitment",
+              "Specific promise to act"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Leadership Fundamentals",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Commitment — Specific promise to act.",
+          "src": {
+            "id": "lane",
+            "loc": "23-1 · Terms"
+          },
+          "text": "Promising a date check tomorrow is a ___.",
+          "chips": [
+            "Accountability",
+            "Transparency",
+            "Commitment"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Leadership Fundamentals",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Acknowledge the error → Replace and confirm the sheet → Add a date check",
+          "src": {
+            "id": "lane",
+            "loc": "23-1 · Action plan"
+          },
+          "lines": [
+            "Acknowledge the error",
+            "Replace and confirm the sheet",
+            "Add a date check"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Leadership Fundamentals",
+          "q": "What response supports future reporting?",
+          "explain": "Acknowledging the report encourages others to speak up and helps everyone find the correct sheet.",
+          "src": {
+            "id": "lane",
+            "loc": "23-1 · Shift brief"
+          },
+          "options": [
+            "Blame the newest hire",
+            "Thank Jo and correct the file openly",
+            "Replace the file without telling users"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Leadership Fundamentals",
+          "q": "Lina can own the mistake and still ask for help checking prices.",
+          "explain": "Responsibility can include arranging a second check.",
+          "src": {
+            "id": "lane",
+            "loc": "23-1 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Leadership Fundamentals",
+          "q": "Address the team as Lina.",
+          "explain": "I sent yesterday’s sheet. Thank you for catching it, Jo. Use today’s approved file and I’ll verify dates before sending future updates.",
+          "src": {
+            "id": "lane",
+            "loc": "23-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Ownership",
+            "Correction",
+            "Prevention"
+          ],
+          "model": "I sent yesterday’s sheet. Thank you for catching it, Jo. Use today’s approved file and I’ll verify dates before sending future updates."
+        }
+      ]
+    },
+    {
+      "id": "23-2",
+      "title": "Conflict Management",
+      "goal": "Resolve a routine task disagreement fairly.",
+      "summary": [
+        "Explicit roles resolve the ambiguity that left the desk empty.",
+        "Each person needs a chance to explain their understanding.",
+        "Jo owns pickup at two and Min is backup. Please confirm the rota together. We’ll check the handoff tomorrow."
+      ],
+      "cards": [
+        {
+          "say": "Perspective — How someone sees the issue.\n\nShared goal — Outcome both people want.\n\nAgreement — Decision accepted by both.",
+          "src": {
+            "id": "lane",
+            "loc": "23-2 · Terms"
+          }
+        },
+        {
+          "say": "Jo and Min each thought the other owned the pickup desk at two. Both want customers served promptly. Lina arranges immediate cover, hears each account privately and finds the rota lists two names without roles. They agree on a named owner and backup.",
+          "src": {
+            "id": "lane",
+            "loc": "23-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Restore desk coverage\n2. Hear both accounts\n3. Record roles and confirm them",
+          "src": {
+            "id": "lane",
+            "loc": "23-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Conflict Management",
+          "q": "Match each term to its meaning.",
+          "explain": "Perspective — How someone sees the issue.\n\nShared goal — Outcome both people want.\n\nAgreement — Decision accepted by both.",
+          "src": {
+            "id": "lane",
+            "loc": "23-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Perspective",
+              "How someone sees the issue"
+            ],
+            [
+              "Shared goal",
+              "Outcome both people want"
+            ],
+            [
+              "Agreement",
+              "Decision accepted by both"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Conflict Management",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Shared goal — Outcome both people want.",
+          "src": {
+            "id": "lane",
+            "loc": "23-2 · Terms"
+          },
+          "text": "Prompt pickup service is their ___.",
+          "chips": [
+            "Perspective",
+            "Shared goal",
+            "Agreement"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Conflict Management",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Restore desk coverage → Hear both accounts → Record roles and confirm them",
+          "src": {
+            "id": "lane",
+            "loc": "23-2 · Action plan"
+          },
+          "lines": [
+            "Restore desk coverage",
+            "Hear both accounts",
+            "Record roles and confirm them"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Conflict Management",
+          "q": "Which change addresses the cause?",
+          "explain": "Explicit roles resolve the ambiguity that left the desk empty.",
+          "src": {
+            "id": "lane",
+            "loc": "23-2 · Shift brief"
+          },
+          "options": [
+            "Remove both names",
+            "List Jo as owner and Min as backup with both confirming",
+            "Ask customers to choose an employee"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Conflict Management",
+          "q": "Hearing only the first account gives both perspectives.",
+          "explain": "Each person needs a chance to explain their understanding.",
+          "src": {
+            "id": "lane",
+            "loc": "23-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Conflict Management",
+          "q": "Confirm the resolution.",
+          "explain": "Jo owns pickup at two and Min is backup. Please confirm the rota together. We’ll check the handoff tomorrow.",
+          "src": {
+            "id": "lane",
+            "loc": "23-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Owner",
+            "Backup",
+            "Review"
+          ],
+          "model": "Jo owns pickup at two and Min is backup. Please confirm the rota together. We’ll check the handoff tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "23-3",
+      "title": "Building a High-Performance Culture",
+      "goal": "Lead a weekly review that rewards learning.",
+      "summary": [
+        "Misses fell to 15%, but the six-minute wait exceeded the four-minute limit. A second trial can test a better schedule.",
+        "Availability met the goal. Checkout waits exceeded the limit by two minutes.",
+        "Thanks, Jo. Misses fell to 15%, but waits reached six minutes. Jo will try quieter times and we’ll review both figures next Friday."
+      ],
+      "cards": [
+        {
+          "say": "Recognition — Acknowledging a helpful contribution.\n\nLearning review — Discussion of results and improvements.\n\nNext experiment — New change to evaluate.",
+          "src": {
+            "id": "lane",
+            "loc": "23-3 · Terms"
+          }
+        },
+        {
+          "say": "Jo’s size checks reduced misses from 8 in 20 to 3 in 20. Average checkout waits grew from two minutes to six. The team agreed to keep waits at or below four minutes. Lina thanks Jo and proposes moving checks outside the rush for one week.",
+          "src": {
+            "id": "lane",
+            "loc": "23-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Recognize the availability gain\n2. Discuss the missed wait target\n3. Assign a revised trial and review date",
+          "src": {
+            "id": "lane",
+            "loc": "23-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Building a High-Performance Culture",
+          "q": "Match each term to its meaning.",
+          "explain": "Recognition — Acknowledging a helpful contribution.\n\nLearning review — Discussion of results and improvements.\n\nNext experiment — New change to evaluate.",
+          "src": {
+            "id": "lane",
+            "loc": "23-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Recognition",
+              "Acknowledging a helpful contribution"
+            ],
+            [
+              "Learning review",
+              "Discussion of results and improvements"
+            ],
+            [
+              "Next experiment",
+              "New change to evaluate"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Building a High-Performance Culture",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Recognition — Acknowledging a helpful contribution.",
+          "src": {
+            "id": "lane",
+            "loc": "23-3 · Terms"
+          },
+          "text": "Thanking Jo for the checks is ___.",
+          "chips": [
+            "Recognition",
+            "Learning review",
+            "Next experiment"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Building a High-Performance Culture",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Recognize the availability gain → Discuss the missed wait target → Assign a revised trial and review date",
+          "src": {
+            "id": "lane",
+            "loc": "23-3 · Action plan"
+          },
+          "lines": [
+            "Recognize the availability gain",
+            "Discuss the missed wait target",
+            "Assign a revised trial and review date"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Building a High-Performance Culture",
+          "q": "What should the team do next?",
+          "explain": "Misses fell to 15%, but the six-minute wait exceeded the four-minute limit. A second trial can test a better schedule.",
+          "src": {
+            "id": "lane",
+            "loc": "23-3 · Shift brief"
+          },
+          "options": [
+            "Test quieter check times and monitor both results",
+            "Declare complete success",
+            "Stop tracking waits"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Building a High-Performance Culture",
+          "q": "The team met both goals if the miss target was 20% or less.",
+          "explain": "Availability met the goal. Checkout waits exceeded the limit by two minutes.",
+          "src": {
+            "id": "lane",
+            "loc": "23-3 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Building a High-Performance Culture",
+          "q": "Close your first week as manager.",
+          "explain": "Thanks, Jo. Misses fell to 15%, but waits reached six minutes. Jo will try quieter times and we’ll review both figures next Friday.",
+          "src": {
+            "id": "lane",
+            "loc": "23-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Recognition",
+            "Trade-off",
+            "Next trial"
+          ],
+          "model": "Thanks, Jo. Misses fell to 15%, but waits reached six minutes. Jo will try quieter times and we’ll review both figures next Friday."
+        }
+      ]
+    }
+  ]
+}

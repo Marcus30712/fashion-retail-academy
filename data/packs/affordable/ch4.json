@@ -1,0 +1,411 @@
+{
+  "id": 4,
+  "title": "Visual Merchandising",
+  "lessons": [
+    {
+      "id": "11-1",
+      "title": "Visual Merchandising Fundamentals",
+      "goal": "Build a clear display around one customer need.",
+      "summary": [
+        "Separate prices describe both items. A set price is inaccurate and the lowest price alone leaves the polo unclear.",
+        "A focal point draws attention, but clear signs explain what is included.",
+        "I will feature the polo and mark it $15. The socks will have a separate $4 sign. I will check both labels from the aisle."
+      ],
+      "cards": [
+        {
+          "say": "Visual merchandising — Using displays to communicate an offer.\n\nFocal point — First feature intended to draw attention.\n\nSignage — Labels and signs explaining the offer.",
+          "src": {
+            "id": "lane",
+            "loc": "11-1 · Terms"
+          }
+        },
+        {
+          "say": "Lina gives you one table for a back-to-school offer. The feature is a $15 polo. Socks are $4 extra. Customers have mistaken a single price beside both items for the price of a set.",
+          "src": {
+            "id": "lane",
+            "loc": "11-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Choose the polo as the focus\n2. Label each item separately\n3. Check what a shopper sees from the aisle",
+          "src": {
+            "id": "lane",
+            "loc": "11-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Visual Merchandising Fundamentals",
+          "q": "Match each term to its meaning.",
+          "explain": "Visual merchandising — Using displays to communicate an offer.\n\nFocal point — First feature intended to draw attention.\n\nSignage — Labels and signs explaining the offer.",
+          "src": {
+            "id": "lane",
+            "loc": "11-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Visual merchandising",
+              "Using displays to communicate an offer"
+            ],
+            [
+              "Focal point",
+              "First feature intended to draw attention"
+            ],
+            [
+              "Signage",
+              "Labels and signs explaining the offer"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Visual Merchandising Fundamentals",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Focal point — First feature intended to draw attention.",
+          "src": {
+            "id": "lane",
+            "loc": "11-1 · Terms"
+          },
+          "text": "The polo is the first thing shoppers should notice. It is the ___.",
+          "chips": [
+            "Visual merchandising",
+            "Focal point",
+            "Signage"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Visual Merchandising Fundamentals",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Choose the polo as the focus → Label each item separately → Check what a shopper sees from the aisle",
+          "src": {
+            "id": "lane",
+            "loc": "11-1 · Action plan"
+          },
+          "lines": [
+            "Choose the polo as the focus",
+            "Label each item separately",
+            "Check what a shopper sees from the aisle"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Visual Merchandising Fundamentals",
+          "q": "Which sign removes the ambiguity?",
+          "explain": "Separate prices describe both items. A set price is inaccurate and the lowest price alone leaves the polo unclear.",
+          "src": {
+            "id": "lane",
+            "loc": "11-1 · Shift brief"
+          },
+          "options": [
+            "School set $15",
+            "Polo $15 · Socks $4 extra",
+            "Everything from $4"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Visual Merchandising Fundamentals",
+          "q": "A shopper should be able to identify what the main price covers.",
+          "explain": "A focal point draws attention, but clear signs explain what is included.",
+          "src": {
+            "id": "lane",
+            "loc": "11-1 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Visual Merchandising Fundamentals",
+          "q": "Describe your display plan.",
+          "explain": "I will feature the polo and mark it $15. The socks will have a separate $4 sign. I will check both labels from the aisle.",
+          "src": {
+            "id": "lane",
+            "loc": "11-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Focus",
+            "Prices",
+            "Viewpoint"
+          ],
+          "model": "I will feature the polo and mark it $15. The socks will have a separate $4 sign. I will check both labels from the aisle."
+        }
+      ]
+    },
+    {
+      "id": "11-2",
+      "title": "Product Presentation",
+      "goal": "Make a rack easy to shop and restore.",
+      "summary": [
+        "The first keeps both smalls and sorts ascending. The second drops a unit and the third reverses the rule.",
+        "Two visible fronts can show the same style.",
+        "The navy rack was missing medium. I checked the tags, added one medium and restored the size order. Please check it again after lunch."
+      ],
+      "cards": [
+        {
+          "say": "Size run — Sequence of sizes in a style.\n\nFacing — One visible product front.\n\nRecovery — Restoring a display after shopping.",
+          "src": {
+            "id": "lane",
+            "loc": "11-2 · Terms"
+          }
+        },
+        {
+          "say": "Thread Lane arranges sizes from small to large within each color. A navy rack reads S, L, S. A matching medium is available in the stockroom. Lina wants customers to find their size without opening every fold.",
+          "src": {
+            "id": "lane",
+            "loc": "11-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Verify the tags\n2. Bring out the matching medium\n3. Arrange the rack from small to large",
+          "src": {
+            "id": "lane",
+            "loc": "11-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Product Presentation",
+          "q": "Match each term to its meaning.",
+          "explain": "Size run — Sequence of sizes in a style.\n\nFacing — One visible product front.\n\nRecovery — Restoring a display after shopping.",
+          "src": {
+            "id": "lane",
+            "loc": "11-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Size run",
+              "Sequence of sizes in a style"
+            ],
+            [
+              "Facing",
+              "One visible product front"
+            ],
+            [
+              "Recovery",
+              "Restoring a display after shopping"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Product Presentation",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Recovery — Restoring a display after shopping.",
+          "src": {
+            "id": "lane",
+            "loc": "11-2 · Terms"
+          },
+          "text": "Restoring a mixed-up rack after lunch is ___.",
+          "chips": [
+            "Size run",
+            "Facing",
+            "Recovery"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Product Presentation",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Verify the tags → Bring out the matching medium → Arrange the rack from small to large",
+          "src": {
+            "id": "lane",
+            "loc": "11-2 · Action plan"
+          },
+          "lines": [
+            "Verify the tags",
+            "Bring out the matching medium",
+            "Arrange the rack from small to large"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Product Presentation",
+          "q": "Which sequence matches the local rule and retains all four garments?",
+          "explain": "The first keeps both smalls and sorts ascending. The second drops a unit and the third reverses the rule.",
+          "src": {
+            "id": "lane",
+            "loc": "11-2 · Shift brief"
+          },
+          "options": [
+            "S, M, L",
+            "S, S, M, L",
+            "L, M, S, S"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Product Presentation",
+          "q": "Adding a facing always adds a new style.",
+          "explain": "Two visible fronts can show the same style.",
+          "src": {
+            "id": "lane",
+            "loc": "11-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Product Presentation",
+          "q": "Hand over the rack to the next teammate.",
+          "explain": "The navy rack was missing medium. I checked the tags, added one medium and restored the size order. Please check it again after lunch.",
+          "src": {
+            "id": "lane",
+            "loc": "11-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Gap",
+            "Action",
+            "Follow-up"
+          ],
+          "model": "The navy rack was missing medium. I checked the tags, added one medium and restored the size order. Please check it again after lunch."
+        }
+      ]
+    },
+    {
+      "id": "11-3",
+      "title": "Store Layout and Customer Flow",
+      "goal": "Spot a blocked route and test a layout change.",
+      "summary": [
+        "Turnbacks relate to movement. Traffic counts put them in context. Sales and color alone cannot show whether the path improved.",
+        "Fewer people had the chance to encounter the obstruction. Compare similar traffic or the share turning back.",
+        "Six shoppers turned back in ten minutes. I moved the rail to the approved bay and kept exits clear. I will compare turnbacks at similar traffic levels."
+      ],
+      "cards": [
+        {
+          "say": "Customer flow — How people move through a store.\n\nBottleneck — Place where movement slows.\n\nClear route — Path free of obstructions.",
+          "src": {
+            "id": "lane",
+            "loc": "11-3 · Terms"
+          }
+        },
+        {
+          "say": "A rolling rail narrows the route from fitting rooms to checkout. Six shoppers turn back in ten minutes. Lina authorizes moving the rail to a marked bay that keeps exits clear. Compare similar ten-minute periods and note traffic levels.",
+          "src": {
+            "id": "lane",
+            "loc": "11-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Protect the affected path\n2. Move the rail to the approved bay\n3. Observe the same route again",
+          "src": {
+            "id": "lane",
+            "loc": "11-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Store Layout and Customer Flow",
+          "q": "Match each term to its meaning.",
+          "explain": "Customer flow — How people move through a store.\n\nBottleneck — Place where movement slows.\n\nClear route — Path free of obstructions.",
+          "src": {
+            "id": "lane",
+            "loc": "11-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Customer flow",
+              "How people move through a store"
+            ],
+            [
+              "Bottleneck",
+              "Place where movement slows"
+            ],
+            [
+              "Clear route",
+              "Path free of obstructions"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Store Layout and Customer Flow",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Bottleneck — Place where movement slows.",
+          "src": {
+            "id": "lane",
+            "loc": "11-3 · Terms"
+          },
+          "text": "The narrow point where shoppers start queuing is a ___.",
+          "chips": [
+            "Customer flow",
+            "Bottleneck",
+            "Clear route"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Store Layout and Customer Flow",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Protect the affected path → Move the rail to the approved bay → Observe the same route again",
+          "src": {
+            "id": "lane",
+            "loc": "11-3 · Action plan"
+          },
+          "lines": [
+            "Protect the affected path",
+            "Move the rail to the approved bay",
+            "Observe the same route again"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Store Layout and Customer Flow",
+          "q": "What should you check before judging the change?",
+          "explain": "Turnbacks relate to movement. Traffic counts put them in context. Sales and color alone cannot show whether the path improved.",
+          "src": {
+            "id": "lane",
+            "loc": "11-3 · Shift brief"
+          },
+          "options": [
+            "Only total daily sales",
+            "Turnbacks and traffic in comparable periods",
+            "Only the rail’s color"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Store Layout and Customer Flow",
+          "q": "Fewer turnbacks at a much quieter time prove the new layout works.",
+          "explain": "Fewer people had the chance to encounter the obstruction. Compare similar traffic or the share turning back.",
+          "src": {
+            "id": "lane",
+            "loc": "11-3 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Store Layout and Customer Flow",
+          "q": "Brief Lina on the test.",
+          "explain": "Six shoppers turned back in ten minutes. I moved the rail to the approved bay and kept exits clear. I will compare turnbacks at similar traffic levels.",
+          "src": {
+            "id": "lane",
+            "loc": "11-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Observation",
+            "Safety",
+            "Comparison"
+          ],
+          "model": "Six shoppers turned back in ten minutes. I moved the rail to the approved bay and kept exits clear. I will compare turnbacks at similar traffic levels."
+        }
+      ]
+    }
+  ]
+}

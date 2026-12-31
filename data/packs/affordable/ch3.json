@@ -1,0 +1,411 @@
+{
+  "id": 3,
+  "title": "Inventory Management",
+  "lessons": [
+    {
+      "id": "10-1",
+      "title": "Inventory Fundamentals",
+      "goal": "Reconcile physical stock with what you can promise.",
+      "summary": [
+        "Use the confirmed physical count. Subtract three holds and two damaged units from 12. Using the screen alone would give eight.",
+        "A counting or posting error is possible. Record the difference without assuming its cause.",
+        "Two counts show 12 against 13 on screen. Three are held and two are damaged. Seven can be sold now. Please review the difference."
+      ],
+      "cards": [
+        {
+          "say": "On hand — Units physically present.\n\nReserved — Units held for a shopper.\n\nSellable now — Unrestricted units in good condition.",
+          "src": {
+            "id": "lane",
+            "loc": "10-1 · Terms"
+          }
+        },
+        {
+          "say": "You count 12 blue medium shirts, including three reserved and two different damaged units. The system says 13 on hand. Lina asks for an independent recount before any adjustment. A second count confirms 12.",
+          "src": {
+            "id": "lane",
+            "loc": "10-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Recount the exact variant\n2. Separate holds and damaged stock\n3. Report available units and the mismatch",
+          "src": {
+            "id": "lane",
+            "loc": "10-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Inventory Fundamentals",
+          "q": "Match each term to its meaning.",
+          "explain": "On hand — Units physically present.\n\nReserved — Units held for a shopper.\n\nSellable now — Unrestricted units in good condition.",
+          "src": {
+            "id": "lane",
+            "loc": "10-1 · Terms"
+          },
+          "pairs": [
+            [
+              "On hand",
+              "Units physically present"
+            ],
+            [
+              "Reserved",
+              "Units held for a shopper"
+            ],
+            [
+              "Sellable now",
+              "Unrestricted units in good condition"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Inventory Fundamentals",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Reserved — Units held for a shopper.",
+          "src": {
+            "id": "lane",
+            "loc": "10-1 · Terms"
+          },
+          "text": "A unit set aside for a named customer is ___.",
+          "chips": [
+            "On hand",
+            "Reserved",
+            "Sellable now"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Inventory Fundamentals",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Recount the exact variant → Separate holds and damaged stock → Report available units and the mismatch",
+          "src": {
+            "id": "lane",
+            "loc": "10-1 · Action plan"
+          },
+          "lines": [
+            "Recount the exact variant",
+            "Separate holds and damaged stock",
+            "Report available units and the mismatch"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Inventory Fundamentals",
+          "q": "How many can you offer now?",
+          "explain": "Use the confirmed physical count. Subtract three holds and two damaged units from 12. Using the screen alone would give eight.",
+          "src": {
+            "id": "lane",
+            "loc": "10-1 · Shift brief"
+          },
+          "options": [
+            "8",
+            "12",
+            "7"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Inventory Fundamentals",
+          "q": "The one-unit difference proves theft.",
+          "explain": "A counting or posting error is possible. Record the difference without assuming its cause.",
+          "src": {
+            "id": "lane",
+            "loc": "10-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Inventory Fundamentals",
+          "q": "Report the count to Lina.",
+          "explain": "Two counts show 12 against 13 on screen. Three are held and two are damaged. Seven can be sold now. Please review the difference.",
+          "src": {
+            "id": "lane",
+            "loc": "10-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Count",
+            "Exclusions",
+            "Availability"
+          ],
+          "model": "Two counts show 12 against 13 on screen. Three are held and two are damaged. Seven can be sold now. Please review the difference."
+        }
+      ]
+    },
+    {
+      "id": "10-2",
+      "title": "Stock Replenishment",
+      "goal": "Decide when to request a refill.",
+      "summary": [
+        "13 is below the trigger of 14. Waiting risks running out. The trigger tells you when to order, not how many.",
+        "Four packs per day for four days plus two extra packs gives 18.",
+        "We expect to sell 12 before delivery and need two extra. Our trigger is 14 and we have 13, so I recommend a refill now."
+      ],
+      "cards": [
+        {
+          "say": "Reorder point — Stock level that triggers an order.\n\nSafety stock — Extra units for uncertainty.\n\nDaily demand — Expected units sold per day.",
+          "src": {
+            "id": "lane",
+            "loc": "10-2 · Terms"
+          }
+        },
+        {
+          "say": "You sell about four packs of socks a day. Delivery takes three days. Keep two extra packs as a buffer. The trigger is daily demand × lead time + safety stock, or 4 × 3 + 2 = 14. No orders are in transit and no packs are reserved. Order at or below the trigger.",
+          "src": {
+            "id": "lane",
+            "loc": "10-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Estimate demand during delivery time\n2. Add the safety buffer\n3. Compare available packs with the trigger",
+          "src": {
+            "id": "lane",
+            "loc": "10-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Stock Replenishment",
+          "q": "Match each term to its meaning.",
+          "explain": "Reorder point — Stock level that triggers an order.\n\nSafety stock — Extra units for uncertainty.\n\nDaily demand — Expected units sold per day.",
+          "src": {
+            "id": "lane",
+            "loc": "10-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Reorder point",
+              "Stock level that triggers an order"
+            ],
+            [
+              "Safety stock",
+              "Extra units for uncertainty"
+            ],
+            [
+              "Daily demand",
+              "Expected units sold per day"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Stock Replenishment",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Safety stock — Extra units for uncertainty.",
+          "src": {
+            "id": "lane",
+            "loc": "10-2 · Terms"
+          },
+          "text": "The two extra packs kept for unexpected demand are ___.",
+          "chips": [
+            "Reorder point",
+            "Safety stock",
+            "Daily demand"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Stock Replenishment",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Estimate demand during delivery time → Add the safety buffer → Compare available packs with the trigger",
+          "src": {
+            "id": "lane",
+            "loc": "10-2 · Action plan"
+          },
+          "lines": [
+            "Estimate demand during delivery time",
+            "Add the safety buffer",
+            "Compare available packs with the trigger"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Stock Replenishment",
+          "q": "There are 13 packs. What should you do?",
+          "explain": "13 is below the trigger of 14. Waiting risks running out. The trigger tells you when to order, not how many.",
+          "src": {
+            "id": "lane",
+            "loc": "10-2 · Shift brief"
+          },
+          "options": [
+            "Wait until only two remain",
+            "Order exactly fourteen packs automatically",
+            "Request replenishment now"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Stock Replenishment",
+          "q": "If delivery takes four days instead, the trigger rises to 18.",
+          "explain": "Four packs per day for four days plus two extra packs gives 18.",
+          "src": {
+            "id": "lane",
+            "loc": "10-2 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Stock Replenishment",
+          "q": "Explain the trigger to the stock lead.",
+          "explain": "We expect to sell 12 before delivery and need two extra. Our trigger is 14 and we have 13, so I recommend a refill now.",
+          "src": {
+            "id": "lane",
+            "loc": "10-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Demand",
+            "Buffer",
+            "Action"
+          ],
+          "model": "We expect to sell 12 before delivery and need two extra. Our trigger is 14 and we have 13, so I recommend a refill now."
+        }
+      ]
+    },
+    {
+      "id": "10-3",
+      "title": "Stockouts and Overstock",
+      "goal": "Use weeks of supply to balance two locations.",
+      "summary": [
+        "East needs 4 × 6 = 24 pairs. Only 36 − 24 = 12 are surplus.",
+        "Approval, shipment and receipt must be confirmed before promising pickup.",
+        "We have no medium jeans. Could you confirm a transfer of up to 12 pairs while keeping 24 for your branch? Please confirm arrival before I contact the customer."
+      ],
+      "cards": [
+        {
+          "say": "Stockout — No available units of a requested item.\n\nOverstock — More units than expected demand justifies.\n\nWeeks of supply — Available units divided by weekly demand.",
+          "src": {
+            "id": "lane",
+            "loc": "10-3 · Terms"
+          }
+        },
+        {
+          "say": "Your branch has no medium jeans. East has 36 available and sells about six per week. East wants to retain four weeks of supply. A transfer moves goods between branches and needs approval. Assume steady demand and no other commitments.",
+          "src": {
+            "id": "lane",
+            "loc": "10-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Estimate East’s weekly demand\n2. Set aside four weeks for East\n3. Request approval for the remaining surplus",
+          "src": {
+            "id": "lane",
+            "loc": "10-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Stockouts and Overstock",
+          "q": "Match each term to its meaning.",
+          "explain": "Stockout — No available units of a requested item.\n\nOverstock — More units than expected demand justifies.\n\nWeeks of supply — Available units divided by weekly demand.",
+          "src": {
+            "id": "lane",
+            "loc": "10-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Stockout",
+              "No available units of a requested item"
+            ],
+            [
+              "Overstock",
+              "More units than expected demand justifies"
+            ],
+            [
+              "Weeks of supply",
+              "Available units divided by weekly demand"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Stockouts and Overstock",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Stockout — No available units of a requested item.",
+          "src": {
+            "id": "lane",
+            "loc": "10-3 · Terms"
+          },
+          "text": "No medium jeans are available despite demand. This is a ___.",
+          "chips": [
+            "Stockout",
+            "Overstock",
+            "Weeks of supply"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Stockouts and Overstock",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Estimate East’s weekly demand → Set aside four weeks for East → Request approval for the remaining surplus",
+          "src": {
+            "id": "lane",
+            "loc": "10-3 · Action plan"
+          },
+          "lines": [
+            "Estimate East’s weekly demand",
+            "Set aside four weeks for East",
+            "Request approval for the remaining surplus"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Stockouts and Overstock",
+          "q": "What is the maximum transfer that protects East’s target?",
+          "explain": "East needs 4 × 6 = 24 pairs. Only 36 − 24 = 12 are surplus.",
+          "src": {
+            "id": "lane",
+            "loc": "10-3 · Shift brief"
+          },
+          "options": [
+            "24 pairs",
+            "12 pairs",
+            "36 pairs"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Stockouts and Overstock",
+          "q": "The customer can collect the jeans as soon as you request a transfer.",
+          "explain": "Approval, shipment and receipt must be confirmed before promising pickup.",
+          "src": {
+            "id": "lane",
+            "loc": "10-3 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Stockouts and Overstock",
+          "q": "Ask East for help.",
+          "explain": "We have no medium jeans. Could you confirm a transfer of up to 12 pairs while keeping 24 for your branch? Please confirm arrival before I contact the customer.",
+          "src": {
+            "id": "lane",
+            "loc": "10-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Shortage",
+            "Reserve",
+            "Timing"
+          ],
+          "model": "We have no medium jeans. Could you confirm a transfer of up to 12 pairs while keeping 24 for your branch? Please confirm arrival before I contact the customer."
+        }
+      ]
+    }
+  ]
+}

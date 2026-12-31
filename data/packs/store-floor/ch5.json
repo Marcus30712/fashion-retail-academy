@@ -1,0 +1,280 @@
+{
+  "id": 5,
+  "title": "Sale day",
+  "lessons": [
+    {
+      "id": "5-1",
+      "title": "Explain the price at checkout",
+      "goal": "Check a sale sign and quote a complete outfit within budget.",
+      "summary": [
+        "Match the tag to the promotion.",
+        "Subtract the saving from the original price.",
+        "Ask before adding an extra."
+      ],
+      "cards": [
+        {
+          "say": "Maya has $85 for a linen shirt and a belt. The sign reads “20% off blue-dot shirts.” Her $80 shirt has a blue dot. The $18 belt and $12 scarf have no dot. Prices include tax.",
+          "src": {
+            "id": "shift",
+            "loc": "Sale day · Explain the price at checkout · note 1"
+          }
+        },
+        {
+          "say": "For a 20% discount, multiply the eligible price by 0.20. The $80 shirt saves Maya $16, so she pays $64 for it. Add full-price items after that.",
+          "src": {
+            "id": "shift",
+            "loc": "Sale day · Explain the price at checkout · note 2"
+          }
+        },
+        {
+          "say": "The register still shows $80 for the shirt. At this shop, pause before payment and ask a supervisor to verify the tag and sign. Only a supervisor can correct the price.",
+          "src": {
+            "id": "shift",
+            "loc": "Sale day · Explain the price at checkout · note 3"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Offer scope",
+          "q": "Which price gets the 20% discount?",
+          "options": [
+            "The $98 outfit",
+            "The $80 shirt",
+            "The $18 belt"
+          ],
+          "answer": 1,
+          "explain": "Only the shirt meets both conditions. It is a shirt with a blue dot.",
+          "src": {
+            "id": "shift",
+            "loc": "Sale day · Explain the price at checkout · note 1"
+          }
+        },
+        {
+          "type": "choice",
+          "concept": "Sale price",
+          "q": "A second blue-dot shirt costs $60 before the sale. What would Maya pay for that shirt alone?",
+          "options": [
+            "$12",
+            "$40",
+            "$48"
+          ],
+          "answer": 2,
+          "explain": "20% of $60 is $12. Subtract $12 from $60 to get $48.",
+          "src": {
+            "id": "shift",
+            "loc": "Sale day · Explain the price at checkout · note 2"
+          }
+        },
+        {
+          "type": "choice",
+          "concept": "Budget",
+          "q": "At the advertised price, how much of $85 remains after the $64 shirt and $18 belt?",
+          "options": [
+            "$3",
+            "$9",
+            "$21"
+          ],
+          "answer": 0,
+          "explain": "The pair costs $82. Adding the $12 scarf would put Maya $9 over budget.",
+          "src": {
+            "id": "shift",
+            "loc": "Sale day · Explain the price at checkout · note 2"
+          }
+        },
+        {
+          "type": "choice",
+          "concept": "Price discrepancy",
+          "q": "The register shows $80. What should you do first?",
+          "options": [
+            "Take payment and suggest a return",
+            "Apply a manual discount yourself",
+            "Pause and request a supervisor check"
+          ],
+          "answer": 2,
+          "explain": "The supervisor must verify the offer before correcting the price.",
+          "src": {
+            "id": "shift",
+            "loc": "Sale day · Explain the price at checkout · note 3"
+          }
+        },
+        {
+          "type": "choice",
+          "concept": "Budget",
+          "q": "Maya asks for the $12 scarf instead of the $18 belt. With the $64 shirt, what is her new total?",
+          "options": [
+            "$94",
+            "$76",
+            "$82"
+          ],
+          "answer": 1,
+          "explain": "Replace the belt with the scarf. $64 plus $12 is $76.",
+          "src": {
+            "id": "shift",
+            "loc": "Sale day · Explain the price at checkout · note 2"
+          }
+        },
+        {
+          "type": "speak",
+          "mode": "customer",
+          "concept": "Checkout conversation",
+          "q": "“Why does the screen still say $80? I only have $85 for both.”",
+          "model": [
+            "I understand why that looks confusing.",
+            "I see $80 on the screen, and your limit is $85.",
+            "With the advertised discount, the shirt and belt would be $82.",
+            "May I check the offer with my supervisor before you pay?"
+          ],
+          "keys": [
+            "Acknowledge the screen price",
+            "Give the conditional total",
+            "Check before payment"
+          ],
+          "explain": "Quoting a conditional total avoids promising an unverified price.",
+          "src": {
+            "id": "shift",
+            "loc": "Sale day · Explain the price at checkout · note 3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5-2",
+      "title": "Exchange a sale item",
+      "goal": "Verify an exchange and keep returned stock separate until checked.",
+      "summary": [
+        "Check the receipt, time limit and condition.",
+        "Confirm the replacement before processing.",
+        "Count only inspected items as ready for sale."
+      ],
+      "cards": [
+        {
+          "say": "Five days later Maya brings back the unworn blue shirt in M with tags and receipt. This fictional shop allows size exchanges within 14 days for unworn, tagged shirts with a receipt. The same style and color keep the original paid price.",
+          "src": {
+            "id": "shift",
+            "loc": "Sale day · Exchange a sale item · note 1"
+          }
+        },
+        {
+          "say": "Maya wants L. The stock screen lists three blue shirts in L. One is reserved and a different one has a torn cuff. Find the remaining shirt, match the style, color and size, then inspect it before offering it.",
+          "src": {
+            "id": "shift",
+            "loc": "Sale day · Exchange a sale item · note 2"
+          }
+        },
+        {
+          "say": "The sale has ended. Maya paid $64 and the shirt now lists at $80. A qualifying size swap costs $0 extra. Place the returned M in the inspection bin. Only after it passes inspection can it join the four saleable M shirts.",
+          "src": {
+            "id": "shift",
+            "loc": "Sale day · Exchange a sale item · note 3"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Eligibility",
+          "q": "Which request qualifies under this shop’s policy?",
+          "options": [
+            "Day 5, unworn, tagged, receipt shown",
+            "Day 15, unworn, tagged, receipt shown",
+            "Day 5, unworn, tagged, no receipt"
+          ],
+          "answer": 0,
+          "explain": "Only the first request meets all four conditions.",
+          "src": {
+            "id": "shift",
+            "loc": "Sale day · Exchange a sale item · note 1"
+          }
+        },
+        {
+          "type": "choice",
+          "concept": "Replacement stock",
+          "q": "Three L shirts are listed. One is reserved and another is damaged. How many remain to check?",
+          "options": [
+            "Three",
+            "One",
+            "Two"
+          ],
+          "answer": 1,
+          "explain": "Subtract both unavailable units. The remaining shirt still needs a physical check.",
+          "src": {
+            "id": "shift",
+            "loc": "Sale day · Exchange a sale item · note 2"
+          }
+        },
+        {
+          "type": "choice",
+          "concept": "Price protection",
+          "q": "What extra amount is due for the qualifying size swap?",
+          "options": [
+            "$16",
+            "$64",
+            "$0"
+          ],
+          "answer": 2,
+          "explain": "The same style and color retain the original price for this size exchange.",
+          "src": {
+            "id": "shift",
+            "loc": "Sale day · Exchange a sale item · note 3"
+          }
+        },
+        {
+          "type": "choice",
+          "concept": "Stock accuracy",
+          "q": "Four M shirts are ready to sell. The returned M is awaiting inspection. How many can you offer now?",
+          "options": [
+            "Four",
+            "Five",
+            "Three"
+          ],
+          "answer": 0,
+          "explain": "The fifth shirt becomes saleable only after inspection.",
+          "src": {
+            "id": "shift",
+            "loc": "Sale day · Exchange a sale item · note 3"
+          }
+        },
+        {
+          "type": "choice",
+          "concept": "Stock accuracy",
+          "q": "The returned M passes inspection. How many M shirts are now ready to sell if none have sold?",
+          "options": [
+            "Six",
+            "Five",
+            "Four"
+          ],
+          "answer": 1,
+          "explain": "Add the inspected return to the four available shirts.",
+          "src": {
+            "id": "shift",
+            "loc": "Sale day · Exchange a sale item · note 3"
+          }
+        },
+        {
+          "type": "speak",
+          "mode": "customer",
+          "concept": "Exchange conversation",
+          "q": "“The sale is over. Do I owe the difference for a large?” The replacement has passed inspection.",
+          "model": [
+            "I understand your concern now that the sale is over.",
+            "I checked the large in the same blue style.",
+            "Your size exchange keeps the price you paid, so there is nothing extra to pay.",
+            "Would you like to try it on?"
+          ],
+          "keys": [
+            "Confirm the replacement",
+            "Explain the original price",
+            "Offer a fitting"
+          ],
+          "explain": "Connect the price decision to the verified size exchange.",
+          "src": {
+            "id": "shift",
+            "loc": "Sale day · Exchange a sale item · note 3"
+          }
+        }
+      ]
+    }
+  ]
+}

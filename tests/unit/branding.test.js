@@ -32,7 +32,7 @@ test("PWA source manifest carries the approved English identity", () => {
   assert.equal(manifest.short_name, "Fashion Retail Academy");
   assert.equal(manifest.lang, "en");
   assert.equal(manifest.description, "Professional education for fashion retail management.");
-  assert.equal(manifest.theme_color, "#3b6ef5");
+  assert.equal(manifest.theme_color, "#235345");
 });
 
 test("English learner-facing catalog uses Academy terminology and approved level names", () => {

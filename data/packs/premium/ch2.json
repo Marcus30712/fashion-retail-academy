@@ -1,0 +1,411 @@
+{
+  "id": 2,
+  "title": "Premium Product Management",
+  "lessons": [
+    {
+      "id": "25-1",
+      "title": "Product Quality and Craftsmanship",
+      "goal": "Check a garment before making quality claims.",
+      "summary": [
+        "An intact outer surface cannot rule out a problem inside. A checked replacement lets Kim continue safely.",
+        "Construction, wear and care can also affect durability.",
+        "I noticed a gap in the lining seam. I’ll set this one aside for inspection and check another jacket for you."
+      ],
+      "cards": [
+        {
+          "say": "Seam — Join between fabric pieces.\n\nLining — Inner layer of a garment.\n\nFinish — Treatment of edges and visible details.",
+          "src": {
+            "id": "lane",
+            "loc": "25-1 · Terms"
+          }
+        },
+        {
+          "say": "Kim tries a sample. Lina spots a gap where two lining panels meet. The outer cloth looks smooth. Under Studio procedure a suspected defect goes to quality review. The label lists fiber content but gives no test of how long the jacket will last.",
+          "src": {
+            "id": "lane",
+            "loc": "25-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Inspect the join without pulling\n2. Set the sample aside\n3. Log the location for review",
+          "src": {
+            "id": "lane",
+            "loc": "25-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Product Quality and Craftsmanship",
+          "q": "Match each term to its meaning.",
+          "explain": "Seam — Join between fabric pieces.\n\nLining — Inner layer of a garment.\n\nFinish — Treatment of edges and visible details.",
+          "src": {
+            "id": "lane",
+            "loc": "25-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Seam",
+              "Join between fabric pieces"
+            ],
+            [
+              "Lining",
+              "Inner layer of a garment"
+            ],
+            [
+              "Finish",
+              "Treatment of edges and visible details"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Product Quality and Craftsmanship",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Seam — Join between fabric pieces.",
+          "src": {
+            "id": "lane",
+            "loc": "25-1 · Terms"
+          },
+          "text": "The join between the two panels is a ___.",
+          "chips": [
+            "Seam",
+            "Lining",
+            "Finish"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Product Quality and Craftsmanship",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Inspect the join without pulling → Set the sample aside → Log the location for review",
+          "src": {
+            "id": "lane",
+            "loc": "25-1 · Action plan"
+          },
+          "lines": [
+            "Inspect the join without pulling",
+            "Set the sample aside",
+            "Log the location for review"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Product Quality and Craftsmanship",
+          "q": "What should Lina offer Kim?",
+          "explain": "An intact outer surface cannot rule out a problem inside. A checked replacement lets Kim continue safely.",
+          "src": {
+            "id": "lane",
+            "loc": "25-1 · Shift brief"
+          },
+          "options": [
+            "A guarantee that the gap will close",
+            "The same sample without mentioning the gap",
+            "A checked replacement sample"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Product Quality and Craftsmanship",
+          "q": "Fiber content alone establishes garment lifespan.",
+          "explain": "Construction, wear and care can also affect durability.",
+          "src": {
+            "id": "lane",
+            "loc": "25-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Product Quality and Craftsmanship",
+          "q": "Explain the delay without guessing.",
+          "explain": "I noticed a gap in the lining seam. I’ll set this one aside for inspection and check another jacket for you.",
+          "src": {
+            "id": "lane",
+            "loc": "25-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Location",
+            "Review",
+            "Replacement"
+          ],
+          "model": "I noticed a gap in the lining seam. I’ll set this one aside for inspection and check another jacket for you."
+        }
+      ]
+    },
+    {
+      "id": "25-2",
+      "title": "Assortment Differentiation",
+      "goal": "Choose an assortment addition that fills a gap.",
+      "summary": [
+        "Eight requests concern room for layers. The other options repeat a fit already offered.",
+        "Track actual fittings and purchases during the trial.",
+        "Eight of twelve requests mentioned layering. Let’s try one relaxed cut and track fittings and purchases before reordering."
+      ],
+      "cards": [
+        {
+          "say": "Core style — Regularly stocked design.\n\nCapsule — Small coordinated selection.\n\nOverlap — Extent to which options serve the same need.",
+          "src": {
+            "id": "lane",
+            "loc": "25-2 · Terms"
+          }
+        },
+        {
+          "say": "The travel capsule has three fitted jackets and one open slot. Eight of twelve recorded requests were for roomier jackets to wear over knits. The other four were for new colors. Lina can trial one design in a small run. Requests indicate interest but do not guarantee sales.",
+          "src": {
+            "id": "lane",
+            "loc": "25-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Group requests by need\n2. Compare them with existing cuts\n3. Trial the missing fit",
+          "src": {
+            "id": "lane",
+            "loc": "25-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Assortment Differentiation",
+          "q": "Match each term to its meaning.",
+          "explain": "Core style — Regularly stocked design.\n\nCapsule — Small coordinated selection.\n\nOverlap — Extent to which options serve the same need.",
+          "src": {
+            "id": "lane",
+            "loc": "25-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Core style",
+              "Regularly stocked design"
+            ],
+            [
+              "Capsule",
+              "Small coordinated selection"
+            ],
+            [
+              "Overlap",
+              "Extent to which options serve the same need"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Assortment Differentiation",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Capsule — Small coordinated selection.",
+          "src": {
+            "id": "lane",
+            "loc": "25-2 · Terms"
+          },
+          "text": "A small coordinated travel collection is a ___.",
+          "chips": [
+            "Core style",
+            "Capsule",
+            "Overlap"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Assortment Differentiation",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Group requests by need → Compare them with existing cuts → Trial the missing fit",
+          "src": {
+            "id": "lane",
+            "loc": "25-2 · Action plan"
+          },
+          "lines": [
+            "Group requests by need",
+            "Compare them with existing cuts",
+            "Trial the missing fit"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Assortment Differentiation",
+          "q": "Which trial answers the largest recorded gap?",
+          "explain": "Eight requests concern room for layers. The other options repeat a fit already offered.",
+          "src": {
+            "id": "lane",
+            "loc": "25-2 · Shift brief"
+          },
+          "options": [
+            "A relaxed jacket for layering",
+            "A fourth fitted jacket in navy",
+            "Another fitted jacket with new buttons"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Assortment Differentiation",
+          "q": "Eight requests commit eight customers to buy.",
+          "explain": "Track actual fittings and purchases during the trial.",
+          "src": {
+            "id": "lane",
+            "loc": "25-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Assortment Differentiation",
+          "q": "Recommend a trial to the buyer.",
+          "explain": "Eight of twelve requests mentioned layering. Let’s try one relaxed cut and track fittings and purchases before reordering.",
+          "src": {
+            "id": "lane",
+            "loc": "25-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Evidence",
+            "Trial",
+            "Measure"
+          ],
+          "model": "Eight of twelve requests mentioned layering. Let’s try one relaxed cut and track fittings and purchases before reordering."
+        }
+      ]
+    },
+    {
+      "id": "25-3",
+      "title": "Product Storytelling",
+      "goal": "Tell a product story using verified details.",
+      "summary": [
+        "Assembly location does not identify the mill or the source of all materials.",
+        "Construction and fabric origin are separate facts.",
+        "The maker’s card says this was sewn in Porto. The back pleat opens as you reach. Would you like to try that movement?"
+      ],
+      "cards": [
+        {
+          "say": "Origin — Documented place a product comes from.\n\nConstruction — How the garment is put together.\n\nAttribution — Naming the source of a detail.",
+          "src": {
+            "id": "lane",
+            "loc": "25-3 · Terms"
+          }
+        },
+        {
+          "say": "The maker’s card says the jacket was sewn in Porto and has a back pleat for movement. The mill and weaving location are unknown. Kim reaches overhead for luggage. Lina can show how the fold opens as Kim raises an arm.",
+          "src": {
+            "id": "lane",
+            "loc": "25-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Read the maker’s card\n2. Connect the pleat to reaching\n3. Invite a movement test",
+          "src": {
+            "id": "lane",
+            "loc": "25-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Product Storytelling",
+          "q": "Match each term to its meaning.",
+          "explain": "Origin — Documented place a product comes from.\n\nConstruction — How the garment is put together.\n\nAttribution — Naming the source of a detail.",
+          "src": {
+            "id": "lane",
+            "loc": "25-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Origin",
+              "Documented place a product comes from"
+            ],
+            [
+              "Construction",
+              "How the garment is put together"
+            ],
+            [
+              "Attribution",
+              "Naming the source of a detail"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Product Storytelling",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Attribution — Naming the source of a detail.",
+          "src": {
+            "id": "lane",
+            "loc": "25-3 · Terms"
+          },
+          "text": "Saying “according to the maker’s card” provides ___.",
+          "chips": [
+            "Origin",
+            "Construction",
+            "Attribution"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Product Storytelling",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Read the maker’s card → Connect the pleat to reaching → Invite a movement test",
+          "src": {
+            "id": "lane",
+            "loc": "25-3 · Action plan"
+          },
+          "lines": [
+            "Read the maker’s card",
+            "Connect the pleat to reaching",
+            "Invite a movement test"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Product Storytelling",
+          "q": "Which story is supported?",
+          "explain": "Assembly location does not identify the mill or the source of all materials.",
+          "src": {
+            "id": "lane",
+            "loc": "25-3 · Shift brief"
+          },
+          "options": [
+            "Sewn in Porto, with a back pleat you can try while reaching",
+            "Handwoven in Porto by one family",
+            "Made entirely from local materials"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Product Storytelling",
+          "q": "Lina can explain the pleat without claiming where the fabric was woven.",
+          "explain": "Construction and fabric origin are separate facts.",
+          "src": {
+            "id": "lane",
+            "loc": "25-3 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Product Storytelling",
+          "q": "Tell Kim a short, accurate story.",
+          "explain": "The maker’s card says this was sewn in Porto. The back pleat opens as you reach. Would you like to try that movement?",
+          "src": {
+            "id": "lane",
+            "loc": "25-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Source",
+            "Detail",
+            "Try"
+          ],
+          "model": "The maker’s card says this was sewn in Porto. The back pleat opens as you reach. Would you like to try that movement?"
+        }
+      ]
+    }
+  ]
+}

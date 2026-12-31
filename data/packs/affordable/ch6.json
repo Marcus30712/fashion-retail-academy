@@ -1,0 +1,411 @@
+{
+  "id": 6,
+  "title": "Customer Service",
+  "lessons": [
+    {
+      "id": "13-1",
+      "title": "Service Standards",
+      "goal": "Serve two shoppers without losing a request.",
+      "summary": [
+        "The first response gives a clear option without promising stock or dismissing Pat.",
+        "A teammate needs to accept the request. Check that the customer received help.",
+        "Lina, Pat would like a medium jacket. Can you check the rack with Pat? I will follow up after this payment."
+      ],
+      "cards": [
+        {
+          "say": "Acknowledgment — Letting someone know you noticed them.\n\nHandoff — Passing a task to a colleague.\n\nFollow-through — Checking that the task was handled.",
+          "src": {
+            "id": "lane",
+            "loc": "13-1 · Terms"
+          }
+        },
+        {
+          "say": "You are helping Lee at checkout. Pat asks for a medium jacket. Lina is free by the rack. Our shop asks you to acknowledge waiting customers, ask permission to introduce a teammate and confirm the teammate accepts.",
+          "src": {
+            "id": "lane",
+            "loc": "13-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Acknowledge Pat\n2. Ask permission for an introduction\n3. Confirm Lina takes the request",
+          "src": {
+            "id": "lane",
+            "loc": "13-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Service Standards",
+          "q": "Match each term to its meaning.",
+          "explain": "Acknowledgment — Letting someone know you noticed them.\n\nHandoff — Passing a task to a colleague.\n\nFollow-through — Checking that the task was handled.",
+          "src": {
+            "id": "lane",
+            "loc": "13-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Acknowledgment",
+              "Letting someone know you noticed them"
+            ],
+            [
+              "Handoff",
+              "Passing a task to a colleague"
+            ],
+            [
+              "Follow-through",
+              "Checking that the task was handled"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Service Standards",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Handoff — Passing a task to a colleague.",
+          "src": {
+            "id": "lane",
+            "loc": "13-1 · Terms"
+          },
+          "text": "Passing Pat’s request to Lina with her agreement is a ___.",
+          "chips": [
+            "Acknowledgment",
+            "Handoff",
+            "Follow-through"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Service Standards",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Acknowledge Pat → Ask permission for an introduction → Confirm Lina takes the request",
+          "src": {
+            "id": "lane",
+            "loc": "13-1 · Action plan"
+          },
+          "lines": [
+            "Acknowledge Pat",
+            "Ask permission for an introduction",
+            "Confirm Lina takes the request"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Service Standards",
+          "q": "What can you say while finishing payment?",
+          "explain": "The first response gives a clear option without promising stock or dismissing Pat.",
+          "src": {
+            "id": "lane",
+            "loc": "13-1 · Shift brief"
+          },
+          "options": [
+            "May I ask Lina to check the medium for you?",
+            "You will have it in a minute",
+            "Find someone else"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Service Standards",
+          "q": "Pointing toward a busy colleague completes a handoff.",
+          "explain": "A teammate needs to accept the request. Check that the customer received help.",
+          "src": {
+            "id": "lane",
+            "loc": "13-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Service Standards",
+          "q": "Introduce Pat to Lina after Pat agrees.",
+          "explain": "Lina, Pat would like a medium jacket. Can you check the rack with Pat? I will follow up after this payment.",
+          "src": {
+            "id": "lane",
+            "loc": "13-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Request",
+            "Acceptance",
+            "Follow-up"
+          ],
+          "model": "Lina, Pat would like a medium jacket. Can you check the rack with Pat? I will follow up after this payment."
+        }
+      ]
+    },
+    {
+      "id": "13-2",
+      "title": "Handling Customer Complaints",
+      "goal": "Respond to a concern without promising an unauthorized outcome.",
+      "summary": [
+        "Neither a blanket refusal nor a specific refund is justified before review. Acknowledge the problem and arrange help.",
+        "Showing empathy and authorizing a remedy are separate actions.",
+        "I’m sorry the zipper broke on first wear. You would like a refund. Let me bring the supervisor so we can review your options together."
+      ],
+      "cards": [
+        {
+          "say": "Complaint — A customer’s report of a problem.\n\nRemedy — A way to resolve the problem.\n\nEscalation — Referral to someone with authority.",
+          "src": {
+            "id": "lane",
+            "loc": "13-2 · Terms"
+          }
+        },
+        {
+          "say": "A customer reports a zipper broke on first wear. They want an immediate refund. Thread Lane asks new staff to listen, confirm the issue and bring a supervisor for faulty goods. Local consumer rights still apply. The supervisor can assess available remedies.",
+          "src": {
+            "id": "lane",
+            "loc": "13-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Hear the full account\n2. Confirm the reported fault\n3. Invite the authorized supervisor",
+          "src": {
+            "id": "lane",
+            "loc": "13-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Handling Customer Complaints",
+          "q": "Match each term to its meaning.",
+          "explain": "Complaint — A customer’s report of a problem.\n\nRemedy — A way to resolve the problem.\n\nEscalation — Referral to someone with authority.",
+          "src": {
+            "id": "lane",
+            "loc": "13-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Complaint",
+              "A customer’s report of a problem"
+            ],
+            [
+              "Remedy",
+              "A way to resolve the problem"
+            ],
+            [
+              "Escalation",
+              "Referral to someone with authority"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Handling Customer Complaints",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Escalation — Referral to someone with authority.",
+          "src": {
+            "id": "lane",
+            "loc": "13-2 · Terms"
+          },
+          "text": "Referring the case to the supervisor is an ___.",
+          "chips": [
+            "Complaint",
+            "Remedy",
+            "Escalation"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Handling Customer Complaints",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Hear the full account → Confirm the reported fault → Invite the authorized supervisor",
+          "src": {
+            "id": "lane",
+            "loc": "13-2 · Action plan"
+          },
+          "lines": [
+            "Hear the full account",
+            "Confirm the reported fault",
+            "Invite the authorized supervisor"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Handling Customer Complaints",
+          "q": "Which response fits your role?",
+          "explain": "Neither a blanket refusal nor a specific refund is justified before review. Acknowledge the problem and arrange help.",
+          "src": {
+            "id": "lane",
+            "loc": "13-2 · Shift brief"
+          },
+          "options": [
+            "I’m sorry that happened. May I call the supervisor to review this with you?",
+            "We never refund worn items",
+            "I guarantee a cash refund"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Handling Customer Complaints",
+          "q": "Acknowledging frustration means you have approved a refund.",
+          "explain": "Showing empathy and authorizing a remedy are separate actions.",
+          "src": {
+            "id": "lane",
+            "loc": "13-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Handling Customer Complaints",
+          "q": "Respond to the customer in your own words.",
+          "explain": "I’m sorry the zipper broke on first wear. You would like a refund. Let me bring the supervisor so we can review your options together.",
+          "src": {
+            "id": "lane",
+            "loc": "13-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Empathy",
+            "Request",
+            "Next step"
+          ],
+          "model": "I’m sorry the zipper broke on first wear. You would like a refund. Let me bring the supervisor so we can review your options together."
+        }
+      ]
+    },
+    {
+      "id": "13-3",
+      "title": "Returns and Exchanges",
+      "goal": "Apply a fictional change-of-mind policy and recognize its limits.",
+      "summary": [
+        "The original paid price carries over. The $6 difference is waived under this shop’s size-swap rule. The shopper has already paid $22.",
+        "This rule covers a change of mind. Escalate faults for the appropriate review and applicable rights.",
+        "Your receipt and tags meet our size-swap terms. The same style and color keep your $22 price. I will check the new size before confirming."
+      ],
+      "cards": [
+        {
+          "say": "Return — Giving an item back to the store.\n\nExchange — Replacing one item with another.\n\nProof of purchase — Record showing the original sale.",
+          "src": {
+            "id": "lane",
+            "loc": "13-3 · Terms"
+          }
+        },
+        {
+          "say": "For a change of mind, this shop allows a size swap within 14 days with a receipt, tags and an unworn item. Same style and color retain the paid price. Faults follow a separate review. A shopper returns on day nine with all required evidence. The replacement costs $28 today and the paid price was $22.",
+          "src": {
+            "id": "lane",
+            "loc": "13-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Ask why the item is coming back\n2. Check the receipt and condition\n3. Verify the replacement and confirm the price",
+          "src": {
+            "id": "lane",
+            "loc": "13-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Returns and Exchanges",
+          "q": "Match each term to its meaning.",
+          "explain": "Return — Giving an item back to the store.\n\nExchange — Replacing one item with another.\n\nProof of purchase — Record showing the original sale.",
+          "src": {
+            "id": "lane",
+            "loc": "13-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Return",
+              "Giving an item back to the store"
+            ],
+            [
+              "Exchange",
+              "Replacing one item with another"
+            ],
+            [
+              "Proof of purchase",
+              "Record showing the original sale"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Returns and Exchanges",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Proof of purchase — Record showing the original sale.",
+          "src": {
+            "id": "lane",
+            "loc": "13-3 · Terms"
+          },
+          "text": "A receipt can serve as ___.",
+          "chips": [
+            "Return",
+            "Exchange",
+            "Proof of purchase"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Returns and Exchanges",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Ask why the item is coming back → Check the receipt and condition → Verify the replacement and confirm the price",
+          "src": {
+            "id": "lane",
+            "loc": "13-3 · Action plan"
+          },
+          "lines": [
+            "Ask why the item is coming back",
+            "Check the receipt and condition",
+            "Verify the replacement and confirm the price"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Returns and Exchanges",
+          "q": "How much extra is due for a qualifying same-color size swap?",
+          "explain": "The original paid price carries over. The $6 difference is waived under this shop’s size-swap rule. The shopper has already paid $22.",
+          "src": {
+            "id": "lane",
+            "loc": "13-3 · Shift brief"
+          },
+          "options": [
+            "$0",
+            "$6",
+            "$22"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Returns and Exchanges",
+          "q": "The same 14-day rule settles every complaint about faulty goods.",
+          "explain": "This rule covers a change of mind. Escalate faults for the appropriate review and applicable rights.",
+          "src": {
+            "id": "lane",
+            "loc": "13-3 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Returns and Exchanges",
+          "q": "Explain the exchange to the shopper.",
+          "explain": "Your receipt and tags meet our size-swap terms. The same style and color keep your $22 price. I will check the new size before confirming.",
+          "src": {
+            "id": "lane",
+            "loc": "13-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Eligibility",
+            "Paid price",
+            "Availability"
+          ],
+          "model": "Your receipt and tags meet our size-swap terms. The same style and color keep your $22 price. I will check the new size before confirming."
+        }
+      ]
+    }
+  ]
+}

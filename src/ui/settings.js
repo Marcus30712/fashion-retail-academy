@@ -1,3 +1,4 @@
+import { hintKindHere, openInstallSheet } from "./installsheet.js";
 // 설정: 언어(한/영), 화면(시스템·밝게·어둡게), 소리, 하루 목표, 회사 바꾸기, 저장 내보내기/가져오기, 판 번호
 import { el, mount, dialog, toast, langPick, segment } from "./dom.js";
 import { tabBar } from "./nav.js";
@@ -46,6 +47,8 @@ export function render(root, app) {
   const s = app.save.settings;
   const rerender = () => render(root, app);
   const pending = app.save.goal_pending;
+  const key = app.cfg.id + ".installHint";
+  const install = hintKindHere(key, true);
   const fileInput = el("input", {
     type: "file", accept: "application/json,.json", class: "sr", id: "import-file", tabindex: "-1",
     onchange: async (e) => { const f = e.target.files && e.target.files[0]; e.target.value = ""; if (f) await importSave(app, f); },
@@ -57,6 +60,8 @@ export function render(root, app) {
       el("span", { class: "app-name" }, app.cfg.name)),
     el("main", null,
       el("h1", null, t`설정`),
+      install ? el("button", { type: "button", id: "install-guide", class: "btn ghost wide",
+        onclick: () => openInstallSheet(install, key) }, t`홈 화면에 추가하기`) : null,
       row(t`언어`, langPick(lang(), (l) => app.setLanguage(l)), t`화면 문구만 바뀌어요. 레슨 내용은 그대로예요.`),
       row(t`화면`, segment(t`화면`, [["system", t`시스템`], ["light", t`밝게`], ["dark", t`어둡게`]], getTheme(themeKey(app.cfg)),
         (v) => { setTheme(themeKey(app.cfg), v); rerender(); })),

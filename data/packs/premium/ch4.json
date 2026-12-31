@@ -1,0 +1,411 @@
+{
+  "id": 4,
+  "title": "Premium Customer Experience",
+  "lessons": [
+    {
+      "id": "27-1",
+      "title": "Personalized Customer Service",
+      "goal": "Adapt a fitting to a customer’s stated preferences.",
+      "summary": [
+        "A short agreed check-in preserves time and space. Physical help requires permission.",
+        "Ari asked for two options. The team can provide them and then step back.",
+        "I’ll bring two relaxed cuts and a mirror. You can try them privately. Would a check-in in five minutes suit you?"
+      ],
+      "cards": [
+        {
+          "say": "Personalization — Adapting service to an individual.\n\nPermission — Agreement to a specific action.\n\nBoundary — Limit someone asks you to respect.",
+          "src": {
+            "id": "lane",
+            "loc": "27-1 · Terms"
+          }
+        },
+        {
+          "say": "Ari has 15 minutes before a train and asks to browse quietly. Ari would like two options in a relaxed cut and prefers to adjust sleeves without assistance. Lina can bring a mirror and stay nearby. The shop has no need to save these details for a future visit.",
+          "src": {
+            "id": "lane",
+            "loc": "27-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Confirm the time and fit\n2. Bring two options and a mirror\n3. Step back and agree when to return",
+          "src": {
+            "id": "lane",
+            "loc": "27-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Personalized Customer Service",
+          "q": "Match each term to its meaning.",
+          "explain": "Personalization — Adapting service to an individual.\n\nPermission — Agreement to a specific action.\n\nBoundary — Limit someone asks you to respect.",
+          "src": {
+            "id": "lane",
+            "loc": "27-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Personalization",
+              "Adapting service to an individual"
+            ],
+            [
+              "Permission",
+              "Agreement to a specific action"
+            ],
+            [
+              "Boundary",
+              "Limit someone asks you to respect"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Personalized Customer Service",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Boundary — Limit someone asks you to respect.",
+          "src": {
+            "id": "lane",
+            "loc": "27-1 · Terms"
+          },
+          "text": "Asking to handle sleeves independently sets a ___.",
+          "chips": [
+            "Personalization",
+            "Permission",
+            "Boundary"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Personalized Customer Service",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Confirm the time and fit → Bring two options and a mirror → Step back and agree when to return",
+          "src": {
+            "id": "lane",
+            "loc": "27-1 · Action plan"
+          },
+          "lines": [
+            "Confirm the time and fit",
+            "Bring two options and a mirror",
+            "Step back and agree when to return"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Personalized Customer Service",
+          "q": "Which approach respects Ari’s request?",
+          "explain": "A short agreed check-in preserves time and space. Physical help requires permission.",
+          "src": {
+            "id": "lane",
+            "loc": "27-1 · Shift brief"
+          },
+          "options": [
+            "Adjust Ari’s sleeves immediately",
+            "Ask whether to check back in five minutes",
+            "Bring every available cut"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Personalized Customer Service",
+          "q": "Ari’s request to browse quietly rules out offering any assistance at all.",
+          "explain": "Ari asked for two options. The team can provide them and then step back.",
+          "src": {
+            "id": "lane",
+            "loc": "27-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Personalized Customer Service",
+          "q": "Open Ari’s fitting.",
+          "explain": "I’ll bring two relaxed cuts and a mirror. You can try them privately. Would a check-in in five minutes suit you?",
+          "src": {
+            "id": "lane",
+            "loc": "27-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Selection",
+            "Space",
+            "Timing"
+          ],
+          "model": "I’ll bring two relaxed cuts and a mirror. You can try them privately. Would a check-in in five minutes suit you?"
+        }
+      ]
+    },
+    {
+      "id": "27-2",
+      "title": "Consultative Selling",
+      "goal": "Test a recommendation against the real use case.",
+      "summary": [
+        "The first question checks function and invites Ari to describe the remaining concern.",
+        "Reaching forward tests a different shoulder position.",
+        "You mentioned cycling over to work. Try reaching forward in both jackets over your knit. Which balance of shape and movement works better?"
+      ],
+      "cards": [
+        {
+          "say": "Discovery — Questions that uncover a need.\n\nFit test — Movement used to check comfort.\n\nObjection — Concern about a proposed choice.",
+          "src": {
+            "id": "lane",
+            "loc": "27-2 · Terms"
+          }
+        },
+        {
+          "say": "Ari cycles to work and wears a knit under the jacket. The fitted cut looks neat standing up but pulls across the shoulders when Ari reaches forward. The relaxed cut has room over the knit. Ari worries it looks too loose. Compare both in the mirror without rushing the sale.",
+          "src": {
+            "id": "lane",
+            "loc": "27-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Ask about the commute\n2. Test a forward reach over the knit\n3. Discuss comfort and appearance together",
+          "src": {
+            "id": "lane",
+            "loc": "27-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Consultative Selling",
+          "q": "Match each term to its meaning.",
+          "explain": "Discovery — Questions that uncover a need.\n\nFit test — Movement used to check comfort.\n\nObjection — Concern about a proposed choice.",
+          "src": {
+            "id": "lane",
+            "loc": "27-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Discovery",
+              "Questions that uncover a need"
+            ],
+            [
+              "Fit test",
+              "Movement used to check comfort"
+            ],
+            [
+              "Objection",
+              "Concern about a proposed choice"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Consultative Selling",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Objection — Concern about a proposed choice.",
+          "src": {
+            "id": "lane",
+            "loc": "27-2 · Terms"
+          },
+          "text": "Ari’s concern about the loose appearance is an ___.",
+          "chips": [
+            "Discovery",
+            "Fit test",
+            "Objection"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Consultative Selling",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Ask about the commute → Test a forward reach over the knit → Discuss comfort and appearance together",
+          "src": {
+            "id": "lane",
+            "loc": "27-2 · Action plan"
+          },
+          "lines": [
+            "Ask about the commute",
+            "Test a forward reach over the knit",
+            "Discuss comfort and appearance together"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Consultative Selling",
+          "q": "What is the most useful next question?",
+          "explain": "The first question checks function and invites Ari to describe the remaining concern.",
+          "src": {
+            "id": "lane",
+            "loc": "27-2 · Shift brief"
+          },
+          "options": [
+            "Can I wrap the fitted one now?",
+            "How does the relaxed cut feel when you reach, and what would you change about the look?",
+            "Why are you worried about style?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Consultative Selling",
+          "q": "A comfortable standing pose settles the cycling question.",
+          "explain": "Reaching forward tests a different shoulder position.",
+          "src": {
+            "id": "lane",
+            "loc": "27-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Consultative Selling",
+          "q": "Offer a fitting comparison.",
+          "explain": "You mentioned cycling over to work. Try reaching forward in both jackets over your knit. Which balance of shape and movement works better?",
+          "src": {
+            "id": "lane",
+            "loc": "27-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Use",
+            "Test",
+            "Choice"
+          ],
+          "model": "You mentioned cycling over to work. Try reaching forward in both jackets over your knit. Which balance of shape and movement works better?"
+        }
+      ]
+    },
+    {
+      "id": "27-3",
+      "title": "Customer Relationship Management",
+      "goal": "Respect the agreed scope of follow-up.",
+      "summary": [
+        "The request specifies one item, one channel and one purpose. It does not cover promotions.",
+        "A cancellation ends this alert under Studio rules.",
+        "We’ll email you once when the navy relaxed jacket arrives. We won’t add promotions. You can cancel the alert at any time."
+      ],
+      "cards": [
+        {
+          "say": "Consent — Agreement to a defined use.\n\nContact channel — Method used to reach someone.\n\nOpt-out — Request to stop a type of message.",
+          "src": {
+            "id": "lane",
+            "loc": "27-3 · Terms"
+          }
+        },
+        {
+          "say": "Ari asks for one email when the navy relaxed jacket arrives. Studio rules allow an approved stock alert for that purpose only. Ari declines promotions. Record only what the alert requires in the store system. Close the alert after sending it or if Ari cancels.",
+          "src": {
+            "id": "lane",
+            "loc": "27-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Confirm the item and channel\n2. Record the limited request\n3. Close it after use or cancellation",
+          "src": {
+            "id": "lane",
+            "loc": "27-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Customer Relationship Management",
+          "q": "Match each term to its meaning.",
+          "explain": "Consent — Agreement to a defined use.\n\nContact channel — Method used to reach someone.\n\nOpt-out — Request to stop a type of message.",
+          "src": {
+            "id": "lane",
+            "loc": "27-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Consent",
+              "Agreement to a defined use"
+            ],
+            [
+              "Contact channel",
+              "Method used to reach someone"
+            ],
+            [
+              "Opt-out",
+              "Request to stop a type of message"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Customer Relationship Management",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Contact channel — Method used to reach someone.",
+          "src": {
+            "id": "lane",
+            "loc": "27-3 · Terms"
+          },
+          "text": "Email is the selected ___.",
+          "chips": [
+            "Consent",
+            "Contact channel",
+            "Opt-out"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Customer Relationship Management",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Confirm the item and channel → Record the limited request → Close it after use or cancellation",
+          "src": {
+            "id": "lane",
+            "loc": "27-3 · Action plan"
+          },
+          "lines": [
+            "Confirm the item and channel",
+            "Record the limited request",
+            "Close it after use or cancellation"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Customer Relationship Management",
+          "q": "What may Lina send when stock arrives if the request is still active?",
+          "explain": "The request specifies one item, one channel and one purpose. It does not cover promotions.",
+          "src": {
+            "id": "lane",
+            "loc": "27-3 · Shift brief"
+          },
+          "options": [
+            "A weekly styling newsletter",
+            "One availability email",
+            "A text with unrelated offers"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Customer Relationship Management",
+          "q": "Ari can cancel before the jacket arrives.",
+          "explain": "A cancellation ends this alert under Studio rules.",
+          "src": {
+            "id": "lane",
+            "loc": "27-3 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Customer Relationship Management",
+          "q": "Confirm the contact plan.",
+          "explain": "We’ll email you once when the navy relaxed jacket arrives. We won’t add promotions. You can cancel the alert at any time.",
+          "src": {
+            "id": "lane",
+            "loc": "27-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Purpose",
+            "Channel",
+            "Limit"
+          ],
+          "model": "We’ll email you once when the navy relaxed jacket arrives. We won’t add promotions. You can cancel the alert at any time."
+        }
+      ]
+    }
+  ]
+}

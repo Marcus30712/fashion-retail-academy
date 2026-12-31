@@ -1,0 +1,411 @@
+{
+  "id": 8,
+  "title": "Operational Efficiency",
+  "lessons": [
+    {
+      "id": "15-1",
+      "title": "Standard Operating Procedures",
+      "goal": "Follow a receiving checklist and handle an exception.",
+      "summary": [
+        "Expected minus counted equals two missing. Recording 16 hides the shortage and 14 is the quantity present.",
+        "The shop requires a written record of the discrepancy and review.",
+        "The carton listed 16 shirts. Two counts confirmed 14. I recorded a shortage of two for Lina’s review before posting."
+      ],
+      "cards": [
+        {
+          "say": "Standard operating procedure — Agreed steps for routine work.\n\nException — A result outside the normal rule.\n\nAudit trail — Record of actions and decisions.",
+          "src": {
+            "id": "lane",
+            "loc": "15-1 · Terms"
+          }
+        },
+        {
+          "say": "A standard operating procedure (SOP) tells you how to receive cartons. Thread Lane requires you to match the delivery record, count each variant, then post only verified units. For a mismatch, recount and record the difference for Lina before posting. A carton marked 16 contains 14 shirts twice counted.",
+          "src": {
+            "id": "lane",
+            "loc": "15-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Match the delivery record\n2. Recount the unexpected quantity\n3. Record the difference for Lina",
+          "src": {
+            "id": "lane",
+            "loc": "15-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Standard Operating Procedures",
+          "q": "Match each term to its meaning.",
+          "explain": "Standard operating procedure — Agreed steps for routine work.\n\nException — A result outside the normal rule.\n\nAudit trail — Record of actions and decisions.",
+          "src": {
+            "id": "lane",
+            "loc": "15-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Standard operating procedure",
+              "Agreed steps for routine work"
+            ],
+            [
+              "Exception",
+              "A result outside the normal rule"
+            ],
+            [
+              "Audit trail",
+              "Record of actions and decisions"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Standard Operating Procedures",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Exception — A result outside the normal rule.",
+          "src": {
+            "id": "lane",
+            "loc": "15-1 · Terms"
+          },
+          "text": "A delivery count that differs from the paperwork is an ___.",
+          "chips": [
+            "Standard operating procedure",
+            "Exception",
+            "Audit trail"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Standard Operating Procedures",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Match the delivery record → Recount the unexpected quantity → Record the difference for Lina",
+          "src": {
+            "id": "lane",
+            "loc": "15-1 · Action plan"
+          },
+          "lines": [
+            "Match the delivery record",
+            "Recount the unexpected quantity",
+            "Record the difference for Lina"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Standard Operating Procedures",
+          "q": "What should the receiving record show before posting?",
+          "explain": "Expected minus counted equals two missing. Recording 16 hides the shortage and 14 is the quantity present.",
+          "src": {
+            "id": "lane",
+            "loc": "15-1 · Shift brief"
+          },
+          "options": [
+            "Received 16 because the label says so",
+            "Expected 16, counted 14, short 2",
+            "Short 14 because 14 were counted"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Standard Operating Procedures",
+          "q": "A verbal reminder alone creates the required audit trail.",
+          "explain": "The shop requires a written record of the discrepancy and review.",
+          "src": {
+            "id": "lane",
+            "loc": "15-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Standard Operating Procedures",
+          "q": "Leave a concise receiving note.",
+          "explain": "The carton listed 16 shirts. Two counts confirmed 14. I recorded a shortage of two for Lina’s review before posting.",
+          "src": {
+            "id": "lane",
+            "loc": "15-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Expected",
+            "Counted",
+            "Escalation"
+          ],
+          "model": "The carton listed 16 shirts. Two counts confirmed 14. I recorded a shortage of two for Lina’s review before posting."
+        }
+      ]
+    },
+    {
+      "id": "15-2",
+      "title": "Productivity and Cost Control",
+      "goal": "Compare output and labor cost without sacrificing quality.",
+      "summary": [
+        "$90 ÷ 72 = $1.25. The old cost was $1.50. Twelve is the new hourly output, not a dollar cost.",
+        "Counting all 66 gives 11 per labor-hour, but only ten passed per labor-hour.",
+        "Use accepted shirts per labor-hour and labor cost per accepted shirt. Our baseline is ten and $1.50. Keep the inspection rules the same."
+      ],
+      "cards": [
+        {
+          "say": "Labor-hour — One person working one hour.\n\nProductivity — Accepted units per labor-hour.\n\nLabor cost per unit — Total labor cost divided by accepted units.",
+          "src": {
+            "id": "lane",
+            "loc": "15-2 · Terms"
+          }
+        },
+        {
+          "say": "Two people work three hours each at $15 per hour. Together they use six labor-hours costing $90. They prepare 66 shirts, but six fail inspection. Only 60 count. Productivity is 60 ÷ 6 = 10 accepted shirts per labor-hour. Cost is $90 ÷ 60 = $1.50 per accepted shirt.",
+          "src": {
+            "id": "lane",
+            "loc": "15-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Total the labor-hours\n2. Remove rejected units from output\n3. Divide labor cost by accepted units",
+          "src": {
+            "id": "lane",
+            "loc": "15-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Productivity and Cost Control",
+          "q": "Match each term to its meaning.",
+          "explain": "Labor-hour — One person working one hour.\n\nProductivity — Accepted units per labor-hour.\n\nLabor cost per unit — Total labor cost divided by accepted units.",
+          "src": {
+            "id": "lane",
+            "loc": "15-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Labor-hour",
+              "One person working one hour"
+            ],
+            [
+              "Productivity",
+              "Accepted units per labor-hour"
+            ],
+            [
+              "Labor cost per unit",
+              "Total labor cost divided by accepted units"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Productivity and Cost Control",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Labor-hour — One person working one hour.",
+          "src": {
+            "id": "lane",
+            "loc": "15-2 · Terms"
+          },
+          "text": "One teammate working for 60 minutes contributes one ___.",
+          "chips": [
+            "Labor-hour",
+            "Productivity",
+            "Labor cost per unit"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Productivity and Cost Control",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Total the labor-hours → Remove rejected units from output → Divide labor cost by accepted units",
+          "src": {
+            "id": "lane",
+            "loc": "15-2 · Action plan"
+          },
+          "lines": [
+            "Total the labor-hours",
+            "Remove rejected units from output",
+            "Divide labor cost by accepted units"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Productivity and Cost Control",
+          "q": "If 72 shirts pass with the same $90 cost, what is labor cost per accepted shirt?",
+          "explain": "$90 ÷ 72 = $1.25. The old cost was $1.50. Twelve is the new hourly output, not a dollar cost.",
+          "src": {
+            "id": "lane",
+            "loc": "15-2 · Shift brief"
+          },
+          "options": [
+            "$1.50",
+            "$1.25",
+            "$12"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Productivity and Cost Control",
+          "q": "Counting rejected items would overstate productivity here.",
+          "explain": "Counting all 66 gives 11 per labor-hour, but only ten passed per labor-hour.",
+          "src": {
+            "id": "lane",
+            "loc": "15-2 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Productivity and Cost Control",
+          "q": "Recommend a fair comparison for two teams.",
+          "explain": "Use accepted shirts per labor-hour and labor cost per accepted shirt. Our baseline is ten and $1.50. Keep the inspection rules the same.",
+          "src": {
+            "id": "lane",
+            "loc": "15-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Output",
+            "Cost",
+            "Quality"
+          ],
+          "model": "Use accepted shirts per labor-hour and labor cost per accepted shirt. Our baseline is ten and $1.50. Keep the inspection rules the same."
+        }
+      ]
+    },
+    {
+      "id": "15-3",
+      "title": "Managing High-Volume Store Operations",
+      "goal": "Coordinate a rush while protecting safety and service.",
+      "summary": [
+        "The queue improved but the hazard remains. A sales measure cannot establish that the floor is safe.",
+        "State the location, the responsible person and what must happen before reopening.",
+        "The queue fell from eight to four after the second till opened. Jo is covering the wet fitting room. Keep it closed until Jo confirms safety and pass that on at handover."
+      ],
+      "cards": [
+        {
+          "say": "Trigger — Condition requiring action.\n\nCoverage — People assigned to essential tasks.\n\nDebrief — Short review after the event.",
+          "src": {
+            "id": "lane",
+            "loc": "15-3 · Terms"
+          }
+        },
+        {
+          "say": "Your first Saturday closes with a rush. A spill blocks a fitting room and eight people wait at checkout. Thread Lane calls for a second till at six waiting. Jo is trained on spills, Lina can open a till and you are already serving. A display reset can wait. Keep customers clear of the spill until Jo confirms safety.",
+          "src": {
+            "id": "lane",
+            "loc": "15-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Warn shoppers and call Jo to secure the spill\n2. Ask Lina to open the second till\n3. Review the queue and safety status before resetting the display",
+          "src": {
+            "id": "lane",
+            "loc": "15-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Managing High-Volume Store Operations",
+          "q": "Match each term to its meaning.",
+          "explain": "Trigger — Condition requiring action.\n\nCoverage — People assigned to essential tasks.\n\nDebrief — Short review after the event.",
+          "src": {
+            "id": "lane",
+            "loc": "15-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Trigger",
+              "Condition requiring action"
+            ],
+            [
+              "Coverage",
+              "People assigned to essential tasks"
+            ],
+            [
+              "Debrief",
+              "Short review after the event"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Managing High-Volume Store Operations",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Debrief — Short review after the event.",
+          "src": {
+            "id": "lane",
+            "loc": "15-3 · Terms"
+          },
+          "text": "A short team discussion after the rush is a ___.",
+          "chips": [
+            "Trigger",
+            "Coverage",
+            "Debrief"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Managing High-Volume Store Operations",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Warn shoppers and call Jo to secure the spill → Ask Lina to open the second till → Review the queue and safety status before resetting the display",
+          "src": {
+            "id": "lane",
+            "loc": "15-3 · Action plan"
+          },
+          "lines": [
+            "Warn shoppers and call Jo to secure the spill",
+            "Ask Lina to open the second till",
+            "Review the queue and safety status before resetting the display"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Managing High-Volume Store Operations",
+          "q": "What should you report when the queue falls to four but the area is still wet?",
+          "explain": "The queue improved but the hazard remains. A sales measure cannot establish that the floor is safe.",
+          "src": {
+            "id": "lane",
+            "loc": "15-3 · Shift brief"
+          },
+          "options": [
+            "Keep the area closed and confirm coverage with Jo",
+            "Reopen because the line is shorter",
+            "Move Jo to the display immediately"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Managing High-Volume Store Operations",
+          "q": "An unresolved hazard belongs in the next shift’s handover.",
+          "explain": "State the location, the responsible person and what must happen before reopening.",
+          "src": {
+            "id": "lane",
+            "loc": "15-3 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Managing High-Volume Store Operations",
+          "q": "Give Lina your end-of-shift debrief.",
+          "explain": "The queue fell from eight to four after the second till opened. Jo is covering the wet fitting room. Keep it closed until Jo confirms safety and pass that on at handover.",
+          "src": {
+            "id": "lane",
+            "loc": "15-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Queue change",
+            "Owner",
+            "Reopening rule"
+          ],
+          "model": "The queue fell from eight to four after the second till opened. Jo is covering the wet fitting room. Keep it closed until Jo confirms safety and pass that on at handover."
+        }
+      ]
+    }
+  ]
+}

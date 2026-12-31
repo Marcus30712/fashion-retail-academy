@@ -1,0 +1,411 @@
+{
+  "id": 5,
+  "title": "Omnichannel Retail",
+  "lessons": [
+    {
+      "id": "40-1",
+      "title": "Physical and Digital Retail",
+      "goal": "Trace one purchase across channels.",
+      "summary": [
+        "One paid order generated several interactions. Handover completes the same order.",
+        "A fulfillment count measures work separately from sales.",
+        "Dee paid online. Central fulfilled the same order. Report one sale and one pickup so the team’s work remains visible."
+      ],
+      "cards": [
+        {
+          "say": "Channel — Place or medium for interacting with a shop.\n\nTouchpoint — Single interaction along a journey.\n\nFulfillment — Preparing and delivering an order.",
+          "src": {
+            "id": "lane",
+            "loc": "40-1 · Terms"
+          }
+        },
+        {
+          "say": "Dee browses a shirt on a phone, pays on the website and collects it at Central. One order number follows the purchase. Central logs the handover without creating another sale. The chain reports the online order and the branch’s collection work separately.",
+          "src": {
+            "id": "lane",
+            "loc": "40-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Trace the online order number\n2. Match it to the pickup record\n3. Count the purchase once",
+          "src": {
+            "id": "lane",
+            "loc": "40-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Physical and Digital Retail",
+          "q": "Match each term to its meaning.",
+          "explain": "Channel — Place or medium for interacting with a shop.\n\nTouchpoint — Single interaction along a journey.\n\nFulfillment — Preparing and delivering an order.",
+          "src": {
+            "id": "lane",
+            "loc": "40-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Channel",
+              "Place or medium for interacting with a shop"
+            ],
+            [
+              "Touchpoint",
+              "Single interaction along a journey"
+            ],
+            [
+              "Fulfillment",
+              "Preparing and delivering an order"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Physical and Digital Retail",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Touchpoint — Single interaction along a journey.",
+          "src": {
+            "id": "lane",
+            "loc": "40-1 · Terms"
+          },
+          "text": "Opening the confirmation email is one ___.",
+          "chips": [
+            "Channel",
+            "Touchpoint",
+            "Fulfillment"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Physical and Digital Retail",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Trace the online order number → Match it to the pickup record → Count the purchase once",
+          "src": {
+            "id": "lane",
+            "loc": "40-1 · Action plan"
+          },
+          "lines": [
+            "Trace the online order number",
+            "Match it to the pickup record",
+            "Count the purchase once"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Physical and Digital Retail",
+          "q": "How many sales should the chain record?",
+          "explain": "One paid order generated several interactions. Handover completes the same order.",
+          "src": {
+            "id": "lane",
+            "loc": "40-1 · Shift brief"
+          },
+          "options": [
+            "Two because a shop was involved",
+            "Three because there were three interactions",
+            "One"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Physical and Digital Retail",
+          "q": "The shop can receive credit for pickup work without adding another sale.",
+          "explain": "A fulfillment count measures work separately from sales.",
+          "src": {
+            "id": "lane",
+            "loc": "40-1 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Physical and Digital Retail",
+          "q": "Explain the branch’s role.",
+          "explain": "Dee paid online. Central fulfilled the same order. Report one sale and one pickup so the team’s work remains visible.",
+          "src": {
+            "id": "lane",
+            "loc": "40-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Payment",
+            "Work",
+            "Count"
+          ],
+          "model": "Dee paid online. Central fulfilled the same order. Report one sale and one pickup so the team’s work remains visible."
+        }
+      ]
+    },
+    {
+      "id": "40-2",
+      "title": "Integrated Customer Journeys",
+      "goal": "Fix a gap between confirmation and collection.",
+      "summary": [
+        "The initial receipt confirms the order. The final scan establishes readiness at the assigned location.",
+        "An accurate location prevents travel to the wrong shop.",
+        "We received your order. Please wait for our next message. Once your shirt is ready, we’ll confirm the collection desk at Central."
+      ],
+      "cards": [
+        {
+          "say": "Journey map — Sequence of customer interactions.\n\nFriction — Obstacle that makes a task harder.\n\nReady notice — Message confirming collection can begin.",
+          "src": {
+            "id": "lane",
+            "loc": "40-2 · Terms"
+          }
+        },
+        {
+          "say": "Dee receives an order receipt headed “Thanks for your order” and heads to Central immediately. Staff have not picked the shirt yet. The receipt does not explain when to travel. A separate notice should follow the final scan and include the correct collection point.",
+          "src": {
+            "id": "lane",
+            "loc": "40-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Identify the misleading step\n2. Add waiting instructions to the receipt\n3. Send the ready notice after the scan",
+          "src": {
+            "id": "lane",
+            "loc": "40-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Integrated Customer Journeys",
+          "q": "Match each term to its meaning.",
+          "explain": "Journey map — Sequence of customer interactions.\n\nFriction — Obstacle that makes a task harder.\n\nReady notice — Message confirming collection can begin.",
+          "src": {
+            "id": "lane",
+            "loc": "40-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Journey map",
+              "Sequence of customer interactions"
+            ],
+            [
+              "Friction",
+              "Obstacle that makes a task harder"
+            ],
+            [
+              "Ready notice",
+              "Message confirming collection can begin"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Integrated Customer Journeys",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Friction — Obstacle that makes a task harder.",
+          "src": {
+            "id": "lane",
+            "loc": "40-2 · Terms"
+          },
+          "text": "A wasted trip caused by unclear wording creates ___.",
+          "chips": [
+            "Journey map",
+            "Friction",
+            "Ready notice"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Integrated Customer Journeys",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Identify the misleading step → Add waiting instructions to the receipt → Send the ready notice after the scan",
+          "src": {
+            "id": "lane",
+            "loc": "40-2 · Action plan"
+          },
+          "lines": [
+            "Identify the misleading step",
+            "Add waiting instructions to the receipt",
+            "Send the ready notice after the scan"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Integrated Customer Journeys",
+          "q": "Which line belongs on the initial receipt?",
+          "explain": "The initial receipt confirms the order. The final scan establishes readiness at the assigned location.",
+          "src": {
+            "id": "lane",
+            "loc": "40-2 · Shift brief"
+          },
+          "options": [
+            "Your item is ready now.",
+            "Collect from any branch immediately.",
+            "Please wait for a separate ready message before traveling."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Integrated Customer Journeys",
+          "q": "The ready notice should identify the pickup branch.",
+          "explain": "An accurate location prevents travel to the wrong shop.",
+          "src": {
+            "id": "lane",
+            "loc": "40-2 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Integrated Customer Journeys",
+          "q": "Write a two-stage message.",
+          "explain": "We received your order. Please wait for our next message. Once your shirt is ready, we’ll confirm the collection desk at Central.",
+          "src": {
+            "id": "lane",
+            "loc": "40-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Receipt",
+            "Wait",
+            "Location"
+          ],
+          "model": "We received your order. Please wait for our next message. Once your shirt is ready, we’ll confirm the collection desk at Central."
+        }
+      ]
+    },
+    {
+      "id": "40-3",
+      "title": "Omnichannel Operations",
+      "goal": "Resolve competing claims on the last unit.",
+      "summary": [
+        "Five minus three reserved minus one damaged leaves one. The new confirmed order takes that last unit.",
+        "Units can remain on site until collection despite an active reservation.",
+        "The last sellable shirt was just reserved. I’ll check another branch and confirm availability before suggesting a trip."
+      ],
+      "cards": [
+        {
+          "say": "Reservation — Unit set aside for a confirmed order.\n\nAvailable to promise — Quantity still open to new orders.\n\nSynchronization — Keeping records aligned across channels.",
+          "src": {
+            "id": "lane",
+            "loc": "40-3 · Terms"
+          }
+        },
+        {
+          "say": "Central counts five shirts. Three are reserved and one is damaged. One remains available. A new web order claims that unit before a walk-in checkout starts. The screen at the till is stale. Policy protects confirmed reservations and requires a live check before another promise.",
+          "src": {
+            "id": "lane",
+            "loc": "40-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Exclude reserved and damaged units\n2. Apply the new reservation\n3. Refresh both channels and offer an alternative",
+          "src": {
+            "id": "lane",
+            "loc": "40-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Omnichannel Operations",
+          "q": "Match each term to its meaning.",
+          "explain": "Reservation — Unit set aside for a confirmed order.\n\nAvailable to promise — Quantity still open to new orders.\n\nSynchronization — Keeping records aligned across channels.",
+          "src": {
+            "id": "lane",
+            "loc": "40-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Reservation",
+              "Unit set aside for a confirmed order"
+            ],
+            [
+              "Available to promise",
+              "Quantity still open to new orders"
+            ],
+            [
+              "Synchronization",
+              "Keeping records aligned across channels"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Omnichannel Operations",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Synchronization — Keeping records aligned across channels.",
+          "src": {
+            "id": "lane",
+            "loc": "40-3 · Terms"
+          },
+          "text": "Updating both screens from the same stock event supports ___.",
+          "chips": [
+            "Reservation",
+            "Available to promise",
+            "Synchronization"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Omnichannel Operations",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Exclude reserved and damaged units → Apply the new reservation → Refresh both channels and offer an alternative",
+          "src": {
+            "id": "lane",
+            "loc": "40-3 · Action plan"
+          },
+          "lines": [
+            "Exclude reserved and damaged units",
+            "Apply the new reservation",
+            "Refresh both channels and offer an alternative"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Omnichannel Operations",
+          "q": "How many shirts can staff now promise to a walk-in shopper?",
+          "explain": "Five minus three reserved minus one damaged leaves one. The new confirmed order takes that last unit.",
+          "src": {
+            "id": "lane",
+            "loc": "40-3 · Shift brief"
+          },
+          "options": [
+            "Zero",
+            "One",
+            "Two"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Omnichannel Operations",
+          "q": "A physically present shirt may already belong to a pickup allocation.",
+          "explain": "Units can remain on site until collection despite an active reservation.",
+          "src": {
+            "id": "lane",
+            "loc": "40-3 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Omnichannel Operations",
+          "q": "Respond to the walk-in shopper.",
+          "explain": "The last sellable shirt was just reserved. I’ll check another branch and confirm availability before suggesting a trip.",
+          "src": {
+            "id": "lane",
+            "loc": "40-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Status",
+            "Option",
+            "Confirmation"
+          ],
+          "model": "The last sellable shirt was just reserved. I’ll check another branch and confirm availability before suggesting a trip."
+        }
+      ]
+    }
+  ]
+}

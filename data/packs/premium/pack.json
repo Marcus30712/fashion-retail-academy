@@ -1,0 +1,52 @@
+{
+  "id": "premium",
+  "name": "Premium Fashion Retail",
+  "role": "Level 4 · Modules 24–29",
+  "summary": "Join Lina at Thread Lane. Help travelers compare tailoring, handle fittings and measure the value of service.",
+  "lang": "en",
+  "version": "1.0.0",
+  "focus": [
+    "Positioning",
+    "Personal service",
+    "Profitability"
+  ],
+  "sources": [
+    {
+      "id": "lane",
+      "title": "Thread Lane · fictional shift workbook",
+      "kind": "case"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Premium Retail Positioning",
+      "file": "ch1.json"
+    },
+    {
+      "id": 2,
+      "title": "Premium Product Management",
+      "file": "ch2.json"
+    },
+    {
+      "id": 3,
+      "title": "Premium Pricing Strategy",
+      "file": "ch3.json"
+    },
+    {
+      "id": 4,
+      "title": "Premium Customer Experience",
+      "file": "ch4.json"
+    },
+    {
+      "id": 5,
+      "title": "Premium Store Operations",
+      "file": "ch5.json"
+    },
+    {
+      "id": 6,
+      "title": "Premium Retail Performance",
+      "file": "ch6.json"
+    }
+  ]
+}

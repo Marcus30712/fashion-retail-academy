@@ -1,0 +1,411 @@
+{
+  "id": 7,
+  "title": "Sustainability & Ethics",
+  "lessons": [
+    {
+      "id": "42-1",
+      "title": "Sustainable Fashion Retail",
+      "goal": "Compare packaging waste on the same basis.",
+      "summary": [
+        "10,000 ÷ 100 is 100 and 12,000 ÷ 150 is 80. The total still rose by 2 kg.",
+        "Packaging at one branch covers only a small part of the product’s life.",
+        "At Central we cut disposable packaging per pickup from 100 g to 80 g. Total use rose from 10 kg to 12 kg as orders grew."
+      ],
+      "cards": [
+        {
+          "say": "Intensity — Amount per unit of activity.\n\nAbsolute total — Entire amount over a period.\n\nBoundary — What an assessment includes.",
+          "src": {
+            "id": "lane",
+            "loc": "42-1 · Terms"
+          }
+        },
+        {
+          "say": "Central used 10 kg of disposable packaging for 100 pickups. Next month it used 12 kg for 150. Count packaging at this branch only. Divide grams by pickups. This study excludes transport, production and product life. One kilogram equals 1,000 grams.",
+          "src": {
+            "id": "lane",
+            "loc": "42-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Convert kilograms to grams\n2. Divide each month by its pickups\n3. Report both rate and total",
+          "src": {
+            "id": "lane",
+            "loc": "42-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Sustainable Fashion Retail",
+          "q": "Match each term to its meaning.",
+          "explain": "Intensity — Amount per unit of activity.\n\nAbsolute total — Entire amount over a period.\n\nBoundary — What an assessment includes.",
+          "src": {
+            "id": "lane",
+            "loc": "42-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Intensity",
+              "Amount per unit of activity"
+            ],
+            [
+              "Absolute total",
+              "Entire amount over a period"
+            ],
+            [
+              "Boundary",
+              "What an assessment includes"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Sustainable Fashion Retail",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Boundary — What an assessment includes.",
+          "src": {
+            "id": "lane",
+            "loc": "42-1 · Terms"
+          },
+          "text": "Limiting the study to branch packaging defines its ___.",
+          "chips": [
+            "Intensity",
+            "Absolute total",
+            "Boundary"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Sustainable Fashion Retail",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Convert kilograms to grams → Divide each month by its pickups → Report both rate and total",
+          "src": {
+            "id": "lane",
+            "loc": "42-1 · Action plan"
+          },
+          "lines": [
+            "Convert kilograms to grams",
+            "Divide each month by its pickups",
+            "Report both rate and total"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Sustainable Fashion Retail",
+          "q": "What changed?",
+          "explain": "10,000 ÷ 100 is 100 and 12,000 ÷ 150 is 80. The total still rose by 2 kg.",
+          "src": {
+            "id": "lane",
+            "loc": "42-1 · Shift brief"
+          },
+          "options": [
+            "Total packaging fell by 20%",
+            "Grams per pickup rose to 120",
+            "Grams per pickup fell from 100 to 80 while total kilograms rose"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Sustainable Fashion Retail",
+          "q": "This result proves the entire product has a lower environmental impact.",
+          "explain": "Packaging at one branch covers only a small part of the product’s life.",
+          "src": {
+            "id": "lane",
+            "loc": "42-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Sustainable Fashion Retail",
+          "q": "Draft a precise progress statement.",
+          "explain": "At Central we cut disposable packaging per pickup from 100 g to 80 g. Total use rose from 10 kg to 12 kg as orders grew.",
+          "src": {
+            "id": "lane",
+            "loc": "42-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Scope",
+            "Rate",
+            "Total"
+          ],
+          "model": "At Central we cut disposable packaging per pickup from 100 g to 80 g. Total use rose from 10 kg to 12 kg as orders grew."
+        }
+      ]
+    },
+    {
+      "id": "42-2",
+      "title": "Responsible Sourcing",
+      "goal": "Check whether a supplier document covers the actual order.",
+      "summary": [
+        "A current report for A cannot establish conditions at B. The gap calls for verification.",
+        "One supplier can operate several locations with different conditions.",
+        "The order identifies site B, while the report covers site A. Please send current evidence for B and the status of any open findings for review."
+      ],
+      "cards": [
+        {
+          "say": "Traceability — Ability to follow goods through recorded stages.\n\nScope — Sites and products a document covers.\n\nCorrective action — Step to address a verified problem.",
+          "src": {
+            "id": "lane",
+            "loc": "42-2 · Terms"
+          }
+        },
+        {
+          "say": "The purchase order names sewing site B. A supplier provides a current assessment of site A only. The sourcing team requires site-specific evidence and a review of unresolved findings before approval. Lina pauses the decision and requests records for B. Missing evidence alone does not prove misconduct.",
+          "src": {
+            "id": "lane",
+            "loc": "42-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Match the purchase order to the site\n2. Check the assessment coverage\n3. Request missing evidence for review",
+          "src": {
+            "id": "lane",
+            "loc": "42-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Responsible Sourcing",
+          "q": "Match each term to its meaning.",
+          "explain": "Traceability — Ability to follow goods through recorded stages.\n\nScope — Sites and products a document covers.\n\nCorrective action — Step to address a verified problem.",
+          "src": {
+            "id": "lane",
+            "loc": "42-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Traceability",
+              "Ability to follow goods through recorded stages"
+            ],
+            [
+              "Scope",
+              "Sites and products a document covers"
+            ],
+            [
+              "Corrective action",
+              "Step to address a verified problem"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Responsible Sourcing",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Scope — Sites and products a document covers.",
+          "src": {
+            "id": "lane",
+            "loc": "42-2 · Terms"
+          },
+          "text": "The list of covered facilities defines the report’s ___.",
+          "chips": [
+            "Traceability",
+            "Scope",
+            "Corrective action"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Responsible Sourcing",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Match the purchase order to the site → Check the assessment coverage → Request missing evidence for review",
+          "src": {
+            "id": "lane",
+            "loc": "42-2 · Action plan"
+          },
+          "lines": [
+            "Match the purchase order to the site",
+            "Check the assessment coverage",
+            "Request missing evidence for review"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Responsible Sourcing",
+          "q": "What should Lina do next?",
+          "explain": "A current report for A cannot establish conditions at B. The gap calls for verification.",
+          "src": {
+            "id": "lane",
+            "loc": "42-2 · Shift brief"
+          },
+          "options": [
+            "Treat both sites as covered",
+            "Accuse site B publicly",
+            "Ask the sourcing lead to review site B records before approval"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Responsible Sourcing",
+          "q": "A supplier name matching both documents settles the site question.",
+          "explain": "One supplier can operate several locations with different conditions.",
+          "src": {
+            "id": "lane",
+            "loc": "42-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Responsible Sourcing",
+          "q": "Write a supplier request.",
+          "explain": "The order identifies site B, while the report covers site A. Please send current evidence for B and the status of any open findings for review.",
+          "src": {
+            "id": "lane",
+            "loc": "42-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Mismatch",
+            "Evidence",
+            "Review"
+          ],
+          "model": "The order identifies site B, while the report covers site A. Please send current evidence for B and the status of any open findings for review."
+        }
+      ]
+    },
+    {
+      "id": "42-3",
+      "title": "Ethical Business Practices",
+      "goal": "Respond to pressure to change performance records.",
+      "summary": [
+        "Removing qualifying delays changes the denominator and misrepresents performance.",
+        "A personal incentive may affect judgment even when the numbers can be verified.",
+        "All 50 orders meet the rule. I’ll keep the original report and ask the independent reviewer to assess the requested change."
+      ],
+      "cards": [
+        {
+          "say": "Conflict of interest — Personal incentive that may distort judgment.\n\nAudit trail — Record of decisions and changes.\n\nEscalation — Referral through an appropriate reporting route.",
+          "src": {
+            "id": "lane",
+            "loc": "42-3 · Terms"
+          }
+        },
+        {
+          "say": "A team bonus depends on pickup speed. A supervisor asks Jo to remove five late orders from a 50-order report. All five qualify under the written rule. Northline has an independent reporting channel when the supervisor is involved. Keep records in the approved system and restrict access.",
+          "src": {
+            "id": "lane",
+            "loc": "42-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Check the written eligibility rule\n2. Preserve the original report securely\n3. Raise the concern through the designated channel",
+          "src": {
+            "id": "lane",
+            "loc": "42-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Ethical Business Practices",
+          "q": "Match each term to its meaning.",
+          "explain": "Conflict of interest — Personal incentive that may distort judgment.\n\nAudit trail — Record of decisions and changes.\n\nEscalation — Referral through an appropriate reporting route.",
+          "src": {
+            "id": "lane",
+            "loc": "42-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Conflict of interest",
+              "Personal incentive that may distort judgment"
+            ],
+            [
+              "Audit trail",
+              "Record of decisions and changes"
+            ],
+            [
+              "Escalation",
+              "Referral through an appropriate reporting route"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Ethical Business Practices",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Audit trail — Record of decisions and changes.",
+          "src": {
+            "id": "lane",
+            "loc": "42-3 · Terms"
+          },
+          "text": "A dated record of a change and its reason creates an ___.",
+          "chips": [
+            "Conflict of interest",
+            "Audit trail",
+            "Escalation"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Ethical Business Practices",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Check the written eligibility rule → Preserve the original report securely → Raise the concern through the designated channel",
+          "src": {
+            "id": "lane",
+            "loc": "42-3 · Action plan"
+          },
+          "lines": [
+            "Check the written eligibility rule",
+            "Preserve the original report securely",
+            "Raise the concern through the designated channel"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Ethical Business Practices",
+          "q": "Which report should Jo retain?",
+          "explain": "Removing qualifying delays changes the denominator and misrepresents performance.",
+          "src": {
+            "id": "lane",
+            "loc": "42-3 · Shift brief"
+          },
+          "options": [
+            "All 50 eligible orders including delays",
+            "Only the 45 timely orders",
+            "Whichever version earns the bonus"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Ethical Business Practices",
+          "q": "A bonus linked to the report creates a reason to check for bias.",
+          "explain": "A personal incentive may affect judgment even when the numbers can be verified.",
+          "src": {
+            "id": "lane",
+            "loc": "42-3 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Ethical Business Practices",
+          "q": "Explain the decision professionally.",
+          "explain": "All 50 orders meet the rule. I’ll keep the original report and ask the independent reviewer to assess the requested change.",
+          "src": {
+            "id": "lane",
+            "loc": "42-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Rule",
+            "Record",
+            "Review"
+          ],
+          "model": "All 50 orders meet the rule. I’ll keep the original report and ask the independent reviewer to assess the requested change."
+        }
+      ]
+    }
+  ]
+}

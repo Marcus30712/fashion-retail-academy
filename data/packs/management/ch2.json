@@ -1,0 +1,411 @@
+{
+  "id": 2,
+  "title": "Team Management",
+  "lessons": [
+    {
+      "id": "17-1",
+      "title": "Building a Retail Team",
+      "goal": "Build a team around essential skills.",
+      "summary": [
+        "Jo is the only independent cashier and Min can cover the other post.",
+        "Training has started but sign-off is pending.",
+        "Jo is our only cashier. Let’s schedule supervised practice for Eli so we can build backup cover."
+      ],
+      "cards": [
+        {
+          "say": "Skills matrix — Table of verified abilities.\n\nCoverage — Required roles filled.\n\nBackup — Qualified substitute.",
+          "src": {
+            "id": "lane",
+            "loc": "17-1 · Terms"
+          }
+        },
+        {
+          "say": "Saturday needs one cashier and one separate fitting-room host. Jo can do both jobs. Min can host only. Eli is learning cash procedures and cannot run a till alone.",
+          "src": {
+            "id": "lane",
+            "loc": "17-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. List simultaneous roles\n2. Check verified skills\n3. Assign separate owners",
+          "src": {
+            "id": "lane",
+            "loc": "17-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Building a Retail Team",
+          "q": "Match each term to its meaning.",
+          "explain": "Skills matrix — Table of verified abilities.\n\nCoverage — Required roles filled.\n\nBackup — Qualified substitute.",
+          "src": {
+            "id": "lane",
+            "loc": "17-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Skills matrix",
+              "Table of verified abilities"
+            ],
+            [
+              "Coverage",
+              "Required roles filled"
+            ],
+            [
+              "Backup",
+              "Qualified substitute"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Building a Retail Team",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Skills matrix — Table of verified abilities.",
+          "src": {
+            "id": "lane",
+            "loc": "17-1 · Terms"
+          },
+          "text": "A table showing who can host or run cash is a ___.",
+          "chips": [
+            "Skills matrix",
+            "Coverage",
+            "Backup"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Building a Retail Team",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "List simultaneous roles → Check verified skills → Assign separate owners",
+          "src": {
+            "id": "lane",
+            "loc": "17-1 · Action plan"
+          },
+          "lines": [
+            "List simultaneous roles",
+            "Check verified skills",
+            "Assign separate owners"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Building a Retail Team",
+          "q": "Which pairing works?",
+          "explain": "Jo is the only independent cashier and Min can cover the other post.",
+          "src": {
+            "id": "lane",
+            "loc": "17-1 · Shift brief"
+          },
+          "options": [
+            "Min at cash and Jo hosting",
+            "Jo doing both at once",
+            "Jo at cash and Min hosting"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Building a Retail Team",
+          "q": "Eli counts as independent till cover.",
+          "explain": "Training has started but sign-off is pending.",
+          "src": {
+            "id": "lane",
+            "loc": "17-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Building a Retail Team",
+          "q": "Recommend a training priority.",
+          "explain": "Jo is our only cashier. Let’s schedule supervised practice for Eli so we can build backup cover.",
+          "src": {
+            "id": "lane",
+            "loc": "17-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Gap",
+            "Practice",
+            "Backup"
+          ],
+          "model": "Jo is our only cashier. Let’s schedule supervised practice for Eli so we can build backup cover."
+        }
+      ]
+    },
+    {
+      "id": "17-2",
+      "title": "Delegation and Accountability",
+      "goal": "Delegate a count with a clear finish.",
+      "summary": [
+        "Only the sheet records the requested figures for review.",
+        "The manager retained the review decision.",
+        "Min, please log denim by size by eleven. Flag differences and bring me the sheet for review."
+      ],
+      "cards": [
+        {
+          "say": "Owner — Person doing the task.\n\nDeadline — Latest completion time.\n\nEvidence — Record showing what happened.",
+          "src": {
+            "id": "lane",
+            "loc": "17-2 · Terms"
+          }
+        },
+        {
+          "say": "Lina needs the denim count by 11. Min will count each size, log totals and flag differences. Lina checks the sheet at 11 before releasing stock. Delegating the count leaves Lina responsible for review.",
+          "src": {
+            "id": "lane",
+            "loc": "17-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Name Min as counter\n2. Specify the sheet and deadline\n3. Review exceptions at eleven",
+          "src": {
+            "id": "lane",
+            "loc": "17-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Delegation and Accountability",
+          "q": "Match each term to its meaning.",
+          "explain": "Owner — Person doing the task.\n\nDeadline — Latest completion time.\n\nEvidence — Record showing what happened.",
+          "src": {
+            "id": "lane",
+            "loc": "17-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Owner",
+              "Person doing the task"
+            ],
+            [
+              "Deadline",
+              "Latest completion time"
+            ],
+            [
+              "Evidence",
+              "Record showing what happened"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Delegation and Accountability",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Deadline — Latest completion time.",
+          "src": {
+            "id": "lane",
+            "loc": "17-2 · Terms"
+          },
+          "text": "The eleven o’clock cutoff is the ___.",
+          "chips": [
+            "Owner",
+            "Deadline",
+            "Evidence"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Delegation and Accountability",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Name Min as counter → Specify the sheet and deadline → Review exceptions at eleven",
+          "src": {
+            "id": "lane",
+            "loc": "17-2 · Action plan"
+          },
+          "lines": [
+            "Name Min as counter",
+            "Specify the sheet and deadline",
+            "Review exceptions at eleven"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Delegation and Accountability",
+          "q": "What would show that Min finished?",
+          "explain": "Only the sheet records the requested figures for review.",
+          "src": {
+            "id": "lane",
+            "loc": "17-2 · Shift brief"
+          },
+          "options": [
+            "A dated count sheet by size",
+            "A tidy denim wall",
+            "A promise to count later"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Delegation and Accountability",
+          "q": "Lina still checks the results.",
+          "explain": "The manager retained the review decision.",
+          "src": {
+            "id": "lane",
+            "loc": "17-2 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Delegation and Accountability",
+          "q": "Give Min the assignment.",
+          "explain": "Min, please log denim by size by eleven. Flag differences and bring me the sheet for review.",
+          "src": {
+            "id": "lane",
+            "loc": "17-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Owner",
+            "Deadline",
+            "Evidence"
+          ],
+          "model": "Min, please log denim by size by eleven. Flag differences and bring me the sheet for review."
+        }
+      ]
+    },
+    {
+      "id": "17-3",
+      "title": "Team Communication",
+      "goal": "Close a communication loop.",
+      "summary": [
+        "Jo got B right but two is two hours late.",
+        "Delivery alone cannot reveal a misunderstanding.",
+        "Desk B is correct. We start at noon today. Can you repeat the desk and time once more?"
+      ],
+      "cards": [
+        {
+          "say": "Channel — Way a message travels.\n\nRead-back — Repeating instructions for confirmation.\n\nCorrection — Fix to a misunderstanding.",
+          "src": {
+            "id": "lane",
+            "loc": "17-3 · Terms"
+          }
+        },
+        {
+          "say": "Pickup moves from desk A to desk B at noon. Lina tells Jo directly. Jo repeats “desk B at two.” Lina catches the timing error before customers receive directions.",
+          "src": {
+            "id": "lane",
+            "loc": "17-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. State location and time\n2. Listen to Jo repeat them\n3. Correct and confirm noon",
+          "src": {
+            "id": "lane",
+            "loc": "17-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Team Communication",
+          "q": "Match each term to its meaning.",
+          "explain": "Channel — Way a message travels.\n\nRead-back — Repeating instructions for confirmation.\n\nCorrection — Fix to a misunderstanding.",
+          "src": {
+            "id": "lane",
+            "loc": "17-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Channel",
+              "Way a message travels"
+            ],
+            [
+              "Read-back",
+              "Repeating instructions for confirmation"
+            ],
+            [
+              "Correction",
+              "Fix to a misunderstanding"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Team Communication",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Read-back — Repeating instructions for confirmation.",
+          "src": {
+            "id": "lane",
+            "loc": "17-3 · Terms"
+          },
+          "text": "Jo repeating the new instructions is a ___.",
+          "chips": [
+            "Channel",
+            "Read-back",
+            "Correction"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Team Communication",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "State location and time → Listen to Jo repeat them → Correct and confirm noon",
+          "src": {
+            "id": "lane",
+            "loc": "17-3 · Action plan"
+          },
+          "lines": [
+            "State location and time",
+            "Listen to Jo repeat them",
+            "Correct and confirm noon"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Team Communication",
+          "q": "What detail needs fixing?",
+          "explain": "Jo got B right but two is two hours late.",
+          "src": {
+            "id": "lane",
+            "loc": "17-3 · Shift brief"
+          },
+          "options": [
+            "Start time",
+            "Desk letter",
+            "Name of the service"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Team Communication",
+          "q": "Sending a group message proves everyone understood.",
+          "explain": "Delivery alone cannot reveal a misunderstanding.",
+          "src": {
+            "id": "lane",
+            "loc": "17-3 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Team Communication",
+          "q": "Confirm the change with Jo.",
+          "explain": "Desk B is correct. We start at noon today. Can you repeat the desk and time once more?",
+          "src": {
+            "id": "lane",
+            "loc": "17-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Desk",
+            "Time",
+            "Confirmation"
+          ],
+          "model": "Desk B is correct. We start at noon today. Can you repeat the desk and time once more?"
+        }
+      ]
+    }
+  ]
+}

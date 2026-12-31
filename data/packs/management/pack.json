@@ -1,0 +1,62 @@
+{
+  "id": "management",
+  "name": "Store Management",
+  "role": "Level 3 · Modules 16–23",
+  "summary": "Join Lina at Thread Lane. Lead your first week as manager. Plan shifts, coach staff and explain the results.",
+  "lang": "en",
+  "version": "1.0.0",
+  "focus": [
+    "Leadership",
+    "Staffing",
+    "Profitability"
+  ],
+  "sources": [
+    {
+      "id": "lane",
+      "title": "Thread Lane · fictional shift workbook",
+      "kind": "case"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Store Manager Responsibilities",
+      "file": "ch1.json"
+    },
+    {
+      "id": 2,
+      "title": "Team Management",
+      "file": "ch2.json"
+    },
+    {
+      "id": 3,
+      "title": "Workforce Planning",
+      "file": "ch3.json"
+    },
+    {
+      "id": 4,
+      "title": "Training & Coaching",
+      "file": "ch4.json"
+    },
+    {
+      "id": 5,
+      "title": "Retail Financial Management",
+      "file": "ch5.json"
+    },
+    {
+      "id": 6,
+      "title": "KPI & Performance Management",
+      "file": "ch6.json"
+    },
+    {
+      "id": 7,
+      "title": "Risk & Loss Prevention",
+      "file": "ch7.json"
+    },
+    {
+      "id": 8,
+      "title": "Store Leadership",
+      "file": "ch8.json"
+    }
+  ]
+}

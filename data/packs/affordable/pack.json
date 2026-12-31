@@ -1,0 +1,62 @@
+{
+  "id": "affordable",
+  "name": "Affordable Fashion Retail",
+  "role": "Level 2 · Modules 8–15",
+  "summary": "Join Lina at Thread Lane. Make decisions about stock, prices and service during your first week at this fictional shop.",
+  "lang": "en",
+  "version": "1.0.0",
+  "focus": [
+    "Affordable fashion",
+    "Store operations",
+    "Customer service"
+  ],
+  "sources": [
+    {
+      "id": "lane",
+      "title": "Thread Lane · fictional shift workbook",
+      "kind": "case"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Affordable Retail Business Models",
+      "file": "ch1.json"
+    },
+    {
+      "id": 2,
+      "title": "Product & Assortment Management",
+      "file": "ch2.json"
+    },
+    {
+      "id": 3,
+      "title": "Inventory Management",
+      "file": "ch3.json"
+    },
+    {
+      "id": 4,
+      "title": "Visual Merchandising",
+      "file": "ch4.json"
+    },
+    {
+      "id": 5,
+      "title": "Sales Management",
+      "file": "ch5.json"
+    },
+    {
+      "id": 6,
+      "title": "Customer Service",
+      "file": "ch6.json"
+    },
+    {
+      "id": 7,
+      "title": "Retail Promotions",
+      "file": "ch7.json"
+    },
+    {
+      "id": 8,
+      "title": "Operational Efficiency",
+      "file": "ch8.json"
+    }
+  ]
+}

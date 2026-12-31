@@ -6,11 +6,27 @@
 - Learn with lesson cards, quizzes, matching and ordering activities, and scenario practice.
 - Track course progress, XP, levels, streaks, badges, quests, and review cards in this browser.
 - Install the app on a supported device and use previously cached lessons offline.
-- Hosted as a static site with GitHub Pages; no account or application server is required.
+- Can be hosted as a static site on GitHub Pages. No account or application server is required.
+
+See [learning tools and release checks](docs/release-016.md) for the dashboard, glossary, certificates and iPhone installation.
 
 ## Current content status
 
-The repository still contains the original Korean fictional SaaS interview and customer-support example pack at `data/packs/example-co/`. It is retained during M1 as requested. It is **template sample content**, not the Fashion Retail Academy curriculum. Replace or remove it with approved English fashion retail management course content in the curriculum phase before presenting the app as a complete learner-ready Academy.
+**Retail Foundations** covers all seven Level 1 modules with 21 English lessons and 126 activities. The expandable curriculum lists all 144 lessons across 48 modules and seven levels. See [release notes](docs/level-1.md).
+
+**Affordable Fashion Retail** adds 24 Level 2 lessons with 144 activities at a fictional store. See [Level 2](docs/level-2.md).
+
+**Store Management** adds 24 Level 3 lessons with 144 activities. See [Level 3](docs/level-3.md).
+
+**Premium Fashion Retail** adds 18 Level 4 lessons with 108 activities. See [Level 4](docs/level-4.md).
+
+**Luxury Fashion Retail** adds 18 Level 5 lessons with 108 activities. See [Level 5](docs/level-5.md).
+
+**Retail Strategy & Leadership** adds 24 Level 6 lessons with 144 activities. See [Level 6](docs/level-6.md).
+
+**Retail Management Simulation** adds 15 Level 7 lessons, 90 activities and the five-shift challenge. See [Level 7](docs/level-7.md).
+
+**Your first shift** is a six-lesson bonus introduction to store operations. Across 39 activities including a shift challenge and a sale-day exchange, learners identify shopper needs, verify size availability and calculate conversion, units per transaction and average transaction value. The store scenarios and figures are fictional. The default build includes `foundations`, `affordable`, `management`, `premium`, `luxury`, `strategy`, `simulation` and `store-floor`. The Korean `example-co` pack is a format reference from the initial curriculum phase. It is not the Fashion Retail Academy curriculum.
 
 ## Local preview
 

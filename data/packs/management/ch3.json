@@ -1,0 +1,411 @@
+{
+  "id": 3,
+  "title": "Workforce Planning",
+  "lessons": [
+    {
+      "id": "18-1",
+      "title": "Staffing Requirements",
+      "goal": "Estimate peak staffing from workload.",
+      "summary": [
+        "18 × 5 = 90 minutes. Two hosts provide exactly 90 usable minutes.",
+        "The estimate does not describe arrival times.",
+        "We expect 90 minutes of fittings. Each host has 45 minutes, so please schedule two and watch for queues."
+      ],
+      "cards": [
+        {
+          "say": "Workload — Total minutes of tasks.\n\nCapacity — Available working time.\n\nShortfall — Uncovered requirement.",
+          "src": {
+            "id": "lane",
+            "loc": "18-1 · Terms"
+          }
+        },
+        {
+          "say": "From noon to one, expect 18 fittings of five minutes each. Each host has 45 usable minutes after other duties. Divide 90 task minutes by 45 per host. This estimates average need. A sudden group arrival can still cause waits.",
+          "src": {
+            "id": "lane",
+            "loc": "18-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Multiply visits by minutes\n2. Divide by usable time\n3. Round up to whole hosts",
+          "src": {
+            "id": "lane",
+            "loc": "18-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Staffing Requirements",
+          "q": "Match each term to its meaning.",
+          "explain": "Workload — Total minutes of tasks.\n\nCapacity — Available working time.\n\nShortfall — Uncovered requirement.",
+          "src": {
+            "id": "lane",
+            "loc": "18-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Workload",
+              "Total minutes of tasks"
+            ],
+            [
+              "Capacity",
+              "Available working time"
+            ],
+            [
+              "Shortfall",
+              "Uncovered requirement"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Staffing Requirements",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Shortfall — Uncovered requirement.",
+          "src": {
+            "id": "lane",
+            "loc": "18-1 · Terms"
+          },
+          "text": "With one host, the missing 45 minutes are a ___.",
+          "chips": [
+            "Workload",
+            "Capacity",
+            "Shortfall"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Staffing Requirements",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Multiply visits by minutes → Divide by usable time → Round up to whole hosts",
+          "src": {
+            "id": "lane",
+            "loc": "18-1 · Action plan"
+          },
+          "lines": [
+            "Multiply visits by minutes",
+            "Divide by usable time",
+            "Round up to whole hosts"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Staffing Requirements",
+          "q": "How many hosts does the estimate require?",
+          "explain": "18 × 5 = 90 minutes. Two hosts provide exactly 90 usable minutes.",
+          "src": {
+            "id": "lane",
+            "loc": "18-1 · Shift brief"
+          },
+          "options": [
+            "One",
+            "Five",
+            "Two"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Staffing Requirements",
+          "q": "Two hosts guarantee zero waiting.",
+          "explain": "The estimate does not describe arrival times.",
+          "src": {
+            "id": "lane",
+            "loc": "18-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Staffing Requirements",
+          "q": "Request peak cover.",
+          "explain": "We expect 90 minutes of fittings. Each host has 45 minutes, so please schedule two and watch for queues.",
+          "src": {
+            "id": "lane",
+            "loc": "18-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Demand",
+            "Capacity",
+            "Hosts"
+          ],
+          "model": "We expect 90 minutes of fittings. Each host has 45 minutes, so please schedule two and watch for queues."
+        }
+      ]
+    },
+    {
+      "id": "18-2",
+      "title": "Shift Scheduling",
+      "goal": "Spot an uncovered break in a rota.",
+      "summary": [
+        "Min starts at one. The shared hour starts after the break.",
+        "Both shifts include 1–2.",
+        "Jo takes lunch at 12:30. The lead covers cash until Min starts at one. Please confirm the handoff."
+      ],
+      "cards": [
+        {
+          "say": "Rota — List of assigned shifts.\n\nOverlap — Time two shifts share.\n\nRelief — Person covering a break.",
+          "src": {
+            "id": "lane",
+            "loc": "18-2 · Terms"
+          }
+        },
+        {
+          "say": "Jo works 9–2 and Min works 1–6. Both can run the till. Jo has a protected break from 12:30 to 1. A qualified lead is free then. Keep the break and provide continuous cover under the approved plan.",
+          "src": {
+            "id": "lane",
+            "loc": "18-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Mark the break\n2. Compare it with Min’s start\n3. Book the lead for the gap",
+          "src": {
+            "id": "lane",
+            "loc": "18-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Shift Scheduling",
+          "q": "Match each term to its meaning.",
+          "explain": "Rota — List of assigned shifts.\n\nOverlap — Time two shifts share.\n\nRelief — Person covering a break.",
+          "src": {
+            "id": "lane",
+            "loc": "18-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Rota",
+              "List of assigned shifts"
+            ],
+            [
+              "Overlap",
+              "Time two shifts share"
+            ],
+            [
+              "Relief",
+              "Person covering a break"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Shift Scheduling",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Relief — Person covering a break.",
+          "src": {
+            "id": "lane",
+            "loc": "18-2 · Terms"
+          },
+          "text": "The lead taking the till during lunch provides ___.",
+          "chips": [
+            "Rota",
+            "Overlap",
+            "Relief"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Shift Scheduling",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Mark the break → Compare it with Min’s start → Book the lead for the gap",
+          "src": {
+            "id": "lane",
+            "loc": "18-2 · Action plan"
+          },
+          "lines": [
+            "Mark the break",
+            "Compare it with Min’s start",
+            "Book the lead for the gap"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Shift Scheduling",
+          "q": "When must the lead cover?",
+          "explain": "Min starts at one. The shared hour starts after the break.",
+          "src": {
+            "id": "lane",
+            "loc": "18-2 · Shift brief"
+          },
+          "options": [
+            "1–2",
+            "2–3",
+            "12:30–1"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Shift Scheduling",
+          "q": "Jo and Min share one scheduled hour.",
+          "explain": "Both shifts include 1–2.",
+          "src": {
+            "id": "lane",
+            "loc": "18-2 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Shift Scheduling",
+          "q": "Send a coverage note.",
+          "explain": "Jo takes lunch at 12:30. The lead covers cash until Min starts at one. Please confirm the handoff.",
+          "src": {
+            "id": "lane",
+            "loc": "18-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Break",
+            "Cover",
+            "Handoff"
+          ],
+          "model": "Jo takes lunch at 12:30. The lead covers cash until Min starts at one. Please confirm the handoff."
+        }
+      ]
+    },
+    {
+      "id": "18-3",
+      "title": "Labor Productivity",
+      "goal": "Compare sales per paid hour fairly.",
+      "summary": [
+        "900 ÷ 30 = 30 and 840 ÷ 24 = 35. Monday led in total dollars only.",
+        "The higher rate coincided with longer lines.",
+        "Tuesday reached $35 per hour versus $30 on Monday. Queues grew, so I’ll check waits before revising shifts."
+      ],
+      "cards": [
+        {
+          "say": "Paid hours — Combined hours on payroll.\n\nProductivity — Output per unit of input.\n\nContext — Conditions behind a result.",
+          "src": {
+            "id": "lane",
+            "loc": "18-3 · Terms"
+          }
+        },
+        {
+          "say": "Monday had $900 in sales over 30 paid hours. Tuesday had $840 over 24. Divide sales by paid hours for each day. Tuesday also had longer queues. Check waiting times before changing staffing.",
+          "src": {
+            "id": "lane",
+            "loc": "18-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Align sales and hours by day\n2. Calculate each rate\n3. Compare service conditions",
+          "src": {
+            "id": "lane",
+            "loc": "18-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Labor Productivity",
+          "q": "Match each term to its meaning.",
+          "explain": "Paid hours — Combined hours on payroll.\n\nProductivity — Output per unit of input.\n\nContext — Conditions behind a result.",
+          "src": {
+            "id": "lane",
+            "loc": "18-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Paid hours",
+              "Combined hours on payroll"
+            ],
+            [
+              "Productivity",
+              "Output per unit of input"
+            ],
+            [
+              "Context",
+              "Conditions behind a result"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Labor Productivity",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Paid hours — Combined hours on payroll.",
+          "src": {
+            "id": "lane",
+            "loc": "18-3 · Terms"
+          },
+          "text": "Three people paid for eight hours each contribute 24 ___.",
+          "chips": [
+            "Paid hours",
+            "Productivity",
+            "Context"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Labor Productivity",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Align sales and hours by day → Calculate each rate → Compare service conditions",
+          "src": {
+            "id": "lane",
+            "loc": "18-3 · Action plan"
+          },
+          "lines": [
+            "Align sales and hours by day",
+            "Calculate each rate",
+            "Compare service conditions"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Labor Productivity",
+          "q": "Which day earned more sales per paid hour?",
+          "explain": "900 ÷ 30 = 30 and 840 ÷ 24 = 35. Monday led in total dollars only.",
+          "src": {
+            "id": "lane",
+            "loc": "18-3 · Shift brief"
+          },
+          "options": [
+            "Monday at $30",
+            "Tuesday at $35",
+            "Both at $30"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Labor Productivity",
+          "q": "This proves cutting hours improves service.",
+          "explain": "The higher rate coincided with longer lines.",
+          "src": {
+            "id": "lane",
+            "loc": "18-3 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Labor Productivity",
+          "q": "Report both results.",
+          "explain": "Tuesday reached $35 per hour versus $30 on Monday. Queues grew, so I’ll check waits before revising shifts.",
+          "src": {
+            "id": "lane",
+            "loc": "18-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Rates",
+            "Queues",
+            "Decision"
+          ],
+          "model": "Tuesday reached $35 per hour versus $30 on Monday. Queues grew, so I’ll check waits before revising shifts."
+        }
+      ]
+    }
+  ]
+}

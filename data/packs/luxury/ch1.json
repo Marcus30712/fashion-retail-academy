@@ -1,0 +1,411 @@
+{
+  "id": 1,
+  "title": "Luxury Retail Fundamentals",
+  "lessons": [
+    {
+      "id": "30-1",
+      "title": "Understanding Luxury Retail",
+      "goal": "Explain what a client receives beyond the object.",
+      "summary": [
+        "The inspection is included. Repair fees depend on the quote and future resale is unknown.",
+        "Only the edge finish is documented as hand work.",
+        "For long-term use, you may appreciate the hand-finished edges and annual inspection. Repairs are quoted separately."
+      ],
+      "cards": [
+        {
+          "say": "Craft — Skill used to make an object.\n\nAftercare — Support after purchase.\n\nProvenance — Documented history of an object.",
+          "src": {
+            "id": "lane",
+            "loc": "30-1 · Terms"
+          }
+        },
+        {
+          "say": "Join Lina at House Vale, a fictional luxury boutique. Ren asks why a travel case costs $900. Its workshop record describes hand-finished edges. The house offers an annual inspection at no charge. Repairs require a separate quote. Ren plans to use the case for years.",
+          "src": {
+            "id": "lane",
+            "loc": "30-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Ask how Ren will use it\n2. Show the workshop record\n3. Clarify inspection and repair terms",
+          "src": {
+            "id": "lane",
+            "loc": "30-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Understanding Luxury Retail",
+          "q": "Match each term to its meaning.",
+          "explain": "Craft — Skill used to make an object.\n\nAftercare — Support after purchase.\n\nProvenance — Documented history of an object.",
+          "src": {
+            "id": "lane",
+            "loc": "30-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Craft",
+              "Skill used to make an object"
+            ],
+            [
+              "Aftercare",
+              "Support after purchase"
+            ],
+            [
+              "Provenance",
+              "Documented history of an object"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Understanding Luxury Retail",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Aftercare — Support after purchase.",
+          "src": {
+            "id": "lane",
+            "loc": "30-1 · Terms"
+          },
+          "text": "An inspection after purchase is an example of ___.",
+          "chips": [
+            "Craft",
+            "Aftercare",
+            "Provenance"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Understanding Luxury Retail",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Ask how Ren will use it → Show the workshop record → Clarify inspection and repair terms",
+          "src": {
+            "id": "lane",
+            "loc": "30-1 · Action plan"
+          },
+          "lines": [
+            "Ask how Ren will use it",
+            "Show the workshop record",
+            "Clarify inspection and repair terms"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Understanding Luxury Retail",
+          "q": "What can Lina promise?",
+          "explain": "The inspection is included. Repair fees depend on the quote and future resale is unknown.",
+          "src": {
+            "id": "lane",
+            "loc": "30-1 · Shift brief"
+          },
+          "options": [
+            "An annual inspection at no charge",
+            "Free repairs forever",
+            "A higher resale price"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Understanding Luxury Retail",
+          "q": "The price alone proves every step was done by hand.",
+          "explain": "Only the edge finish is documented as hand work.",
+          "src": {
+            "id": "lane",
+            "loc": "30-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Understanding Luxury Retail",
+          "q": "Explain the offer to Ren.",
+          "explain": "For long-term use, you may appreciate the hand-finished edges and annual inspection. Repairs are quoted separately.",
+          "src": {
+            "id": "lane",
+            "loc": "30-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Use",
+            "Craft",
+            "Terms"
+          ],
+          "model": "For long-term use, you may appreciate the hand-finished edges and annual inspection. Repairs are quoted separately."
+        }
+      ]
+    },
+    {
+      "id": "30-2",
+      "title": "Exclusivity and Scarcity",
+      "goal": "Describe limited availability accurately.",
+      "summary": [
+        "Four less two sold and one held leaves one. The local count cannot establish global stock.",
+        "The client may buy it before the hold expires.",
+        "The edition includes 60 cases. Right now one is available here. I can check other locations if you wish."
+      ],
+      "cards": [
+        {
+          "say": "Edition — Defined production series.\n\nAllocation — Share assigned to a location.\n\nAvailability — Units currently open for purchase.",
+          "src": {
+            "id": "lane",
+            "loc": "30-2 · Terms"
+          }
+        },
+        {
+          "say": "The workshop made 60 numbered cases in midnight blue. House Vale allocated four to this boutique. Two sold and one is held until five. The fourth is on display and available. Other locations have independent records.",
+          "src": {
+            "id": "lane",
+            "loc": "30-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Read the edition record\n2. Subtract sales and active holds locally\n3. State the location and time",
+          "src": {
+            "id": "lane",
+            "loc": "30-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Exclusivity and Scarcity",
+          "q": "Match each term to its meaning.",
+          "explain": "Edition — Defined production series.\n\nAllocation — Share assigned to a location.\n\nAvailability — Units currently open for purchase.",
+          "src": {
+            "id": "lane",
+            "loc": "30-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Edition",
+              "Defined production series"
+            ],
+            [
+              "Allocation",
+              "Share assigned to a location"
+            ],
+            [
+              "Availability",
+              "Units currently open for purchase"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Exclusivity and Scarcity",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Allocation — Share assigned to a location.",
+          "src": {
+            "id": "lane",
+            "loc": "30-2 · Terms"
+          },
+          "text": "The four cases assigned to this location are its ___.",
+          "chips": [
+            "Edition",
+            "Allocation",
+            "Availability"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Exclusivity and Scarcity",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Read the edition record → Subtract sales and active holds locally → State the location and time",
+          "src": {
+            "id": "lane",
+            "loc": "30-2 · Action plan"
+          },
+          "lines": [
+            "Read the edition record",
+            "Subtract sales and active holds locally",
+            "State the location and time"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Exclusivity and Scarcity",
+          "q": "What can Lina say right now?",
+          "explain": "Four less two sold and one held leaves one. The local count cannot establish global stock.",
+          "src": {
+            "id": "lane",
+            "loc": "30-2 · Shift brief"
+          },
+          "options": [
+            "Only one exists worldwide",
+            "One case is available here",
+            "Four are ready to buy here"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Exclusivity and Scarcity",
+          "q": "The held case is certain to be available after five.",
+          "explain": "The client may buy it before the hold expires.",
+          "src": {
+            "id": "lane",
+            "loc": "30-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Exclusivity and Scarcity",
+          "q": "Answer a question about rarity.",
+          "explain": "The edition includes 60 cases. Right now one is available here. I can check other locations if you wish.",
+          "src": {
+            "id": "lane",
+            "loc": "30-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Edition",
+            "Local stock",
+            "Offer"
+          ],
+          "model": "The edition includes 60 cases. Right now one is available here. I can check other locations if you wish."
+        }
+      ]
+    },
+    {
+      "id": "30-3",
+      "title": "Heritage and Brand Value",
+      "goal": "Connect a design detail to a verified archive.",
+      "summary": [
+        "The drawing dates a design detail. It cannot date the business or the current spring.",
+        "The shape can recur while the working parts change.",
+        "Our 1984 drawing shows this arch. The new clasp keeps that shape and uses an updated spring. Would you like to try it?"
+      ],
+      "cards": [
+        {
+          "say": "Heritage — History carried into the present.\n\nArchive — Collection of historical records.\n\nMotif — Recurring design element.",
+          "src": {
+            "id": "lane",
+            "loc": "30-3 · Terms"
+          }
+        },
+        {
+          "say": "A dated 1984 workshop drawing shows an arched clasp. The current case uses a similar arch with a new spring. No record identifies the first designer or an exact launch year. Ren asks whether the mechanism is original.",
+          "src": {
+            "id": "lane",
+            "loc": "30-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Locate the dated drawing\n2. Compare the visible shape\n3. Explain the changed mechanism",
+          "src": {
+            "id": "lane",
+            "loc": "30-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Heritage and Brand Value",
+          "q": "Match each term to its meaning.",
+          "explain": "Heritage — History carried into the present.\n\nArchive — Collection of historical records.\n\nMotif — Recurring design element.",
+          "src": {
+            "id": "lane",
+            "loc": "30-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Heritage",
+              "History carried into the present"
+            ],
+            [
+              "Archive",
+              "Collection of historical records"
+            ],
+            [
+              "Motif",
+              "Recurring design element"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Heritage and Brand Value",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Motif — Recurring design element.",
+          "src": {
+            "id": "lane",
+            "loc": "30-3 · Terms"
+          },
+          "text": "The repeated arch is a ___.",
+          "chips": [
+            "Heritage",
+            "Archive",
+            "Motif"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Heritage and Brand Value",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Locate the dated drawing → Compare the visible shape → Explain the changed mechanism",
+          "src": {
+            "id": "lane",
+            "loc": "30-3 · Action plan"
+          },
+          "lines": [
+            "Locate the dated drawing",
+            "Compare the visible shape",
+            "Explain the changed mechanism"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Heritage and Brand Value",
+          "q": "Which claim fits the records?",
+          "explain": "The drawing dates a design detail. It cannot date the business or the current spring.",
+          "src": {
+            "id": "lane",
+            "loc": "30-3 · Shift brief"
+          },
+          "options": [
+            "The arch appears in a 1984 drawing",
+            "The current spring dates from 1984",
+            "The house opened in 1984"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Heritage and Brand Value",
+          "q": "An updated mechanism can retain a historical design reference.",
+          "explain": "The shape can recur while the working parts change.",
+          "src": {
+            "id": "lane",
+            "loc": "30-3 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Heritage and Brand Value",
+          "q": "Tell Ren the clasp story.",
+          "explain": "Our 1984 drawing shows this arch. The new clasp keeps that shape and uses an updated spring. Would you like to try it?",
+          "src": {
+            "id": "lane",
+            "loc": "30-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Date",
+            "Shape",
+            "Change"
+          ],
+          "model": "Our 1984 drawing shows this arch. The new clasp keeps that shape and uses an updated spring. Would you like to try it?"
+        }
+      ]
+    }
+  ]
+}

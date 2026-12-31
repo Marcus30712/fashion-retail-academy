@@ -1,0 +1,59 @@
+{
+  "id": "store-floor",
+  "name": "Your first shift",
+  "role": "Fashion retail associate",
+  "summary": "Find the right fit, verify stock, read the shift report and handle a sale-day exchange. All policies, figures and store details are fictional.",
+  "lang": "en",
+  "version": "1.2.0",
+  "focus": [
+    "Customer discovery",
+    "Size availability",
+    "Sales metrics"
+  ],
+  "sources": [
+    {
+      "id": "onet",
+      "title": "O*NET OnLine · Retail Salespersons",
+      "kind": "web",
+      "url": "https://www.onetonline.org/link/summary/41-2031.00"
+    },
+    {
+      "id": "shift",
+      "title": "First shift · fictional case notes",
+      "kind": "case"
+    },
+    {
+      "id": "math",
+      "title": "OpenStax · Prealgebra 2e",
+      "kind": "web",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": "On the floor",
+      "file": "ch1.json"
+    },
+    {
+      "id": 2,
+      "title": "At the stockroom",
+      "file": "ch2.json"
+    },
+    {
+      "id": 3,
+      "title": "At close",
+      "file": "ch3.json"
+    },
+    {
+      "id": 4,
+      "title": "Shift challenge",
+      "file": "ch4.json"
+    },
+    {
+      "id": 5,
+      "title": "Sale day",
+      "file": "ch5.json"
+    }
+  ]
+}

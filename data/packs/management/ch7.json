@@ -1,0 +1,411 @@
+{
+  "id": 7,
+  "title": "Risk & Loss Prevention",
+  "lessons": [
+    {
+      "id": "22-1",
+      "title": "Inventory Shrinkage",
+      "goal": "Reconcile a count before reporting a loss.",
+      "summary": [
+        "After posting the transfer, 96 expected minus 94 present leaves two.",
+        "Other recording errors may still explain the difference.",
+        "We counted 94 twice. The transfer reduced expected stock to 96. Two units remain unexplained and need review."
+      ],
+      "cards": [
+        {
+          "say": "Book stock — Quantity in the system.\n\nPhysical count — Units verified on site.\n\nShrinkage — Unexplained stock loss after reconciliation.",
+          "src": {
+            "id": "lane",
+            "loc": "22-1 · Terms"
+          }
+        },
+        {
+          "say": "The system lists 100 scarves. Two counts find 94. An approved transfer of four scarves left yesterday but was never posted. The authorized lead posts it, reducing book stock to 96. Investigate any remaining shortage without accusing anyone.",
+          "src": {
+            "id": "lane",
+            "loc": "22-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Repeat the count\n2. Reconcile the transfer\n3. Document the remaining gap",
+          "src": {
+            "id": "lane",
+            "loc": "22-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Inventory Shrinkage",
+          "q": "Match each term to its meaning.",
+          "explain": "Book stock — Quantity in the system.\n\nPhysical count — Units verified on site.\n\nShrinkage — Unexplained stock loss after reconciliation.",
+          "src": {
+            "id": "lane",
+            "loc": "22-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Book stock",
+              "Quantity in the system"
+            ],
+            [
+              "Physical count",
+              "Units verified on site"
+            ],
+            [
+              "Shrinkage",
+              "Unexplained stock loss after reconciliation"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Inventory Shrinkage",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Book stock — Quantity in the system.",
+          "src": {
+            "id": "lane",
+            "loc": "22-1 · Terms"
+          },
+          "text": "The corrected system quantity of 96 is ___.",
+          "chips": [
+            "Book stock",
+            "Physical count",
+            "Shrinkage"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Inventory Shrinkage",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Repeat the count → Reconcile the transfer → Document the remaining gap",
+          "src": {
+            "id": "lane",
+            "loc": "22-1 · Action plan"
+          },
+          "lines": [
+            "Repeat the count",
+            "Reconcile the transfer",
+            "Document the remaining gap"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Inventory Shrinkage",
+          "q": "How many units remain unexplained?",
+          "explain": "After posting the transfer, 96 expected minus 94 present leaves two.",
+          "src": {
+            "id": "lane",
+            "loc": "22-1 · Shift brief"
+          },
+          "options": [
+            "Six",
+            "Four",
+            "Two"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Inventory Shrinkage",
+          "q": "The remaining gap proves theft.",
+          "explain": "Other recording errors may still explain the difference.",
+          "src": {
+            "id": "lane",
+            "loc": "22-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Inventory Shrinkage",
+          "q": "Give a neutral stock report.",
+          "explain": "We counted 94 twice. The transfer reduced expected stock to 96. Two units remain unexplained and need review.",
+          "src": {
+            "id": "lane",
+            "loc": "22-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Count",
+            "Transfer",
+            "Gap"
+          ],
+          "model": "We counted 94 twice. The transfer reduced expected stock to 96. Two units remain unexplained and need review."
+        }
+      ]
+    },
+    {
+      "id": "22-2",
+      "title": "Store Safety and Security",
+      "goal": "Protect people during a store incident.",
+      "summary": [
+        "Only the designated lead can confirm the inspection and authorize access.",
+        "An empty aisle reduces exposure while the hazard remains.",
+        "Please use the next aisle. A display is damaged here and we’re waiting for a safety check. I can show you the route."
+      ],
+      "cards": [
+        {
+          "say": "Hazard — Potential source of harm.\n\nExclusion zone — Area kept clear for safety.\n\nClearance — Permission to reopen.",
+          "src": {
+            "id": "lane",
+            "loc": "22-2 · Terms"
+          }
+        },
+        {
+          "say": "A display panel cracks near a busy aisle. Thread Lane’s procedure is to keep people away from a safe position and alert the duty lead immediately. Trained staff handle the fixture. Only the designated lead can reopen the aisle after inspection.",
+          "src": {
+            "id": "lane",
+            "loc": "22-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Warn approaching shoppers from safety\n2. Alert the lead immediately\n3. Wait for authorized clearance",
+          "src": {
+            "id": "lane",
+            "loc": "22-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Store Safety and Security",
+          "q": "Match each term to its meaning.",
+          "explain": "Hazard — Potential source of harm.\n\nExclusion zone — Area kept clear for safety.\n\nClearance — Permission to reopen.",
+          "src": {
+            "id": "lane",
+            "loc": "22-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Hazard",
+              "Potential source of harm"
+            ],
+            [
+              "Exclusion zone",
+              "Area kept clear for safety"
+            ],
+            [
+              "Clearance",
+              "Permission to reopen"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Store Safety and Security",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Exclusion zone — Area kept clear for safety.",
+          "src": {
+            "id": "lane",
+            "loc": "22-2 · Terms"
+          },
+          "text": "The area kept clear around the panel is an ___.",
+          "chips": [
+            "Hazard",
+            "Exclusion zone",
+            "Clearance"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Store Safety and Security",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Warn approaching shoppers from safety → Alert the lead immediately → Wait for authorized clearance",
+          "src": {
+            "id": "lane",
+            "loc": "22-2 · Action plan"
+          },
+          "lines": [
+            "Warn approaching shoppers from safety",
+            "Alert the lead immediately",
+            "Wait for authorized clearance"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Store Safety and Security",
+          "q": "Who can approve reopening under this procedure?",
+          "explain": "Only the designated lead can confirm the inspection and authorize access.",
+          "src": {
+            "id": "lane",
+            "loc": "22-2 · Shift brief"
+          },
+          "options": [
+            "A passing customer",
+            "Any cashier once the queue grows",
+            "The designated lead after inspection"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "truefalse",
+          "concept": "Store Safety and Security",
+          "q": "A quiet aisle means the panel is safe.",
+          "explain": "An empty aisle reduces exposure while the hazard remains.",
+          "src": {
+            "id": "lane",
+            "loc": "22-2 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Store Safety and Security",
+          "q": "Redirect a shopper calmly.",
+          "explain": "Please use the next aisle. A display is damaged here and we’re waiting for a safety check. I can show you the route.",
+          "src": {
+            "id": "lane",
+            "loc": "22-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Route",
+            "Reason",
+            "Help"
+          ],
+          "model": "Please use the next aisle. A display is damaged here and we’re waiting for a safety check. I can show you the route."
+        }
+      ]
+    },
+    {
+      "id": "22-3",
+      "title": "Operational Risk Management",
+      "goal": "Choose and verify a risk control.",
+      "summary": [
+        "Checks after deliveries capture the time when the hazard usually appears.",
+        "Likelihood and severity describe separate aspects of risk.",
+        "Boxes narrowed the route twice. Use the marked bay and have Min log a path check after each delivery this week."
+      ],
+      "cards": [
+        {
+          "say": "Likelihood — Chance of an event.\n\nSeverity — How serious the harm could be.\n\nControl — Action to reduce risk.",
+          "src": {
+            "id": "lane",
+            "loc": "22-3 · Terms"
+          }
+        },
+        {
+          "say": "Twice this week delivery boxes narrowed a walkway. The lead has already cleared the route. Lina assigns a marked staging bay away from exits and asks Min to inspect the path after every delivery this week. Follow local safety rules if an obstruction recurs.",
+          "src": {
+            "id": "lane",
+            "loc": "22-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Record the recurring problem\n2. Assign the staging bay\n3. Check the route after deliveries",
+          "src": {
+            "id": "lane",
+            "loc": "22-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Operational Risk Management",
+          "q": "Match each term to its meaning.",
+          "explain": "Likelihood — Chance of an event.\n\nSeverity — How serious the harm could be.\n\nControl — Action to reduce risk.",
+          "src": {
+            "id": "lane",
+            "loc": "22-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Likelihood",
+              "Chance of an event"
+            ],
+            [
+              "Severity",
+              "How serious the harm could be"
+            ],
+            [
+              "Control",
+              "Action to reduce risk"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Operational Risk Management",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Control — Action to reduce risk.",
+          "src": {
+            "id": "lane",
+            "loc": "22-3 · Terms"
+          },
+          "text": "A designated storage bay is a ___.",
+          "chips": [
+            "Likelihood",
+            "Severity",
+            "Control"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "order",
+          "concept": "Operational Risk Management",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Record the recurring problem → Assign the staging bay → Check the route after deliveries",
+          "src": {
+            "id": "lane",
+            "loc": "22-3 · Action plan"
+          },
+          "lines": [
+            "Record the recurring problem",
+            "Assign the staging bay",
+            "Check the route after deliveries"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Operational Risk Management",
+          "q": "What evidence best tests the new arrangement?",
+          "explain": "Checks after deliveries capture the time when the hazard usually appears.",
+          "src": {
+            "id": "lane",
+            "loc": "22-3 · Shift brief"
+          },
+          "options": [
+            "Dated checks showing whether the path stayed clear",
+            "A photo before deliveries began",
+            "The number of cartons purchased"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Operational Risk Management",
+          "q": "A rare event can still have serious consequences.",
+          "explain": "Likelihood and severity describe separate aspects of risk.",
+          "src": {
+            "id": "lane",
+            "loc": "22-3 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Operational Risk Management",
+          "q": "Explain the prevention plan.",
+          "explain": "Boxes narrowed the route twice. Use the marked bay and have Min log a path check after each delivery this week.",
+          "src": {
+            "id": "lane",
+            "loc": "22-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Problem",
+            "Control",
+            "Verification"
+          ],
+          "model": "Boxes narrowed the route twice. Use the marked bay and have Min log a path check after each delivery this week."
+        }
+      ]
+    }
+  ]
+}

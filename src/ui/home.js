@@ -1,3 +1,7 @@
+import { tools } from "./academy.js";
+import { challenge } from "./shift.js";
+import { hasLina, moduleOffset } from "../pack/tracks.js";
+import { honors, lina } from "./lina.js";
 // 홈(학습 길): 상태 줄, 지금 할 레슨, 오늘 복습, 오늘의 퀘스트, 장·레슨 목록(잠금·새 내용 점), 배지
 import { el, mount, icon, bar, dialog, toast } from "./dom.js";
 import { statusBar, tabBar } from "./nav.js";
@@ -20,17 +24,27 @@ function header(app, pack) {
 
 function nowPanel(app, pack, curId) {
   const prog = app.progress(pack.id);
-  const head = el("h2", null, t`지금 할 레슨`);
+  const lessons = pack.chapters.flatMap((c) => c.lessons);
+  const count = lessons.filter((l) => prog.completed_lessons.includes(l.id)).length;
+  const label = t`끝낸 레슨 ${count}/${lessons.length}`;
+  const head = el("div", { class: "course-progress" },
+    el("h2", { class: "sr" }, t`지금 할 레슨`), el("span", null, label), bar(count, lessons.length, "course-bar", label));
   if (!curId) {
     const all = pack.chapters.every((c) => c.lessons.every((l) => prog.completed_lessons.includes(l.id)));
     return el("section", { class: "panel now-panel" }, head,
+      honors(app),
+      all && hasLina(pack.id) ? lina("joy", app.save) : null,
       el("p", null, all ? t`모든 레슨을 끝냈어요. 복습하거나 레슨을 다시 풀어 봐요.` : t`열린 레슨이 없어요.`));
   }
   const ch = pack.chapters.find((c) => c.lessons.some((l) => l.id === curId));
   const l = ch.lessons.find((x) => x.id === curId);
   return el("section", { class: "panel now-panel" }, head,
-    el("p", { class: "now-ch" }, t`${ch.id}장 · ${ch.title}`),
-    el("p", { class: "now-title" }, el("b", null, l.id), " ", l.title),
+    hasLina(pack.id) ? [
+      lina("wave", app.save),
+      el("p", { class: "lina-intro" }, count ? t`리나와 이어서 학습해요` : t`안녕하세요, 리나예요!`),
+    ] : null,
+    el("p", { class: "now-ch" }, moduleOffset(pack.id) ? t`모듈 ${ch.id + moduleOffset(pack.id)} · ${ch.title}` : t`${ch.id}장 · ${ch.title}`),
+    el("p", { class: "now-title" }, l.title),
     l.goal ? el("p", { class: "muted" }, l.goal) : null,
     el("button", { type: "button", class: "btn primary wide", id: "now-start", onclick: () => app.show("lesson", { lessonId: curId }) },
       icon("play"), prog.completed_lessons.length ? t`이어서 하기` : t`첫 레슨 시작`));
@@ -76,7 +90,8 @@ function lessonRow(app, l, chapterLocked) {
     "aria-label": `${l.id} ${l.title}, ${stateText}${l.isNew ? `, ${t`새 내용 있음`}` : ""}`,
     onclick: async () => {
       if (l.status === "locked") {
-        toast(chapterLocked ? t`1장을 끝내면 열려요.` : t`앞 레슨을 끝내면 열려요.`);
+        const gate = moduleOffset(app.pack().id) ? t`모듈 ${moduleOffset(app.pack().id) + 1}을 끝내면 열려요.` : t`1장을 끝내면 열려요.`;
+        toast(chapterLocked ? gate : t`앞 레슨을 끝내면 열려요.`);
         return;
       }
       if (l.status === "done") {
@@ -103,7 +118,7 @@ function chapterList(app, pack, curId) {
     const allLocked = c.lessons.length > 0 && c.lessons.every((l) => l.status === "locked");
     return el("section", { class: "panel chapter", data: { chapter: c.id } },
       el("h2", { class: "chapter-title" },
-        el("span", { class: "ch-no" }, t`${c.id}장`), el("span", { class: "ch-name" }, c.title),
+        el("span", { class: "ch-no" }, moduleOffset(pack.id) ? t`모듈 ${c.id + moduleOffset(pack.id)}` : t`${c.id}장`), el("span", { class: "ch-name" }, c.title),
         el("span", { class: "ch-count" }, `${c.done}/${c.total}`)),
       c.lessons.length
         ? el("ol", { class: "lesson-list" }, c.lessons.map((l) => lessonRow(app, l, ci > 0 && allLocked)))
@@ -130,9 +145,12 @@ export function render(root, app) {
     el("main", null,
       el("h1", { class: "sr" }, t`학습 길`),
       nowPanel(app, pack, curId),
+      app.index.some(p => p.id === "foundations") ? tools(app, "home") : null,
+      pack.id === "simulation" ? challenge(app) : null,
+      app.index.some(p => p.id === "foundations") ? el("button", { type: "button", class: "btn ghost wide", onclick: () => app.show("chooser") }, t`과정 목록`) : null,
       reviewPanel(app, pack),
-      questPanel(app),
       chapterList(app, pack, curId),
+      questPanel(app),
       badgePanel(app)),
     tabBar("home", (id) => app.show(id))));
 }

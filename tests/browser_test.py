@@ -509,3 +509,296 @@ def test_screenshots(open_page, example_url, pw):
     for f in ("home", "lesson", "speak-front", "speak-back", "settings"):
         assert os.path.getsize(os.path.join(IMG, f + ".png")) > 5000
     assert p.errors == []
+
+
+def test_store_floor_course(open_page):
+    """Complete the English retail course on a narrow phone and reload."""
+    packs = os.path.join(ROOT, "data", "packs")
+    with dev_server(packs) as url:
+        p = open_page(url)
+        page = p.page
+        page.locator('[data-pack="store-floor"]').click()
+        select_language(page, "en")
+        expect(page.locator(".now-panel .lina-wave")).to_be_visible()
+        completed = []
+        for lesson_id in ("1-1", "2-1", "3-1", "4-1", "5-1", "5-2"):
+            expect(page.locator(".course-bar")).to_have_attribute("aria-valuenow", str(len(completed)))
+            expect(page.locator(".course-bar")).to_have_attribute("aria-valuemax", "6")
+            lesson = load_lesson(packs, "store-floor", lesson_id)
+            expect(page.locator(f'[data-lesson="{lesson_id}"]')).to_contain_text(lesson["title"])
+            page.locator("#now-start").click()
+            pose = "tag" if lesson_id in ("2-1", "4-1") else "notes"
+            expect(page.locator(f".card-view .lina-{pose}")).to_be_visible()
+            play(page, lesson)
+            expect(page.locator(".done-hero .lina-joy")).to_be_visible()
+            completed.append(lesson_id)
+            assert save_of(page)["packs"]["store-floor"]["completed_lessons"] == completed
+            page.reload()
+            home_ready(page)
+            expect(page.locator(f'[data-lesson="{lesson_id}"]')).to_have_attribute("data-status", "done")
+        assert not p.errors
+        expect(page.locator(".course-bar")).to_have_attribute("aria-valuenow", "6")
+        expect(page.locator("#now-start")).to_have_count(0)
+        expect(page.locator(".now-panel .lina-joy")).to_be_visible()
+
+
+def test_wardrobe_rewards(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.locator('[data-pack="store-floor"]').click()
+        home_ready(page)
+        page.locator('[data-go="wardrobe"]').click()
+        page.locator('[data-item="academy"]').click()
+        expect(page.locator("#wear")).to_be_disabled()
+        page.locator('[data-go="home"]').click()
+        page.locator("#now-start").click()
+        play(page, load_lesson(os.path.join(ROOT, "data", "packs"), "store-floor", "1-1"))
+        earned = save_of(page)["xp"]
+        assert earned >= 20
+        expect(page.locator(".reward-closet")).to_contain_text(f"{earned} XP available")
+        page.locator(".reward-closet").click()
+        page.locator('[data-item="academy"]').click()
+        page.locator("#wear").click()
+        page.get_by_role("button", name="Cancel").click()
+        expect(page.locator("#balance")).to_contain_text(str(earned))
+        for slot, item in (("outfit", "academy"), ("accessory", "tape")):
+            page.locator(f'[data-slot="{slot}"]').click()
+            page.locator(f'[data-item="{item}"]').click()
+            page.locator("#wear").click()
+            page.locator(".modal .primary").click()
+        expect(page.locator("#balance")).to_contain_text(f"{earned - 20} XP")
+        fits(page, "Wardrobe")
+        preview = page.locator(".pose-preview")
+        expect(preview).to_have_accessible_name("Next pose")
+        for pose in ("wave", "present", "praise", "think", "tag", "rest", "busy", "notes", "joy", "measure"):
+            expect(preview.locator(f".lina-{pose}[data-outfit=academy]")).to_be_visible()
+            preview.click()
+        expect(preview.locator(".lina-wave")).to_be_visible()
+        expect(page.locator("#balance")).to_contain_text(f"{earned - 20} XP")
+        page.reload()
+        home_ready(page)
+        expect(page.locator('.lina[data-outfit="academy"][data-accessory="tape"]')).to_be_visible()
+        assert save_of(page)["xp"] == earned
+        assert not page.locator(".lina-wave").evaluate("e => e.scrollWidth > e.clientWidth")
+
+
+def test_academy_path(open_page):
+    packs = os.path.join(ROOT, "data", "packs")
+    with dev_server(packs) as url:
+        page = open_page(url).page
+        expect(page.locator(".roadmap details")).to_have_count(7)
+        expect(page.locator(".module")).to_have_count(48)
+        expect(page.locator(".module p")).to_have_count(144)
+        page.locator("summary").first.click()
+        expect(page.locator(".module button")).to_have_count(48)
+        page.locator(".module button").first.click()
+        for lid in ("1-1", "1-2", "1-3"):
+            home_ready(page)
+            page.locator("#now-start").click()
+            play(page, load_lesson(packs, "foundations", lid))
+            page.reload()
+        home_ready(page)
+        expect(page.locator(".honors")).to_have_count(0)
+        page.locator("#pack-chip").click()
+        page.locator('[data-pack="store-floor"]').click()
+        expect(page.locator(".course-bar")).to_have_attribute("aria-valuenow", "0")
+        assert len(save_of(page)["packs"]["foundations"]["completed_lessons"]) == 3
+
+
+def test_foundations_notes_keep_selection(open_page):
+    packs = os.path.join(ROOT, "data", "packs")
+    with dev_server(packs) as url:
+        page = open_page(url).page
+        page.locator('[data-pack="foundations"]').click()
+        page.locator("#now-start").click()
+        lesson = load_lesson(packs, "foundations", "1-1")
+        for _ in lesson["cards"]:
+            page.locator("#next").click()
+        option = page.get_by_role("radio").first
+        option.click()
+        before = save_of(page)
+        page.locator(".study-notes").click()
+        expect(page.locator(".notes-dialog section")).to_have_count(len(lesson["cards"]))
+        page.locator(".notes-dialog .primary").click()
+        expect(option).to_have_attribute("aria-checked", "true")
+        expect(page.locator("#check")).to_be_enabled()
+        assert save_of(page) == before
+
+
+def test_affordable_start(open_page):
+    packs = os.path.join(ROOT, "data", "packs")
+    with dev_server(packs) as url:
+        page = open_page(url).page
+        page.locator("summary").nth(1).click()
+        page.locator(".module button").nth(7).click()
+        home_ready(page)
+        expect(page.locator(".now-ch")).to_contain_text("Module 8")
+        expect(page.locator('[data-lesson="9-1"]')).to_have_attribute("data-status", "locked")
+        page.locator("#now-start").click()
+        play(page, load_lesson(packs, "affordable", "8-1"))
+        page.reload()
+        home_ready(page)
+        expect(page.locator('[data-lesson="8-2"]')).to_have_attribute("data-status", "current")
+        page.locator("#pack-chip").click()
+        page.locator('[data-pack="foundations"]').click()
+        expect(page.locator(".course-bar")).to_have_attribute("aria-valuenow", "0")
+        assert save_of(page)["packs"]["affordable"]["completed_lessons"] == ["8-1"]
+
+def test_management_start(open_page):
+    packs = os.path.join(ROOT, "data", "packs")
+    with dev_server(packs) as url:
+        page = open_page(url).page
+        page.locator("summary").nth(2).click()
+        page.locator(".module button").nth(15).click()
+        home_ready(page)
+        expect(page.locator(".now-ch")).to_contain_text("Module 16")
+        expect(page.locator('[data-lesson="17-1"]')).to_have_attribute("data-status", "locked")
+        page.locator("#now-start").click()
+        play(page, load_lesson(packs, "management", "16-1"))
+        page.reload()
+        home_ready(page)
+        expect(page.locator('[data-lesson="16-2"]')).to_have_attribute("data-status", "current")
+        page.locator("#pack-chip").click()
+        page.locator('[data-pack="foundations"]').click()
+        expect(page.locator(".course-bar")).to_have_attribute("aria-valuenow", "0")
+        assert save_of(page)["packs"]["management"]["completed_lessons"] == ["16-1"]
+
+
+def test_premium_start(open_page):
+    packs = os.path.join(ROOT, "data", "packs")
+    with dev_server(packs) as url:
+        page = open_page(url).page
+        page.locator("summary").nth(3).click()
+        page.locator(".module button").nth(23).click()
+        home_ready(page)
+        expect(page.locator(".now-ch")).to_contain_text("Module 24")
+        expect(page.locator('[data-lesson="25-1"]')).to_have_attribute("data-status", "locked")
+        page.locator("#now-start").click()
+        play(page, load_lesson(packs, "premium", "24-1"))
+        page.reload()
+        home_ready(page)
+        expect(page.locator('[data-lesson="24-2"]')).to_have_attribute("data-status", "current")
+        page.locator("#pack-chip").click()
+        page.locator('[data-pack="foundations"]').click()
+        expect(page.locator(".course-bar")).to_have_attribute("aria-valuenow", "0")
+        assert save_of(page)["packs"]["premium"]["completed_lessons"] == ["24-1"]
+
+
+def test_luxury_start(open_page):
+    packs = os.path.join(ROOT, "data", "packs")
+    with dev_server(packs) as url:
+        page = open_page(url).page
+        page.locator("summary").nth(4).click()
+        page.locator(".module button").nth(29).click()
+        home_ready(page)
+        expect(page.locator(".now-ch")).to_contain_text("Module 30")
+        expect(page.locator('[data-lesson="31-1"]')).to_have_attribute("data-status", "locked")
+        page.locator("#now-start").click()
+        play(page, load_lesson(packs, "luxury", "30-1"))
+        page.reload()
+        home_ready(page)
+        expect(page.locator('[data-lesson="30-2"]')).to_have_attribute("data-status", "current")
+        page.locator("#pack-chip").click()
+        page.locator('[data-pack="foundations"]').click()
+        expect(page.locator(".course-bar")).to_have_attribute("aria-valuenow", "0")
+        assert save_of(page)["packs"]["luxury"]["completed_lessons"] == ["30-1"]
+
+
+def test_strategy_start(open_page):
+    packs = os.path.join(ROOT, "data", "packs")
+    with dev_server(packs) as url:
+        page = open_page(url).page
+        page.locator("summary").nth(5).click()
+        page.locator(".module button").nth(35).click()
+        home_ready(page)
+        expect(page.locator(".now-ch")).to_contain_text("Module 36")
+        expect(page.locator('[data-lesson="37-1"]')).to_have_attribute("data-status", "locked")
+        page.locator("#now-start").click()
+        play(page, load_lesson(packs, "strategy", "36-1"))
+        page.reload()
+        home_ready(page)
+        expect(page.locator('[data-lesson="36-2"]')).to_have_attribute("data-status", "current")
+        page.locator("#pack-chip").click()
+        page.locator('[data-pack="foundations"]').click()
+        expect(page.locator(".course-bar")).to_have_attribute("aria-valuenow", "0")
+        assert save_of(page)["packs"]["strategy"]["completed_lessons"] == ["36-1"]
+
+
+def test_simulation_start(open_page):
+    packs = os.path.join(ROOT, "data", "packs")
+    with dev_server(packs) as url:
+        page = open_page(url).page
+        page.locator("summary").nth(6).click()
+        page.locator(".module button").nth(43).click()
+        home_ready(page)
+        expect(page.locator(".now-ch")).to_contain_text("Module 44")
+        expect(page.locator('[data-lesson="45-1"]')).to_have_attribute("data-status", "locked")
+        page.locator("#now-start").click()
+        play(page, load_lesson(packs, "simulation", "44-1"))
+        page.reload()
+        home_ready(page)
+        expect(page.locator('[data-lesson="44-2"]')).to_have_attribute("data-status", "current")
+        page.locator("#pack-chip").click()
+        page.locator('[data-pack="foundations"]').click()
+        expect(page.locator(".course-bar")).to_have_attribute("aria-valuenow", "0")
+        assert save_of(page)["packs"]["simulation"]["completed_lessons"] == ["44-1"]
+
+
+def test_harbor_decisions(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.locator('[data-pack="simulation"]').click()
+        home_ready(page)
+        before = save_of(page)
+        page.locator('[data-pick="0"]').click()
+        page.reload()
+        home_ready(page)
+        expect(page.locator("#shift h2")).to_have_text("Premium fittings")
+        for n in [1, 1, 1, 0]:
+            page.locator(f'[data-pick="{n}"]').click()
+        expect(page.locator("#shift")).to_contain_text("$635")
+        expect(page.locator("#shift h2")).to_have_text("All targets met")
+        page.locator("#undo-shift").click()
+        page.locator('[data-pick="1"]').click()
+        expect(page.locator("#shift h2")).to_have_text("Review your results")
+        page.locator("#replay").click()
+        expect(page.locator("#shift h2")).to_have_text("Opening rush")
+        for key in ["xp", "packs"]:
+            assert save_of(page)[key] == before[key]
+
+
+def test_academy_tools(open_page):
+    packs = os.path.join(ROOT, "data", "packs")
+    with dev_server(packs) as url:
+        page = open_page(url).page
+        page.locator("#dashboard").click()
+        expect(page.locator(".academy-bar").first).to_have_attribute("aria-valuenow", "0")
+        expect(page.locator("#graduate")).to_have_count(0)
+        page.locator("#continue-course").click()
+        home_ready(page)
+        page.locator("#glossary").click()
+        page.locator("input").fill("SKU")
+        expect(page.locator(".definitions")).to_contain_text("Stock keeping unit")
+        fits(page, "glossary")
+        page.reload()
+        home_ready(page)
+        save = save_of(page)
+        save["packs"] = {}
+        for slug in ("foundations", "affordable", "management", "premium", "luxury", "strategy", "simulation"):
+            folder = os.path.join(packs, slug)
+            with open(os.path.join(folder, "pack.json")) as f:
+                chapters = json.load(f)["chapters"]
+            ids = []
+            for c in chapters:
+                with open(os.path.join(folder, c["file"])) as f:
+                    ids.extend(l["id"] for l in json.load(f)["lessons"])
+            save["packs"][slug] = {"completed_lessons": ids}
+        page.evaluate(f"s => localStorage.setItem({SAVE_KEY!r}, JSON.stringify(s))", save)
+        page.reload()
+        page.locator("#dashboard").click()
+        expect(page.locator("[id^=award-]")).to_have_count(7)
+        page.locator("#graduate").click()
+        page.locator("input").fill("Demo Learner")
+        expect(page.locator(".award")).to_contain_text("Demo Learner")
+        fits(page, "certificate")
+        assert "Demo Learner" not in str(save_of(page))

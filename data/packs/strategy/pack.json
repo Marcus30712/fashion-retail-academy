@@ -1,0 +1,62 @@
+{
+  "id": "strategy",
+  "name": "Retail Strategy & Leadership",
+  "role": "Level 6 · Modules 36–43",
+  "summary": "Join Lina at Northline. Test a pickup service, plan stock and lead three stores through a regional decision.",
+  "lang": "en",
+  "version": "1.0.0",
+  "focus": [
+    "Strategy",
+    "Operations",
+    "Leadership"
+  ],
+  "sources": [
+    {
+      "id": "lane",
+      "title": "Northline · fictional shift workbook",
+      "kind": "case"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Retail Business Strategy",
+      "file": "ch1.json"
+    },
+    {
+      "id": 2,
+      "title": "Market & Consumer Analysis",
+      "file": "ch2.json"
+    },
+    {
+      "id": 3,
+      "title": "Merchandising Strategy",
+      "file": "ch3.json"
+    },
+    {
+      "id": 4,
+      "title": "Supply Chain Management",
+      "file": "ch4.json"
+    },
+    {
+      "id": 5,
+      "title": "Omnichannel Retail",
+      "file": "ch5.json"
+    },
+    {
+      "id": 6,
+      "title": "Retail Technology & AI",
+      "file": "ch6.json"
+    },
+    {
+      "id": 7,
+      "title": "Sustainability & Ethics",
+      "file": "ch7.json"
+    },
+    {
+      "id": 8,
+      "title": "Multi-Store Management",
+      "file": "ch8.json"
+    }
+  ]
+}

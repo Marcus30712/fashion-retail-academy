@@ -1,0 +1,411 @@
+{
+  "id": 1,
+  "title": "Premium Retail Positioning",
+  "lessons": [
+    {
+      "id": "24-1",
+      "title": "Understanding Premium Customers",
+      "goal": "Discover what makes an upgrade useful.",
+      "summary": [
+        "Kim named creasing as the problem. Compare relevant evidence within budget before narrowing by color.",
+        "A ceiling gives permission to explore a range without revealing the preferred price.",
+        "You need a jacket that travels well, ideally in navy and under $240. May I show you how these two fabrics recover after folding?"
+      ],
+      "cards": [
+        {
+          "say": "Priority — Need that matters most.\n\nConstraint — Limit a choice must respect.\n\nPreference — Feature someone would like.",
+          "src": {
+            "id": "lane",
+            "loc": "24-1 · Terms"
+          }
+        },
+        {
+          "say": "Welcome to Thread Lane Studio, the premium department of our fictional shop. Kim travels weekly, prefers navy and can spend up to $240. The last jacket creased badly in a suitcase. Lina asks what would make a replacement worth buying. Kim says it must look tidy straight out of a bag.",
+          "src": {
+            "id": "lane",
+            "loc": "24-1 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Ask about the last jacket\n2. Identify the travel requirement\n3. Confirm the spending limit",
+          "src": {
+            "id": "lane",
+            "loc": "24-1 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Understanding Premium Customers",
+          "q": "Match each term to its meaning.",
+          "explain": "Priority — Need that matters most.\n\nConstraint — Limit a choice must respect.\n\nPreference — Feature someone would like.",
+          "src": {
+            "id": "lane",
+            "loc": "24-1 · Terms"
+          },
+          "pairs": [
+            [
+              "Priority",
+              "Need that matters most"
+            ],
+            [
+              "Constraint",
+              "Limit a choice must respect"
+            ],
+            [
+              "Preference",
+              "Feature someone would like"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Understanding Premium Customers",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Constraint — Limit a choice must respect.",
+          "src": {
+            "id": "lane",
+            "loc": "24-1 · Terms"
+          },
+          "text": "The firm $240 maximum is a ___.",
+          "chips": [
+            "Priority",
+            "Constraint",
+            "Preference"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order",
+          "concept": "Understanding Premium Customers",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Ask about the last jacket → Identify the travel requirement → Confirm the spending limit",
+          "src": {
+            "id": "lane",
+            "loc": "24-1 · Action plan"
+          },
+          "lines": [
+            "Ask about the last jacket",
+            "Identify the travel requirement",
+            "Confirm the spending limit"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Understanding Premium Customers",
+          "q": "Which comparison should Lina offer first?",
+          "explain": "Kim named creasing as the problem. Compare relevant evidence within budget before narrowing by color.",
+          "src": {
+            "id": "lane",
+            "loc": "24-1 · Shift brief"
+          },
+          "options": [
+            "How two jackets within budget recover after packing",
+            "Which jacket has the biggest logo",
+            "Which jacket exceeds $240 by the least"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Understanding Premium Customers",
+          "q": "A high spending limit means Kim wants to spend the full amount.",
+          "explain": "A ceiling gives permission to explore a range without revealing the preferred price.",
+          "src": {
+            "id": "lane",
+            "loc": "24-1 · Shift brief"
+          },
+          "answer": false
+        },
+        {
+          "type": "speak",
+          "concept": "Understanding Premium Customers",
+          "q": "Summarize Kim’s priorities and ask permission.",
+          "explain": "You need a jacket that travels well, ideally in navy and under $240. May I show you how these two fabrics recover after folding?",
+          "src": {
+            "id": "lane",
+            "loc": "24-1 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Travel",
+            "Budget",
+            "Consent"
+          ],
+          "model": "You need a jacket that travels well, ideally in navy and under $240. May I show you how these two fabrics recover after folding?"
+        }
+      ]
+    },
+    {
+      "id": "24-2",
+      "title": "Product and Service Differentiation",
+      "goal": "Separate product features from service benefits.",
+      "summary": [
+        "The pocket addresses a travel problem and the adjustment addresses fit. Neither fabric superiority nor lifetime service is documented.",
+        "The time limit belongs in the explanation before purchase.",
+        "Both use the same fabric. This $220 jacket adds a zip pocket for your pass and one sleeve adjustment within 30 days. Would either help?"
+      ],
+      "cards": [
+        {
+          "say": "Feature — Observable product detail.\n\nBenefit — Useful outcome for the wearer.\n\nService — Support supplied by the shop.",
+          "src": {
+            "id": "lane",
+            "loc": "24-2 · Terms"
+          }
+        },
+        {
+          "say": "Kim compares a $170 jacket with a $220 one. Both have the same fabric. The $220 style has an inside zip pocket and includes one sleeve adjustment within 30 days. Kim often loses a boarding pass and finds standard sleeves too long.",
+          "src": {
+            "id": "lane",
+            "loc": "24-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Confirm the travel problem\n2. Show the pocket in use\n3. Explain the adjustment window",
+          "src": {
+            "id": "lane",
+            "loc": "24-2 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Product and Service Differentiation",
+          "q": "Match each term to its meaning.",
+          "explain": "Feature — Observable product detail.\n\nBenefit — Useful outcome for the wearer.\n\nService — Support supplied by the shop.",
+          "src": {
+            "id": "lane",
+            "loc": "24-2 · Terms"
+          },
+          "pairs": [
+            [
+              "Feature",
+              "Observable product detail"
+            ],
+            [
+              "Benefit",
+              "Useful outcome for the wearer"
+            ],
+            [
+              "Service",
+              "Support supplied by the shop"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Product and Service Differentiation",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Feature — Observable product detail.",
+          "src": {
+            "id": "lane",
+            "loc": "24-2 · Terms"
+          },
+          "text": "The pocket’s zip is a ___.",
+          "chips": [
+            "Feature",
+            "Benefit",
+            "Service"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Product and Service Differentiation",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Confirm the travel problem → Show the pocket in use → Explain the adjustment window",
+          "src": {
+            "id": "lane",
+            "loc": "24-2 · Action plan"
+          },
+          "lines": [
+            "Confirm the travel problem",
+            "Show the pocket in use",
+            "Explain the adjustment window"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Product and Service Differentiation",
+          "q": "What explains the extra value for Kim?",
+          "explain": "The pocket addresses a travel problem and the adjustment addresses fit. Neither fabric superiority nor lifetime service is documented.",
+          "src": {
+            "id": "lane",
+            "loc": "24-2 · Shift brief"
+          },
+          "options": [
+            "A more expensive fabric",
+            "A secure pocket and an included sleeve adjustment",
+            "Unlimited alterations for life"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "Product and Service Differentiation",
+          "q": "The adjustment must be requested within 30 days under this offer.",
+          "explain": "The time limit belongs in the explanation before purchase.",
+          "src": {
+            "id": "lane",
+            "loc": "24-2 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Product and Service Differentiation",
+          "q": "Explain the difference without pressure.",
+          "explain": "Both use the same fabric. This $220 jacket adds a zip pocket for your pass and one sleeve adjustment within 30 days. Would either help?",
+          "src": {
+            "id": "lane",
+            "loc": "24-2 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Shared fabric",
+            "Pocket",
+            "Terms"
+          ],
+          "model": "Both use the same fabric. This $220 jacket adds a zip pocket for your pass and one sleeve adjustment within 30 days. Would either help?"
+        }
+      ]
+    },
+    {
+      "id": "24-3",
+      "title": "Brand Positioning",
+      "goal": "Make a focused brand promise.",
+      "summary": [
+        "The first sign names a customer and a service the team can deliver. The other claims require evidence the shop lacks.",
+        "The calendar lets staff verify actual openings.",
+        "We serve travelers who need practical tailoring. Show the secure pockets and offer a fitting using the live calendar."
+      ],
+      "cards": [
+        {
+          "say": "Audience — People the offer aims to serve.\n\nPositioning — Place an offer aims to occupy in shoppers’ minds.\n\nProof — Specific support for a claim.",
+          "src": {
+            "id": "lane",
+            "loc": "24-3 · Terms"
+          }
+        },
+        {
+          "say": "Lina wants travelers to remember the Studio for practical tailoring. Staff can demonstrate pockets and offer booked fittings. The shop has no independent ranking or exclusive fabric rights. A sign has room for one short promise and one supporting detail.",
+          "src": {
+            "id": "lane",
+            "loc": "24-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Lina’s plan for this shift\n\n1. Name the traveler\n2. Describe the practical outcome\n3. Choose a verifiable detail",
+          "src": {
+            "id": "lane",
+            "loc": "24-3 · Action plan"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Brand Positioning",
+          "q": "Match each term to its meaning.",
+          "explain": "Audience — People the offer aims to serve.\n\nPositioning — Place an offer aims to occupy in shoppers’ minds.\n\nProof — Specific support for a claim.",
+          "src": {
+            "id": "lane",
+            "loc": "24-3 · Terms"
+          },
+          "pairs": [
+            [
+              "Audience",
+              "People the offer aims to serve"
+            ],
+            [
+              "Positioning",
+              "Place an offer aims to occupy in shoppers’ minds"
+            ],
+            [
+              "Proof",
+              "Specific support for a claim"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Brand Positioning",
+          "q": "Choose the term that fits the situation.",
+          "explain": "Audience — People the offer aims to serve.",
+          "src": {
+            "id": "lane",
+            "loc": "24-3 · Terms"
+          },
+          "text": "Frequent travelers are the intended ___.",
+          "chips": [
+            "Audience",
+            "Positioning",
+            "Proof"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "Brand Positioning",
+          "q": "Put Lina’s actions in the order shown in the plan.",
+          "explain": "Name the traveler → Describe the practical outcome → Choose a verifiable detail",
+          "src": {
+            "id": "lane",
+            "loc": "24-3 · Action plan"
+          },
+          "lines": [
+            "Name the traveler",
+            "Describe the practical outcome",
+            "Choose a verifiable detail"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Brand Positioning",
+          "q": "Which sign fits the brief?",
+          "explain": "The first sign names a customer and a service the team can deliver. The other claims require evidence the shop lacks.",
+          "src": {
+            "id": "lane",
+            "loc": "24-3 · Shift brief"
+          },
+          "options": [
+            "Tailoring for travelers. Book a fitting and test our travel pockets.",
+            "The world’s finest jacket.",
+            "Exclusive fabrics at the lowest prices anywhere."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "truefalse",
+          "concept": "Brand Positioning",
+          "q": "An appointment calendar can support a claim that fittings are available.",
+          "explain": "The calendar lets staff verify actual openings.",
+          "src": {
+            "id": "lane",
+            "loc": "24-3 · Shift brief"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "Brand Positioning",
+          "q": "Brief a new colleague on the Studio promise.",
+          "explain": "We serve travelers who need practical tailoring. Show the secure pockets and offer a fitting using the live calendar.",
+          "src": {
+            "id": "lane",
+            "loc": "24-3 · Shift brief"
+          },
+          "mode": "interview",
+          "keys": [
+            "Customer",
+            "Promise",
+            "Proof"
+          ],
+          "model": "We serve travelers who need practical tailoring. Show the secure pockets and offer a fitting using the live calendar."
+        }
+      ]
+    }
+  ]
+}

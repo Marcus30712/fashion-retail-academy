@@ -1,0 +1,429 @@
+{
+  "id": 1,
+  "title": "Introduction to Fashion Retail",
+  "lessons": [
+    {
+      "id": "1-1",
+      "title": "What Is Retail?",
+      "goal": "Tell a retail sale from a wholesale sale by asking who will use the product.",
+      "summary": [
+        "Retail connects businesses to final customers.",
+        "Wholesale often supplies resellers.",
+        "Ask about intended use before judging by quantity."
+      ],
+      "cards": [
+        {
+          "say": "Retail means selling goods or services directly to final customers for personal or household use. A retailer helps people find what they need and earns revenue, the money received from sales before costs.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.1 · note 1"
+          }
+        },
+        {
+          "say": "A final customer buys for personal use, including gifts. A reseller buys in order to sell again. A transfer moves stock between shops in the same business without a customer purchase.\n\nIf the shop pays $8 and sells a scarf for $20, revenue is $20. The $12 difference still has to cover other expenses.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.1 · Worked example"
+          }
+        },
+        {
+          "say": "Wholesale often means supplying goods to another business for resale. Resale means selling the goods again. A shop can buy scarves wholesale and then sell those same scarves at retail.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.1 · note 2"
+          }
+        },
+        {
+          "say": "Lina orders 24 scarves from a supplier for her shop to resell. A customer orders eight online as gifts. Another shop wants just two to resell. Which detail tells you how to classify each order?",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.1 · note 3"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Retail",
+          "q": "Which sale reaches a final customer?",
+          "options": [
+            "A scarf sold to someone to wear",
+            "A carton sent to a reseller",
+            "A delivery between branches"
+          ],
+          "answer": 0,
+          "explain": "The wearer buys for personal use. A reseller sells again, and a transfer between branches is not a customer sale.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.1 · note 1"
+          }
+        },
+        {
+          "type": "choice",
+          "concept": "Revenue",
+          "q": "A customer pays $20 for a scarf that cost the shop $8. What is sales revenue before costs?",
+          "options": [
+            "$8",
+            "$12",
+            "$20"
+          ],
+          "answer": 2,
+          "explain": "The customer paid $20. The $8 is the cost and $12 is the difference before other expenses.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.1 · note 1"
+          }
+        },
+        {
+          "type": "choice",
+          "concept": "Resale",
+          "q": "Which question helps classify a large order?",
+          "options": [
+            "What color is it?",
+            "Will you use these or resell them?",
+            "How heavy is the box?"
+          ],
+          "answer": 1,
+          "explain": "Intended use distinguishes these orders. Color and shipping weight tell you nothing about resale.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.1 · note 2"
+          }
+        },
+        {
+          "type": "choice",
+          "concept": "Channel",
+          "q": "How should Lina classify the eight gifts ordered online?",
+          "options": [
+            "Retail",
+            "Wholesale",
+            "A stock transfer"
+          ],
+          "answer": 0,
+          "explain": "The shopper is giving gifts. Neither buying online nor ordering eight makes the shopper a reseller or a branch.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.1 · note 3"
+          }
+        },
+        {
+          "type": "choice",
+          "concept": "Decision",
+          "q": "Another shop asks for two scarves to resell. Which route fits?",
+          "options": [
+            "Gift wrapping only",
+            "Treat it as personal because it is small",
+            "Refer it to wholesale sales"
+          ],
+          "answer": 2,
+          "explain": "Resale makes wholesale relevant even for two items. Gift wrapping and order size do not establish personal use.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.1 · note 3"
+          }
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain how the same scarf can be part of two different sales.",
+          "model": "The supplier sells to our shop for resale. That is wholesale. We then sell the scarf to a customer to wear. That is retail.",
+          "keys": [
+            "Supplier",
+            "Resale",
+            "Final customer"
+          ],
+          "explain": "Name the buyer and purpose at each step.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.1 · note 3"
+          }
+        }
+      ],
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "1-2",
+      "title": "What Is Fashion Retail?",
+      "goal": "Classify fashion products and compare three ways to serve a shopper.",
+      "summary": [
+        "Fashion retail includes clothing, footwear and accessories.",
+        "A product range should fit the customer and budget.",
+        "Market segments are guides, not guarantees."
+      ],
+      "cards": [
+        {
+          "say": "Fashion retail brings clothing, footwear and accessories to final customers. A shirt is clothing, boots are footwear and a belt is an accessory. Fit, style and season can affect which items shoppers want.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.2 · note 1"
+          }
+        },
+        {
+          "say": "Stock is the collection of items a shop holds for sale. A range is the selection it offers. A budget is the amount a shopper can spend. A fitting lets the shopper check size and comfort before deciding.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.2 · Worked example"
+          }
+        },
+        {
+          "say": "A store chooses a range of products, buys stock and sells it to customers. A market segment is a group of buyers with similar needs. In this example, affordable shops emphasize access, premium shops emphasize distinctive value and luxury shops emphasize exclusivity. Real stores can overlap. A distinctive weave is a recognizable pattern made by crossing threads. It can give shoppers a reason to prefer a fabric.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.2 · note 2"
+          }
+        },
+        {
+          "say": "A shopper needs shoes for a long shift and can spend up to $70. Lina has $55 everyday flats and an $85 pair with extra cushioning. The shopper also asks what makes a nearby luxury salon different. It offers private appointments and limited designs.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.2 · note 3"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Categories",
+          "q": "Which set lists clothing, footwear and an accessory in that order?",
+          "options": [
+            "Belt, boots, shirt",
+            "Shirt, boots, belt",
+            "Boots, shirt, belt"
+          ],
+          "answer": 1,
+          "explain": "A shirt is worn as clothing. Boots go on the feet. A belt accessorizes the outfit. The other lists swap categories.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.2 · note 1"
+          }
+        },
+        {
+          "type": "choice",
+          "concept": "Product range",
+          "q": "What is the reason to choose a range before buying stock?",
+          "options": [
+            "Match products to likely customers",
+            "Guarantee every size sells",
+            "Avoid checking demand"
+          ],
+          "answer": 0,
+          "explain": "Planning connects buying to demand. It cannot guarantee sales or replace demand checks.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.2 · note 2"
+          }
+        },
+        {
+          "type": "choice",
+          "concept": "Positioning",
+          "q": "A shop highlights a distinctive weave and offers fitting advice. Which emphasis best fits our premium example?",
+          "options": [
+            "Lowest possible price",
+            "Invitation-only access",
+            "Distinctive value and service"
+          ],
+          "answer": 2,
+          "explain": "The weave and advice show differentiated value. The example promises neither a low price nor exclusive access.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.2 · note 2"
+          }
+        },
+        {
+          "type": "choice",
+          "concept": "Budget",
+          "q": "What should Lina do first?",
+          "options": [
+            "Offer the $85 pair only",
+            "Check the fit of the $55 flats",
+            "Promise the flats will never hurt"
+          ],
+          "answer": 1,
+          "explain": "The flats fit the budget. A fitting checks comfort. The other pair exceeds the limit and comfort cannot be guaranteed.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.2 · note 3"
+          }
+        },
+        {
+          "type": "choice",
+          "concept": "Luxury",
+          "q": "What supports the salon’s exclusive positioning?",
+          "options": [
+            "A high price by itself",
+            "Selling shoes",
+            "Private appointments and limited designs"
+          ],
+          "answer": 2,
+          "explain": "Limited access and personal attention support this example. A price or a product category alone cannot establish the segment.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.2 · note 3"
+          }
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain your recommendation to the shopper without making a promise about comfort.",
+          "model": "These flats are $55, within your $70 limit. Would you like to walk in them first? We can check whether the fit works for a long shift.",
+          "keys": [
+            "Budget",
+            "Fit",
+            "Next step"
+          ],
+          "explain": "A useful suggestion respects the limit and invites the shopper to test the fit.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.2 · note 3"
+          }
+        }
+      ],
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "1-3",
+      "title": "How the Fashion Industry Works",
+      "goal": "Trace a T-shirt from an idea to a shopper.",
+      "summary": [
+        "Start with a sample so a fit problem can be corrected before production.",
+        "Selling to final customers is what matters, even if one business also designs the product.",
+        "The designer plans the shirt, the factory makes it and the retailer helps someone buy it."
+      ],
+      "cards": [
+        {
+          "say": "Designer — Plans the shape and details.\n\nManufacturer — Makes the garment.\n\nRetailer — Sells to the final customer.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.3 · Vocabulary"
+          }
+        },
+        {
+          "say": "A sample is a trial garment. A designer can adjust a tight sleeve before the factory makes hundreds of copies.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.3 · Worked example"
+          }
+        },
+        {
+          "say": "Lina follows a blue T-shirt. A designer sketches a relaxed fit. A factory cuts and sews fabric. A shop helps a customer choose a size. One business can perform several of these roles.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.3 · Training case"
+          }
+        },
+        {
+          "say": "Lina’s steps for this case\n\n1. Draw the relaxed fit\n2. Sew the approved design\n3. Offer the finished shirt",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.3 · Walkthrough"
+          }
+        }
+      ],
+      "items": [
+        {
+          "type": "match",
+          "concept": "Designer",
+          "q": "Match the terms to their meanings.",
+          "explain": "Designer — Plans the shape and details.\n\nManufacturer — Makes the garment.\n\nRetailer — Sells to the final customer.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.3 · Vocabulary"
+          },
+          "pairs": [
+            [
+              "Designer",
+              "Plans the shape and details"
+            ],
+            [
+              "Manufacturer",
+              "Makes the garment"
+            ],
+            [
+              "Retailer",
+              "Sells to the final customer"
+            ]
+          ]
+        },
+        {
+          "type": "blank",
+          "concept": "Designer",
+          "q": "Apply the term to this situation.",
+          "explain": "A designer specifies the shape. The manufacturer makes the sample and the retailer sells the finished garment.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.3 · Worked example"
+          },
+          "text": "The person who decides how wide the sleeve should be is the ___.",
+          "chips": [
+            "Designer",
+            "Manufacturer",
+            "Retailer"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "concept": "How the Fashion Industry Works",
+          "q": "Rebuild Lina’s sequence for this case.",
+          "explain": "Draw the relaxed fit → Sew the approved design → Offer the finished shirt",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.3 · Walkthrough"
+          },
+          "lines": [
+            "Draw the relaxed fit",
+            "Sew the approved design",
+            "Offer the finished shirt"
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "How the Fashion Industry Works",
+          "q": "A sleeve is too tight on the first sample. Who can change the planned shape?",
+          "explain": "A sample is a trial garment. Changing its shape is a design decision, while delivery and checkout handle finished goods.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.3 · Training case"
+          },
+          "options": [
+            "The delivery driver",
+            "The designer",
+            "The checkout team"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "truefalse",
+          "concept": "How the Fashion Industry Works",
+          "q": "A shop that designs its own shirts can still be a retailer.",
+          "explain": "Selling to final customers is what matters, even if one business also designs the product.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.3 · Training case"
+          },
+          "answer": true
+        },
+        {
+          "type": "speak",
+          "concept": "How the Fashion Industry Works",
+          "q": "Explain the three roles to a new teammate.",
+          "explain": "The designer plans the shirt, the factory makes it and the retailer helps someone buy it.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 1.3 · Training case"
+          },
+          "mode": "interview",
+          "model": "The designer plans the shirt, the factory makes it and the retailer helps someone buy it.",
+          "keys": [
+            "Design",
+            "Production",
+            "Retail"
+          ]
+        }
+      ],
+      "updated": "2026-12-31"
+    }
+  ]
+}
