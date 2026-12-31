@@ -1,3 +1,4 @@
+import { mathPanel } from "./math.js";
 import { el, mount, dialog } from "./dom.js";
 import { tabBar } from "./nav.js";
 import { challenge } from "./shift.js";
@@ -33,6 +34,7 @@ export function render(root, app) {
   }
   mount(root, el("div", { class: "screen with-tabs" },
     el("main", null, el("h1", null, t`심화학습`),
+      mathPanel(app),
       el("button", { class: "btn ghost wide", onclick: () => app.show("academy", { back: "advanced", glossary: true }) }, ko ? "용어 사전" : "Glossary"),
       el("section", { class: "panel study" },
         el("h2", null, ko ? "특별 학습" : "Special insights"),

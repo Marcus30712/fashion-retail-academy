@@ -865,3 +865,29 @@ def test_retail_review_case_context(open_page):
         page.locator("#flip").click()
         page.locator('[data-rate="full"]').click()
         expect(page.locator(".done-screen")).to_be_visible()
+
+
+def test_free_retail_math(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.locator("#welcome-start").click()
+        page.locator('[data-go="advanced"]').click()
+        page.locator(".math-cover .primary").click()
+        field = page.locator("#math-answer")
+        for value in ["", "20"]:
+            field.fill(value)
+            field.press("Enter")
+            assert not save_of(page).get("mathSolved")
+        page.locator(".math-feedback summary").click()
+        expect(page.locator(".math-feedback")).to_contain_text("30 ÷ 120")
+        field.fill("25")
+        field.press("Enter")
+        page.locator(".math-feedback button").click()
+        field.fill("1,5")
+        field.press("Enter")
+        expect(page.locator(".math-ok")).to_be_visible()
+        page.reload()
+        page.locator("#welcome-start").click()
+        page.locator('[data-go="advanced"]').click()
+        expect(page.locator(".math-cover")).to_contain_text("2 / 15 solved")
+        assert save_of(page)["xp"] == 0
