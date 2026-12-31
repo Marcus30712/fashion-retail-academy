@@ -1,3 +1,4 @@
+import { reviewCard } from "./mistakes.js";
 import { dailyTip } from "./welcome.js";
 import { tools } from "./academy.js";
 import { challenge } from "./shift.js";
@@ -161,6 +162,7 @@ export function render(root, app) {
       !app.retail && el("h1", { class: "sr" }, t`학습 길`),
       nowPanel(app, pack, curId),
       reviewPanel(app, pack),
+      app.retail ? reviewCard(app) : null,
       questPanel(app),
       app.retail ? recommendations(app, pack) : null,
       app.retail ? el("h2", { class: "path-heading" }, t`학습 로드맵`) : null,

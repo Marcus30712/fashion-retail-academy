@@ -1,3 +1,4 @@
+import { recordMiss } from "../lesson/mistakes.js";
 import { hasLina, tracks } from "../pack/tracks.js";
 import { lina } from "./lina.js";
 // 레슨 화면: 설명 카드(출처 줄) → 문제(종류별) → 해설·「근거 보기」 → 틀린 문제 다시 → 말해 보기 → 끝.
@@ -125,6 +126,7 @@ function run(root, app, pack, lesson) {
       view.node), notesButton(pack, lesson));
     check = footButton(t`확인`, "primary", () => {
       const ok = judge(it, view.response());
+      if (!ok && app.retail && !cur.retry) app.commit(recordMiss(app.save, pack.id, lesson.id, cur.index, it, app.today()));
       view.lock();
       const { combo } = touchResult(S, cur, ok, false);
       app.sound.play(ok ? (combo ? "combo" : "correct") : "wrong");
