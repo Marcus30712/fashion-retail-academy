@@ -362,3 +362,18 @@ def test_standalone_lesson_without_server(tmp_path):
         page.locator("#now-start").click(timeout=5000)
         page.wait_for_selector(".card-view", timeout=5000)
         browser.close()
+
+
+def test_home_screen_portrait(tmp_path):
+    out = built(tmp_path / "portrait", config=os.path.join(ROOT, "app.config.json"))
+    html = html_of(out)
+    assert 'rel="apple-touch-icon" sizes="180x180" href="icons/lina-180.png"' in html
+    assert 'href="icons/lina-192.png"' in html
+    manifest = json.loads((out / "manifest.webmanifest").read_text())
+    assert {i["src"] for i in manifest["icons"]} == {"icons/lina-192.png", "icons/lina-512.png"}
+    for size in (180, 192, 512):
+        path = f"icons/lina-{size}.png"
+        assert path in (out / "sw.js").read_text()
+        with Image.open(out / path) as image:
+            assert image.size == (size, size)
+            assert image.mode == "RGB"

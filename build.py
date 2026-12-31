@@ -273,7 +273,6 @@ def clean(out):
 
 def build(out, packs_dir, config_path, standalone=False):
     need_node()
-    icon.find_font()  # Resolve the brand mark font before writing output.
     config_raw = read_json(config_path, "설정 파일")
     if not isinstance(config_raw, dict):
         fail("설정 파일 최상위가 객체가 아니에요: " + config_path)
@@ -289,8 +288,15 @@ def build(out, packs_dir, config_path, standalone=False):
     cfg, index = made["config"], made["index"]
     if [p["id"] for p in index] != slugs:
         fail("레슨 목록에서 빠진 회사가 있어요(pack.json의 id·name을 확인해 주세요)")
+    portrait = config_raw.get("linaIcon") is True
+    if not portrait:
+        icon.find_font()
     b = bundle()
     html = make_html(config_raw, cfg, version, index, files, en, b)
+
+    if portrait and not standalone:
+        links = HEAD_LINKS.replace("icon-192.png", "lina-192.png").replace("apple-touch-icon.png", "lina-180.png")
+        html = html.replace(HEAD_LINKS, links, 1)
 
     if standalone:
         # Local files cannot reliably fetch sibling JSON files in browsers.
@@ -314,7 +320,17 @@ def build(out, packs_dir, config_path, standalone=False):
         with open(os.path.join(out, name), "wb") as f:
             f.write(body)
 
-    icons = icon.render(out, cfg["iconText"], cfg["color"])
+    if portrait:
+        os.makedirs(os.path.join(out, "icons"), exist_ok=True)
+        icon_files = [f"icons/lina-{size}.png" for size in (180, 192, 512)]
+        for rel in icon_files:
+            shutil.copyfile(os.path.join(SRC, rel), os.path.join(out, rel))
+        icons = [{"src": f"icons/lina-{size}.png", "sizes": f"{size}x{size}", "type": "image/png"}
+                 for size in (192, 512)]
+        icons.append({**icons[-1], "purpose": "maskable"})
+    else:
+        icons = icon.render(out, cfg["iconText"], cfg["color"])
+        icon_files = icon.files()
     manifest = read_json(os.path.join(ROOT, "manifest.webmanifest"), "manifest.webmanifest")
     manifest.update({"name": cfg["name"], "short_name": cfg["shortName"], "description": cfg["tagline"],
                      "lang": cfg["lang"], "theme_color": cfg["color"], "icons": icons})
@@ -322,7 +338,6 @@ def build(out, packs_dir, config_path, standalone=False):
     with open(os.path.join(out, "manifest.webmanifest"), "wb") as f:
         f.write(man_body)
 
-    icon_files = icon.files()
     app_files = ["./", "index.html", "manifest.webmanifest"] + icon_files
     chapter_list = sorted(bodies)
     h = hashlib.sha256(data)
