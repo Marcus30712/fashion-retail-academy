@@ -11,6 +11,11 @@ import { t, lang } from "../core/i18n.js";
 export function render(root, app) {
   const ko = lang() === "ko";
   const { balance, owned } = wallet(app.save);
+  const groups = [
+    [ko ? "매장 응대" : "On the floor", ["fit", "care", "gift", "handoff", "queue"]],
+    [ko ? "상품과 매출" : "Product & sales", ["stock", "margin", "returns", "size-mix", "display-test"]],
+    [ko ? "관리자 실습" : "Manager practice", ["freight", "capacity", "pilot", "allocation", "pop-up"]]
+  ];
   function activity([id, cost, title, prompt, explanation]) {
     const open = owned.has(id);
     const label = ko ? (open ? "다시 보기" : balance < cost ? (cost - balance) + " XP 부족" : cost + " XP로 열기") :
@@ -42,11 +47,14 @@ export function render(root, app) {
       decisionPanel(app),
       weekPanel(app),
       el("button", { class: "btn ghost wide", onclick: () => app.show("academy", { back: "advanced", glossary: true }) }, ko ? "용어 사전" : "Glossary"),
-      el("section", { class: "panel study" },
+      el("section", { class: "panel study insights-panel" },
         el("h2", null, ko ? "특별 학습" : "Special insights"),
         el("strong", null, t`사용 가능 ${balance} XP`),
         el("p", { class: "muted" }, ko ? "XP는 처음 열 때만 사용해요. 다시 볼 때는 무료이며 레벨은 그대로 유지돼요." : "Optional practice. Spend XP once and revisit anytime. Your level stays the same."),
-        cases.map(activity)),
+        el("small", null, owned.size + " / " + cases.length + (ko ? "개 열림" : " unlocked")),
+        groups.map(([label, ids]) => el("section", { class: "study" },
+          el("h3", null, label), ids.map(id => activity(cases.find(c => c[0] === id)))))),
+
       el("h2", null, ko ? "매장 운영 시뮬레이션 · 무료" : "Store simulation · Free"), challenge(app)),
     tabBar("advanced", id => app.show(id))));
 }
