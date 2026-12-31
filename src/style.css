@@ -499,11 +499,11 @@ button, a { touch-action: manipulation; }
 .path-heading { margin: 8px 0 0; }
 @media (max-width: 374px) { .home-screen .lv-name { display: none; } }
 
-:is(.math-cover,.case-cover) .lina, .math-screen .lina { float: right; width: 68px; margin-left: 10px; }
-:is(.math-cover,.case-cover) h2, .math-screen h1 { font: bold 1.65rem/1.15 Georgia,serif; margin: 5px 0; }
-:is(.math-cover,.case-cover) small, .math-screen small { font-weight: 700; color: var(--accent-ink); }
-:is(.math-cover,.case-cover) summary, .math-screen summary { cursor: pointer; padding: 12px 0; color: var(--accent-ink); font-weight: bold; }
-:is(.math-cover,.case-cover) details button { justify-content: flex-start; margin: 5px 0; text-align: left; }
+:is(.math-cover,.case-cover,.decision-cover) .lina, .math-screen .lina { float: right; width: 68px; margin-left: 10px; }
+:is(.math-cover,.case-cover,.decision-cover) h2, .math-screen h1 { font: bold 1.65rem/1.15 Georgia,serif; margin: 5px 0; }
+:is(.math-cover,.case-cover,.decision-cover) small, .math-screen small { font-weight: 700; color: var(--accent-ink); }
+:is(.math-cover,.case-cover,.decision-cover) summary, .math-screen summary { cursor: pointer; padding: 12px 0; color: var(--accent-ink); font-weight: bold; }
+:is(.math-cover,.case-cover,.decision-cover) details button { justify-content: flex-start; margin: 5px 0; text-align: left; }
 .math-screen { padding-bottom: calc(32px + var(--sab)); }
 .math-screen p { margin: 0; line-height: 1.55; }
 .math-screen input { min-width: 0; width: 100%; border-radius: 12px; border: 2px solid var(--accent-ink); padding: 12px; font-size: 1.2rem; color: var(--ink); background: var(--paper); }
@@ -517,3 +517,9 @@ button, a { touch-action: manipulation; }
 .case-options .chosen:disabled { opacity: 1; border-color: var(--accent-ink); }
 .case-response { background: var(--accent-soft); border-radius: 18px; padding: 16px; }
 .case-response h2, .case-response details p { margin-bottom: 10px; }
+
+.decision-stats { display:grid; grid-template-columns:repeat(6,1fr); gap:6px; }
+.decision-stats div { grid-column:span 2; background:var(--accent-soft); border-radius:12px; text-align:center; padding:6px 0; }
+.decision-stats div:nth-child(n+4) { grid-column:span 3; }
+.decision-stats b { display:block; font-size:1.15rem; }
+.decision-goals { border-left:3px solid var(--sun-deep); padding-left:10px; font-size:.94rem; }

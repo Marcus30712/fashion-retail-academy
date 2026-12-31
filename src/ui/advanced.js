@@ -1,3 +1,4 @@
+import { decisionPanel } from "./decisions.js";
 import { studyPanel } from "./studies.js";
 import { mathPanel } from "./math.js";
 import { el, mount, dialog } from "./dom.js";
@@ -37,6 +38,7 @@ export function render(root, app) {
     el("main", null, el("h1", null, t`심화학습`),
       mathPanel(app),
       studyPanel(app),
+      decisionPanel(app),
       el("button", { class: "btn ghost wide", onclick: () => app.show("academy", { back: "advanced", glossary: true }) }, ko ? "용어 사전" : "Glossary"),
       el("section", { class: "panel study" },
         el("h2", null, ko ? "특별 학습" : "Special insights"),

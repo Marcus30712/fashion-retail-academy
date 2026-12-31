@@ -911,3 +911,24 @@ def test_free_case_studies(open_page):
         page.locator(".case-cover .primary").click()
         expect(page.locator("h1")).to_have_text("The missing medium")
         assert save_of(page)["xp"] == 0
+
+
+def test_decision_making(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        for step in range(2):
+            page.locator("#welcome-start").click()
+            page.locator('[data-go="advanced"]').click()
+            page.locator(".decision-cover .primary").click()
+            if not step:
+                page.get_by_text("Bring in relief for $20", exact=True).click()
+                page.reload()
+        page.get_by_text("Guide shoppers through the size rail").click()
+        expect(page.locator(".decision-screen")).to_contain_text("All targets met")
+        page.get_by_text("Replay this shift").click()
+        page.get_by_text("Use the regular cashier alone").click()
+        assert save_of(page)["decisionRuns"]["rush"] == [0, 0]
+        page.get_by_text("Keep a single till through the rush").click()
+        expect(page.locator(".decision-screen")).to_contain_text("What to improve")
+        assert save_of(page)["decisionRuns"]["rush"] == [1, 1]
+        assert save_of(page)["xp"] == 0
