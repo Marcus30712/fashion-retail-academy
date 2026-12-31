@@ -1,7 +1,7 @@
 import { tools } from "./academy.js";
 import { challenge } from "./shift.js";
 import { hasLina, moduleOffset } from "../pack/tracks.js";
-import { honors, lina } from "./lina.js";
+import { lina } from "./lina.js";
 // 홈(학습 길): 상태 줄, 지금 할 레슨, 오늘 복습, 오늘의 퀘스트, 장·레슨 목록(잠금·새 내용 점), 배지
 import { el, mount, icon, bar, dialog, toast } from "./dom.js";
 import { statusBar, tabBar } from "./nav.js";
@@ -32,7 +32,6 @@ function nowPanel(app, pack, curId) {
   if (!curId) {
     const all = pack.chapters.every((c) => c.lessons.every((l) => prog.completed_lessons.includes(l.id)));
     return el("section", { class: "panel now-panel" }, head,
-      honors(app),
       all && hasLina(pack.id) ? lina("joy", app.save) : null,
       el("p", null, all ? t`모든 레슨을 끝냈어요. 복습하거나 레슨을 다시 풀어 봐요.` : t`열린 레슨이 없어요.`));
   }
@@ -126,7 +125,7 @@ function chapterList(app, pack, curId) {
   });
 }
 
-function badgePanel(app) {
+export function badgePanel(app) {
   const have = new Set(app.save.badges);
   return el("section", { class: "panel badges" },
     el("h2", null, t`배지 ${have.size}/${BADGES.length}`),
@@ -150,7 +149,6 @@ export function render(root, app) {
       app.index.some(p => p.id === "foundations") ? el("button", { type: "button", class: "btn ghost wide", onclick: () => app.show("chooser") }, t`과정 목록`) : null,
       reviewPanel(app, pack),
       chapterList(app, pack, curId),
-      questPanel(app),
-      badgePanel(app)),
+      questPanel(app)),
     tabBar("home", (id) => app.show(id))));
 }

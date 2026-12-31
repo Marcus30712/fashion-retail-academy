@@ -1,6 +1,5 @@
 import { hasLina } from "../pack/tracks.js";
-import { wardrobe } from "../reward/wardrobe.js";
-import { honors, lina } from "./lina.js";
+import { lina } from "./lina.js";
 // 레슨·복습 끝: 얻은 XP, 연속 기록, 첫 시도 정답률, 레벨업, 끝낸 퀘스트·상자, 새 배지, 오늘 배운 것
 import { el, mount, icon } from "./dom.js";
 import { levelName } from "./nav.js";
@@ -35,13 +34,9 @@ export function render(root, app, params = {}) {
         hasLina(app.pack().id) ? lina("joy", app.save) : el("span", { class: "done-mark", "aria-hidden": "true" }, icon("check")),
         el("h1", null, review ? t`복습 완료!` : t`${lesson.id} 레슨 완료!`),
         review ? null : el("p", { class: "muted center" }, lesson.title)),
-      honors(app),
       g.level ? el("p", { class: "perk level" }, icon("star"), el("span", null, t`레벨 ${g.level.to} 달성: ${levelName(g.level.to)}`)) : null,
       g.milestone ? el("p", { class: "perk" }, icon("flame"), el("span", null, t`연속 ${g.milestone}일 달성!`)) : null,
       el("ul", { class: "tiles", "aria-label": t`받은 보상` }, tiles),
-      hasLina(app.pack().id) ? el("button", {
-        type: "button", class: "reward-closet", onclick: () => app.show("wardrobe"),
-      }, icon("hanger"), t`의상실`, el("span", null, t`사용 가능 ${wardrobe(app.save).balance} XP`), "→") : null,
       !review && params.perfect ? el("p", { class: "perk" }, icon("star"), el("span", null, t`실수 없이 끝냈어요`)) : null,
       lesson && lesson.summary && lesson.summary.length
         ? el("section", { class: "panel summary" }, el("h2", null, t`오늘 배운 것`), el("ol", null, lesson.summary.map((s) => el("li", null, s))))

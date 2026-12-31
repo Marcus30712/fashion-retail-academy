@@ -28,7 +28,7 @@ export function statusBar(save, today) {
 }
 
 export function tabBar(active, go) {
-  const tabs = [["home", t`학습`, "book"], ["wardrobe", t`의상실`, "hanger"], ["settings", t`설정`, "gear"]];
+  const tabs = [["home", t`학습`, "book"], ["advanced", t`심화학습`, "star"], ["badges", t`배지`, "badge"], ["settings", t`설정`, "gear"]];
   return el("nav", { class: "tabbar", "aria-label": t`화면 이동` }, tabs.map(([id, label, ic]) => el("button", {
     type: "button", class: `tab${id === active ? " on" : ""}`, data: { go: id }, "aria-current": id === active ? "page" : null,
     onclick: () => { if (id !== active) go(id); },

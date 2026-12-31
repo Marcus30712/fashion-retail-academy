@@ -49,11 +49,6 @@ export function render(root, app, params = {}) {
 function run(root, app, pack, lesson) {
   const S = newSession(lesson);
   const character = (pose) => hasLina(pack.id) ? lina(pose, app.save) : null;
-  const briefing = pack.id === "simulation" ? { "44-1": "busy", "45-1": "wave", "46-1": "tag", "47-1": "think", "48-3": "present" } : pack.id === "strategy" ? { "36-1": "wave", "37-1": "think", "38-2": "tag", "39-1": "busy", "40-2": "present", "41-3": "think", "42-1": "measure", "43-3": "present" } : pack.id === "luxury" ? { "30-1": "wave", "30-3": "present", "31-1": "think", "32-1": "measure", "33-1": "tag", "33-3": "present", "34-1": "busy", "35-3": "think" } : pack.id === "premium" ? { "24-1": "wave", "25-1": "tag", "25-3": "present", "26-1": "think", "27-2": "measure", "28-3": "busy", "29-3": "present" } : pack.id === "management" ? { "16-1": "wave", "18-1": "busy", "19-1": "present", "20-1": "think", "22-1": "tag", "23-3": "present" } : pack.id === "affordable" ? {
-    "8-1": "wave", "8-2": "busy", "8-3": "tag", "9-1": "present", "10-1": "tag", "10-2": "busy",
-    "11-1": "present", "11-2": "measure", "11-3": "busy", "13-1": "wave", "13-2": "think",
-    "13-3": "tag", "14-1": "present", "14-2": "tag", "15-1": "tag", "15-3": "busy",
-  } : pack.id === "foundations" ? { "1-1": "notes", "1-2": "present", "1-3": "present", "2-1": "busy", "3-2": "tag", "4-2": "present", "5-2": "tag", "6-3": "busy", "7-1": "tag" } : { "1-1": "present", "2-1": "measure", "3-1": "notes", "4-1": "busy", "5-1": "tag", "5-2": "tag" };
   const seed = newSeed();
   const progress = el("div", { class: "lesson-progress" });
   const body = el("main", { class: "lesson-body" });
@@ -96,8 +91,7 @@ function run(root, app, pack, lesson) {
   function showCard(cur) {
     const first = cur.index === 0;
     const classicPose = ["2-1", "4-1"].includes(lesson.id) ? "tag" : "notes";
-    const pose = app.save.wardrobe?.outfit && app.save.wardrobe.outfit !== "classic"
-      ? briefing[lesson.id] || "notes" : classicPose;
+    const pose = classicPose;
     mount(body, el("article", { class: "card-view" },
       first && lesson.goal ? el("p", { class: "goal-line" }, icon("book"), el("span", null, t`목표: ${lesson.goal}`)) : null,
       first ? character(pose) : null,

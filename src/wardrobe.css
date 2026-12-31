@@ -1,0 +1,62 @@
+/* Lina's wardrobe */
+.lina { position: relative; }
+.lina.dressed { background-image: none; }
+.skin-outfit, .skin-accessory { display: block; position: absolute; }
+.skin-outfit { inset: 0; background: url("./poses.webp") no-repeat; background-size: 1000% 1000%; }
+.skin-accessory { left: 1%; top: 55%; width: 37%; aspect-ratio: 1; background: url("./accessories.webp") no-repeat; background-size: 300% 200%; }
+.lina:not(.dressed) .skin-accessory { left: 54%; top: 47%; }
+.closet-top { display: flex; justify-content: space-between; gap: 6px; align-items: center; flex-wrap: wrap; }
+.closet-top h1 { margin: 0; font: bold 1.65rem Georgia, serif; }
+#balance { color: var(--accent-ink); font-size: .9rem; }
+.fitting { background: #173e35; color: white; padding: 12px 16px; border-radius: 20px; display: grid; grid-template-columns: 42% 1fr; align-items: center; gap: 8px; }
+.fitting .lina { width: 100%; max-width: 154px; margin: auto; }
+.fitting small { color: #efd499; font-weight: 700; }
+.fitting h2 { font: bold 1.4rem/1.1 Georgia, serif; margin: 4px 0; }
+.fitting p { font-size: .85rem; color: #e6ede9; }
+.fitting #wear { padding: 8px 5px; color: #173e35; background: #f9edd5; box-shadow: none; font-size: .92rem; }
+.fitting #wear:disabled { opacity: 1; color: #f9edd5; background: #34594e; }
+.closet-tip { font-size: .85rem; line-height: 1.45; color: var(--ink-2); margin: 0; }
+.closet-switch { display: flex; padding: 3px; background: var(--line); border-radius: 14px; }
+.closet-switch button { flex: 1; padding: 6px; font-size: .95rem; min-height: 44px; border-radius: 11px; }
+.closet-switch [aria-pressed=true] { background: var(--card); color: var(--accent-ink); font-weight: 700; }
+.closet-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 8px; }
+.closet-item { padding: 8px 4px; background: var(--card); border-radius: 14px; border: 2px solid var(--line); display: flex; flex-direction: column; align-items: center; gap: 5px; }
+.closet-item[aria-pressed=true] { border-color: var(--accent-ink); background: var(--accent-soft); }
+.closet-item b { font-size: .83rem; line-height: 1.25; }
+.closet-item small { color: var(--accent-ink); font-weight: 700; margin-top: auto; }
+.closet-item .lina, .prop-thumb, .no-prop { width: min(92%, 82px); aspect-ratio: 4/5; }
+.prop-thumb, .no-prop { display: grid; place-items: center; font-size: 2rem; }
+.prop-thumb .lina { background: none; width: 100%; }
+.prop-thumb .skin-accessory { inset: 10% 0 auto !important; width: 100%; }
+@media (min-height: 650px) {
+  .fitting { position: sticky; top: var(--sat); z-index: 2; }
+  .closet-item { scroll-margin-top: 245px; }
+}
+@media (max-width: 350px) {
+  .closet-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+
+.reward-closet {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 14px;
+  min-height: 48px;
+  border-radius: 14px;
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  width: 100%;
+  font-weight: 700;
+}
+.reward-closet span { margin-left: auto; }
+.dressed .skin-accessory { top: auto; bottom: 1%; left: 0; width: 29%; filter: drop-shadow(0 0 1px white); }
+.pose-preview { background: transparent; color: inherit; border: none; padding: 0; }
+.pose-preview small { text-decoration: underline; text-underline-offset: 3px; }
+.collection { display: grid; gap: 6px; font-size: .9rem; }
+.collection-bar { height: 6px; }
+.collection button { color: var(--accent-ink); background: none; border: 0; padding: 6px 0; text-align: left; }
+.honors { display: flex; align-items: center; justify-content: center; gap: 12px; background: #fff1cf; color: #53370e; width: 100%; border: 1px solid #dbaa57; padding: 12px; border-radius: 16px; margin: 14px auto; text-align: left; }
+.honors small { display: block; margin-top: 3px; }
+.medal { background: #81501b; color: #ffe2a3; border: 3px double; border-radius: 50%; padding: 4px 8px; font-size: 1.3rem; }
+[data-outfit="honors"] .skin-outfit { filter: sepia(.85) saturate(1.9) drop-shadow(0 0 3px #efbb51); }
+[data-outfit="honors"]::after { content: "✦"; position: absolute; top: 2%; right: 2%; color: #ffcd52; text-shadow: 0 1px 2px #774306; font-size: 1.25em; }

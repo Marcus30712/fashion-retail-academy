@@ -1,5 +1,5 @@
 import { el, mount } from "./dom.js";
-import { look } from "./lina.js";
+import { lina } from "./lina.js";
 import { lang } from "../core/i18n.js";
 
 const tips = [
@@ -29,7 +29,7 @@ export function render(root, app) {
   const ko = lang() === "ko";
   const tip = pickTip(app.cfg.id + ".lastTip");
   mount(root, el("main", { class: "welcome" },
-    look("classic", "none"),
+    lina("wave"),
     el("h1", null, app.cfg.shortName),
     el("section", { class: "welcome-tip" },
       el("strong", null, ko ? "리나의 패션 리테일 팁" : "Lina’s retail tip"),

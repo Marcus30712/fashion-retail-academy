@@ -1,5 +1,8 @@
 {
  "ui": {
+  "심화학습": "Advanced",
+  "배지": "Badges",
+  "과정별로 진도를 저장하고 XP는 공유해요.": "Progress is saved per course. XP is shared across courses.",
   "업데이트 완료": "Update complete",
   "새 버전이 적용되었습니다. 설정에서 오프라인 준비 상태를 확인하세요.": "You’re using the new version. Check offline readiness in Settings.",
   "새 버전이 준비됐어요": "Update available",

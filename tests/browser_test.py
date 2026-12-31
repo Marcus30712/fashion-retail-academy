@@ -544,46 +544,38 @@ def test_store_floor_course(open_page):
         expect(page.locator(".now-panel .lina-joy")).to_be_visible()
 
 
-def test_wardrobe_rewards(open_page):
+def test_learning_rewards(open_page):
     with dev_server(os.path.join(ROOT, "data", "packs")) as url:
         page = open_page(url).page
         page.locator("#welcome-start").click()
         page.locator('[data-pack="store-floor"]').click()
-        home_ready(page)
-        page.locator('[data-go="wardrobe"]').click()
-        page.locator('[data-item="academy"]').click()
-        expect(page.locator("#wear")).to_be_disabled()
-        page.locator('[data-go="home"]').click()
-        page.locator("#now-start").click()
-        play(page, load_lesson(os.path.join(ROOT, "data", "packs"), "store-floor", "1-1"))
-        earned = save_of(page)["xp"]
-        assert earned >= 20
-        expect(page.locator(".reward-closet")).to_contain_text(f"{earned} XP available")
-        page.locator(".reward-closet").click()
-        page.locator('[data-item="academy"]').click()
-        page.locator("#wear").click()
-        page.get_by_role("button", name="Cancel").click()
-        expect(page.locator("#balance")).to_contain_text(str(earned))
-        for slot, item in (("outfit", "academy"), ("accessory", "tape")):
-            page.locator(f'[data-slot="{slot}"]').click()
-            page.locator(f'[data-item="{item}"]').click()
-            page.locator("#wear").click()
-            page.locator(".modal .primary").click()
-        expect(page.locator("#balance")).to_contain_text(f"{earned - 20} XP")
-        fits(page, "Wardrobe")
-        preview = page.locator(".pose-preview")
-        expect(preview).to_have_accessible_name("Next pose")
-        for pose in ("wave", "present", "praise", "think", "tag", "rest", "busy", "notes", "joy", "measure"):
-            expect(preview.locator(f".lina-{pose}[data-outfit=academy]")).to_be_visible()
-            preview.click()
-        expect(preview.locator(".lina-wave")).to_be_visible()
-        expect(page.locator("#balance")).to_contain_text(f"{earned - 20} XP")
+        page.evaluate("""() => window.__app.commit({...window.__app.save, xp: 50,
+            wardrobe: {owned: ['academy'], outfit:'academy', accessory:'none'}})""")
         page.reload()
         page.locator("#welcome-start").click()
-        home_ready(page)
-        expect(page.locator('.lina[data-outfit="academy"][data-accessory="tape"]')).to_be_visible()
-        assert save_of(page)["xp"] == earned
-        assert not page.locator(".lina-wave").evaluate("e => e.scrollWidth > e.clientWidth")
+        expect(page.locator('.now-panel [data-outfit="classic"]')).to_be_visible()
+        expect(page.locator('[data-go="wardrobe"]')).to_have_count(0)
+        page.locator('[data-go="advanced"]').click()
+        expect(page.locator("main")).to_contain_text("50 XP available")
+        page.locator('[data-case="fit"]').click()
+        page.locator(".modal .ghost").click()
+        assert not save_of(page).get("insights")
+        page.locator('[data-case="fit"]').click()
+        page.locator(".modal .primary").click()
+        page.locator(".modal .primary").click()
+        expect(page.locator(".modal")).to_contain_text("shoulders")
+        page.locator(".modal .primary").click()
+        page.reload()
+        page.locator("#welcome-start").click()
+        page.locator('[data-go="badges"]').click()
+        expect(page.locator("main")).to_contain_text("20 XP available")
+        expect(page.locator(".badge-list")).to_be_visible()
+        save = save_of(page)
+        assert save["xp"] == 50 and save["wardrobe"]["outfit"] == "academy"
+        assert save["insights"] == ["fit"]
+        page.locator('[data-go="advanced"]').click()
+        expect(page.locator('[data-case="fit"]')).to_contain_text("Study again")
+        expect(page.locator('[data-case="margin"]')).to_be_disabled()
 
 
 def test_academy_path(open_page):

@@ -20,8 +20,9 @@ import * as review from "./ui/review.js";
 import * as done from "./ui/done.js";
 import * as settings from "./ui/settings.js";
 
-import * as wardrobe from "./ui/wardrobe.js";
-const SCREENS = { welcome, academy, wardrobe, chooser, home, lesson, review, done, settings };
+import * as advanced from "./ui/advanced.js";
+import * as badges from "./ui/badges.js";
+const SCREENS = { welcome, academy, advanced, badges, chooser, home, lesson, review, done, settings };
 const root = document.getElementById("app");
 
 async function fetchJson(url) {

@@ -1,3 +1,4 @@
+import { tabBar } from "./nav.js";
 import { tools } from "./academy.js";
 import { tracks, releasedLessons } from "../pack/tracks.js";
 import { levels } from "../pack/roadmap.js";
@@ -43,15 +44,16 @@ export function render(root, app) {
     p.summary ? el("span", { class: "pack-summary" }, p.summary) : null,
     el("span", { class: "pack-progress" }, t`끝낸 레슨 ${done}/${lessonCount(p)}`)));
   });
-  mount(root, el("div", { class: "screen chooser-screen" },
+  mount(root, el("div", { class: "screen chooser-screen" + (academy ? " with-tabs" : "") },
     el("header", { class: "top" },
       current ? el("button", { type: "button", class: "icon-btn", "aria-label": t`학습 길로`, onclick: () => app.show("home") }, icon("close")) : null,
       el("span", { class: "app-mark", "aria-hidden": "true" }, app.cfg.iconText),
       el("span", { class: "app-name" }, app.cfg.name)),
     el("main", null,
       el("h1", null, academy ? t`과정 선택` : t`회사 고르기`),
-      el("p", { class: "muted" }, academy ? t`과정별로 진도를 저장하고 XP와 의상은 공유해요.` : t`연습할 회사를 골라요. 회사마다 진도가 따로 남아요.`),
+      el("p", { class: "muted" }, academy ? t`과정별로 진도를 저장하고 XP는 공유해요.` : t`연습할 회사를 골라요. 회사마다 진도가 따로 남아요.`),
       academy ? tools(app, "chooser") : null,
       el("ul", { class: "pack-list" }, cards),
-      academy ? roadmap(choose) : el("p", { class: "muted small-note" }, t`회사를 더하려면 회사 자료를 data/packs 폴더에 넣어요(README 참고).`))));
+      academy ? roadmap(choose) : el("p", { class: "muted small-note" }, t`회사를 더하려면 회사 자료를 data/packs 폴더에 넣어요(README 참고).`)),
+    academy ? tabBar("home", id => app.show(id)) : null));
 }

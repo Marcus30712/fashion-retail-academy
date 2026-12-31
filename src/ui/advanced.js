@@ -1,0 +1,44 @@
+import { el, mount, dialog } from "./dom.js";
+import { tabBar } from "./nav.js";
+import { challenge } from "./shift.js";
+import { cases, wallet } from "../reward/insights.js";
+import { t, lang } from "../core/i18n.js";
+
+export function render(root, app) {
+  const ko = lang() === "ko";
+  const { balance, owned } = wallet(app.save);
+  function activity([id, cost, title, prompt, explanation]) {
+    const open = owned.has(id);
+    const label = ko ? (open ? "다시 보기" : balance < cost ? (cost - balance) + " XP 부족" : cost + " XP로 열기") :
+      open ? "Study again" : balance < cost ? "Need " + (cost - balance) + " more XP" : "Unlock · " + cost + " XP";
+    async function study() {
+      if (!open) {
+        const yes = await dialog({ title, body: ko ? cost + " XP로 열까요? 레벨은 유지되며 이 기기에서 다시 볼 수 있어요." : "Spend " + cost + " XP for permanent access on this device? Your level stays the same.",
+          buttons: [{ label: t`취소` }, { label: ko ? "열기" : "Unlock", kind: "primary", value: true }] });
+        if (!yes) return;
+        const current = wallet(app.save);
+        if (!current.owned.has(id)) {
+          if (current.balance < cost || !app.commit({ ...app.save, insights: [...current.owned, id] }, true)) return;
+        }
+        const y = window.scrollY;
+        render(root, app);
+        window.scrollTo(0, y);
+        root.querySelector('[data-case="' + id + '"]').focus({ preventScroll: true });
+      }
+      if (await dialog({ title, body: prompt, buttons: [{ label: ko ? "닫기" : "Close" }, { label: ko ? "해설 보기" : "See answer", kind: "primary", value: true }] }))
+        await dialog({ title, body: explanation, buttons: [{ label: ko ? "확인" : "Done", kind: "primary" }] });
+    }
+    return el("button", { class: "btn ghost wide insight", data: { case: id }, onclick: study, disabled: !open && balance < cost },
+      el("span", null, title), el("small", null, label));
+  }
+  mount(root, el("div", { class: "screen with-tabs" },
+    el("main", null, el("h1", null, t`심화학습`),
+      el("button", { class: "btn ghost wide", onclick: () => app.show("academy", { back: "advanced", glossary: true }) }, ko ? "용어 사전" : "Glossary"),
+      el("section", { class: "panel study" },
+        el("h2", null, ko ? "특별 학습" : "Special insights"),
+        el("strong", null, t`사용 가능 ${balance} XP`),
+        el("p", { class: "muted" }, ko ? "XP는 처음 열 때만 사용해요. 다시 볼 때는 무료이며 레벨은 그대로 유지돼요." : "Optional practice. Spend XP once and revisit anytime. Your level stays the same."),
+        cases.map(activity)),
+      el("h2", null, ko ? "매장 운영 시뮬레이션 · 무료" : "Store simulation · Free"), challenge(app)),
+    tabBar("advanced", id => app.show(id))));
+}

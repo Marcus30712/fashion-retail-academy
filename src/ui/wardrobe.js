@@ -2,7 +2,7 @@ import { el, mount, dialog, toast, bar } from "./dom.js";
 import { tabBar } from "./nav.js";
 import { lang, t } from "../core/i18n.js";
 import { collection, catalog, dress, wardrobe, findItem } from "../reward/wardrobe.js";
-import { look, poses } from "./lina.js";
+import { look, poses } from "./skins.js";
 
 export function render(root, app, params = {}) {
   const name = (item) => item[lang()];
