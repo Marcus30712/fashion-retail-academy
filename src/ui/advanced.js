@@ -1,3 +1,4 @@
+import { weekPanel } from "./week.js";
 import { decisionPanel } from "./decisions.js";
 import { studyPanel } from "./studies.js";
 import { mathPanel } from "./math.js";
@@ -39,6 +40,7 @@ export function render(root, app) {
       mathPanel(app),
       studyPanel(app),
       decisionPanel(app),
+      weekPanel(app),
       el("button", { class: "btn ghost wide", onclick: () => app.show("academy", { back: "advanced", glossary: true }) }, ko ? "용어 사전" : "Glossary"),
       el("section", { class: "panel study" },
         el("h2", null, ko ? "특별 학습" : "Special insights"),

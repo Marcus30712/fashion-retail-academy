@@ -523,3 +523,7 @@ button, a { touch-action: manipulation; }
 .decision-stats div:nth-child(n+4) { grid-column:span 3; }
 .decision-stats b { display:block; font-size:1.15rem; }
 .decision-goals { border-left:3px solid var(--sun-deep); padding-left:10px; font-size:.94rem; }
+
+.week-menu strong { color:var(--accent-ink); font-size:.9rem; }
+.week-row { border-top:1px solid var(--line); padding-top:12px; }
+.week-screen .shift-option { min-height:96px; }
