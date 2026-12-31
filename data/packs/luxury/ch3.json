@@ -283,7 +283,7 @@
       ],
       "cards": [
         {
-          "say": "Appointment — Reserved service time.\n\nConfidentiality — Keeping information from unauthorized people.\n\nEscalation — Referral to an authorized colleague.",
+          "say": "VIP stands for very important person. Here it means a client who receives extra service. A private room can be offered without revealing who booked another room.\n\nAppointment — Reserved service time.\n\nConfidentiality — Keeping information from unauthorized people.\n\nEscalation — Referral to an authorized colleague.",
           "src": {
             "id": "lane",
             "loc": "32-3 · Terms"

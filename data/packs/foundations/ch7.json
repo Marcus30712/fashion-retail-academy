@@ -13,7 +13,7 @@
       ],
       "cards": [
         {
-          "say": "SKU — Stock keeping unit.\n\nPOS — Point of sale.\n\nVMD — Visual merchandising.",
+          "say": "SKU — Stock keeping unit.\n\nPOS — Point of sale.\n\nVMD — Visual merchandising.\n\nRead a stock keeping unit (SKU) as the shop’s code for a particular item, size and color. The point of sale (POS) is where you record the purchase. Visual merchandising (VMD) is how you arrange products for shoppers to see.",
           "src": {
             "id": "studio",
             "loc": "Lesson 7.1 · Vocabulary"

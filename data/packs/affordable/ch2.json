@@ -13,7 +13,7 @@
       ],
       "cards": [
         {
-          "say": "Assortment — Selection of goods offered.\n\nBreadth — Number of styles in this exercise.\n\nDepth — Units held per style in this exercise.",
+          "say": "Assortment — Selection of goods offered.\n\nBreadth — Number of styles in this exercise.\n\nDepth — Units held per style in this exercise.\n\nAssortment means the range you offer. With six shirts you can offer six different styles or six copies of one style. The total stays at six while the choice changes.",
           "src": [
             {
               "id": "lane",

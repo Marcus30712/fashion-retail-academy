@@ -13,7 +13,7 @@
       ],
       "cards": [
         {
-          "say": "Workload — Total minutes of tasks.\n\nCapacity — Available working time.\n\nShortfall — Uncovered requirement.",
+          "say": "Workload — Total minutes of tasks.\n\nCapacity — Available working time.\n\nShortfall — Uncovered requirement.\n\nSeparate the work from the clock. Three fittings of ten minutes each take 30 minutes of staff time. Two hosts could share that work if the fittings can happen together.",
           "src": {
             "id": "lane",
             "loc": "18-1 · Terms"

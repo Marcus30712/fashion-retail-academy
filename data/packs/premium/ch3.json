@@ -13,7 +13,7 @@
       ],
       "cards": [
         {
-          "say": "Cost per wear — Total estimated cost divided by expected wears.\n\nUpkeep — Care costs during use.\n\nAssumption — Estimate that could change.",
+          "say": "Cost per wear — Total estimated cost divided by expected wears.\n\nUpkeep — Care costs during use.\n\nAssumption — Estimate that could change.\n\nA wear means one occasion when you use the garment. Add up purchase and care costs over the same period as the wears. Try halving the expected wears and see what happens to cost per wear.",
           "src": [
             {
               "id": "lane",

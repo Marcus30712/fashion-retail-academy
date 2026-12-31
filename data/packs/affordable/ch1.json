@@ -160,7 +160,7 @@
       ],
       "cards": [
         {
-          "say": "Arrival rate — People joining a line per minute.\n\nCapacity — Most people that can be served per minute.\n\nQueue — People still waiting.",
+          "say": "Arrival rate — People joining a line per minute.\n\nCapacity — Most people that can be served per minute.\n\nQueue — People still waiting.\n\nTry one minute first. If five people join and three are served, two more people are waiting. When arrivals and service both reach five per minute, the existing line stays the same length.",
           "src": {
             "id": "lane",
             "loc": "8-2 · Terms"

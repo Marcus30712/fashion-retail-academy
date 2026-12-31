@@ -13,7 +13,7 @@
       ],
       "cards": [
         {
-          "say": "Retail means selling goods or services directly to final customers for personal or household use. A retailer helps people find what they need and earns revenue, the money received from sales before costs.",
+          "say": "Imagine buying a scarf for your sister. She will wear it. Now imagine buying the same scarf for your shop to sell again. Ask what the buyer plans to do with it.\n\nRetail means selling goods or services directly to final customers for personal or household use. A retailer helps people find what they need and earns revenue, the money received from sales before costs.",
           "src": [
             {
               "id": "studio",
@@ -305,7 +305,7 @@
       ],
       "cards": [
         {
-          "say": "Designer — Plans the shape and details.\n\nManufacturer — Makes the garment.\n\nRetailer — Sells to the final customer.",
+          "say": "A garment is one piece of clothing. Follow a single shirt through three jobs. Who draws it, who sews it and who sells it to the shopper?\n\nDesigner — Plans the shape and details.\n\nManufacturer — Makes the garment.\n\nRetailer — Sells to the final customer.",
           "src": [
             {
               "id": "studio",

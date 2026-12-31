@@ -148,7 +148,7 @@
       ],
       "cards": [
         {
-          "say": "Visit — One shopping trip.\n\nConversion rate — Percentage of visits with a purchase.\n\nAverage transaction value — Revenue per completed purchase.",
+          "say": "Visit — One shopping trip.\n\nConversion rate — Percentage of visits with a purchase.\n\nAverage transaction value — Revenue per completed purchase.\n\nStart with the question. How often did a visit become a sale? Count buying visits out of all visits. How much did each purchase bring in on average? Divide sales by purchases.",
           "src": {
             "id": "lane",
             "loc": "12-2 · Terms"

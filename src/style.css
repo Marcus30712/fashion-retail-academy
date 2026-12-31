@@ -540,3 +540,6 @@ button, a { touch-action: manipulation; }
 .score-line .academy-bar { margin-top:6px }
 .score-line .academy-bar > * { background:var(--accent-ink) }
 .src-url span { min-width:0; overflow-wrap:anywhere }
+.math-steps { margin:0; padding-inline-start:1.6em; line-height:1.55 }
+.math-steps li + li { margin-top:10px }
+.math-steps li:last-child { color:var(--accent-ink); font-weight:700 }

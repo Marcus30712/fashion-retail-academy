@@ -160,7 +160,7 @@
       ],
       "cards": [
         {
-          "say": "Reorder point — Stock level that triggers an order.\n\nSafety stock — Extra units for uncertainty.\n\nDaily demand — Expected units sold per day.",
+          "say": "Reorder point — Stock level that triggers an order.\n\nSafety stock — Extra units for uncertainty.\n\nDaily demand — Expected units sold per day.\n\nLead time is the wait between ordering and having stock ready to sell. First estimate how much will sell while you wait. Then add a buffer for surprises.",
           "src": {
             "id": "lane",
             "loc": "10-2 · Terms"

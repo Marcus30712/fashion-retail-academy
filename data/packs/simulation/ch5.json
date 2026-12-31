@@ -148,7 +148,7 @@
       ],
       "cards": [
         {
-          "say": "Bottleneck — Factor limiting output.\n\nIncremental profit — Change in profit from a decision.\n\nScenario — Set of assumed conditions.",
+          "say": "Bottleneck — Factor limiting output.\n\nIncremental profit — Change in profit from a decision.\n\nScenario — Set of assumed conditions.\n\nThink of three limits. How many units do shoppers want, how many are available and how many can the team sell? Use the smallest number before estimating the extra profit from a change.",
           "src": [
             {
               "id": "lane",

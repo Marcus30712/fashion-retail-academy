@@ -13,7 +13,7 @@
       ],
       "cards": [
         {
-          "say": "Opening stock — Inventory at the start.\n\nPlanned receipts — Goods expected to arrive.\n\nOpen-to-buy — Remaining budget for new commitments.",
+          "say": "Opening stock — Inventory at the start.\n\nPlanned receipts — Goods expected to arrive.\n\nOpen-to-buy — Remaining budget for new commitments.\n\nHere, receipts are deliveries into the store. Measure all stock at selling prices. Work out how much must arrive to reach the closing target, then subtract deliveries you have already ordered.",
           "src": {
             "id": "lane",
             "loc": "38-1 · Terms"

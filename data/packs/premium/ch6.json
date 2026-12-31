@@ -148,7 +148,7 @@
       ],
       "cards": [
         {
-          "say": "Contribution — Sales less the variable costs included here.\n\nFrequency — Expected orders per year.\n\nAcquisition cost — One-time expense to win a customer.\n\nCustomer lifetime value (CLV) estimates what one customer contributes over the relationship. Here we assume two years and report value after acquisition cost. Other reports may show CLV before acquisition cost. Check the definition before comparing them.",
+          "say": "Contribution — Sales less the variable costs included here.\n\nFrequency — Expected orders per year.\n\nAcquisition cost — One-time expense to win a customer.\n\nCustomer lifetime value (CLV) estimates what one customer contributes over the relationship. Here we assume two years and report value after acquisition cost. Other reports may show CLV before acquisition cost. Check the definition before comparing them.\n\nA variable cost changes with each order, such as packaging. For this estimate, find what one order contributes, multiply by the expected number of orders and subtract the cost of winning the customer once.",
           "src": {
             "id": "lane",
             "loc": "29-2 · Terms"

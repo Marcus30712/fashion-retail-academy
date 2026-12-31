@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { drills, parseAnswer, solved } from "../../src/pack/math.js";
+import { guidance, drills, parseAnswer, solved } from "../../src/pack/math.js";
 import { checkImport } from "../../src/save/importsave.js";
 import { newSave } from "../../src/save/save.js";
 
@@ -16,4 +16,12 @@ test("Retail math backup keeps unique known IDs and does not spend XP", () => {
   const { save } = checkImport({...newSave(), xp: 90, mathSolved:["upt","upt","bad"]});
   assert.deepEqual(solved(save), ["upt"]);
   assert.equal(save.xp, 90);
+});
+
+test("Every drill has a distinct starting cue and worked explanation", () => {
+  assert.deepEqual(Object.keys(guidance).sort(), drills.map(d => d.id).sort());
+  for (const [start, work] of Object.values(guidance)) {
+    assert.ok(start.trim() && work.trim());
+    assert.notEqual(start, work);
+  }
 });

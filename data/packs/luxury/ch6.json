@@ -13,7 +13,7 @@
       ],
       "cards": [
         {
-          "say": "Full-price unit — Item sold at its regular price.\n\nMarkdown — Reduction from the regular price.\n\nUnit mix — Distribution of sold items by category.",
+          "say": "Full-price unit — Item sold at its regular price.\n\nMarkdown — Reduction from the regular price.\n\nUnit mix — Distribution of sold items by category.\n\nDraw three groups of items. One sold at the original price, one sold at a lower price and one is still on the shelf. A share of units sold uses only the first two groups.",
           "src": {
             "id": "lane",
             "loc": "35-1 · Terms"

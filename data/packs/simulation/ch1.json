@@ -283,7 +283,7 @@
       ],
       "cards": [
         {
-          "say": "Unit contribution — Price less variable cost.\n\nVolume — Number sold.\n\nOperating result — Total contribution less shift expenses here.",
+          "say": "Unit contribution — Price less variable cost.\n\nVolume — Number sold.\n\nOperating result — Total contribution less shift expenses here.\n\nContribution is what one sale leaves after costs that rise with that sale. Multiply it by units sold, then deduct the shift cost once. Compare the two profits.",
           "src": [
             {
               "id": "lane",

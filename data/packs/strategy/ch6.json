@@ -283,7 +283,7 @@
       ],
       "cards": [
         {
-          "say": "Baseline — Simple reference method.\n\nMean absolute error — Average size of forecast misses.\n\nHuman review — Person checking a proposed decision.",
+          "say": "Artificial intelligence (AI) can estimate future demand from past patterns. A moving average uses the most recent periods as a simple comparison. If you predict 8 and sell 10, the absolute error is 2. Predicting 12 gives the same error.\n\nBaseline — Simple reference method.\n\nMean absolute error — Average size of forecast misses.\n\nHuman review — Person checking a proposed decision.",
           "src": {
             "id": "lane",
             "loc": "41-3 · Terms"

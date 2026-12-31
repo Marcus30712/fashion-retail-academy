@@ -148,7 +148,7 @@
       ],
       "cards": [
         {
-          "say": "Markdown — Reduction to the ticket price.\n\nDiscount — Reduction applied under offer terms.\n\nStacking — Using multiple reductions on one item.",
+          "say": "Markdown — Reduction to the ticket price.\n\nDiscount — Reduction applied under offer terms.\n\nStacking — Using multiple reductions on one item.\n\nAfter 20% off, you pay 80% of the price. A second discount applies to the price on the new ticket. Use that ticket as your new starting amount.",
           "src": {
             "id": "lane",
             "loc": "14-2 · Terms"

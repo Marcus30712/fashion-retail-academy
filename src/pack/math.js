@@ -43,3 +43,22 @@ export function parseAnswer(raw) {
   const value = raw.trim().replace(",", ".");
   return /^\d{1,8}(\.\d{1,2})?$/.test(value) ? Number(value) : null;
 }
+
+// The first line guides an attempt. Reveal the second line only in the solution.
+export const guidance = {
+  conversion: ["Count visits that ended in a purchase. Use all visits as the base.", "30 ÷ 120 = 0.25. Multiply by 100 to express the share as a percentage."],
+  upt: ["Each receipt represents one transaction. Share the items across the receipts.", "Give each of the 30 receipts one item. The remaining 15 add half an item per receipt on average."],
+  atv: ["Find the money spent per purchase. Use the number of receipts, even if each covers several items.", "$1,200 across 30 purchases gives $40 each. The remaining $60 adds $2 each."],
+  growth: ["Find the increase first. Compare it with the earlier sales figure.", "$920 − $800 = $120. Divide $120 by $800 to get 0.15, then convert to a percentage."],
+  pace: ["Find the amount still needed and share it across the remaining hours.", "$1,500 − $960 = $540. Spread that gap evenly over three hours."],
+  profit: ["Net sales already reflect returns and discounts. Deduct the cost of the shirts that sold.", "Subtract $400 from $720 to leave $320. Deduct the remaining $32."],
+  margin: ["Find gross profit first. For margin, the selling price represents 100%.", "$100 − $60 = $40. Compare that $40 with the $100 sale."],
+  markup: ["Find the profit on one bag. For markup on cost, the purchase cost represents 100%.", "$70 − $40 = $30. Dividing $30 by $40 gives 0.75. Convert it to a percentage."],
+  discount: ["Apply the first discount and use the new price for the second one.", "Take $20 off $100 to get $80. Ten percent of $80 is $8. Subtract that from $80."],
+  "break-even": ["A fixed cost stays the same for the whole event. Each sale helps cover it after paying for the bag.", "$50 − $30 leaves $20 per bag. Divide $310 by $20 and round up because only whole bags can be sold."],
+  "sell-through": ["The opening stock is the number available at the start. Use it as your base.", "52 ÷ 80 = 0.65. Multiply by 100 to express the share sold as a percentage."],
+  cover: ["Find how many groups of one week’s demand fit into the available stock.", "Four weeks use 48 scarves. The remaining 6 cover half of another week at 12 per week."],
+  reorder: ["Inventory position includes stock on hand plus confirmed incoming stock minus backorders. Find the trigger for ordering more.", "Four days at six pairs per day require 24 pairs. Add the eight extra pairs once."],
+  turnover: ["Use costs for both amounts. Count how often the average stock value fits into the annual cost of goods sold.", "Divide both dollar values by 1,000. The ratio stays the same, leaving 36 divided by 9."],
+  gmroi: ["For each dollar invested in stock, find the gross profit earned. Keep inventory at cost.", "Divide both amounts by 6,000. That leaves $3 of gross profit for every $2 invested. Divide by two to get the return per dollar."]
+};

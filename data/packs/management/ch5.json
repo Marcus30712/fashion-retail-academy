@@ -13,7 +13,7 @@
       ],
       "cards": [
         {
-          "say": "Net sales — Sales after returns and discounts.\n\nCost of goods sold — Cost of the items sold.\n\nOperating profit — Gross profit less operating expenses.",
+          "say": "Net sales — Sales after returns and discounts.\n\nCost of goods sold — Cost of the items sold.\n\nOperating profit — Gross profit less operating expenses.\n\nRead a profit and loss statement (P&L) from top to bottom. Start with sales after returns and discounts. Subtract the cost of what sold, then subtract the costs of running the shop.",
           "src": [
             {
               "id": "lane",

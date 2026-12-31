@@ -168,7 +168,7 @@
       ],
       "cards": [
         {
-          "say": "Direct sale — Brand sells to its final customer.\n\nWholesale — Goods sold to a reseller.\n\nMarketplace — Site connecting sellers and shoppers.",
+          "say": "Direct sale — Brand sells to its final customer.\n\nWholesale — Goods sold to a reseller.\n\nMarketplace — Site connecting sellers and shoppers.\n\nFollow the payment. If the shop buys a shirt to resell, that purchase is wholesale. When a shopper buys it to wear, the second purchase is retail.",
           "src": [
             {
               "id": "studio",

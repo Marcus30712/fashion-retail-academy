@@ -148,7 +148,7 @@
       ],
       "cards": [
         {
-          "say": "Target — Desired result.\n\nActual rate — Measured percentage.\n\nPercentage point — Unit for subtracting percentages.",
+          "say": "Target — Desired result.\n\nActual rate — Measured percentage.\n\nPercentage point — Unit for subtracting percentages.\n\nPicture 100 visits. If 10 lead to purchases today and 12 tomorrow, the gap is 2 percentage points. Relative to the first 10 purchases, the increase is 2 ÷ 10, or 20%.",
           "src": [
             {
               "id": "lane",

@@ -160,7 +160,7 @@
       ],
       "cards": [
         {
-          "say": "Numerator — Count above the fraction bar.\n\nDenominator — Total eligible count below it.\n\nWeighted rate — Combined rate reflecting group sizes.",
+          "say": "Numerator — Count above the fraction bar.\n\nDenominator — Total eligible count below it.\n\nWeighted rate — Combined rate reflecting group sizes.\n\nGive each order one vote. If one shop is on time for 1 of 2 orders and another for 8 of 8, together they meet 9 of 10 deadlines. That is 90%, even though the two shop rates average 75%.",
           "src": {
             "id": "lane",
             "loc": "43-2 · Terms"

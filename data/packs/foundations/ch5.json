@@ -168,7 +168,7 @@
       ],
       "cards": [
         {
-          "say": "A percentage tells you how many parts per hundred. Divide the part by the base, then multiply by 100. For a price reduction, 20% means 20 ÷ 100 = 0.20. Multiply the original price by 0.20 to find the saving.",
+          "say": "A percentage tells you how many parts per hundred. Divide the part by the base, then multiply by 100. For a price reduction, 20% means 20 ÷ 100 = 0.20. Multiply the original price by 0.20 to find the saving.\n\nThe base is the amount you treat as 100%. A $2 profit on an item bought for $8 and sold for $10 is 25% of cost but 20% of sales. Check which amount the question uses.",
           "src": [
             {
               "id": "studio",
@@ -323,7 +323,7 @@
       ],
       "cards": [
         {
-          "say": "A key performance indicator is a number used to judge a specific result. A visit is one trip to the store. A transaction is one purchase, even if it contains several items. One unit is one item.\n\nKPI stands for key performance indicator. Keep the time window the same for every count. With visits but no buyers, conversion is 0%. With no visits, report conversion as unavailable.",
+          "say": "A key performance indicator is a number used to judge a specific result. A visit is one trip to the store. A transaction is one purchase, even if it contains several items. One unit is one item.\n\nKPI stands for key performance indicator. Keep the time window the same for every count. With visits but no buyers, conversion is 0%. With no visits, report conversion as unavailable.\n\nPicture one shopper buying two shirts on one receipt. Count one visit, one transaction and two units. The transaction count stays at one even if the shopper adds a belt.",
           "src": {
             "id": "studio",
             "loc": "Lesson 5.3 · Worked example"
