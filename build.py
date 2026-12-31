@@ -217,20 +217,7 @@ window.APP_VERSION = {version};
 window.APP_PACK_INDEX = {index};
 window.APP_CHAPTER_FILES = {files};
 window.APP_I18N_EN = {en};
-if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {{
-  // 새 판의 작업자가 이 페이지를 맡으면 한 번만 다시 읽는다(옛 판 화면이 지워진 장 파일을 찾지 않게).
-  // 처음 설치(맡던 작업자가 없음) 때는 다시 읽지 않는다.
-  var hadController = !!navigator.serviceWorker.controller, reloading = false;
-  navigator.serviceWorker.addEventListener("controllerchange", function () {{
-    if (!hadController) {{ hadController = true; return; }}
-    if (reloading) return;
-    reloading = true;
-    location.reload();
-  }});
-  window.addEventListener("load", function () {{
-    navigator.serviceWorker.register("sw.js").catch(function (e) {{ console.warn("sw", e); }});
-  }});
-}}
+window.APP_BUILD = "BUILD_FINGERPRINT";
 </script>"""
 
 HEAD_LINKS = """<link rel="manifest" href="manifest.webmanifest">
@@ -301,7 +288,7 @@ def build(out, packs_dir, config_path, standalone=False):
     if standalone:
         # Local files cannot reliably fetch sibling JSON files in browsers.
         chapters = {name: json.loads(body) for name, body in bodies.items()}
-        html = html.replace(HEAD_LINKS, '<link rel="icon" href="data:,">', 1)
+        html = html.replace(HEAD_LINKS, '<link rel="icon" href="data:,">', 1).replace("BUILD_FINGERPRINT", "local", 1)
         html = html.replace("window.APP_CONFIG =", "window.APP_LOCAL_CHAPTERS = " +
                             js_value(chapters) + ";\nwindow.APP_CONFIG =", 1)
         check_output(html)
@@ -313,8 +300,6 @@ def build(out, packs_dir, config_path, standalone=False):
     os.makedirs(out, exist_ok=True)
     clean(out)
     data = html.encode("utf-8")
-    with open(os.path.join(out, "index.html"), "wb") as f:
-        f.write(data)
     for name, body in sorted(bodies.items()):
         os.makedirs(os.path.dirname(os.path.join(out, name)), exist_ok=True)
         with open(os.path.join(out, name), "wb") as f:
@@ -350,8 +335,12 @@ def build(out, packs_dir, config_path, standalone=False):
             h.update(f.read())
     with open(os.path.join(ROOT, "sw.js"), encoding="utf-8") as f:
         sw = f.read()
+    h.update(sw.encode("utf-8"))
+    fingerprint = h.hexdigest()[:10]
+    with open(os.path.join(out, "index.html"), "wb") as f:
+        f.write(data.replace(b'BUILD_FINGERPRINT', fingerprint.encode("ascii"), 1))
     sw = (sw.replace("__APP_ID__", cfg["id"]).replace("__APP_VERSION__", version)
-            .replace("__APP_HASH__", h.hexdigest()[:10])
+            .replace("__APP_HASH__", fingerprint)
             .replace("__APP_FILES__", json.dumps(app_files))
             .replace("__APP_CHAPTER_FILES__", json.dumps(chapter_list)))
     if "__APP_" in sw:

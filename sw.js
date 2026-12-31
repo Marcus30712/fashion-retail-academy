@@ -6,7 +6,7 @@
 //   이름에 내용 지문이 있어 바뀌지 않으므로 저장본 먼저.
 // - 저장본 이름에 판 번호와 내용 지문(index.html + 장 파일 + 아이콘 + manifest)이 들어 있어,
 //   새 판을 올리면 활성화 때 이 앱의 옛 저장본을 지운다(옛 장 파일은 새 저장본으로 옮겨 한 판 더 둔다).
-//   같은 사이트의 다른 앱 저장본은 건드리지 않는다. 새 판이 켜지면 열린 페이지는 한 번 다시 읽힌다(build.py).
+//   같은 사이트의 다른 앱 저장본은 건드리지 않는다. The open page controls when to reload.
 // - 앱 파일은 브라우저 HTTP 캐시를 건너뛰고(no-cache) 서버에 확인한다.
 // - GET이 아닌 요청, 다른 주소의 요청은 건드리지 않는다.
 
@@ -122,4 +122,40 @@ self.addEventListener("fetch", (event) => {
 
 self.addEventListener("message", (event) => {
   if (event.data === "version" && event.source) event.source.postMessage({ version: VERSION, cache: CACHE });
+});
+
+// Only count this release's files, never carried chapters from older releases.
+async function offlineReport(repair) {
+  const cache = await caches.open(CACHE);
+  const files = [...APP_FILES, ...CHAPTER_FILES];
+  const missing = [];
+  for (const path of files) {
+    if (!(await cache.match(path))?.ok) missing.push(path);
+  }
+  if (repair && missing.length) {
+    await Promise.all(missing.map(async path => {
+      try {
+        const response = await fetch(path, { cache: "reload" });
+        if (!response.ok || response.type !== "basic") return;
+        if (path === "./" || path === "index.html") {
+          if (!(await response.clone().text()).includes('window.APP_BUILD = "' + HASH + '"')) return;
+        } else if (CHAPTER_FILES.includes(path)) {
+          if (!Array.isArray((await response.clone().json()).lessons)) return;
+        }
+        await cache.put(path, response);
+      } catch { /* Report the remaining gap even when offline. */ }
+    }));
+    return offlineReport(false);
+  }
+  return { hash: HASH, missing: missing.length, total: files.length, chapters: CHAPTER_FILES.length };
+}
+
+self.addEventListener("message", event => {
+  const port = event.ports[0];
+  if (!port) return;
+  if (event.data === "build") port.postMessage({ hash: HASH });
+  if (event.data === "offline" || event.data === "repair") {
+    event.waitUntil(offlineReport(event.data === "repair")
+      .then(report => port.postMessage(report), () => port.postMessage({ error: true })));
+  }
 });

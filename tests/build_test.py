@@ -326,6 +326,11 @@ def test_redeploy_keeps_old_chapters_and_reloads(tmp_path):
             # 열려 있던 페이지는 새 작업자가 켜지면 한 번 다시 읽혀 새 판이 된다
             with contextlib.suppress(Exception):  # 이미 다시 읽는 중이면 실행 문맥이 사라진다
                 page.evaluate("navigator.serviceWorker.getRegistration().then((r) => r.update())")
+            page.locator(".update-dialog .ghost").click()
+            assert len(navs) == 1
+            page.locator('[data-go="settings"]').click()
+            page.locator("#check-update").click()
+            page.locator(".update-dialog .primary").click()
             page.wait_for_function("window.APP_CHAPTER_FILES['example-co']['ch2.json'] === %s"
                                    % json.dumps(v2_files["ch2.json"]))
             page.wait_for_selector(".home-screen")
@@ -377,3 +382,32 @@ def test_home_screen_portrait(tmp_path):
         with Image.open(out / path) as image:
             assert image.size == (size, size)
             assert image.mode == "RGB"
+
+
+def test_settings_offline_repair_and_install_help(dist):
+    with static_server(dist) as (_, url), sync_playwright() as pw:
+        browser = pw.chromium.launch()
+        page = browser.new_page(viewport={"width": 320, "height": 640}, locale="en-US")
+        page.set_default_timeout(12000)
+        page.goto(url)
+        page.wait_for_function("!!navigator.serviceWorker.controller")
+        page.locator('[data-go="settings"]').click()
+        page.wait_for_function("document.querySelector('#offline-status')?.textContent.includes('Ready offline')")
+        page.locator('#install-guide').click()
+        assert "Android" in page.locator('.home-guide').inner_text()
+        assert "Safari" in page.locator('.home-guide').inner_text()
+        page.locator('.home-guide button').click()
+        page.evaluate("""async () => {
+          const cache = await caches.open((await caches.keys())[0]);
+          await cache.delete(Object.values(Object.values(APP_CHAPTER_FILES)[0])[0]);
+        }""")
+        page.context.set_offline(True)
+        page.locator('#offline-check').click()
+        page.wait_for_function("document.querySelector('#offline-status').textContent.includes('Missing: 1')")
+        page.locator('#check-update').click()
+        page.wait_for_function("document.querySelector('#update-note').textContent.includes('Reconnect')")
+        page.context.set_offline(False)
+        page.locator('#offline-check').click()
+        page.wait_for_function("document.querySelector('#offline-status').textContent.includes('Ready offline')")
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        browser.close()

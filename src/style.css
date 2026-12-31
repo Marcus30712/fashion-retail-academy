@@ -506,3 +506,7 @@ button, a { touch-action: manipulation; }
 .result {max-height:85dvh;overflow:auto}
 .definitions summary {cursor:pointer;color:var(--accent-ink);padding:11px 0;font-weight:700}
 .definitions details p {margin-top:8px}
+.home-guide .modal-body {display:grid;gap:12px}
+.home-guide .modal-body :is(p,h3,ol) {margin:0}
+#offline-status {overflow-wrap:anywhere}
+#update-note:empty {display:none}

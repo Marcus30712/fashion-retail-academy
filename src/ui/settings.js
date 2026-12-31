@@ -1,4 +1,4 @@
-import { hintKindHere, openInstallSheet } from "./installsheet.js";
+import { offlinePanel } from "./updates.js";
 // 설정: 언어(한/영), 화면(시스템·밝게·어둡게), 소리, 하루 목표, 회사 바꾸기, 저장 내보내기/가져오기, 판 번호
 import { el, mount, dialog, toast, langPick, segment } from "./dom.js";
 import { tabBar } from "./nav.js";
@@ -44,11 +44,11 @@ async function importSave(app, file) {
 }
 
 export function render(root, app) {
+  app.settingsEvents?.abort();
+  app.settingsEvents = new AbortController();
   const s = app.save.settings;
   const rerender = () => render(root, app);
   const pending = app.save.goal_pending;
-  const key = app.cfg.id + ".installHint";
-  const install = hintKindHere(key, true);
   const fileInput = el("input", {
     type: "file", accept: "application/json,.json", class: "sr", id: "import-file", tabindex: "-1",
     onchange: async (e) => { const f = e.target.files && e.target.files[0]; e.target.value = ""; if (f) await importSave(app, f); },
@@ -60,8 +60,6 @@ export function render(root, app) {
       el("span", { class: "app-name" }, app.cfg.name)),
     el("main", null,
       el("h1", null, t`설정`),
-      install ? el("button", { type: "button", id: "install-guide", class: "btn ghost wide",
-        onclick: () => openInstallSheet(install, key) }, t`홈 화면에 추가하기`) : null,
       row(t`언어`, langPick(lang(), (l) => app.setLanguage(l)), t`화면 문구만 바뀌어요. 레슨 내용은 그대로예요.`),
       row(t`화면`, segment(t`화면`, [["system", t`시스템`], ["light", t`밝게`], ["dark", t`어둡게`]], getTheme(themeKey(app.cfg)),
         (v) => { setTheme(themeKey(app.cfg), v); rerender(); })),
@@ -77,6 +75,21 @@ export function render(root, app) {
         el("button", { type: "button", class: "btn ghost", id: "export", onclick: () => exportSave(app) }, t`저장 내보내기`),
         el("button", { type: "button", class: "btn ghost", id: "import", onclick: () => fileInput.click() }, t`저장 가져오기`),
         fileInput), t`기록은 이 브라우저에만 있어요. 가끔 내보내 두면 다른 기기로 옮기거나 되살릴 수 있어요.`),
+      offlinePanel(app),
+      row(t`홈 화면에 추가`, el("button", { type: "button", id: "install-guide", class: "btn ghost wide",
+        onclick: () => dialog({
+          title: t`홈 화면에 추가하는 방법`, cls: "home-guide",
+          body: el("div", null,
+            el("h3", null, "iPhone · Safari"),
+            el("ol", { class: "ins-steps" },
+              el("li", null, t`Safari에서 웹사이트를 열고 공유 버튼을 누르세요.`),
+              el("li", null, t`홈 화면에 추가를 선택하세요. 보이지 않으면 동작 편집에서 추가하세요.`),
+              el("li", null, t`웹 앱으로 열기 옵션이 있으면 켜고 추가를 누르세요.`)),
+            el("h3", null, "Android · Chrome"),
+            el("p", null, t`Chrome의 ⋮ 메뉴에서 홈 화면에 추가 또는 앱 설치를 선택하고 확인하세요.`),
+            el("p", { class: "muted" }, t`처음에는 온라인으로 실행하세요. 설치 전에 설정에서 학습 기록을 내보내 두세요.`)),
+          buttons: [{ label: t`알겠어요`, kind: "primary" }]
+        }) }, t`홈 화면에 추가하는 방법`)),
       el("p", { class: "muted center version" }, t`판 ${VERSION()}`, pack && pack.version ? ` · ${t`자료 ${pack.version}`}` : "")),
     tabBar("settings", (id) => app.show(id))));
 }

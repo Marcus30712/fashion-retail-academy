@@ -1,3 +1,4 @@
+import { watchUpdates, offerUpdate } from "./ui/updates.js";
 import * as academy from "./ui/academy.js";
 // 앱 시작과 화면 전환. 저장·회사 목록·장 파일 불러오기를 한곳에서 맡고, 화면 파일에 app 객체를 넘긴다.
 import { loadConfig, saveKey, themeKey } from "./config.js";
@@ -100,9 +101,11 @@ function createApp(cfg, index, loaded) {
       let screen = SCREENS[name] ? name : "home";
       if ((screen === "home" || screen === "lesson" || screen === "review") && !app.pack()) screen = "chooser";
       app.screen = screen;
+      app.settingsEvents?.abort();
       document.title = cfg.name;
       SCREENS[screen].render(root, app, params);
       window.scrollTo(0, 0);
+      queueMicrotask(() => offerUpdate(app));
     },
   };
   return app;
@@ -135,6 +138,7 @@ async function boot() {
 
   const index = visiblePacks(await loadIndex(), cfg.keepExample);
   const app = createApp(cfg, index, loaded);
+  watchUpdates(app);
   window.__app = app; // 개발·시험에서 상태를 볼 수 있게
 
   const today = app.today();
