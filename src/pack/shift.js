@@ -47,7 +47,7 @@ export function runShift(history) {
     profit += gain;
     guests = clamp(guests + (option.guests || 0) + (missed ? -2 * missed : 2));
     team = clamp(team + (option.team || 0));
-    log.push({ label: option.label, sold, missed, gain, reason });
+    log.push({ label: option.label, sold, missed, gain, reason, price, fee, stock });
   }
   const finished = picks.length === shifts.length;
   const success = finished && profit >= 600 && guests >= 75 && team >= 75;

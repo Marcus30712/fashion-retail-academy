@@ -16,20 +16,20 @@ export const decisions = [
   shift("rain", "Raincoat forecast", "Rain is forecast for two days. A front display takes paid setup time. Decide where the coats go.", 14, 70, 40, 260,
     move("Keep coats on the back rail", 3, 0, -3, 3, "Visitors ask for directions. The forecast now predicts heavy rain.", [
       move("Add aisle signs for $10", 7, 10, 6, -1, "Signs helped customers find stock. Check which sizes sold before promoting the remaining coats."),
-      move("Move the whole rail during peak traffic", 6, 15, 2, -8, "Moving fixtures used selling time. Schedule heavy changes before opening.")]),
+      move("Move the whole rail during peak traffic for $15", 6, 15, 2, -8, "Moving fixtures used selling time. Schedule heavy changes before opening.")]),
     move("Build a front display for $30", 7, 30, 5, -4, "The display draws a crowd and staff struggle to keep it tidy.", [
       move("Rotate staff between fitting and recovery", 5, 0, 2, 6, "Rotation kept the rail usable. Record how often it needed resetting."),
       move("Leave the display unattended", 4, 0, -7, 5, "Customers lost sight of available sizes. Assign short checks even on a busy day.")])),
 
   shift("clearance", "Last weekend", "Summer tops leave the floor on Monday. The shop wants at most three left. Any markdown stays in effect until closing.", 18, 40, 20, 190,
     move("Mark down by $10 immediately", 9, 0, 6, -3, "The sale draws crowds. Nine tops remain at $30.", [
-      move("Spend $15 on extra folding help", 8, 15, 3, 7, "The stock clears quickly but each sale earns only $10 before fees. Test a smaller cut next time.", [], 10),
+      move("Spend $15 on extra folding help", 8, 15, 3, 7, "One top remains. Each sale earns $10 before fees. Test a smaller cut next time.", [], 10),
       move("Let the sale run without help", 6, 0, -4, -4, "The stock goal is met, but the early markdown sacrificed profit. Protect the first full-price window.", [], 10)], 10),
     move("Keep the $40 price until afternoon", 5, 0, 1, 3, "Thirteen tops remain with a final wave of visitors approaching.", [
       move("Keep the full price until close", 5, 0, 1, 1, "Profit holds up, but excess stock remains. Include leftover units in the decision."),
       move("Cut the price by $10 for the final wave", 10, 0, 4, -3, "Early full-price sales protected profit while the late offer moved stock. Check the closing count.", [], 10)])),
 
-  shift("holds", "Pickup promises", "Four pairs of jeans are reserved for later pickup. The opening stock includes them. How will you organize the rail?", 12, 60, 35, 210,
+  shift("holds", "Pickup promises", "Four pairs of jeans are reserved for later pickup. Opening stock includes them. They are unpaid until collection. Early sales come from unreserved pairs. How will you organize the rail?", 12, 60, 35, 210,
     move("Label and separate the four holds", 4, 0, 4, -2, "All four customers arrive together. The holds are ready.", [
       move("Run a dedicated pickup desk for $10", 6, 10, 5, 5, "Four pickups and two walk-ins completed. Use booked arrivals to schedule the desk."),
       move("Use the regular queue for everyone", 4, 0, -6, -3, "The holds sold, but walk-ins left. Reserve capacity as well as stock.")]),
@@ -51,7 +51,7 @@ export const decisions = [
       move("Have the supervisor take over all sales", 7, 0, 1, -6, "The trainee lost practice time. Assign one supervised step during busy periods.")]),
     move("Have the trainee observe the supervisor", 7, 0, 4, 0, "The supervisor has served everyone but needs relief.", [
       move("Bring a second supervisor for $20", 6, 20, 2, 5, "Backup met the immediate goal. Schedule a hands-on session for the trainee."),
-      move("Keep the same supervisor on every task", 5, 0, -6, -7, "Sales covered the target but the team lost capacity. Rotate duties before fatigue builds.")])),
+      move("Keep the same supervisor on every task", 5, 0, -6, -7, "Profit met the target but the team score fell below 75. Rotate duties before fatigue builds.")])),
 
   shift("online", "One stock pool", "Online and in-store shoppers share one bag inventory. The team can reconcile counts early or at midday.", 13, 80, 45, 300,
     move("Wait for the midday count", 6, 0, 2, 2, "Two shelf locations disagree. New online orders are waiting for confirmation.", [
@@ -70,7 +70,7 @@ export const decisions = [
       move("Invite waiting shoppers into released slots", 5, 0, 3, -2, "You recovered unused time. Confirm cancellations before reallocating a slot.")])),
 
   shift("delivery", "Late shipment", "Ten sweaters are on hand. A delayed delivery will arrive tomorrow. Today’s customers need gifts now.", 10, 55, 30, 185,
-    move("Update the display to show available sizes", 5, 5, 4, 1, "A group wants three matching gifts. Five sweaters remain.", [
+    move("Update the display for $5 to show available sizes", 5, 5, 4, 1, "A group wants three matching gifts. Five sweaters remain.", [
       move("Verify matching sizes and wrap them for $5", 3, 5, 5, 1, "Confirmed sizes secured the group sale. Include wrapping costs in the result."),
       move("Direct the group to tomorrow’s shipment", 2, 0, -7, 2, "Other shoppers bought two, but the group needed gifts today. Check current stock first.")]),
     move("Keep the full range on display", 4, 0, -4, -3, "Staff keep answering questions about unavailable sizes.", [

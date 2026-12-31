@@ -55,13 +55,14 @@ export function render(root, app, { index = 0 }) {
           el("h1", null, s.title)),
         el("p", null, last ? last.note : s.brief),
         last ? el("details", null, el("summary", null, "Opening brief"), el("p", null, s.brief)) : null,
-        el("small", null, "Opening stock " + s.stock + " · Price $" + s.price + " · Unit cost $" + s.cost),
+        el("small", null, "Opening stock " + s.stock + " · Original price $" + s.price + " · Unit cost $" + s.cost),
+        !finished && last?.discount ? el("strong", null, "Markdown continues · $" + (s.price-last.discount) + " per unit") : null,
         el("div", { class: "decision-stats" }, stats.map(([label, value]) =>
           el("div", null, el("small", null, label), el("b", null, value)))),
         finished ? el("h2", null, success ? "All targets met" : "What to improve") : null,
         el("div", { class: "decision-goals" }, state.goals.map(([label, met, advice]) =>
           el("p", null, (finished ? met ? "✓ " : "✗ " : "") + label, finished && !met ? " · " + advice : ""))),
-        el("small", null, "Fictional shift. Customer and team satisfaction start at 75/100. Scores are illustrative.")),
+        el("small", null, "Each choice covers one period. Profit here deducts sold stock and listed fees only. Customer and team scores start at 75/100 and are fictional.")),
       state.options.map((m, i) => button(m.label, () => choose(i))),
       state.log.length ? el("section", { class: "panel study decision-log" },
         el("h2", null, "Decision log"),

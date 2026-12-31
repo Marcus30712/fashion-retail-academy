@@ -1,9 +1,9 @@
-import { weeks, record, runWeek } from "../pack/week.js";
+import { weeks, record, runWeek, movement } from "../pack/week.js";
 import { el, mount, bar } from "./dom.js";
 import { lina } from "./lina.js";
 
 const tips = [
-  "A discount raises demand but leaves less profit per tee. Compare units sold times profit per unit.",
+  "Today’s forecast assumes a discount brings more requests at a lower profit per tee. Compare units sold times profit per unit.",
   "An extra till costs $35 today. At $15 profit per tee, three extra sales cover the fee.",
   "Check how many tees remain for the weekend before discounting.",
   "Compare stock with demand for the last two days. Extra stock comes with a $25 fee.",
@@ -28,14 +28,14 @@ export function weekPanel(app) {
 
 function daily(row, i) {
   const {option, branches, transfer, sold, missed, revenue, gain, guests, team} = row;
-  const movement = branches.length === 1 ? "Received "+transfer :
+  const stockNote = !transfer ? "No stock moved" : branches.length === 1 ? "Received "+transfer :
     Math.abs(transfer)+(transfer>0 ? " North → South" : " South → North");
   return el("article",{class:"week-row"},
-    el("b",null,"Day "+(i+1)+" · "+option.label),
-    option.move ? el("small",null,movement) : null,
+    el("b",null,"Day "+(i+1)+" · "+row.label),
+    option.move ? el("small",null,stockNote) : null,
     branches.map((b,j)=>el("p",null,branches.length===2 ? (j ? "South · ":"North · "):"",b.units+" of "+b.requests+" served · "+b.left+" left")),
     el("p",null,sold+" sold · "+missed+" missed · "+money(revenue)+" sales"),
-    el("p",null,"After "+money(option.fee)+" fees · "+money(gain)+" profit"),
+    el("p",null,"Sales less "+money(revenue-option.fee-gain)+" product cost and "+money(option.fee)+" fees = "+money(gain)+" profit"),
     el("small",null,"Guests "+guests+" · Team "+team));
 }
 
@@ -73,16 +73,18 @@ export function render(root, app, {id}) {
         !finished && team<72 ? el("b",null,"Fatigue limits each store to one fewer sale today.") : null),
       finished ? el("section",{class:"panel study"},
         el("h2",null,"Lina’s feedback"),
-        el("p",null,profit>=w.target ? "Profit above target · "+money(profit-w.target)+"." : "Profit fell short by "+money(w.target-profit)+". Compare extra sales with fees and discounts."),
+        el("p",null,profit===w.target ? "Profit met the target exactly." : profit>w.target ? "Profit above target · "+money(profit-w.target)+"." : "Profit fell short by "+money(w.target-profit)+". Compare extra sales with fees and discounts."),
         el("p",null,missed+" missed requests. "+(missed ? "Review stock and team capacity on the days shown below." : "You served every request.")),
         guests<w.guestGoal ? el("p",null,"Improve service earlier to protect later demand.") : null,
-        team<75 ? el("p",null,"Add relief before the team score falls below 72.") : null,
+        team<75 ? el("p",null,"Finish with at least 75 team points. Below 72, each store can serve one fewer request the next day.") : null,
         btn("Replay week",()=>show([]),true),
         el("small",null,"Your last report stays saved until you finish another week.")) :
         w.days[day].options.map((o,i)=>el("button",{class:"shift-option week-choice",onclick:()=>choose(i)},
-          el("b",null,o.label),el("small",null,stock.length===2?"North / South requests ":"Requests ",o.volume.map(n=>n+Number(guests>=80)).join(" / ")," · Fee ",money(o.fee)),
+          el("b",null,movement(stock,o).label),el("small",null,stock.length===2?"North / South requests ":"Requests ",o.volume.map(n=>n+Number(guests>=80)).join(" / ")," · Fee ",money(o.fee)),
+          o.move && stock.length===2 && !movement(stock,o).transfer ? el("small",null,"Fee covers the call. No units added.") : null,
           el("small",null,"Price ",money(w.price-o.cut)," · Guests ",signed(o.guests)," · Team ",signed(o.team)))),
       el("details",null,el("summary",null,"How the model works"),
+        w.id==="regional" ? el("p",null,"The day-four response costs $12 for staff time, even if South has no stock and the team can only call the group. Keeping the allocation costs nothing.") : null,
         el("p",null,"Unit cost "+money(w.cost)+". Profit equals sales less the cost of sold units and fees. Stock carries over. Transfers happen before sales and cannot exceed available stock."),
         el("p",null,"Both scores start at "+w.start+"/100. Each missed request costs two guest points. Guests at 80+ add one request per store tomorrow. Team below 72 reduces tomorrow’s capacity by one per store. These are fictional assumptions.")),
       log.length ? el("section",{class:"panel study"},el("h2",null,"Trading history"),log.map(daily).reverse()) : null));

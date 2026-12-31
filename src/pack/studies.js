@@ -2,7 +2,7 @@ export const topics = ["Stock & assortment", "Sales & pricing", "Service & leade
 
 // Each option pairs a decision with its consequence in the fictional shop.
 export const studies = [
-  ["coats", "Too many coats", "North has 60 coats and sells five a week. South has six and sells ten a week. Both need two weeks of cover before the next delivery. Transfers are free. How can Lina protect full-price sales?", 1,
+  ["coats", "Too many coats", "North has 60 coats and sells five a week. South has six and sells ten a week. Both need two weeks of cover before the next delivery. A free transfer arrives today. Both shops sell the same size mix. How can Lina protect full-price sales?", 1,
     ["Discount all coats by 25%.", "A chain-wide discount gives up margin even at South, where supply is already tight."],
     ["Move 14 coats from North to South.", "South needs 20 coats and has six. North keeps 46, well above its two-week need of ten. Review the remaining surplus separately."],
     ["Order 20 more for South.", "The next delivery arrives after the shortage begins. More orders also increase total exposure."]],
@@ -40,10 +40,10 @@ export const studies = [
     ["Show only a $57 sign.", "The total is accurate but may imply the blouse cannot be bought separately."]],
   ["trial", "Should the pilot expand?", "The pickup pilot needs at least 25 extra orders and 90% ready on time. It added 28 orders. Of 50 confirmed pickups, 44 met the deadline. What comes next?", 1,
     ["Expand because order growth passed.", "The decision requires both conditions. Demand alone cannot establish service readiness."],
-    ["Investigate late handoffs and retest.", "44 of 50 is 88%. One more timely order would have met the threshold. Track preparation and handoff times separately."],
+    ["Investigate late preparation and retest.", "44 of 50 is 88%. One more timely order would have met the threshold. Track preparation and handoff times separately."],
     ["Remove the six late orders from the report.", "Excluding late orders changes the denominator and conceals the service failure."]],
   ["fault", "A split seam", "A shopper brings back a sale jacket with a split seam. The sign limits change-of-mind returns. The shop requires a supervisor to assess reported faults. How should Lina respond?", 2,
-    ["Reject it under the sale sign.", "A reported fault requires a separate review. The sign addresses a different situation."],
+    ["Reject it under the sale sign.", "Under this store’s procedure a reported fault requires a separate review. The sign addresses a different situation."],
     ["Promise a cash refund immediately.", "The remedy has not been assessed and Lina lacks approval."],
     ["Listen, document the fault and arrange assessment.", "Explain who will review the seam and when to expect an update. Follow local consumer protections and the fault procedure."]],
   ["queue", "Five minutes to a break", "A line is growing. One cashier is due a protected break. A qualified lead is doing paperwork and a colleague must stay on the floor. How should the manager maintain coverage?", 0,
@@ -58,7 +58,7 @@ export const studies = [
     ["Send a general reminder to everyone.", "A reminder alone gives no evidence that the colleague can identify the correct barcode."],
     ["Move the colleague off checkout indefinitely.", "This avoids the task but gives no opportunity to learn it."],
     ["Demonstrate the check privately and observe a retry.", "Match the boxed size to the ticket, scan it and verify the screen. Ask the colleague to repeat the sequence with a second size."]],
-  ["lead", "The Friday review", "Hourly size checks reduced missed requests from eight in 20 to three in 20. Checkout waits rose from two minutes to six. Targets are at most 20% missed and four minutes waiting. What should the team do?", 0,
+  ["lead", "The Friday review", "During a trial of hourly size checks, missed requests fell from eight in 20 to three in 20. Checkout waits rose from two minutes to six. Targets are at most 20% missed and four minutes waiting. What should the team do?", 0,
     ["Move checks outside peaks and monitor both targets.", "Misses fell to 15%, but waits exceeded the limit. Test adjusted timing over comparable shifts before adopting it."],
     ["Keep the schedule because misses improved.", "The team would overlook a two-minute breach of the waiting target."],
     ["End all checks because they caused longer waits.", "The trial shows two changes together. Compare staffing and traffic before assigning cause."]]

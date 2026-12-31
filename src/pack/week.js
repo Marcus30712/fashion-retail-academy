@@ -21,7 +21,7 @@ const sims=[
 ["South expects a crowd","Move six from North to South","Keep local stock"],
 ["North hosts a street fair","Add a North cashier","Use normal staffing"],
 ["South has more reservations","Move four from North to South","Keep local stock"],
-["North gets a group booking","Move three from South to North","Protect South stock"],
+["North gets a group booking","Move three from South to North","Keep the current allocation"],
 ["Final trading day","Add regional relief","Use normal staffing"]]]];
 // Daily potential unit sales, additional fee, guest and team score changes, discount, receipt or transfer.
 const plans=[
@@ -52,6 +52,19 @@ export function record(save, week) {
   };
 }
 
+// Quote the same movement before a choice and in its saved report.
+export function movement(stock, option) {
+  const {move, label} = option;
+  if (stock.length === 1 || !move) return {label, transfer: move};
+  const available = stock[move > 0 ? 0 : 1];
+  const count = Math.min(available, Math.abs(move));
+  const route = move > 0 ? "North to South" : "South to North";
+  return {
+    label: count ? "Move " + count + " from " + route : "Call the group about alternatives · no stock to transfer",
+    transfer: count ? Math.sign(move) * count : 0
+  };
+}
+
 const score = n => Math.max(0, Math.min(100, n));
 export function runWeek(week, picks) {
   const stock = [...week.opening];
@@ -59,8 +72,8 @@ export function runWeek(week, picks) {
   let guests = week.start, team = week.start, profit = 0, sales = 0;
   for (const pick of picks) {
     const option = week.days[log.length].options[pick];
-    const {move, volume, fee, cut} = option;
-    const transfer = stock.length === 2 ? Math.max(-stock[1], Math.min(stock[0], move)) : move;
+    const {volume, fee, cut} = option;
+    const {transfer, label} = movement(stock, option);
     if (stock.length === 2) {
       stock[0] -= transfer;
       stock[1] += transfer;
@@ -80,7 +93,7 @@ export function runWeek(week, picks) {
     profit += gain;
     guests = score(guests + option.guests - 2*missed);
     team = score(team + option.team);
-    log.push({ option, branches, transfer, sold, missed, revenue, gain, guests, team });
+    log.push({ option, label, branches, transfer, sold, missed, revenue, gain, guests, team });
   }
   return { stock, guests, team, profit, sales, log, success: log.length === 5 && profit >= week.target && guests >= week.guestGoal && team >= 75 };
 }

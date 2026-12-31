@@ -16,6 +16,8 @@ export function challenge(app) {
     };
     const stat = (name, value) => el("div", null, el("small", null, name), el("b", null, value));
     const result = row => el("p", null, el("strong", null, row.label), " · ", row.sold, " sold · ", money(row.gain), " profit",
+      el("br"), row.sold, " × (", money(row.price), " − $20) − $140 − ", money(row.fee), " fees",
+      el("br"), row.stock, " left",
       row.missed ? " · " + row.missed + " missed due to " + row.reason : " · All demand served");
     const heading = el("h2", { tabindex: "-1" }, finished ? (success ? "All targets met" : "Review your results") : current.title);
     mount(box,
