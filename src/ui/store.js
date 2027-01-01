@@ -203,7 +203,7 @@ export function inventory() {
     if(next.error) return mount(out,next.error);
     const day=next.history[0];
     mount(out,title("Projected week"),row("Sell-through",percent(sum(day.sold),sum(day.sold)+sum(day.stock))),
-      row("Stock left at cost",usd(buyCost(day.stock))),row("Unfilled demand",day.lost),
+      row("Stock left at cost",usd(buyCost(day.stock))),demandReview(day),
       fold("Sales / remaining",goods.map(([name],i)=>row(name,day.sold[i]+" / "+day.stock[i]))));
   }
   return panel("Inventory & buying","Week 1 · $30,000 at cost. Deliveries arrive before sales. Try ordering only enough to meet demand.",
@@ -251,6 +251,21 @@ function schedule() {
       }}),label))))),output);
 }
 
+function demandReview(entry) {
+  return fold("Unfilled demand · "+entry.lost+" units",
+    row("Staffing limit",entry.staffingLoss),row("Stock shortage",entry.stockLoss),
+    p("We count demand beyond staff capacity first. Only the remaining requests are checked against stock."),
+    entry.staffingLoss?p("Compare the wage cost of moving toward 220 hours with the extra gross profit."):null,
+    entry.stockLoss?p("Check which products sold out before increasing orders."):null);
+}
+
+const consequences={
+  control:"Adds $250 to this week’s overhead.",
+  guest:"Costs 6 guest points before the weekly cap.",
+  team:"Costs 8 team points before the weekly cap.",
+  safety:"Blocks a pass even if the financial targets are met."
+};
+
 export function manager(app) {
   const body=stack();
   const names=["Know your store","Drive sales","Handle disruption","Protect profit"];
@@ -269,11 +284,15 @@ export function manager(app) {
     const week=state.history.length;
     const {report,scores,score,grade,safe}=results(state);
     const history=state.history.map((h,i)=>fold("Week "+(i+1)+" · "+usd(h.report.operating)+" profit",
-      statement(h.report),row("Orders at cost",usd(h.spend)),row("Units sold",sum(h.sold)),row("Unfilled demand",h.lost),
+      statement(h.report),row("Orders at cost",usd(h.spend)),row("Units sold",sum(h.sold)),demandReview(h),
       row("Price vs. ticket",["−10%","Standard","+20%"][h.plan.price]),row("Paid hours",sum(h.plan.hours)),
       goods.map(([name],j)=>row(name+" · in / sold / left",[h.plan.order[j],h.sold[j],h.stock[j]].join(" / "))),
       staff.map(([name],j)=>row(name,h.plan.hours[j]+" h")),
-      events[i].map(([prompt,a,b,key],j)=>p(prompt+" "+[a,b][h.plan.answers[j]]+(key===h.plan.answers[j]?" ✓":" · Review: "+[a,b][key])))));
+      events[i].map(([prompt,a,b,key,type],j)=>{
+        const answer=h.plan.answers[j];
+        return stack(el("strong",null,prompt),p("Your choice · "+[a,b][answer]),
+          answer===key?p("✓ Correct"):p(consequences[type]+" Next time · "+[a,b][key]));
+      })));
     const dashboard=stack(row("Sales / $100,000",usd(report.net)),row("Operating margin / 10%",percent(report.operating,report.net)),
       row("Buying budget left",usd(state.budget)),row("Wages / $20,000",usd(report.wages)),row("Guest / team",state.guest+" / "+state.team));
     if(week===4) {
@@ -283,7 +302,7 @@ export function manager(app) {
         p(!safe?"Revisit safety and privacy decisions before retrying.":score>=65?"Simulation passed.":"Practice again to reach 65."),
         dashboard,statement(report),scores.map(([name,n,max])=>row(name,n+" / "+max)),
         title("Lina’s review"),p("Strongest area · "+[...scores].sort((a,b)=>b[1]/b[2]-a[1]/a[2])[0][0]),
-        priorities.length?priorities.slice(0,2).map(([name,,,id])=>p(name+" · Search lesson "+id+" in Learn.")):p("All targets reached. Try a different price plan."),
+        priorities.length?priorities.slice(0,2).map(([name,,,id])=>p(name+" · Search lesson "+id+" in Learn.")):p("Full score. Compare your results with the targets above, then try a different price plan."),
         title("Review decisions"),history,reset);
       return;
     }
@@ -299,7 +318,7 @@ export function manager(app) {
       confirm.disabled=Boolean(next.error||left);
       if(next.error) return mount(preview,p(next.error));
       const entry=next.history[week];
-      mount(preview,row("Projected units sold",sum(entry.sold)),row("Unfilled demand",entry.lost),
+      mount(preview,row("Projected units sold",sum(entry.sold)),demandReview(entry),
         row("Closing units",sum(next.stock)),statement(entry.report),
         p(left?left+" decisions remaining. Forecast excludes unanswered events.":"Ready to post. Confirmed weeks are saved on this device."));
     }
@@ -312,6 +331,10 @@ export function manager(app) {
       return stack(el("strong",null,(i+1)+". "+prompt),picks);
     });
     mount(body,title("Week "+(week+1)+" · "+names[week]),dashboard,
+      week?fold("Week "+week+" feedback",statement(state.history.at(-1).report),
+        demandReview(state.history.at(-1)),
+        p("Decisions to review · "+state.history.at(-1).misses.length+" of 5. Open Past weeks for each choice and its impact."),
+        safe?null:p("Safety review required. Finish this run for practice, then restart to qualify for a pass.")):null,
       fold("How the store works",p("Opening stock is already paid for. Orders arrive immediately and use your remaining cost budget. Only sold goods enter cost of sales. Prices are realized selling prices. No returns or tax in this model."),
         p("Demand changes with price and week. Hours below 220 scale sales capacity down for every product. Lost demand includes stock shortages. Weekly overhead is $6,250 plus $250 per missed control."),
         p("Guest and team decisions affect satisfaction. Unsafe choices block a pass. Score weights: finance 25, inventory 20, service 20, workforce 15, strategy 15 and safety 5. Only confirmed weeks are saved.")),

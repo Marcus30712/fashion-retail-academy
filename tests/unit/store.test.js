@@ -66,3 +66,17 @@ test("Four-week targets are reachable and survive backup migration",()=>{
   for(const invalid of [null,[],[defaults()],[{...plans[0],hours:[100]}],[{...plans[0],order:Array(8).fill(500)}]])
     assert.deepEqual(replay(invalid),initial());
 });
+
+test("Demand lost to staffing and inventory never overlaps, even after replay",()=>{
+  for(const hours of [200,220]) for(const order of [0,30]){
+    const plan=defaults();
+    plan.answers=events[0].map(e=>e[3]);
+    plan.hours[6]+=hours-200;
+    plan.order.fill(order);
+    const h=replay([plan]).history[0];
+    assert.equal(h.staffingLoss+h.stockLoss,h.lost);
+    assert.equal(h.lost+sum(h.sold),sum(h.requests));
+    assert.equal(h.staffingLoss>0,hours<220);
+    assert.equal(h.stockLoss>0,order===0);
+  }
+});

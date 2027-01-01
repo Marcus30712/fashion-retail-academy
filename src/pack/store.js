@@ -69,14 +69,18 @@ export function project(state,plan) {
   const capacity=Math.min(1,hours/220);
   const requests=demand(week,plan.price);
   const available=state.stock.map((q,i)=>q+plan.order[i]);
-  const sold=available.map((q,i)=>Math.min(q,Math.floor(requests[i]*capacity)));
+  // Apply capacity first so overlapping shortages are counted only once.
+  const serviceable=requests.map(q=>Math.floor(q*capacity));
+  const sold=available.map((q,i)=>Math.min(q,serviceable[i]));
+  const staffingLoss=sum(requests)-sum(serviceable);
+  const stockLoss=sum(serviceable)-sum(sold);
   const stock=available.map((q,i)=>q-sold[i]);
   const lost=sum(requests)-sum(sold);
   const gross=sum(sold.map((q,i)=>q*goods[i][1]*Math.round(prices[plan.price]*100)))/100;
   const report=income(gross,0,buyCost(sold),labor(plan.hours),6250+250*missed("control"));
   const guest=clamp(state.guest+5-6*missed("guest")-Math.ceil(20*lost/sum(requests)));
   const team=clamp(state.team+4-8*missed("team")-(hours<200?8:0));
-  const entry={plan,report,spend,sold,requests,lost,stock,guest,team,misses};
+  const entry={plan,report,spend,sold,requests,lost,staffingLoss,stockLoss,stock,guest,team,misses};
   return {stock,budget:state.budget-spend,guest,team,history:[...state.history,entry]};
 }
 
