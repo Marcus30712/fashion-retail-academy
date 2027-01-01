@@ -26,7 +26,7 @@ function ask(worker, message) {
 
 export async function offerUpdate(app, manual = false) {
   if (!pending || activeDialog || (!manual && prompted)) return;
-  if (!["welcome", "home", "settings", "badges", "chooser", "done"].includes(app.screen) || document.hidden || document.querySelector(".modal-back")) return;
+  if (!["welcome", "home", "settings", "badges", "chooser", "done"].includes(app.screen) || document.hidden || document.querySelector(".modal-back, dialog[open]")) return;
   prompted = activeDialog = true;
   const accept = await dialog({
     title: t`새 버전이 준비됐어요`, cls: "update-dialog",
@@ -67,6 +67,7 @@ export function watchUpdates(app) {
       if (pending) offerUpdate(app);
     } catch { /* A previous worker may not yet support build queries. */ }
   }
+  document.addEventListener("close", () => offerUpdate(app), true);
   sw.addEventListener("controllerchange", changed);
   registration = sw.register("sw.js", { updateViaCache: "none" }).catch(() => null);
   const check = async () => {

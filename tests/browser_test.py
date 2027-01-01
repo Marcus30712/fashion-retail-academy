@@ -1002,7 +1002,7 @@ def test_lina_review_notes(open_page):
         page.get_by_text("Practice missed questions", exact=True).click()
         page.get_by_role("radio").first.click()
         page.get_by_text("Check answer", exact=True).click()
-        page.locator(".review-notes summary").click()
+        page.locator(".review-notes summary").filter(has_text="Review lesson").click()
         expect(page.locator(".review-notes p").first).to_contain_text("scarf")
         fits(page, "review notes")
 
@@ -1681,3 +1681,41 @@ def test_lina_tour(open_page):
         expect(tour).to_have_count(0)
         expect(start).to_be_focused()
         assert save_of(page) == before
+
+
+def test_academy_backup_round_trip(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        source = open_page(url).page
+        source.locator("#welcome-start").click()
+        source.locator("#now-start").click()
+        source.locator(".mark").click()
+        play(source, load_lesson(os.path.join(ROOT, "data", "packs"), "foundations", "1-1"))
+        source.reload()
+        source.locator("#welcome-start").click()
+        source.locator('[data-go="settings"]').click()
+        with source.expect_download() as exported:
+            source.locator("#export").click()
+        payload = exported.value.path().read_bytes()
+        original = json.loads(payload)
+        assert original["xp"] > 0 and original["bookmarks"]
+        page = open_page(url).page
+        page.locator("#welcome-start").click()
+        page.locator('[data-go="settings"]').click()
+        before = save_of(page)
+        upload = page.locator("#import-file")
+        def load(data):
+            upload.set_input_files(dict(name="backup.json", mimeType="application/json", buffer=data))
+        load(json.dumps({**original, "storePlans":[None]}).encode())
+        expect(page.locator("#toasts .toast.bad")).to_be_visible()
+        assert save_of(page) == before
+        load(payload)
+        page.locator(".modal .ghost").click()
+        assert save_of(page) == before
+        load(payload)
+        page.locator(".modal .primary").click()
+        home_ready(page)
+        page.reload()
+        page.locator("#welcome-start").click()
+        restored = save_of(page)
+        for key in ["xp", "packs", "bookmarks", "stats", "lessonDays", "streak", "badges"]:
+            assert restored[key] == original[key], key

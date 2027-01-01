@@ -21,16 +21,43 @@ const CHAPTER_FILES = __APP_CHAPTER_FILES__;
 const CHAPTER_RE = /\/packs\/[^/]+\/[A-Za-z0-9_-]+-[0-9a-f]{8}\.json$/;
 const NETWORK_TIMEOUT_MS = 4000;
 
+async function correctShell(response) {
+  return response?.ok && response.type === "basic" &&
+    (await response.clone().text()).includes('window.APP_BUILD = "' + HASH + '"');
+}
+
+// Only reuse a chapter whose bytes match the content-addressed URL.
+async function correctChapter(response, path) {
+  if (!response?.ok || (response.type !== "basic" && response.type !== "default")) return false;
+  const bytes = await response.clone().arrayBuffer();
+  const digest = new Uint8Array(await crypto.subtle.digest("SHA-256", bytes));
+  const tag = Array.from(digest.slice(0,4), n => n.toString(16).padStart(2,"0")).join("");
+  return path.endsWith("-" + tag + ".json");
+}
+
 self.addEventListener("install", (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
-    await cache.addAll(APP_FILES.map((f) => new Request(f, { cache: "reload" })));
+    // The directory URL and index.html serve the same page. Fetch it only once.
+    const shell = await fetch("index.html", {cache:"reload"});
+    if (!await correctShell(shell)) throw new Error("App and worker builds differ");
+    await cache.put("./", shell.clone());
+    await cache.put("index.html", shell);
+    await cache.addAll(APP_FILES.filter(f => f !== "./" && f !== "index.html")
+      .map(f => new Request(f, {cache:"reload"})));
+    const old = (await caches.keys()).filter(key => key.startsWith(PREFIX) && key !== CACHE);
     await Promise.all(CHAPTER_FILES.map(async (f) => {
       try {
-        if (await cache.match(f)) return;
-        const res = await fetch(new Request(f, { cache: "reload" }));
-        if (res.ok) await cache.put(f, res);
-      } catch (_) { /* 이 장은 처음 열 때 받는다 */ }
+        for (const key of old) {
+          const hit = await caches.match(f, {cacheName:key});
+          if (hit && !hit.headers.has(CARRIED) && await correctChapter(hit,f)) {
+            await cache.put(f, hit);
+            return;
+          }
+        }
+        const res = await fetch(f, {cache:"reload"});
+        if (await correctChapter(res,f)) await cache.put(f, res);
+      } catch (_) { /* Missing files can be repaired from Settings. */ }
     }));
     await self.skipWaiting();
   })());
@@ -47,7 +74,7 @@ async function carryChapters(cache, oldKey) {
     if (!CHAPTER_RE.test(new URL(req.url).pathname)) continue;
     if (await cache.match(req)) continue;
     const res = await old.match(req);
-    if (!res || res.headers.has(CARRIED)) continue;
+    if (!res || res.headers.has(CARRIED) || CHAPTER_FILES.includes(req.url.slice(self.registration.scope.length))) continue;
     const headers = new Headers(res.headers);
     headers.set(CARRIED, "1");
     await cache.put(req, new Response(await res.blob(), { status: res.status, statusText: res.statusText, headers }));
@@ -70,11 +97,11 @@ self.addEventListener("activate", (event) => {
 async function chapterFirst(request) {
   const cache = await caches.open(CACHE);
   const hit = await cache.match(request, { ignoreSearch: true });
-  if (hit) return hit;
+  const path = new URL(request.url).pathname;
+  if (hit && await correctChapter(hit, path)) return hit;
   const res = await fetch(request);
-  if (res.ok && res.type === "basic") {
-    try { await cache.put(request, res.clone()); } catch (_) { /* 저장 공간 부족 등 */ }
-  }
+  if (!await correctChapter(res, path)) return Response.error();
+  try { await cache.put(request, res.clone()); } catch (_) { /* Storage may be full. */ }
   return res;
 }
 
@@ -130,7 +157,9 @@ async function offlineReport(repair) {
   const files = [...APP_FILES, ...CHAPTER_FILES];
   const missing = [];
   for (const path of files) {
-    if (!(await cache.match(path))?.ok) missing.push(path);
+    const response = await cache.match(path);
+    if (CHAPTER_FILES.includes(path) ? !await correctChapter(response,path) : !response?.ok)
+      missing.push(path);
   }
   if (repair && missing.length) {
     await Promise.all(missing.map(async path => {
@@ -138,9 +167,9 @@ async function offlineReport(repair) {
         const response = await fetch(path, { cache: "reload" });
         if (!response.ok || response.type !== "basic") return;
         if (path === "./" || path === "index.html") {
-          if (!(await response.clone().text()).includes('window.APP_BUILD = "' + HASH + '"')) return;
+          if (!await correctShell(response)) return;
         } else if (CHAPTER_FILES.includes(path)) {
-          if (!Array.isArray((await response.clone().json()).lessons)) return;
+          if (!await correctChapter(response,path)) return;
         }
         await cache.put(path, response);
       } catch { /* Report the remaining gap even when offline. */ }

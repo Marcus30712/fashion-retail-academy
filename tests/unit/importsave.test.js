@@ -73,3 +73,13 @@ test("Academy restore rejects unrelated, incomplete and newer backups", () => {
     {...old,product:"other"},{...old,packs:{foreign:old.packs.foundations}},
     {...old,packs:{foundations:{completed_lessons:3}}}]) assert.equal(read(data).ok,false);
 });
+
+import {defaults} from "../../src/pack/store.js";
+
+test("A broken store history cannot silently reset the simulation on restore",()=>{
+  const read=storePlans=>checkAcademyBackup({...newSave(),storePlans},["foundations"]);
+  const posted={...defaults(),answers:[0,0,1,0,1]};
+  assert.deepEqual(read([posted]).save.storePlans,[posted]);
+  for(const plans of [null,{},[defaults()],[posted,null],Array(5).fill(posted)])
+    assert.equal(read(plans).ok,false);
+});

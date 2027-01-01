@@ -411,3 +411,23 @@ def test_settings_offline_repair_and_install_help(dist):
         page.wait_for_function("document.querySelector('#offline-status').textContent.includes('Ready offline')")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
         browser.close()
+
+
+def test_corrupt_chapter_is_not_ready_and_can_be_repaired(dist):
+    path = next(iter(window_value(html_of(dist), "APP_CHAPTER_FILES")["example-co"].values()))
+    with static_server(dist) as (_, url), sync_playwright() as pw:
+        browser = pw.chromium.launch()
+        page = browser.new_page(locale="en-US")
+        page.goto(url)
+        page.wait_for_function("!!navigator.serviceWorker.controller")
+        page.evaluate("""async path => {
+          const cache = await caches.open((await caches.keys())[0]);
+          await cache.put(path, new Response('{"lessons":[]}'));
+        }""", path)
+        page.locator('[data-go="settings"]').click()
+        page.wait_for_function("document.querySelector('#offline-status')?.textContent.includes('Missing: 1')")
+        page.locator("#offline-check").click()
+        page.wait_for_function("document.querySelector('#offline-status').textContent.includes('Ready offline')")
+        page.context.set_offline(True)
+        assert page.evaluate("path => fetch(path).then(r => r.json())", path) == json.loads((dist/path).read_bytes())
+        browser.close()
