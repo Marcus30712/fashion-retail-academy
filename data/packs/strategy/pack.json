@@ -39,6 +39,12 @@
       "title": "OpenStax · Contribution and break-even",
       "kind": "web",
       "url": "https://github.com/openstax/osbooks-principles-accounting-bundle/blob/main/modules/m68116/index.cnxml"
+    },
+    {
+      "id": "skmae",
+      "title": "scikit-learn · Regression metrics",
+      "kind": "web",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/main/sklearn/metrics/_regression.py"
     }
   ],
   "chapters": [

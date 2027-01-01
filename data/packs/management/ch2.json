@@ -258,7 +258,7 @@
           "type": "truefalse",
           "concept": "Delegation and Accountability",
           "q": "Lina still checks the results.",
-          "explain": "The manager retained the review decision.",
+          "explain": "Lina delegated the task and kept responsibility for the review. She checks the result against the agreed standard.",
           "src": {
             "id": "lane",
             "loc": "17-2 · Shift brief"

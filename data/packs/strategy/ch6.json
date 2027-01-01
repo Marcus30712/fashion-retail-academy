@@ -290,11 +290,24 @@
           }
         },
         {
-          "say": "An AI tool and a moving average predict two unseen weeks. Actual demand is 30 then 40. AI predicts 31 then 35. The baseline predicts 26 then 36. Average the absolute misses for each. A festival is coming. Use only approved aggregate data and have the planner review exceptions before ordering.\n\nMean absolute error (MAE) is the average size of a forecast miss. Remove the sign from each error before averaging so overestimates cannot cancel underestimates.",
+          "say": "A moving average uses recent demand to forecast the next period. Compare it with an AI forecast for two weeks neither method has seen.\n\nWeek 1 · Actual 30, AI 31, moving average 26.\nWeek 2 · Actual 40, AI 35, moving average 36.",
           "src": {
             "id": "lane",
             "loc": "41-3 · Shift brief"
           }
+        },
+        {
+          "say": "Mean absolute error (MAE) is the average size of a forecast miss. Ignore the sign of each error before averaging so opposite misses cannot cancel.\n\nA festival is coming. Use approved group totals and ask the planner to review exceptions before ordering.",
+          "src": [
+            {
+              "id": "lane",
+              "loc": "41-3 · Shift brief"
+            },
+            {
+              "id": "skmae",
+              "loc": "mean_absolute_error · unweighted absolute differences"
+            }
+          ]
         },
         {
           "say": "Lina’s plan for this shift\n\n1. Compare predictions with unseen results\n2. Average absolute misses for each method\n3. Review special events before approval",
@@ -365,7 +378,7 @@
           "type": "choice",
           "concept": "AI Applications in Retail Management",
           "q": "Which method had the smaller average error?",
-          "explain": "AI misses by one and five, averaging three. The baseline misses by four twice, averaging four.",
+          "explain": "The AI misses by 1 and 5 units. Its MAE is (1 + 5) ÷ 2 = 3 units. The moving average misses by 4 twice, so its MAE is 4. Two weeks give limited evidence.",
           "src": {
             "id": "lane",
             "loc": "41-3 · Shift brief"

@@ -118,7 +118,7 @@
           "type": "truefalse",
           "concept": "How a Retail Store Works",
           "q": "An empty display always means the store has no stock.",
-          "explain": "The stockroom may contain more units.",
+          "explain": "The display shows only the selling floor. Check the stockroom and the inventory record before telling a shopper the item is sold out.",
           "src": {
             "id": "studio",
             "loc": "Lesson 6.1 · Training case"

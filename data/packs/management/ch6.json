@@ -111,7 +111,7 @@
           "type": "truefalse",
           "concept": "Building a KPI Dashboard",
           "q": "Using Sunday traffic with Saturday purchases is valid here.",
-          "explain": "Both counts must cover Saturday.",
+          "explain": "Saturday purchases came from Saturday visits. Using Sunday traffic would compare two different groups of shoppers.",
           "src": {
             "id": "lane",
             "loc": "21-1 · Shift brief"
@@ -161,7 +161,14 @@
           ]
         },
         {
-          "say": "The conversion target is 25%. On 200 visits the store made 40 sales, or 20%. Subtract 20 from 25 for the gap in points. At fixed traffic the target would require 50 sales. A stock issue is one possible explanation.\n\nPercentage points measure the gap between two rates. Relative change measures the gap against the starting rate. Moving from 20% to 25% adds 5 percentage points and increases the rate by 25% relative to its starting value.",
+          "say": "There were 200 visits and 40 buying visits. Conversion is 40 ÷ 200 = 20%. The 25% target requires 200 × 0.25 = 50 buying visits. Check stock availability before drawing conclusions about the gap.",
+          "src": {
+            "id": "lane",
+            "loc": "21-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Percentage points measure the difference between rates. Moving from 20% to 25% adds 5 percentage points.\n\nRelative change compares that gap with the starting rate. Divide 5 by 20 to get 0.25, a 25% increase.",
           "src": {
             "id": "lane",
             "loc": "21-2 · Shift brief"
@@ -236,7 +243,7 @@
           "type": "choice",
           "concept": "Identifying Performance Gaps",
           "q": "How far below target is the result?",
-          "explain": "25% minus 20% gives five points. At 200 visits that corresponds to ten purchases.",
+          "explain": "40 ÷ 200 = 20%. The target gap is 25% − 20% = 5 percentage points. At the same traffic, 50 − 40 = 10 more buying visits are needed.",
           "src": [
             {
               "id": "lane",

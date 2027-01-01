@@ -167,7 +167,14 @@
           }
         },
         {
-          "say": "You sell about four packs of socks a day. Delivery takes three days. Keep two extra packs as a buffer. The trigger is daily demand × lead time + safety stock, or 4 × 3 + 2 = 14. No orders are in transit and no packs are reserved. Order at or below the trigger.\n\nLead time is the wait between ordering and receiving goods. Use the same time unit for demand and lead time. Check outstanding orders before sending another request.",
+          "say": "Lead time is the wait between ordering and receiving goods. You sell four packs of socks per day. Delivery takes three days. Expect to sell 4 × 3 = 12 packs while waiting.",
+          "src": {
+            "id": "lane",
+            "loc": "10-2 · Shift brief"
+          }
+        },
+        {
+          "say": "Keep two extra packs as safety stock in case demand rises. The reorder point is 12 + 2 = 14 packs. Order when stock reaches 14 or falls below it. Here no orders are in transit and no packs are reserved.",
           "src": {
             "id": "lane",
             "loc": "10-2 · Shift brief"

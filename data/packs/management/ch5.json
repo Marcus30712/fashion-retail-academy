@@ -405,7 +405,7 @@
           "type": "truefalse",
           "concept": "Budget Management",
           "q": "A possible duplicate proves the vendor overcharged.",
-          "explain": "Check invoice numbers and receipts first.",
+          "explain": "Two similar amounts may belong to separate deliveries. Compare invoice numbers and receipts before claiming an overcharge.",
           "src": {
             "id": "lane",
             "loc": "20-3 · Shift brief"

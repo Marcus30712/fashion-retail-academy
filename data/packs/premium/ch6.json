@@ -13,7 +13,14 @@
       ],
       "cards": [
         {
-          "say": "Cohort — Group defined by a shared starting event.\n\nRepeat buyer — Customer making another purchase.\n\nWindow — Fixed period for measurement.\n\nA repeat purchase requires another sale. A return visit alone does not count. For a separate period retention measure, start with active customers and count how many are still active at period end. For example, 32 of the original 40 still active gives 80% retention. Define active before counting and exclude new arrivals.",
+          "say": "Cohort — Group defined by a shared starting event.\n\nRepeat buyer — Customer making another purchase.\n\nWindow — Fixed period for measurement.",
+          "src": {
+            "id": "lane",
+            "loc": "29-1 · Terms"
+          }
+        },
+        {
+          "say": "A repeat buyer makes another purchase. Visiting again without buying does not count.\n\nRetention asks how many original customers remain active. Define active first. If 32 of the original 40 remain active, retention is 32 ÷ 40 = 80%. Exclude new arrivals.",
           "src": {
             "id": "lane",
             "loc": "29-1 · Terms"
@@ -148,11 +155,24 @@
       ],
       "cards": [
         {
-          "say": "Contribution — Sales less the variable costs included here.\n\nFrequency — Expected orders per year.\n\nAcquisition cost — One-time expense to win a customer.\n\nCustomer lifetime value (CLV) estimates what one customer contributes over the relationship. Here we assume two years and report value after acquisition cost. Other reports may show CLV before acquisition cost. Check the definition before comparing them.\n\nA variable cost changes with each order, such as packaging. For this estimate, find what one order contributes, multiply by the expected number of orders and subtract the cost of winning the customer once.",
+          "say": "Contribution — Sales less the variable costs included here.\n\nFrequency — Expected orders per year.\n\nAcquisition cost — One-time expense to win a customer.",
           "src": {
             "id": "lane",
             "loc": "29-2 · Terms"
           }
+        },
+        {
+          "say": "Customer lifetime value (CLV) estimates what a customer contributes over a relationship. A variable cost changes with each order, like packaging. Subtract these costs before counting the contribution.\n\nHere we use two years, deduct the cost of winning the customer once and ignore the time value of money. Check these assumptions before comparing estimates.",
+          "src": [
+            {
+              "id": "lane",
+              "loc": "29-2 · Terms"
+            },
+            {
+              "id": "os68116",
+              "loc": "Contribution per unit and variable costs only"
+            }
+          ]
         },
         {
           "say": "Assume a two-year relationship with three orders each year. Each $120 order has $75 in product and variable service costs. Acquiring the customer cost $30 once. Multiply contribution per order by expected orders, then subtract acquisition cost once. This simplified forecast ignores discounting and fixed overhead.",
@@ -230,7 +250,7 @@
           "type": "choice",
           "concept": "Customer Lifetime Value",
           "q": "What is estimated net contribution over two years?",
-          "explain": "Each order contributes $45. Six contribute $270 before the single $30 acquisition cost. $720 is revenue.",
+          "explain": "Each order leaves $120 − $75 = $45. Three orders per year for two years give six orders. Six × $45 = $270. Subtract $30 once to get $240. The $720 figure counts sales before costs.",
           "src": {
             "id": "lane",
             "loc": "29-2 · Shift brief"

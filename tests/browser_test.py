@@ -1345,3 +1345,26 @@ def test_turn_interrupted(open_page):
         expect(page.locator(".page-turn")).to_have_count(0)
         page.wait_for_timeout(500)
         expect(page.locator(".chooser-screen")).to_be_visible()
+
+
+def test_beginner_notes_mobile(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.set_viewport_size({"width": 320, "height": 640})
+        page.locator("#welcome-start").click()
+        for pack, lesson, step, phrase in [
+            ("foundations", "5-3", 1, "Two receipts"),
+            ("premium", "29-2", 1, "Customer lifetime value"),
+            ("strategy", "39-3", 2, "two backorders"),
+            ("strategy", "41-3", 2, "Mean absolute error"),
+            ("simulation", "48-2", 2, "four units"),
+        ]:
+            page.evaluate("""([pack, lessonId]) => {
+              const app = window.__app;
+              app.commit({...app.save, currentPack:pack});
+              app.show("lesson", {lessonId});
+            }""", [pack, lesson])
+            for _ in range(step):
+                page.locator("#next").click()
+            expect(page.locator(".say")).to_contain_text(phrase)
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")

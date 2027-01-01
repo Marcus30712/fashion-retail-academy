@@ -393,7 +393,7 @@
           "type": "truefalse",
           "concept": "Strategic Planning",
           "q": "One more on-time order out of 50 would meet the timing threshold.",
-          "explain": "45 divided by 50 equals 90%.",
+          "explain": "One more timely order raises the count from 44 to 45. Divide 45 by 50 to get 90%, exactly the timing threshold.",
           "src": {
             "id": "lane",
             "loc": "36-3 · Shift brief"

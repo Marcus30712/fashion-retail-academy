@@ -246,7 +246,7 @@
           "type": "truefalse",
           "concept": "Shift Scheduling",
           "q": "Jo and Min share one scheduled hour.",
-          "explain": "Both shifts include 1–2.",
+          "explain": "Jo and Min overlap from 1 to 2. The lead covers Jo’s break from 12:30 to 1, before Min arrives.",
           "src": {
             "id": "lane",
             "loc": "18-2 · Shift brief"

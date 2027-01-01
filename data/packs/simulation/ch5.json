@@ -161,7 +161,14 @@
           ]
         },
         {
-          "say": "Replay the previous shift from 20 opening units. Demand stays at 24. A helper costs $90 and raises capacity from 18 to 24. Each sale contributes $30. A transfer can add four units for a $30 fee, with the same $20 product cost already included in contribution. Compare against the original $240 profit.\n\nThe original $300 shift expense still applies in both plans. The $30 fee is paid once per transfer. The $30 contribution is earned separately on each sale.",
+          "say": "Start again with 20 units and demand for 24. Each sale contributes $30 after the $20 product cost. Original profit was $240. The original $300 shift expense still applies.\n\nA helper costs $90 and raises service capacity from 18 to 24. How many units can you sell with only 20 in stock?",
+          "src": {
+            "id": "lane",
+            "loc": "48-2 · Shift brief"
+          }
+        },
+        {
+          "say": "A transfer adds four units for one $30 fee. With the helper and the transfer, you can serve all 24 customers.\n\nCompare the extra contribution from new sales with the two extra costs. The transfer fee applies once. Each additional sale earns its own $30 contribution.",
           "src": {
             "id": "lane",
             "loc": "48-2 · Shift brief"
@@ -236,7 +243,7 @@
           "type": "choice",
           "concept": "Strategic Improvement Planning",
           "q": "What does the combined plan earn above the original shift?",
-          "explain": "Six extra sales add $180. Deduct $90 for help and $30 for transfer. Total profit becomes $300.",
+          "explain": "Sales rise from 18 to 24. Six extra sales contribute 6 × $30 = $180. Subtract $90 for help and $30 for the transfer. Profit rises by $60, from $240 to $300.",
           "src": [
             {
               "id": "lane",

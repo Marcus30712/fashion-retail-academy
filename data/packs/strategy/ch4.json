@@ -302,7 +302,14 @@
           }
         },
         {
-          "say": "Lead time is the wait between placing an order and receiving it. The shop expects to sell five units daily during the four-day wait and keeps six extra units. Reorder when inventory position reaches or falls below expected lead-time demand plus the buffer. There are 22 on hand, eight confirmed to arrive tomorrow and two backordered. Ignore other commitments.\n\nBackorders are customer commitments that have not yet been filled. Only count incoming goods if their arrival is confirmed and relevant to the decision.",
+          "say": "Lead time is the wait for delivery. The shop expects five sales per day during a four-day wait. That means 5 × 4 = 20 units. Add six spare units for safety. Reorder when inventory position is 26 units or lower.",
+          "src": {
+            "id": "lane",
+            "loc": "39-3 · Shift brief"
+          }
+        },
+        {
+          "say": "Count 22 units on hand and eight confirmed to arrive tomorrow. Subtract two backorders, units already promised to customers but still owed. Ignore other commitments here.\n\nOnly count incoming units that will arrive in time. Compare this inventory position with the reorder point.",
           "src": {
             "id": "lane",
             "loc": "39-3 · Shift brief"
@@ -377,7 +384,7 @@
           "type": "choice",
           "concept": "Inventory Optimization",
           "q": "Should the shop reorder under this rule?",
-          "explain": "Five times four plus six gives 26. Position is 22 + 8 − 2 = 28. The incoming eight already count.",
+          "explain": "The trigger is 5 × 4 + 6 = 26 units. Available position is 22 + 8 − 2 = 28 units. That is two above the trigger, so wait and monitor demand.",
           "src": {
             "id": "lane",
             "loc": "39-3 · Shift brief"

@@ -167,7 +167,14 @@
           }
         },
         {
-          "say": "Central prepared 90 of 100 orders on time, Riverside 45 of 50 and Hill 10 of 20. All use the same definition and week. To describe the experience of a randomly chosen order, sum the timely counts and divide by all orders. Round to one decimal place.\n\nFor a chain rate per order, divide total on-time orders by total eligible orders. A simple average of branch rates answers a different question about the average branch.",
+          "say": "Three stores measured orders prepared on time in the same week using the same rule.\n\nCentral · 90 of 100\nRiverside · 45 of 50\nHill · 10 of 20",
+          "src": {
+            "id": "lane",
+            "loc": "43-2 · Shift brief"
+          }
+        },
+        {
+          "say": "What share of orders were ready on time across the chain? Add all timely orders, then divide by all eligible orders. Round the percentage to one decimal place.\n\nA simple average of store percentages gives each store equal weight, even when one handles five times as many orders.",
           "src": {
             "id": "lane",
             "loc": "43-2 · Shift brief"
@@ -242,7 +249,7 @@
           "type": "choice",
           "concept": "Multi-Store Performance Analysis",
           "q": "What was the chain’s on-time rate per order?",
-          "explain": "145 ÷ 170 is about 85.3%. Averaging 90%, 90% and 50% gives 76.7%, which weights each store equally.",
+          "explain": "Add timely orders first. 90 + 45 + 10 = 145. Total orders are 100 + 50 + 20 = 170. Divide 145 by 170 and multiply by 100 for 85.3%. The 76.7% average weights stores equally.",
           "src": {
             "id": "lane",
             "loc": "43-2 · Shift brief"

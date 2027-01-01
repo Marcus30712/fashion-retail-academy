@@ -258,7 +258,7 @@
           "type": "truefalse",
           "concept": "Daily Management Routines",
           "q": "A signed repair note replaces the floor check.",
-          "explain": "Lina must verify readiness before entry.",
+          "explain": "The signature records the repair. Lina still needs to inspect the floor before letting shoppers enter.",
           "src": {
             "id": "lane",
             "loc": "16-2 · Shift brief"
@@ -393,7 +393,7 @@
           "type": "truefalse",
           "concept": "Operational Decision-Making",
           "q": "A queue of five meets the local threshold.",
-          "explain": "Five is above the four-person trigger.",
+          "explain": "The local trigger is four people. Five exceeds that threshold, so the team should act now.",
           "src": {
             "id": "lane",
             "loc": "16-3 · Shift brief"

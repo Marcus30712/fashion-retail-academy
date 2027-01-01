@@ -168,7 +168,20 @@
       ],
       "cards": [
         {
-          "say": "A percentage tells you how many parts per hundred. Divide the part by the base, then multiply by 100. For a price reduction, 20% means 20 ÷ 100 = 0.20. Multiply the original price by 0.20 to find the saving.\n\nThe base is the amount you treat as 100%. A $2 profit on an item bought for $8 and sold for $10 is 25% of cost but 20% of sales. Check which amount the question uses.",
+          "say": "A percentage tells you how many parts per hundred. The base is the amount you treat as 100%. To find a saving of 20%, divide 20 by 100 to get 0.20. Multiply the original price by 0.20.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "Lesson 5.2 · Worked example"
+            },
+            {
+              "id": "os67866",
+              "loc": "Concept only · case details are fictional"
+            }
+          ]
+        },
+        {
+          "say": "Buy a shirt for $8 and sell it for $10. Gross profit is $10 − $8 = $2.\n\nMarkup uses cost as its base. $2 ÷ $8 = 25%.\n\nGross margin uses sales as its base. $2 ÷ $10 = 20%.",
           "src": [
             {
               "id": "studio",
@@ -263,7 +276,7 @@
           "type": "choice",
           "concept": "Understanding Retail Pricing",
           "q": "What is gross profit per shirt after that markdown?",
-          "explain": "The customer pays $16 and the shirt cost $10. The $4 is the reduction and $10 was the previous profit.",
+          "explain": "First subtract the $4 discount from $20 to get $16. Then subtract the $10 cost. Gross profit is $6 per shirt.",
           "src": [
             {
               "id": "studio",
@@ -323,7 +336,14 @@
       ],
       "cards": [
         {
-          "say": "A key performance indicator is a number used to judge a specific result. A visit is one trip to the store. A transaction is one purchase, even if it contains several items. One unit is one item.\n\nKPI stands for key performance indicator. Keep the time window the same for every count. With visits but no buyers, conversion is 0%. With no visits, report conversion as unavailable.\n\nPicture one shopper buying two shirts on one receipt. Count one visit, one transaction and two units. The transaction count stays at one even if the shopper adds a belt.",
+          "say": "One shopper visits once and buys two shirts on one receipt. Count one visit, one transaction (purchase) and two units (items). Adding a belt to that receipt changes only the unit count.\n\nA key performance indicator (KPI) measures a specific result.",
+          "src": {
+            "id": "studio",
+            "loc": "Lesson 5.3 · Worked example"
+          }
+        },
+        {
+          "say": "Conversion asks how many visits led to a purchase. Count buying visits and total visits over the same period. Two receipts on one trip still count as one buying visit.\n\nWith visits but no buyers, conversion is 0%. With no visits, the rate is unavailable.",
           "src": {
             "id": "studio",
             "loc": "Lesson 5.3 · Worked example"
@@ -412,7 +432,7 @@
           "type": "choice",
           "concept": "Introduction to Retail KPIs",
           "q": "A second shift has 60 visits, 12 purchases and 24 items. What is UPT?",
-          "explain": "Divide 24 items by 12 purchases. Five is visits per purchase and 0.2 is the conversion fraction.",
+          "explain": "Units per transaction (UPT) counts items per purchase. Divide 24 items by 12 purchases to get 2. Using 60 visits would answer a different question.",
           "src": {
             "id": "studio",
             "loc": "Lesson 5.3 · Training case"
