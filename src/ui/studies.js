@@ -1,3 +1,4 @@
+import { brandStudies } from "./brands.js";
 import { studies, topics, completedCases } from "../pack/studies.js";
 import { el, mount, bar } from "./dom.js";
 import { lina } from "./lina.js";
@@ -16,6 +17,7 @@ export function studyPanel(app) {
     el("div", null, lina("present"), el("small", null, ko ? "무료 매장 실습" : "FREE PRACTICE"),
       el("h2", null, "Case Studies"), el("b", null, done.length + " / " + studies.length, ko ? " 완료" : " solved")),
     bar(done.length, studies.length, "", "Case Studies"),
+    brandStudies(),
     button(ko ? (first < 0 ? "다시 풀기" : done.length ? "이어서 풀기" : "사례 학습 시작") :
       (first < 0 ? "Practice again" : done.length ? "Continue cases" : "Start case studies"), () => open(Math.max(0, first)), true),
     el("details", null, el("summary", null, ko ? "사례 선택" : "Choose a case"),

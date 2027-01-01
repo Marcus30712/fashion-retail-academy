@@ -1,3 +1,4 @@
+import { studyPath, correction, clue } from "../pack/coaching.js";
 import { bookmark } from "./library.js";
 import { lessonGuide } from "./visuals.js";
 import { termButtons } from "./terms.js";
@@ -106,6 +107,7 @@ function run(root, app, pack, lesson) {
 
   function showCard(cur) {
     const first = cur.index === 0;
+    const path = first && tracks.includes(pack.id) && studyPath(app.index, lesson.id);
     const classicPose = ["2-1", "4-1"].includes(lesson.id) ? "tag" : "notes";
     const pose = classicPose;
     mount(body, el("article", { class: "card-view" },
@@ -115,6 +117,11 @@ function run(root, app, pack, lesson) {
       el("h1", { class: "lesson-title" }, lesson.title),
       el("p", { class: "card-count" }, t`설명 ${cur.index + 1}/${lesson.cards.length}`),
       el("div", { class: "say" }, el("p", null, cur.card.say)),
+      path ? el("details", {class:"review-notes study-path"},
+        el("summary",null,"How this lesson connects"),
+        path.previous ? el("p",null,el("strong",null,"Recall · "+path.previous.id+" "+path.previous.title),
+          el("br"),path.previous.summary[0] || path.previous.goal) : el("p",null,"Start with one purchase. Who will use the item?"),
+        path.next ? el("p",null,"Next · "+path.next.id+" "+path.next.title) : el("p",null,"Finish by explaining your decision and its effect on profit.")) : null,
       first ? lessonGuide(pack.id, lesson.id) : null,
       hasLina(pack.id) ? termButtons(lesson, cur.card.say) : null,
       srcLine(pack, cur.card.src),
@@ -135,6 +142,10 @@ function run(root, app, pack, lesson) {
       character(/[0-9].*[%$]|[$][0-9]|calculate|how many|how much/i.test(q) ? "measure" : "think"),
       cur.retry ? el("p", { class: "tag retry" }, icon("review"), t`다시 한 번`) : null,
       el("h1", { class: "q" }, q),
+      tracks.includes(pack.id) && (cur.retry || pack.id === "foundations") ?
+        el("details",{class:"review-notes guided-hint",open:cur.retry || lesson.id.startsWith("1-")},
+          el("summary",null,cur.retry ? "Review before retrying" : "Need a clue?"),
+          el("p",null,clue(it))) : null,
       view.node), notesButton(pack, lesson));
     check = footButton(t`확인`, "primary", () => {
       const ok = judge(it, view.response());
@@ -142,11 +153,11 @@ function run(root, app, pack, lesson) {
       view.lock();
       const { combo } = touchResult(S, cur, ok, false);
       app.sound.play(ok ? (combo ? "combo" : "correct") : "wrong");
-      showResult(cur, ok);
+      showResult(cur, ok, view.response());
     }, "check", !ready);
   }
 
-  function showResult(cur, ok) {
+  function showResult(cur, ok, response) {
     const it = cur.item;
     foot.replaceChildren();
     result.replaceChildren(
@@ -154,7 +165,7 @@ function run(root, app, pack, lesson) {
         character(ok ? "praise" : "think"),
         el("p", { class: "result-head" }, icon(ok ? "check" : "cross"), el("b", null, ok ? t`정답이에요!` : t`아쉬워요`)),
         ok ? null : answerNode(it),
-        !ok && tracks.includes(pack.id) ? el("p", { class: "coach-tip" }, "Lina · ", ({ match: "Start with the pair you know best. Then compare the remaining definitions.", order: "Find the step that must happen first. Which action depends on it?", blank: "Read the full sentence with each term. Which meaning fits?", truefalse: "Check whether the case supports every part of the statement.", choice: "Check the customer’s goal and the limits in the case before you choose again." })[it.type] || lesson.goal) : null,
+        !ok && tracks.includes(pack.id) ? el("p", {class:"coach-tip"}, "Lina · ", correction(lesson, it, response)) : null,
         it.explain ? el("p", { class: "result-explain" }, it.explain) : null,
         el("div", { class: "result-actions" },
           sourceButton(pack, it.src),

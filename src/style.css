@@ -690,3 +690,8 @@ button, a { touch-action: manipulation; }
 .lab-track div,.lab-stock .filled { background:var(--accent-ink); height:100%; }
 .lab-stock { grid-template-columns:repeat(8,1fr); }
 .lab-stock i { aspect-ratio:1; background:var(--line); border-radius:4px; }
+.brand-case { border-top:1px solid var(--line); }
+.brand-case a { color:var(--accent-ink); display:block; padding:12px 0; }
+.brand-case .btn { white-space:normal; height:auto; min-height:44px; padding:12px; }
+.brand-case .btn[aria-pressed=true] { background:var(--accent-soft); border-color:var(--accent-ink); }
+.study-path,.guided-hint { font-size:.95rem; color:var(--ink-2); }

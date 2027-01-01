@@ -6,6 +6,7 @@ const aliases = {
   cogs: "cost of goods sold", clv: "customer lifetime value",
   kpi: "key performance indicator", otb: "open-to-buy",
   sku: "stock keeping unit", pos: "point of sale", vmd: "visual merchandising",
+  cac: "acquisition cost", oms: "order management system",
   sop: "standard operating procedure", vip: "very important person", mae: "mean absolute error",
   ai: "artificial intelligence", "conversion rate": "conversion"
 };

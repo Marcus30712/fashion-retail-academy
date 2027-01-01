@@ -1,3 +1,4 @@
+import { correction } from "../pack/coaching.js";
 import { termButtons } from "./terms.js";
 import { entries, prompt, reviewAnswer } from "../lesson/mistakes.js";
 import { lessonChapter } from "../appstate.js";
@@ -66,7 +67,8 @@ async function question(main, app, queue) {
     view.lock();
     const feedback = el("section", { class: "panel study", role: "status" },
       el("h2", null, ok ? "Correct!" : "Let’s try again tomorrow."),
-      ok ? null : answerNode(item), el("p", null, item.explain),
+      ok ? null : answerNode(item),
+      ok ? null : el("p",{class:"coach-tip"},correction(lesson,item,view.response())), el("p", null, item.explain),
       termButtons(lesson, item.explain),
       el("details", { class: "review-notes" }, el("summary", null, "Review lesson · " + lesson.title),
         lesson.cards.map(card => el("p", null, card.say))),

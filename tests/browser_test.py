@@ -1429,3 +1429,34 @@ def test_interactive_labs(open_page):
             summary.click()
             expect(status).to_have_text(initial)
         assert save_of(page) == before
+
+
+def test_brand_and_guided_practice(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.set_viewport_size({"width": 320, "height": 640})
+        page.locator("#welcome-start").click()
+        page.locator('[data-go="advanced"]').click()
+        page.locator('[data-activity="studies"]').click()
+        page.locator(".brand-studies > summary").click()
+        before = save_of(page)
+        expect(page.locator(".brand-case")).to_have_count(3)
+        for case in page.locator(".brand-case").all():
+            case.locator("summary").click()
+            initial = case.get_by_role("status").inner_text()
+            case.locator("button").first.click()
+            expect(case.get_by_role("status")).not_to_have_text(initial)
+            case.locator("button").first.click()
+            expect(case.get_by_role("status")).to_have_text(initial)
+            fits(page, "brand study")
+        assert save_of(page) == before
+        page.locator('[data-go="home"]').click()
+        page.locator("#now-start").click()
+        page.locator(".study-path summary").click()
+        expect(page.locator(".study-path")).to_contain_text("Next · 1-2")
+        for _ in range(4):
+            page.locator("#next").click()
+        expect(page.locator(".guided-hint")).to_be_visible()
+        page.get_by_text("A delivery between branches", exact=True).click()
+        page.locator("#check").click()
+        expect(page.locator(".coach-tip")).to_contain_text("Both branches")
