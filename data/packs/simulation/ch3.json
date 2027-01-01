@@ -121,7 +121,7 @@
         {
           "type": "speak",
           "concept": "Managing VIP Customers",
-          "q": "Respond to the visitor.",
+          "q": "Explain the hold without naming the other guest. Offer something to view now and ask permission to follow up.",
           "explain": "This piece is reserved until four. I can show you another color and, with your permission, update you if it becomes available.",
           "src": {
             "id": "lane",

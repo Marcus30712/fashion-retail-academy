@@ -403,7 +403,7 @@
         {
           "type": "speak",
           "concept": "Managing Sensitive Customer Situations",
-          "q": "Respond to the visitor.",
+          "q": "Offer a private way to explore a gift exchange without disclosing the buyer’s details.",
           "explain": "I can help you explore an exchange privately. We can check a gift receipt or ask our lead about another option. I can’t share another person’s purchase details.",
           "src": {
             "id": "lane",

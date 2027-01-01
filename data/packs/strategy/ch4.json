@@ -302,7 +302,7 @@
           }
         },
         {
-          "say": "The shop expects five units daily over four days of lead time and keeps six extra units. Reorder when inventory position reaches or falls below expected lead-time demand plus the buffer. There are 22 on hand, eight confirmed incoming and two backordered. Ignore other commitments.\n\nBackorders are customer commitments that have not yet been filled. Only count incoming goods if their arrival is confirmed and relevant to the decision.",
+          "say": "Lead time is the wait between placing an order and receiving it. The shop expects to sell five units daily during the four-day wait and keeps six extra units. Reorder when inventory position reaches or falls below expected lead-time demand plus the buffer. There are 22 on hand, eight confirmed to arrive tomorrow and two backordered. Ignore other commitments.\n\nBackorders are customer commitments that have not yet been filled. Only count incoming goods if their arrival is confirmed and relevant to the decision.",
           "src": {
             "id": "lane",
             "loc": "39-3 · Shift brief"

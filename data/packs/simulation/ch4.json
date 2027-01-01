@@ -20,7 +20,7 @@
           }
         },
         {
-          "say": "Last week 200 visits produced 50 purchases averaging $40. This week 200 visits produced 40 purchases averaging $40. The till log also shows longer queues, but no exit survey has been run. Compare traffic, conversion and ticket separately.",
+          "say": "Each visit resulted in at most one transaction. Last week 200 visits produced 50 purchases averaging $40. This week 200 visits produced 40 purchases averaging $40. The till log also shows longer queues, but no exit survey has been run. Compare traffic (visits), conversion (share of visits with a purchase) and average ticket (sales per transaction) separately.",
           "src": {
             "id": "lane",
             "loc": "47-1 · Shift brief"

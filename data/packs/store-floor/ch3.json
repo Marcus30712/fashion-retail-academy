@@ -7,7 +7,7 @@
       "title": "Read the shift report",
       "goal": "Calculate conversion, units per transaction and average transaction value.",
       "summary": [
-        "Conversion = purchases ÷ visits × 100%.",
+        "Conversion = visits with a purchase ÷ total visits × 100%.",
         "UPT = units ÷ transactions.",
         "ATV = sales ÷ transactions."
       ],
@@ -26,7 +26,7 @@
           ]
         },
         {
-          "say": "Conversion measures how often visits became purchases. Divide 20 transactions by 80 visits and multiply by 100 to get 25%. Count purchases, not garments.",
+          "say": "Conversion measures how often visits became purchases. Divide 20 transactions by 80 visits and multiply by 100 to get 25%. Here each transaction came from a separate visit. If one visit produces two receipts, count that visit only once for conversion.",
           "src": [
             {
               "id": "shift",

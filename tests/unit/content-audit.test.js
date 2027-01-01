@@ -69,7 +69,13 @@ import { drills } from "../../src/pack/math.js";
 test("Worked retail examples reconcile with the stated scenarios", () => {
   const answers = Object.fromEntries(studies.map(s => [s.id,s.options[s.answer].join(" ")]));
   assert.match(answers.coats,new RegExp("Move " + (2*10-6) + " coats"));
-  assert.ok(answers.traffic.includes("$" + (50-40)*40));
+  const traffic = studies.find(s => s.id === "traffic");
+  const [visitsA, salesA, visitsB, salesB, ticket] = traffic.brief.match(/\d+/g).map(Number);
+  assert.ok(visitsB > visitsA && salesB < salesA);
+  for (const [visits, sales] of [[visitsA,salesA],[visitsB,salesB]]) {
+    assert.ok(answers.traffic.includes(sales + " ÷ " + visits + " (" + sales / visits * 100 + "%)"));
+  }
+  assert.ok(answers.traffic.includes("$" + (salesA - salesB) * ticket));
   assert.ok(answers.bundle.includes((12/40*100) + "% to " + (15/60*100) + "%"));
   assert.ok(answers.display.includes("$" + (45+12)));
   assert.ok(answers.trial.includes(44/50*100 + "%"));

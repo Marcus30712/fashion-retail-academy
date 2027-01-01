@@ -2,11 +2,11 @@ export const topics = ["Stock & assortment", "Sales & pricing", "Service & leade
 
 // Each option pairs a decision with its consequence in the fictional shop.
 export const studies = [
-  ["coats", "Too many coats", "North has 60 coats and sells five a week. South has six and sells ten a week. Both need two weeks of cover before the next delivery. A free transfer arrives today. Both shops sell the same size mix. How can Lina protect full-price sales?", 1,
+  ["coats", "Too many coats", "North has 60 coats and sells five a week. South has six and sells ten a week. Each shop needs enough stock to meet two weeks of demand before the next delivery. Assume sales continue at the same pace. A free transfer arrives today. Both shops sell the same size mix. How can Lina protect full-price sales?", 1,
     ["Discount all coats by 25%.", "A chain-wide discount gives up margin even at South, where supply is already tight."],
     ["Move 14 coats from North to South.", "South needs 20 coats and has six. North keeps 46, well above its two-week need of ten. Review the remaining surplus separately."],
     ["Order 20 more for South.", "The next delivery arrives after the shortage begins. More orders also increase total exposure."]],
-  ["sizes", "The missing medium", "Medium tees sold 12 units in two days and then sold out. Large sold 18 over six days. Which evidence should guide the next size order?", 2,
+  ["sizes", "The missing medium", "Medium tees sold 12 units in two days and then sold out. Large stayed in stock for all six days and sold 18 units. Which evidence should guide the next size order?", 2,
     ["Give Large the biggest share because it sold 18.", "The totals hide four days when Medium could not sell."],
     ["Forecast exactly 36 Medium sales every six days.", "Two days may include launch demand. Treat the estimate as a starting point."],
     ["Compare sales per available day and log missed requests.", "Medium sold six per available day against three for Large. Test a higher Medium allocation and check whether the pattern holds."]],
@@ -22,10 +22,10 @@ export const studies = [
     ["Sell it and replace it at closing.", "Replacement stock is unconfirmed. The pickup customer may arrive before closing."],
     ["Set it aside for pickup and check alternatives.", "Protect the confirmed hold. Verify stock elsewhere before offering a transfer or another collection time."],
     ["Release the hold if a call goes unanswered.", "The promised window still has two hours left. Silence gives no permission to cancel."]],
-  ["traffic", "A quieter till", "Each Saturday had 200 visits and at most one purchase per visit. Purchases fell from 50 to 40 while average transaction value stayed at $40. What should the manager investigate first?", 0,
-    ["Where shoppers leave without buying.", "Conversion fell from 25% to 20%. Observe fitting waits and missing sizes to investigate the $400 gap."],
-    ["Why each buyer spent less.", "Average spend stayed at $40. It cannot explain this decline."],
-    ["Why fewer shoppers entered.", "Traffic stayed at 200. A new campaign would address a different problem."]],
+  ["traffic", "A quieter till", "Last Saturday, 160 visits led to 48 purchases. This Saturday, 200 visits led to 40 purchases. Each visit had at most one purchase. Average sales per transaction stayed at $45. What should the manager investigate first?", 0,
+    ["Where shoppers leave without buying.", "Conversion fell from 48 ÷ 160 (30%) to 40 ÷ 200 (20%). Eight fewer purchases at $45 each explain the $360 sales gap. Check fitting room waits and missing sizes before drawing conclusions."],
+    ["Why the average transaction was smaller.", "Average spend stayed at $40. It cannot explain this decline."],
+    ["Why fewer shoppers entered.", "Visits rose by 40. More shoppers came in, but a smaller share bought something."]],
   ["sale", "A busy sale, less profit", "Each shirt costs $10. At $20 the shop expects 40 sales. At $17 it expects 50. Other costs are unchanged. Which decision maximizes expected gross profit?", 2,
     ["Cut the price because revenue rises.", "Revenue rises from $800 to $850, but ten extra shirts also cost $100."],
     ["Treat the two plans as equal.", "At $7 gross profit per shirt, the promotion needs at least 58 sales to match or beat $400."],

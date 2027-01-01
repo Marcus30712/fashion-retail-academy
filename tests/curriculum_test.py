@@ -94,3 +94,19 @@ def test_review_balance_and_shuffle_safe_feedback():
                     assert not re.search(r"^The (first|second|third) (question|response|measure|note|sign|comment|keeps)\b",
                                          item["explain"]), lesson["id"]
         assert abs(sum(keys) - len(keys) / 2) <= 1, pack
+
+
+def test_unique_exercises_with_context():
+    """Allow repeated directions when the actual exercise differs."""
+    seen = {}
+    for slug, lesson, _ in lessons():
+        for item in lesson["items"]:
+            def normalize(value):
+                if isinstance(value, list):
+                    return tuple(sorted(normalize(v) for v in value))
+                return " ".join(value.casefold().split()).rstrip(".?!")
+            key = (item["type"], *(normalize(item.get(k, "")) for k in
+                                   ("q", "options", "chips", "lines", "pairs")))
+            location = (slug, lesson["id"])
+            assert key not in seen, (seen.get(key), location, key)
+            seen[key] = location
