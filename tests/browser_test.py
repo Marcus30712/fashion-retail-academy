@@ -519,6 +519,7 @@ def test_store_floor_course(open_page):
         page = p.page
         page.locator("#welcome-start").click()
         page.locator("#pack-chip").click()
+        page.locator('[data-group="bonus"] > summary').click()
         page.locator('[data-pack="store-floor"]').click()
         select_language(page, "en")
         expect(page.locator(".now-panel .lina-wave")).to_be_visible()
@@ -550,6 +551,7 @@ def test_learning_rewards(open_page):
         page = open_page(url).page
         page.locator("#welcome-start").click()
         page.locator("#pack-chip").click()
+        page.locator('[data-group="bonus"] > summary').click()
         page.locator('[data-pack="store-floor"]').click()
         page.evaluate("""() => window.__app.commit({...window.__app.save, xp: 50,
             wardrobe: {owned: ['academy'], outfit:'academy', accessory:'none'}})""")
@@ -595,7 +597,7 @@ def test_academy_path(open_page):
         expect(page.locator(".roadmap details")).to_have_count(7)
         expect(page.locator(".module")).to_have_count(48)
         expect(page.locator(".module p")).to_have_count(144)
-        page.locator("summary").first.click()
+        page.locator(".roadmap summary").first.click()
         expect(page.locator(".module button")).to_have_count(48)
         page.locator(".module button").first.click()
         for lid in ("1-1", "1-2", "1-3"):
@@ -624,6 +626,7 @@ def test_academy_path(open_page):
         home_ready(page)
         expect(page.locator(".honors")).to_have_count(0)
         page.locator("#pack-chip").click()
+        page.locator('[data-group="bonus"] > summary').click()
         page.locator('[data-pack="store-floor"]').click()
         expect(page.locator(".course-bar")).to_have_attribute("aria-valuenow", "0")
         assert len(save_of(page)["packs"]["foundations"]["completed_lessons"]) == 3
@@ -666,7 +669,7 @@ def test_affordable_start(open_page):
         page = open_page(url).page
         page.locator("#welcome-start").click()
         page.locator("#pack-chip").click()
-        page.locator("summary").nth(1).click()
+        page.locator(".roadmap summary").nth(1).click()
         page.locator(".module button").nth(7).click()
         home_ready(page)
         expect(page.locator(".now-ch")).to_contain_text("Module 8")
@@ -688,7 +691,7 @@ def test_management_start(open_page):
         page = open_page(url).page
         page.locator("#welcome-start").click()
         page.locator("#pack-chip").click()
-        page.locator("summary").nth(2).click()
+        page.locator(".roadmap summary").nth(2).click()
         page.locator(".module button").nth(15).click()
         home_ready(page)
         expect(page.locator(".now-ch")).to_contain_text("Module 16")
@@ -711,7 +714,7 @@ def test_premium_start(open_page):
         page = open_page(url).page
         page.locator("#welcome-start").click()
         page.locator("#pack-chip").click()
-        page.locator("summary").nth(3).click()
+        page.locator(".roadmap summary").nth(3).click()
         page.locator(".module button").nth(23).click()
         home_ready(page)
         expect(page.locator(".now-ch")).to_contain_text("Module 24")
@@ -734,7 +737,7 @@ def test_luxury_start(open_page):
         page = open_page(url).page
         page.locator("#welcome-start").click()
         page.locator("#pack-chip").click()
-        page.locator("summary").nth(4).click()
+        page.locator(".roadmap summary").nth(4).click()
         page.locator(".module button").nth(29).click()
         home_ready(page)
         expect(page.locator(".now-ch")).to_contain_text("Module 30")
@@ -757,7 +760,7 @@ def test_strategy_start(open_page):
         page = open_page(url).page
         page.locator("#welcome-start").click()
         page.locator("#pack-chip").click()
-        page.locator("summary").nth(5).click()
+        page.locator(".roadmap summary").nth(5).click()
         page.locator(".module button").nth(35).click()
         home_ready(page)
         expect(page.locator(".now-ch")).to_contain_text("Module 36")
@@ -780,7 +783,7 @@ def test_simulation_start(open_page):
         page = open_page(url).page
         page.locator("#welcome-start").click()
         page.locator("#pack-chip").click()
-        page.locator("summary").nth(6).click()
+        page.locator(".roadmap summary").nth(6).click()
         page.locator(".module button").nth(43).click()
         home_ready(page)
         expect(page.locator(".now-ch")).to_contain_text("Module 44")
@@ -880,6 +883,7 @@ def test_retail_welcome(open_page):
         assert page.locator(".welcome-tip p").inner_text() != tip
         page.locator("#welcome-start").click()
         page.locator("#pack-chip").click()
+        page.locator('[data-group="bonus"] > summary').click()
         page.locator('[data-pack="store-floor"]').click()
         page.locator('[data-go="settings"]').click()
         expect(page.locator(".settings-screen")).to_be_visible()
@@ -1742,3 +1746,36 @@ def test_beta_help(open_page):
         assert "Test idea" not in help_panel.locator("a").first.get_attribute("href")
         help_panel.get_by_role("checkbox").first.check()
         assert save_of(page) == before
+
+
+def test_digital_pilot(open_page, tmp_path):
+    import shutil
+    packs = tmp_path / "packs"
+    shutil.copytree(os.path.join(ROOT, "data", "packs"), packs)
+    slug = "ec-foundations"
+    shutil.copytree(os.path.join(ROOT, "tests", "fixtures", "digital", slug), packs / slug)
+    with dev_server(str(packs)) as url:
+        client = open_page(url)
+        page = client.page
+        page.set_viewport_size({"width": 320, "height": 640})
+        page.locator("#welcome-start").click()
+        page.locator("#pack-chip").click()
+        expect(page.locator(".course-group[open]")).to_have_attribute("data-group", "core")
+        page.locator('[data-group="digital"] summary').click()
+        fits(page, "Digital Commerce")
+        page.locator('[data-pack="ec-foundations"]').click()
+        for lid in ["EC01.1", "EC01.2", "EC01.3"]:
+            home_ready(page)
+            page.locator("#now-start").click()
+            play(page, load_lesson(packs, slug, lid))
+            page.reload()
+            page.locator("#welcome-start").click()
+        home_ready(page)
+        page.locator("#pack-chip").click()
+        expect(page.locator(".course-group[open]")).to_have_attribute("data-group", "digital")
+        expect(page.locator(".on .picker-bar")).to_have_attribute("aria-valuenow", "3")
+        page.locator('[data-group="core"] summary').click()
+        page.locator('[data-pack="foundations"]').click()
+        expect(page.locator(".course-bar")).to_have_attribute("aria-valuenow", "0")
+        assert save_of(page)["xp"] > 0
+        assert not client.errors

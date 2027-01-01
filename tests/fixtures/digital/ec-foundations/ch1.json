@@ -1,0 +1,564 @@
+{
+  "id": 1,
+  "title": "EC01 · The online sale",
+  "lessons": [
+    {
+      "id": "EC01.1",
+      "title": "Who owns the blue tee?",
+      "goal": "Trace the shirt and identify the stock owner.",
+      "cards": [
+        {
+          "say": "The maker sews the shirt. In our case, Blue Mill sells 20 finished tees to Thread Lane for resale.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.1 · fictional case"
+            },
+            {
+              "id": "r73",
+              "loc": "Background · The Supply Chain and Its Functions"
+            }
+          ]
+        },
+        {
+          "say": "Thread Lane owns the stock after this purchase. It pays Box House to store the tees and pack orders. The warehouse agreement gives Box House no ownership.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.1 · fictional case"
+            },
+            {
+              "id": "r73",
+              "loc": "Background · The Supply Chain and Its Functions"
+            }
+          ]
+        },
+        {
+          "say": "The shopper buys from Thread Lane. On the website, look for “Sold by” to identify the seller, even when another name appears on the parcel.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.1 · fictional case"
+            },
+            {
+              "id": "r73",
+              "loc": "Background · The Supply Chain and Its Functions"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Maker",
+          "q": "Who sews the tees?",
+          "options": [
+            "Box House",
+            "Blue Mill",
+            "Thread Lane"
+          ],
+          "answer": 1,
+          "explain": "Blue Mill produces the garments. Box House stores them.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.1 · fictional case"
+            },
+            {
+              "id": "r73",
+              "loc": "Background · The Supply Chain and Its Functions"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Ownership",
+          "q": "Who owns the 20 tees just after the wholesale purchase?",
+          "options": [
+            "Thread Lane",
+            "Box House",
+            "The shopper"
+          ],
+          "answer": 0,
+          "explain": "Thread Lane purchased the stock for resale. No shopper has ordered yet.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.1 · fictional case"
+            },
+            {
+              "id": "r73",
+              "loc": "Background · The Supply Chain and Its Functions"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Storage",
+          "q": "Why does Box House have the shirts?",
+          "options": [
+            "It bought them",
+            "It made them",
+            "It stores them for the shop"
+          ],
+          "answer": 2,
+          "explain": "The storage agreement lets Box House hold stock for another business.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.1 · fictional case"
+            },
+            {
+              "id": "r73",
+              "loc": "Background · The Supply Chain and Its Functions"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Seller",
+          "q": "Which detail identifies the seller on this listing?",
+          "options": [
+            "Parcel weight",
+            "Sold by Thread Lane",
+            "Warehouse address"
+          ],
+          "answer": 1,
+          "explain": "The seller field names the business taking the sale.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.1 · fictional case"
+            },
+            {
+              "id": "r73",
+              "loc": "Background · The Supply Chain and Its Functions"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Transfer",
+          "q": "Ten tees move to a second rented warehouse under the same terms. What changes?",
+          "options": [
+            "Storage location",
+            "Stock owner",
+            "Maker"
+          ],
+          "answer": 0,
+          "explain": "The move changes where the tees sit. There is no new purchase.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.1 · fictional case"
+            },
+            {
+              "id": "r73",
+              "loc": "Background · The Supply Chain and Its Functions"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain why the name on the parcel can differ from the seller.",
+          "model": "Thread Lane owns the stock. Box House packs it for Thread Lane.",
+          "keys": [
+            "Thread Lane",
+            "Owns stock",
+            "Box House"
+          ],
+          "explain": "Trace the shirt and identify the stock owner.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.1 · fictional case"
+            },
+            {
+              "id": "r73",
+              "loc": "Background · The Supply Chain and Its Functions"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "The maker sews the shirt.",
+        "Thread Lane owns the stock after this purchase.",
+        "The shopper buys from Thread Lane."
+      ]
+    },
+    {
+      "id": "EC01.2",
+      "title": "Where did the order happen?",
+      "goal": "Separate discovery, ordering and collection.",
+      "cards": [
+        {
+          "say": "Discovery is how someone finds the tee. An online photo can inspire a store visit.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.2 · fictional case"
+            },
+            {
+              "id": "r69",
+              "loc": "Background · The Use and Value of Marketing Channels"
+            }
+          ]
+        },
+        {
+          "say": "For this exercise, classify each sale by where the shopper places the confirmed order. A wishlist only saves an idea.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.2 · fictional case"
+            },
+            {
+              "id": "r69",
+              "loc": "Background · The Use and Value of Marketing Channels"
+            }
+          ]
+        },
+        {
+          "say": "Collection is how the shopper receives the tee. A website order collected at a counter still counts as one online order.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.2 · fictional case"
+            },
+            {
+              "id": "r69",
+              "loc": "Background · The Use and Value of Marketing Channels"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Pickup",
+          "q": "Mia orders on the site and collects in store. Which channel gets the order?",
+          "options": [
+            "Store",
+            "Online",
+            "Both"
+          ],
+          "answer": 1,
+          "explain": "The site recorded the order. The counter handled collection.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.2 · fictional case"
+            },
+            {
+              "id": "r69",
+              "loc": "Background · The Use and Value of Marketing Channels"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Discovery",
+          "q": "Jo sees the tee online but orders at the counter. Which channel gets the order?",
+          "options": [
+            "Online",
+            "Both",
+            "Store"
+          ],
+          "answer": 2,
+          "explain": "The website helped Jo discover the tee. The counter took the order.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.2 · fictional case"
+            },
+            {
+              "id": "r69",
+              "loc": "Background · The Use and Value of Marketing Channels"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Wishlist",
+          "q": "Sam saves the tee for later. How many orders has Sam placed?",
+          "options": [
+            "Zero",
+            "One",
+            "Two"
+          ],
+          "answer": 0,
+          "explain": "Saving a product does not confirm an order.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.2 · fictional case"
+            },
+            {
+              "id": "r69",
+              "loc": "Background · The Use and Value of Marketing Channels"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Counting",
+          "q": "Mia orders online, Jo buys at the counter and Sam only saves a tee. How many orders in total?",
+          "options": [
+            "One",
+            "Two",
+            "Three"
+          ],
+          "answer": 1,
+          "explain": "Count Mia and Jo once each. Sam has not placed an order.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.2 · fictional case"
+            },
+            {
+              "id": "r69",
+              "loc": "Background · The Use and Value of Marketing Channels"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Handoff",
+          "q": "Mia switches to home delivery on the same order. What changes?",
+          "options": [
+            "Seller",
+            "Order count",
+            "Handoff method"
+          ],
+          "answer": 2,
+          "explain": "Only the way Mia receives the tee changes.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.2 · fictional case"
+            },
+            {
+              "id": "r69",
+              "loc": "Background · The Use and Value of Marketing Channels"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Describe a store sale that started online.",
+          "model": "Jo found the tee on the website and ordered it at the counter. Count one store order.",
+          "keys": [
+            "Website",
+            "Counter",
+            "One store order"
+          ],
+          "explain": "Separate discovery, ordering and collection.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.2 · fictional case"
+            },
+            {
+              "id": "r69",
+              "loc": "Background · The Use and Value of Marketing Channels"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Discovery is how someone finds the tee.",
+        "For this exercise, classify each sale by where the shopper places the confirmed order.",
+        "Collection is how the shopper receives the tee."
+      ]
+    },
+    {
+      "id": "EC01.3",
+      "title": "One order, two parcels",
+      "goal": "Identify the seller, payment handler and packing team.",
+      "cards": [
+        {
+          "say": "One order can contain several items. Order TL17 contains a tee and a scarf sold by Thread Lane.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.3 · fictional case"
+            },
+            {
+              "id": "r49",
+              "loc": "Background · Delivery"
+            }
+          ]
+        },
+        {
+          "say": "The payment handler processes the payment. Pay Desk confirms a single $35 payment for TL17. This is a fictional example.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.3 · fictional case"
+            },
+            {
+              "id": "r49",
+              "loc": "Background · Delivery"
+            }
+          ]
+        },
+        {
+          "say": "Fulfillment means preparing and delivering the order. Box House ships the tee today and the scarf tomorrow. Match both tracking numbers to TL17 before counting sales.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.3 · fictional case"
+            },
+            {
+              "id": "r49",
+              "loc": "Background · Delivery"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Seller",
+          "q": "Whose sale is TL17?",
+          "options": [
+            "Pay Desk",
+            "Box House",
+            "Thread Lane"
+          ],
+          "answer": 2,
+          "explain": "Thread Lane sold both items to the shopper.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.3 · fictional case"
+            },
+            {
+              "id": "r49",
+              "loc": "Background · Delivery"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Payment",
+          "q": "Who confirmed the $35 payment?",
+          "options": [
+            "Pay Desk",
+            "Box House",
+            "The driver"
+          ],
+          "answer": 0,
+          "explain": "Pay Desk handles the payment in this example.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.3 · fictional case"
+            },
+            {
+              "id": "r49",
+              "loc": "Background · Delivery"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Fulfillment",
+          "q": "Who packs the scarf?",
+          "options": [
+            "Thread Lane",
+            "Box House",
+            "Pay Desk"
+          ],
+          "answer": 1,
+          "explain": "Box House is the packing team for both parcels.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.3 · fictional case"
+            },
+            {
+              "id": "r49",
+              "loc": "Background · Delivery"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Orders",
+          "q": "Two tracking numbers share TL17. How many orders are there?",
+          "options": [
+            "Two",
+            "Three",
+            "One"
+          ],
+          "answer": 2,
+          "explain": "Each parcel has a tracking number, but both belong to the same order.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.3 · fictional case"
+            },
+            {
+              "id": "r49",
+              "loc": "Background · Delivery"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Service",
+          "q": "Only the tee arrived. What should Lina check first?",
+          "options": [
+            "The scarf tracking record",
+            "A second payment request",
+            "A new order form"
+          ],
+          "answer": 0,
+          "explain": "The scarf shipped separately. Check its progress before asking for action.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.3 · fictional case"
+            },
+            {
+              "id": "r49",
+              "loc": "Background · Delivery"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain the two deliveries to the shopper.",
+          "model": "Your one order has two parcels. We received one payment. I can check the scarf tracking number.",
+          "keys": [
+            "One order",
+            "Two parcels",
+            "One payment"
+          ],
+          "explain": "Identify the seller, payment handler and packing team.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC01.3 · fictional case"
+            },
+            {
+              "id": "r49",
+              "loc": "Background · Delivery"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "One order can contain several items.",
+        "The payment handler processes the payment.",
+        "Fulfillment means preparing and delivering the order."
+      ]
+    }
+  ]
+}

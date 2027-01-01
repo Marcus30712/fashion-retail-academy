@@ -1,0 +1,45 @@
+{
+  "id": "ec-foundations",
+  "name": "E-Commerce Foundations",
+  "role": "Pilot · 1 module",
+  "summary": "Follow a blue tee from Thread Lane to its new owner.",
+  "lang": "en",
+  "version": "0.1.0",
+  "focus": [
+    "Online orders",
+    "Retail channels",
+    "Fulfillment"
+  ],
+  "sources": [
+    {
+      "id": "studio",
+      "kind": "case",
+      "title": "Thread Lane · original order records"
+    },
+    {
+      "id": "r73",
+      "kind": "web",
+      "title": "openstax/osbooks-principles-marketing · The Supply Chain and Its Functions",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0/modules/m00114/index.cnxml"
+    },
+    {
+      "id": "r69",
+      "kind": "web",
+      "title": "openstax/osbooks-principles-marketing · The Use and Value of Marketing Channels",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0/modules/m00110/index.cnxml"
+    },
+    {
+      "id": "r49",
+      "kind": "web",
+      "title": "commercetools/commercetools-api-reference · Delivery",
+      "url": "https://github.com/commercetools/commercetools-api-reference/blob/2195970e4e5f3df29e8481ee2c7fbd38011f7979/api-specs/api/types/order/Delivery.raml"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": "EC01 · The online sale",
+      "file": "ch1.json"
+    }
+  ]
+}

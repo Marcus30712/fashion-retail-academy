@@ -33,6 +33,8 @@ test("All release lessons agree with the roadmap and contain a goal, notes, expl
     }
   }
   assert.equal(activities, 903);
+  packs["ec-foundations"] = { completed_lessons: ["EC01.1", "EC01.2", "EC01.3"] };
+  assert.equal(academyProgress({ packs }).total, 144);
   assert.equal(academyProgress({ packs }).graduated, true);
   packs.simulation.completed_lessons.pop();
   assert.equal(academyProgress({ packs }).graduated, false);

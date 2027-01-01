@@ -386,7 +386,7 @@ button, a { touch-action: manipulation; }
   .modal { max-height: calc(100dvh - 32px - var(--sat)); }
 }
 .track, .roadmap summary small { font-weight: 800; color: var(--accent-ink); letter-spacing: .06em; text-transform: uppercase; }
-.pack-card[data-pack="foundations"] { background: var(--accent-soft); border-color: var(--accent-ink); }
+.course-group .pack-card.on { background: var(--accent-soft); border-color: var(--accent-ink); }
 .roadmap { margin: 12px 0; }
 .roadmap details { border-top: 1px solid var(--line); }
 .roadmap summary { cursor: pointer; padding: 16px 0; font-weight: 700; }
@@ -782,3 +782,11 @@ body:has(.academy-tour[open]) { overflow:hidden; }
 .beta-help label { display: flex; gap: .7rem; align-items: center; min-height: 44px; margin-block: .6rem; }
 .beta-help textarea { display: block; width: 100%; box-sizing: border-box; padding: .7rem; font: inherit; font-size: 1rem; color: inherit; background: transparent; border: 1px solid currentColor; border-radius: .7rem; }
 .beta-help a { display: inline-block; color: var(--accent-ink); padding-block: .8rem; }
+
+.course-group { margin-block: 12px; border: 1px solid var(--line); border-radius: 18px; overflow-wrap: anywhere; }
+.course-group > summary { cursor: pointer; padding: 16px; font-size: 1.08rem; font-weight: 800; color: var(--accent-ink); }
+.course-group > summary small { float: right; font-variant-numeric: tabular-nums; }
+.course-group > summary span { display: block; margin-top: 4px; font-weight: 500; font-size: .9rem; color: var(--ink-2); }
+.course-group[open] > summary span { display: none; }
+.course-group .pack-list { padding: 0 8px 10px; }
+.course-group .picker-bar { width: 100%; height: 6px; margin: 8px 0 4px; }
