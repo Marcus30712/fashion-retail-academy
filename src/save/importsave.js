@@ -38,3 +38,20 @@ export function importCompare(current, next) {
     warn: fewerLessons > 0 ? t`지금보다 끝낸 레슨이 ${fewerLessons}개 적어요` : null,
   };
 }
+
+// Retail backups exported before 0.28 have no product marker.
+export function checkAcademyBackup(raw, courseIds) {
+  if (!isObj(raw) || !isObj(raw.packs) || !Number.isSafeInteger(raw.xp) || raw.xp < 0)
+    return { ok:false };
+  if (raw.product !== undefined && raw.product !== "fashion-retail-academy") return { ok:false };
+  if (raw.saveVer !== undefined && (!Number.isInteger(raw.saveVer) || raw.saveVer < 1 || raw.saveVer > newSave().saveVer))
+    return { ok:false };
+  const ids = Object.keys(raw.packs);
+  if (ids.length && !ids.some(id => courseIds.includes(id))) return { ok:false };
+  if (!ids.length && !isObj(raw.settings)) return { ok:false };
+  for (const pack of Object.values(raw.packs)) {
+    if (!isObj(pack) || !Array.isArray(pack.completed_lessons) ||
+        !pack.completed_lessons.every(id => typeof id === "string")) return { ok:false };
+  }
+  return checkImport(raw);
+}

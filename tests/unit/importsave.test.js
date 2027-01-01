@@ -60,3 +60,16 @@ test("importCompare: tolerates odd input", () => {
   assert.equal(c.fewerLessons, 0);
   assert.match(c.summary, /끝낸 레슨 0개, XP 0/);
 });
+
+import { checkAcademyBackup } from "../../src/save/importsave.js";
+
+test("Academy restore rejects unrelated, incomplete and newer backups", () => {
+  const read = raw => checkAcademyBackup(raw, ["foundations"]);
+  const old = newSave();
+  packProgress(old, "foundations").completed_lessons.push("1-1");
+  assert.deepEqual(read(old).save.packs.foundations.completed_lessons, ["1-1"]);
+  assert.ok(read({...old,product:"fashion-retail-academy"}).ok);
+  for (const data of [{packs:{}},{xp:0,packs:{}},{...old,xp:-1},{...old,saveVer:999},
+    {...old,product:"other"},{...old,packs:{foreign:old.packs.foundations}},
+    {...old,packs:{foundations:{completed_lessons:3}}}]) assert.equal(read(data).ok,false);
+});

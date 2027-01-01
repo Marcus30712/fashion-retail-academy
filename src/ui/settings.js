@@ -7,7 +7,7 @@ import { t, lang } from "../core/i18n.js";
 import { themeKey } from "../config.js";
 import { DAILY_GOALS } from "../core/rules.js";
 import { setDailyGoal } from "../appstate.js";
-import { checkImport, importCompare, notSaveText } from "../save/importsave.js";
+import { checkAcademyBackup, checkImport, importCompare, notSaveText } from "../save/importsave.js";
 
 const VERSION = () => (typeof window.APP_VERSION === "string" && window.APP_VERSION) || t`개발판`;
 
@@ -16,9 +16,10 @@ function row(title, control, note = null) {
 }
 
 function exportSave(app) {
-  const text = JSON.stringify(app.save, null, 1);
+  const data = app.retail ? { ...app.save, product: "fashion-retail-academy" } : app.save;
+  const text = JSON.stringify(data, null, 1);
   const url = URL.createObjectURL(new Blob([text], { type: "application/json" }));
-  const a = el("a", { href: url, download: `${app.cfg.id}-save-${app.today()}.json` });
+  const a = el("a", { href: url, download: `${app.retail ? "fashion-retail-academy" : app.cfg.id}-save-${app.today()}.json` });
   document.body.append(a);
   a.click();
   a.remove();
@@ -29,12 +30,13 @@ function exportSave(app) {
 async function importSave(app, file) {
   let raw;
   try { raw = JSON.parse(await file.text()); } catch { toast(notSaveText(), "bad"); return; }
-  const res = checkImport(raw);
+  const res = app.retail ? checkAcademyBackup(raw, app.index.map(p => p.id)) : checkImport(raw);
   if (!res.ok) { toast(notSaveText(), "bad"); return; }
   const cmp = importCompare(app.save, res.save);
   const ok = await dialog({
     title: t`저장 가져오기`,
-    body: [el("p", null, cmp.summary), cmp.warn ? el("p", { class: "warn" }, cmp.warn) : null,
+    body: [app.retail && lang() === "en" ? el("p", null, "On this device · " + importCompare(app.save, app.save).summary) : null,
+      el("p", null, app.retail && lang() === "en" ? "From this file · " + cmp.summary : cmp.summary), cmp.warn ? el("p", { class: "warn" }, cmp.warn) : null,
       el("p", { class: "muted" }, t`지금 기록은 가져온 기록으로 바뀌어요.`)],
     buttons: [{ label: t`그만두기`, value: false }, { label: t`가져오기`, value: true, kind: "primary" }],
   });

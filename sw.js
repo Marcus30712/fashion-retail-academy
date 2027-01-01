@@ -96,7 +96,7 @@ async function networkFirst(request) {
   const slow = new Promise((resolve) => { timer = setTimeout(resolve, NETWORK_TIMEOUT_MS, "timeout"); });
   try {
     const first = await Promise.race([net, slow]);
-    if (first !== "timeout") return first;
+    if (first !== "timeout" && first.status < 500) return first;
     const hit = await fromCache(cache, request);
     return hit || (await net);
   } catch (err) {

@@ -9,7 +9,7 @@ const sims=[
 ["Fitting requests","Book longer sessions","Take walk-ins"],
 ["A stylist calls in sick","Hire relief","Reduce appointments"],
 ["Sleeves feel tight","Coach staff on fit","Use a $10 incentive"],
-["A group arrives","Add a fitting host","Keep the original rota"],
+["A group arrives","Add a fitting host","Keep the original schedule"],
 ["Final appointments","Offer personal styling","Extend walk-in hours"]]],
 ["Luxury Fashion","Protect client trust with limited stock.",450,230,[13],2600,[
 ["Collection preview","Invite clients in pairs","Open a public preview"],

@@ -26,7 +26,7 @@ function ask(worker, message) {
 
 export async function offerUpdate(app, manual = false) {
   if (!pending || activeDialog || (!manual && prompted)) return;
-  if (["lesson", "review"].includes(app.screen) || document.hidden || document.querySelector(".modal-back")) return;
+  if (!["welcome", "home", "settings", "badges", "chooser", "done"].includes(app.screen) || document.hidden || document.querySelector(".modal-back")) return;
   prompted = activeDialog = true;
   const accept = await dialog({
     title: t`새 버전이 준비됐어요`, cls: "update-dialog",
