@@ -1,4 +1,4 @@
-import { installSwipeBack } from "./ui/swipe.js";
+import { installPageTurns } from "./ui/swipe.js";
 import * as service from "./ui/service.js";
 import * as mistakes from "./ui/mistakes.js";
 import * as week from "./ui/week.js";
@@ -109,7 +109,22 @@ function createApp(cfg, index, loaded) {
       app.show(app.pack() ? "home" : "chooser");
       return true;
     },
+    // Keep one live screen so a mistaken exit can be undone without replaying rewards.
+    back(name, params) {
+      const previous = { nodes: [...root.childNodes], screen: app.screen, y: window.scrollY, save: app.save };
+      app.show(name, params);
+      if (app.retail) app.forward = previous;
+    },
+    restoreForward() {
+      const page = app.forward;
+      if (!page || page.save !== app.save) return;
+      app.forward = null;
+      app.screen = page.screen;
+      root.replaceChildren(...page.nodes);
+      window.scrollTo(0, page.y);
+    },
     show(name, params = {}) {
+      app.forward = null;
       let screen = SCREENS[name] ? name : "home";
       if ((screen === "home" || screen === "lesson" || screen === "review") && !app.pack()) screen = "chooser";
       app.screen = screen;
@@ -168,7 +183,7 @@ async function boot() {
 
   root.setAttribute("aria-busy", "false");
   if (!index.length) { emptyScreen(cfg); return; }
-  if (app.retail) installSwipeBack(root);
+  if (app.retail) installPageTurns(root, app);
   app.show(app.retail ? "welcome" : "home");
 }
 

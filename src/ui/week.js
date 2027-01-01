@@ -43,7 +43,7 @@ function daily(row, i, week) {
 
 export function render(root, app, {id}) {
   const w=weeks.find(s=>s.id===id);
-  const back=()=>{app.show("advanced", { section: "week" });};
+  const back=()=>{app.back("advanced", { section: "week" });};
   if(!w) return back();
   const r=record(app.save,w);
   function show(path) {

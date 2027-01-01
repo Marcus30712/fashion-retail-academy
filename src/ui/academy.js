@@ -115,7 +115,7 @@ function accuracy(correct, total, name) {
 export function render(root, app, { back = "chooser", glossary: showTerms = false } = {}) {
   const main = el("main");
   mount(root, el("div", { class: "screen academy-screen" },
-    el("header", { class: "top" }, el("button", { class: "btn ghost", onclick: () => app.show(back) }, "← Back"),
+    el("header", { class: "top" }, el("button", { class: "btn ghost", onclick: () => app.back(back) }, "← Back"),
       el("b", null, "My academy")), main));
   if (showTerms) return glossary(main, app);
   const { rows, count, total, graduated } = academyProgress(app.save);

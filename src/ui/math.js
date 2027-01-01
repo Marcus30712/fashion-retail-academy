@@ -26,7 +26,7 @@ export function mathPanel(app) {
 
 export function render(root, app, { index = 0 }) {
   const d = drills[index];
-  const back = () => app.show("advanced");
+  const back = () => app.back("advanced");
   const input = el("input", { id: "math-answer", inputmode: "decimal", autocomplete: "off", placeholder: "0", "aria-describedby": "math-guide" });
   const feedback = el("div", { class: "math-feedback", role: "status", tabindex: "-1" });
   const check = el("button", { class: "btn primary wide", type: "submit" }, "Check answer");

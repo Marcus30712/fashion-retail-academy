@@ -36,7 +36,7 @@ export function render(root, app, {index = 0}) {
   const v = visits[index];
   const log = [];
   const back = () => {
-    app.show("advanced", { section: "service" });
+    app.back("advanced", { section: "service" });
     const tier = root.querySelectorAll(".service-tier")[Math.floor(index/5)];
     tier.open = true;
     tier.querySelectorAll("button")[index%5].focus();

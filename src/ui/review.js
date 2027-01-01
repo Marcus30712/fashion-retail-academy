@@ -56,7 +56,7 @@ function run(root, app, pack, cards) {
       });
       if (!ok) return;
     }
-    app.show("home");
+    app.back("home");
   };
   mount(root, el("div", { class: "screen lesson-screen review-screen" },
     el("header", { class: "lesson-top" },

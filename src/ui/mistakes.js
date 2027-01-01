@@ -17,8 +17,8 @@ export function list(app) {
 
 export function render(root, app, { queue, finished = false } = {}) {
   const main = el("main");
-  const home = () => app.show("home");
-  const book = () => app.show("mistakes");
+  const home = () => app.back("home");
+  const book = () => app.back("mistakes");
   mount(root, el("div", { class: "screen academy-screen" },
     el("header", { class: "top" }, el("button", { class: "btn ghost", onclick: queue ? book : home }, "← Back"),
       el("b", null, "Smart review")), main));

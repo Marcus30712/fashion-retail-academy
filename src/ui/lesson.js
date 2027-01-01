@@ -74,7 +74,7 @@ function run(root, app, pack, lesson) {
       body: [character("rest"), el("p", null, t`지금 레슨의 진행은 남지 않아요.`)],
       buttons: [{ label: t`계속하기`, value: false, kind: "primary" }, { label: t`그만두기`, value: true }],
     });
-    if (ok) app.show("home");
+    if (ok) app.back("home");
   };
   mount(root, el("div", { class: "screen lesson-screen" },
     el("header", { class: "lesson-top" },

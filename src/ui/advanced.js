@@ -102,7 +102,7 @@ export function render(root, app, {section} = {}) {
   mount(root, el("div", {class:"screen with-tabs practice-screen"},
     el("main", null, panel ? [
       el("button", {type:"button", class:"btn ghost practice-back", onclick: () => {
-        app.show("advanced");
+        app.back("advanced");
         root.querySelector('[data-activity="' + section + '"]')?.focus();
       }}, "← Advanced"),
       section === "shift" ? el("h1", null, "Harbor Hall") : null,

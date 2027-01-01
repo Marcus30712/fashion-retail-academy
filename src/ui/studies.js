@@ -26,7 +26,7 @@ export function studyPanel(app) {
 
 export function render(root, app, { index = 0 }) {
   const study = studies[index];
-  const back = () => app.show("advanced");
+  const back = () => app.back("advanced");
   const response = el("section", { class: "case-response study", tabindex: "-1", "aria-live": "polite", hidden: true });
   const choices = study.options.map(([text], i) => button([
     el("b", null, "ABC"[i]), el("span", null, text)

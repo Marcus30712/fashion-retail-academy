@@ -28,7 +28,7 @@ export function render(root, app, { index = 0 }) {
   const s = decisions[index];
   const runs = history(app.save);
   const previous = runs[s.id] || [];
-  const back = () => app.show("advanced");
+  const back = () => app.back("advanced");
   function draw(picks, replay = false) {
     const state = evaluate(s, picks);
     const finished = picks.length === 2;

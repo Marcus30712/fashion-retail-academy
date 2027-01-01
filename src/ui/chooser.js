@@ -46,7 +46,7 @@ export function render(root, app) {
   });
   mount(root, el("div", { class: "screen chooser-screen" + (academy ? " with-tabs" : "") },
     el("header", { class: "top" },
-      current ? el("button", { type: "button", class: "icon-btn", "aria-label": t`학습 길로`, onclick: () => app.show("home") }, icon("close")) : null,
+      current ? el("button", { type: "button", class: "icon-btn", "aria-label": t`학습 길로`, onclick: () => app.back("home") }, icon("close")) : null,
       el("span", { class: "app-mark", "aria-hidden": "true" }, app.cfg.iconText),
       el("span", { class: "app-name" }, app.cfg.name)),
     el("main", null,

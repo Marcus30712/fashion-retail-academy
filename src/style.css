@@ -643,8 +643,18 @@ button, a { touch-action: manipulation; }
 /* A paper fold follows the finger without moving the scroll container. */
 .page-turn {
   position: fixed; inset: 0; z-index: 999; pointer-events: none;
-  background: linear-gradient(to left, var(--line), var(--card) 12px, var(--paper) 44px);
+  --edge: to left;
+  background: linear-gradient(var(--edge), #36241042, #fff4 7px, #fff1 17px, #402a1524 39px, transparent 86px),
+    repeating-linear-gradient(112deg, #916f4609 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(8deg, #fff1 0 1px, transparent 1px 3px), var(--paper);
   box-shadow: 6px 0 20px #0003;
   color: var(--accent-ink); text-align: right; font: bold 28px/1 sans-serif;
   padding: clamp(12px, calc(var(--finger) - 14px), 90dvh) 22px 0 0;
 }
+.page-turn.forward { --edge: to right; text-align:left; box-shadow:-6px 0 20px #0003; }
+.page-turn::after {
+  content:""; position:absolute; inset:0 0 0 auto; width:32px;
+  background:linear-gradient(var(--edge), #41301933, #fff5 38%, transparent);
+  border-radius:50% 0 0 50%;
+}
+.page-turn.forward::after { inset:0 auto 0 0; border-radius:0 50% 50% 0; }
