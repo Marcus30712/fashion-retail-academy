@@ -1,0 +1,564 @@
+{
+  "id": 6,
+  "title": "EC06 · Delivery and returns",
+  "lessons": [
+    {
+      "id": "EC06.1",
+      "title": "Read a delivery window",
+      "goal": "Communicate an estimate without promising a date.",
+      "cards": [
+        {
+          "say": "A delivery estimate can cover several days. Jo’s parcel is expected from Tuesday through Thursday.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.1 · fictional exercise"
+            },
+            {
+              "id": "r56",
+              "loc": "Estimated Delivery"
+            }
+          ]
+        },
+        {
+          "say": "Tuesday is the earliest estimate. Thursday is the end of the current window, and the carrier may revise it.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.1 · fictional exercise"
+            },
+            {
+              "id": "r56",
+              "loc": "Estimated Delivery"
+            }
+          ]
+        },
+        {
+          "say": "Compare the window with the customer’s deadline. If Jo needs the tee on Wednesday morning, check a confirmed alternative.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.1 · fictional exercise"
+            },
+            {
+              "id": "r56",
+              "loc": "Estimated Delivery"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "A delivery estimate can cover several days.",
+        "Tuesday is the earliest estimate.",
+        "Compare the window with the customer’s deadline."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Read a delivery window",
+          "q": "Which day starts the window?",
+          "options": [
+            "Wednesday",
+            "Tuesday",
+            "Thursday"
+          ],
+          "answer": 1,
+          "explain": "Tuesday is the first estimated arrival day.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.1 · fictional exercise"
+            },
+            {
+              "id": "r56",
+              "loc": "Estimated Delivery"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Read a delivery window",
+          "q": "Which day ends the current estimate?",
+          "options": [
+            "Tuesday",
+            "Friday",
+            "Thursday"
+          ],
+          "answer": 2,
+          "explain": "The window extends through Thursday.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.1 · fictional exercise"
+            },
+            {
+              "id": "r56",
+              "loc": "Estimated Delivery"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Read a delivery window",
+          "q": "It is Wednesday afternoon. Has the full window passed?",
+          "options": [
+            "Yes",
+            "No",
+            "Only if prepaid"
+          ],
+          "answer": 1,
+          "explain": "Thursday is still inside the window.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.1 · fictional exercise"
+            },
+            {
+              "id": "r56",
+              "loc": "Estimated Delivery"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Read a delivery window",
+          "q": "Can Lina guarantee arrival for Wednesday morning?",
+          "options": [
+            "Yes, Tuesday appears first",
+            "Yes, if Jo paid",
+            "No, Thursday is possible"
+          ],
+          "answer": 2,
+          "explain": "The estimate covers dates after the event.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.1 · fictional exercise"
+            },
+            {
+              "id": "r56",
+              "loc": "Estimated Delivery"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Read a delivery window",
+          "q": "No parcel by Friday. What should Lina do first?",
+          "options": [
+            "Check updated tracking",
+            "Mark it delivered",
+            "Charge for another tee"
+          ],
+          "answer": 0,
+          "explain": "Look for new carrier information before acting.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.1 · fictional exercise"
+            },
+            {
+              "id": "r56",
+              "loc": "Estimated Delivery"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Advise Jo about the Wednesday event.",
+          "model": "The estimate runs Tuesday through Thursday. Wednesday morning is uncertain, so let me check pickup availability.",
+          "keys": [
+            "Window",
+            "Uncertainty",
+            "Alternative"
+          ],
+          "explain": "Communicate an estimate without promising a date.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.1 · fictional exercise"
+            },
+            {
+              "id": "r56",
+              "loc": "Estimated Delivery"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC06.2",
+      "title": "Trace a split shipment",
+      "goal": "Match each item to its parcel and tracking record.",
+      "cards": [
+        {
+          "say": "Order TL30 contains a tee and a belt. Two warehouses pack separate parcels for the same order.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.2 · fictional exercise"
+            },
+            {
+              "id": "r51",
+              "loc": "Parcel"
+            }
+          ]
+        },
+        {
+          "say": "Parcel A carries the tee under tracking ID T8. Parcel B carries the belt under B9.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.2 · fictional exercise"
+            },
+            {
+              "id": "r51",
+              "loc": "Parcel"
+            }
+          ]
+        },
+        {
+          "say": "Read each status separately. T8 is delivered and B9 is in transit, so part of the order is still on the way.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.2 · fictional exercise"
+            },
+            {
+              "id": "r51",
+              "loc": "Parcel"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Order TL30 contains a tee and a belt.",
+        "Parcel A carries the tee under tracking ID T8.",
+        "Read each status separately."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Trace a split shipment",
+          "q": "How many orders did Jo place?",
+          "options": [
+            "Two",
+            "Three",
+            "One"
+          ],
+          "answer": 2,
+          "explain": "Both parcels reference TL30.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.2 · fictional exercise"
+            },
+            {
+              "id": "r51",
+              "loc": "Parcel"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Trace a split shipment",
+          "q": "Which tracking ID belongs to the tee?",
+          "options": [
+            "T8",
+            "B9",
+            "TL30"
+          ],
+          "answer": 0,
+          "explain": "TL30 identifies the order and T8 tracks parcel A.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.2 · fictional exercise"
+            },
+            {
+              "id": "r51",
+              "loc": "Parcel"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Trace a split shipment",
+          "q": "Which item is still moving?",
+          "options": [
+            "Belt",
+            "Tee",
+            "Both items"
+          ],
+          "answer": 0,
+          "explain": "B9 is the belt parcel and is in transit.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.2 · fictional exercise"
+            },
+            {
+              "id": "r51",
+              "loc": "Parcel"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Trace a split shipment",
+          "q": "Which status describes the full order?",
+          "options": [
+            "Partly delivered",
+            "Fully delivered",
+            "Cancelled"
+          ],
+          "answer": 0,
+          "explain": "Only one of the two parcels has arrived.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.2 · fictional exercise"
+            },
+            {
+              "id": "r51",
+              "loc": "Parcel"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Trace a split shipment",
+          "q": "Jo cannot find the belt in parcel A. What should Lina share?",
+          "options": [
+            "A new invoice",
+            "The B9 tracking update",
+            "Only the T8 delivery time"
+          ],
+          "answer": 1,
+          "explain": "The packing record puts the belt in parcel B.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.2 · fictional exercise"
+            },
+            {
+              "id": "r51",
+              "loc": "Parcel"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain the split delivery without asking for another order.",
+          "model": "TL30 is one order. The tee arrived in parcel A and the belt is still moving under B9.",
+          "keys": [
+            "One order",
+            "Tee",
+            "B9"
+          ],
+          "explain": "Match each item to its parcel and tracking record.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.2 · fictional exercise"
+            },
+            {
+              "id": "r51",
+              "loc": "Parcel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC06.3",
+      "title": "Follow a return to refund",
+      "goal": "Separate a return request, receipt and refund.",
+      "cards": [
+        {
+          "say": "A return request starts the case. Jo received both TL30 parcels and wants to return only the belt.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.3 · fictional exercise"
+            },
+            {
+              "id": "r47",
+              "loc": "Return Shipment State"
+            }
+          ]
+        },
+        {
+          "say": "A warehouse scan confirms physical receipt. The inspection record says the belt is damaged and must stay out of available stock.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.3 · fictional exercise"
+            },
+            {
+              "id": "r47",
+              "loc": "Return Shipment State"
+            }
+          ]
+        },
+        {
+          "say": "Check the refund record separately. Thread Lane shows the refund as pending, so Lina can confirm receipt and offer a status update.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.3 · fictional exercise"
+            },
+            {
+              "id": "r47",
+              "loc": "Return Shipment State"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "A return request starts the case.",
+        "A warehouse scan confirms physical receipt.",
+        "Check the refund record separately."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Follow a return to refund",
+          "q": "Which item is being returned?",
+          "options": [
+            "Belt",
+            "Tee",
+            "Both"
+          ],
+          "answer": 0,
+          "explain": "Jo keeps the tee from the same order.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.3 · fictional exercise"
+            },
+            {
+              "id": "r47",
+              "loc": "Return Shipment State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Follow a return to refund",
+          "q": "What confirms the warehouse received the belt?",
+          "options": [
+            "Receipt scan",
+            "Return request alone",
+            "Original payment"
+          ],
+          "answer": 0,
+          "explain": "The scan records the physical handoff.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.3 · fictional exercise"
+            },
+            {
+              "id": "r47",
+              "loc": "Return Shipment State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Follow a return to refund",
+          "q": "What should happen to the damaged belt?",
+          "options": [
+            "Relist immediately",
+            "Keep it out of sellable stock",
+            "Ship it to another buyer"
+          ],
+          "answer": 1,
+          "explain": "The inspection flagged damage.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.3 · fictional exercise"
+            },
+            {
+              "id": "r47",
+              "loc": "Return Shipment State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Follow a return to refund",
+          "q": "Which record establishes whether money was refunded?",
+          "options": [
+            "Warehouse scan",
+            "Parcel count",
+            "Refund status"
+          ],
+          "answer": 2,
+          "explain": "Physical receipt and money movement are separate events.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.3 · fictional exercise"
+            },
+            {
+              "id": "r47",
+              "loc": "Return Shipment State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Follow a return to refund",
+          "q": "Which update is accurate now?",
+          "options": [
+            "Refund complete",
+            "Belt received, refund pending",
+            "Both items returned"
+          ],
+          "answer": 1,
+          "explain": "Only the belt came back and payment processing remains open.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.3 · fictional exercise"
+            },
+            {
+              "id": "r47",
+              "loc": "Return Shipment State"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Summarize TL30 from delivery through the return.",
+          "model": "One order arrived in two parcels. We received the belt back and its refund is pending.",
+          "keys": [
+            "One order",
+            "Two parcels",
+            "Pending refund"
+          ],
+          "explain": "Separate a return request, receipt and refund.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC06.3 · fictional exercise"
+            },
+            {
+              "id": "r47",
+              "loc": "Return Shipment State"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

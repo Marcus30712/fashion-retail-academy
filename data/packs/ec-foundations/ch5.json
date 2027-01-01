@@ -1,0 +1,564 @@
+{
+  "id": 5,
+  "title": "EC05 · Orders and payments",
+  "lessons": [
+    {
+      "id": "EC05.1",
+      "title": "Count lines, units and orders",
+      "goal": "Read a cart without counting the same sale twice.",
+      "cards": [
+        {
+          "say": "A cart line groups units of one variant here. Jo has two identical blue tees at $20 each on one line.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.1 · fictional exercise"
+            },
+            {
+              "id": "r13",
+              "loc": "Cart line data"
+            }
+          ]
+        },
+        {
+          "say": "A scarf adds a second line. One scarf costs $15, so the goods total $55 before shipping or discounts.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.1 · fictional exercise"
+            },
+            {
+              "id": "r13",
+              "loc": "Cart line data"
+            }
+          ]
+        },
+        {
+          "say": "One checkout creates one confirmed order in this case. Count quantities for units and distinct order IDs for orders.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.1 · fictional exercise"
+            },
+            {
+              "id": "r13",
+              "loc": "Cart line data"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "A cart line groups units of one variant here.",
+        "A scarf adds a second line.",
+        "One checkout creates one confirmed order in this case."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Count lines, units and orders",
+          "q": "How many lines show in this cart?",
+          "options": [
+            "Three",
+            "One",
+            "Two"
+          ],
+          "answer": 2,
+          "explain": "The identical tees share one line and the scarf has another.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.1 · fictional exercise"
+            },
+            {
+              "id": "r13",
+              "loc": "Cart line data"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Count lines, units and orders",
+          "q": "How many units are in the cart?",
+          "options": [
+            "Two",
+            "One",
+            "Three"
+          ],
+          "answer": 2,
+          "explain": "Two tees plus one scarf make three pieces.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.1 · fictional exercise"
+            },
+            {
+              "id": "r13",
+              "loc": "Cart line data"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Count lines, units and orders",
+          "q": "What is the tee line subtotal?",
+          "options": [
+            "$20",
+            "$40",
+            "$55"
+          ],
+          "answer": 1,
+          "explain": "Multiply two units by $20 each.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.1 · fictional exercise"
+            },
+            {
+              "id": "r13",
+              "loc": "Cart line data"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Count lines, units and orders",
+          "q": "Remove one tee. What is the new goods total?",
+          "options": [
+            "$35",
+            "$15",
+            "$40"
+          ],
+          "answer": 0,
+          "explain": "One $20 tee and a $15 scarf remain.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.1 · fictional exercise"
+            },
+            {
+              "id": "r13",
+              "loc": "Cart line data"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Count lines, units and orders",
+          "q": "The original cart is confirmed under TL21. How many orders?",
+          "options": [
+            "Two",
+            "Three",
+            "One"
+          ],
+          "answer": 2,
+          "explain": "All three units belong to TL21.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.1 · fictional exercise"
+            },
+            {
+              "id": "r13",
+              "loc": "Cart line data"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Summarize the original order for packing.",
+          "model": "TL21 has two lines and three units in one order. Pack two tees and a scarf.",
+          "keys": [
+            "One order",
+            "Two lines",
+            "Three units"
+          ],
+          "explain": "Read a cart without counting the same sale twice.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.1 · fictional exercise"
+            },
+            {
+              "id": "r13",
+              "loc": "Cart line data"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC05.2",
+      "title": "Fix an address error",
+      "goal": "Write a clear checkout instruction.",
+      "cards": [
+        {
+          "say": "A good label names the field. Thread Lane asks for a postal code alongside the delivery address.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.2 · fictional exercise"
+            },
+            {
+              "id": "r20",
+              "loc": "Feedback after submission"
+            }
+          ]
+        },
+        {
+          "say": "Explain the format before entry. In this fictional delivery zone the code must contain five digits, including any leading zero.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.2 · fictional exercise"
+            },
+            {
+              "id": "r20",
+              "loc": "Feedback after submission"
+            }
+          ]
+        },
+        {
+          "say": "A helpful error tells the shopper how to recover. Keep valid fields and ask for a correction beside the affected field.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.2 · fictional exercise"
+            },
+            {
+              "id": "r20",
+              "loc": "Feedback after submission"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "A good label names the field.",
+        "Explain the format before entry.",
+        "A helpful error tells the shopper how to recover."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Fix an address error",
+          "q": "Which label identifies the missing entry?",
+          "options": [
+            "Information",
+            "Details",
+            "Postal code"
+          ],
+          "answer": 2,
+          "explain": "A precise label tells Jo what to enter.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.2 · fictional exercise"
+            },
+            {
+              "id": "r20",
+              "loc": "Feedback after submission"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Fix an address error",
+          "q": "Which value follows this zone’s format?",
+          "options": [
+            "01234",
+            "1234",
+            "AB123"
+          ],
+          "answer": 0,
+          "explain": "The first value contains five digits including zero.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.2 · fictional exercise"
+            },
+            {
+              "id": "r20",
+              "loc": "Feedback after submission"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Fix an address error",
+          "q": "What should happen to the first zero?",
+          "options": [
+            "Remove it",
+            "Replace it with a space",
+            "Keep it"
+          ],
+          "answer": 2,
+          "explain": "Removing it changes the code to four digits.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.2 · fictional exercise"
+            },
+            {
+              "id": "r20",
+              "loc": "Feedback after submission"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Fix an address error",
+          "q": "Which error gives a next step?",
+          "options": [
+            "Invalid",
+            "Enter all five postal code digits",
+            "Order problem"
+          ],
+          "answer": 1,
+          "explain": "The first message names both the field and the rule.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.2 · fictional exercise"
+            },
+            {
+              "id": "r20",
+              "loc": "Feedback after submission"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Fix an address error",
+          "q": "What should happen to the correct street address?",
+          "options": [
+            "Erase it",
+            "Keep it",
+            "Use it as the code"
+          ],
+          "answer": 1,
+          "explain": "Only the incorrect field needs correction.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.2 · fictional exercise"
+            },
+            {
+              "id": "r20",
+              "loc": "Feedback after submission"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Help Jo fix a four-digit entry.",
+          "model": "Check the postal code and enter all five digits, including any leading zero.",
+          "keys": [
+            "Postal code",
+            "Five digits",
+            "Zero"
+          ],
+          "explain": "Write a clear checkout instruction.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.2 · fictional exercise"
+            },
+            {
+              "id": "r20",
+              "loc": "Feedback after submission"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC05.3",
+      "title": "Payment still processing",
+      "goal": "Choose the safest next action when payment is unclear.",
+      "cards": [
+        {
+          "say": "An order number helps locate the purchase. It does not by itself prove payment succeeded.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.3 · fictional exercise"
+            },
+            {
+              "id": "r39",
+              "loc": "payment_intent.status and refund.status"
+            }
+          ]
+        },
+        {
+          "say": "Processing means the outcome is still pending. Lina checks the payment status for that order before suggesting another attempt.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.3 · fictional exercise"
+            },
+            {
+              "id": "r39",
+              "loc": "payment_intent.status and refund.status"
+            }
+          ]
+        },
+        {
+          "say": "Use the shop’s secure support route if the status stays unclear. Never ask the shopper to send a full card number or security code in chat.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.3 · fictional exercise"
+            },
+            {
+              "id": "r39",
+              "loc": "payment_intent.status and refund.status"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "An order number helps locate the purchase.",
+        "Processing means the outcome is still pending.",
+        "Use the shop’s secure support route if the status stays unclear."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Payment still processing",
+          "q": "What helps Lina locate the transaction?",
+          "options": [
+            "Card security code",
+            "Tee color alone",
+            "Order reference"
+          ],
+          "answer": 2,
+          "explain": "The order reference links to the purchase safely.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.3 · fictional exercise"
+            },
+            {
+              "id": "r39",
+              "loc": "payment_intent.status and refund.status"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Payment still processing",
+          "q": "Which outcome is known while processing?",
+          "options": [
+            "Payment failed",
+            "Payment succeeded",
+            "No final result yet"
+          ],
+          "answer": 2,
+          "explain": "Processing indicates an unresolved attempt.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.3 · fictional exercise"
+            },
+            {
+              "id": "r39",
+              "loc": "payment_intent.status and refund.status"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Payment still processing",
+          "q": "What should Lina check before asking Jo to retry?",
+          "options": [
+            "A new discount code",
+            "Existing payment status",
+            "The product image"
+          ],
+          "answer": 1,
+          "explain": "A second attempt could create an extra payment.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.3 · fictional exercise"
+            },
+            {
+              "id": "r39",
+              "loc": "payment_intent.status and refund.status"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Payment still processing",
+          "q": "Which information should stay out of chat?",
+          "options": [
+            "Order reference",
+            "Item name",
+            "Card security code"
+          ],
+          "answer": 2,
+          "explain": "Payment credentials belong in a secure payment flow.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.3 · fictional exercise"
+            },
+            {
+              "id": "r39",
+              "loc": "payment_intent.status and refund.status"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Payment still processing",
+          "q": "The payment now shows succeeded. What should Lina avoid?",
+          "options": [
+            "Requesting another payment",
+            "Confirming the status",
+            "Checking the order"
+          ],
+          "answer": 0,
+          "explain": "The original attempt already succeeded.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.3 · fictional exercise"
+            },
+            {
+              "id": "r39",
+              "loc": "payment_intent.status and refund.status"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Respond to a shopper tempted to pay twice.",
+          "model": "Please wait while I check your order’s payment status. Avoid paying again while it is processing.",
+          "keys": [
+            "Wait",
+            "Check status",
+            "No duplicate"
+          ],
+          "explain": "Choose the safest next action when payment is unclear.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC05.3 · fictional exercise"
+            },
+            {
+              "id": "r39",
+              "loc": "payment_intent.status and refund.status"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

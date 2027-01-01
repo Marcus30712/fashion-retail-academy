@@ -1,0 +1,564 @@
+{
+  "id": 3,
+  "title": "EC03 · The customer journey",
+  "lessons": [
+    {
+      "id": "EC03.1",
+      "title": "From a need to a review",
+      "goal": "Put shopping decisions in order.",
+      "cards": [
+        {
+          "say": "A need starts this journey. Jo wants a breathable tee for a hot train ride.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.1 · fictional exercise"
+            },
+            {
+              "id": "r57",
+              "loc": "The Consumer Purchasing Decision Process"
+            }
+          ]
+        },
+        {
+          "say": "Search gathers options. Jo finds three shirts, then compares their fabric and price before choosing one.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.1 · fictional exercise"
+            },
+            {
+              "id": "r57",
+              "loc": "The Consumer Purchasing Decision Process"
+            }
+          ]
+        },
+        {
+          "say": "Experience continues after purchase. Jo wears the tee and writes about the fit after washing it.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.1 · fictional exercise"
+            },
+            {
+              "id": "r57",
+              "loc": "The Consumer Purchasing Decision Process"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "A need starts this journey.",
+        "Search gathers options.",
+        "Experience continues after purchase."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "From a need to a review",
+          "q": "What started the search?",
+          "options": [
+            "A tracking number",
+            "A review Jo wrote",
+            "A hot commute"
+          ],
+          "answer": 2,
+          "explain": "The uncomfortable journey created a need.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.1 · fictional exercise"
+            },
+            {
+              "id": "r57",
+              "loc": "The Consumer Purchasing Decision Process"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "From a need to a review",
+          "q": "Which action gathers options?",
+          "options": [
+            "Searching for cotton tees",
+            "Paying for a tee",
+            "Washing the tee"
+          ],
+          "answer": 0,
+          "explain": "Searching builds a list of possible choices.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.1 · fictional exercise"
+            },
+            {
+              "id": "r57",
+              "loc": "The Consumer Purchasing Decision Process"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "From a need to a review",
+          "q": "Which action compares options?",
+          "options": [
+            "Opening the receipt",
+            "Checking two fabric labels side by side",
+            "Entering an address"
+          ],
+          "answer": 1,
+          "explain": "Jo is evaluating differences between shirts.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.1 · fictional exercise"
+            },
+            {
+              "id": "r57",
+              "loc": "The Consumer Purchasing Decision Process"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "From a need to a review",
+          "q": "What comes immediately before payment in this story?",
+          "options": [
+            "Choosing a shirt",
+            "Posting a review",
+            "Wearing the purchase"
+          ],
+          "answer": 0,
+          "explain": "Jo chooses after comparing the options.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.1 · fictional exercise"
+            },
+            {
+              "id": "r57",
+              "loc": "The Consumer Purchasing Decision Process"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "From a need to a review",
+          "q": "Which evidence comes from actual use?",
+          "options": [
+            "Fit after washing",
+            "A search thumbnail",
+            "Listed price"
+          ],
+          "answer": 0,
+          "explain": "The review describes what happened after purchase.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.1 · fictional exercise"
+            },
+            {
+              "id": "r57",
+              "loc": "The Consumer Purchasing Decision Process"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Describe Jo’s route to a review.",
+          "model": "Jo needs a cooler shirt, compares fabrics and buys one. She reviews it after washing.",
+          "keys": [
+            "Need",
+            "Comparison",
+            "Use"
+          ],
+          "explain": "Put shopping decisions in order.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.1 · fictional exercise"
+            },
+            {
+              "id": "r57",
+              "loc": "The Consumer Purchasing Decision Process"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC03.2",
+      "title": "Will this tee fit?",
+      "goal": "Identify missing information before recommending a size.",
+      "cards": [
+        {
+          "say": "A letter size alone may leave a shopper uncertain. Jo asks whether this medium fits like a favorite tee.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.2 · fictional exercise"
+            },
+            {
+              "id": "r1",
+              "loc": "Media gallery and product detail structure"
+            }
+          ]
+        },
+        {
+          "say": "Compare the same measurement. Jo lays the favorite tee flat and measures 50 cm across the chest from seam to seam.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.2 · fictional exercise"
+            },
+            {
+              "id": "r1",
+              "loc": "Media gallery and product detail structure"
+            }
+          ]
+        },
+        {
+          "say": "Ask for the garment width and method. This page gives only a body chest circumference, which describes a person rather than the shirt.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.2 · fictional exercise"
+            },
+            {
+              "id": "r1",
+              "loc": "Media gallery and product detail structure"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "A letter size alone may leave a shopper uncertain.",
+        "Compare the same measurement.",
+        "Ask for the garment width and method."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Will this tee fit?",
+          "q": "What is Jo trying to compare?",
+          "options": [
+            "Two shipping prices",
+            "Two colors",
+            "Two garments"
+          ],
+          "answer": 2,
+          "explain": "Jo wants the new tee to fit like a favorite.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.2 · fictional exercise"
+            },
+            {
+              "id": "r1",
+              "loc": "Media gallery and product detail structure"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Will this tee fit?",
+          "q": "What does 50 cm describe here?",
+          "options": [
+            "Body circumference",
+            "Flat garment width",
+            "Sleeve length"
+          ],
+          "answer": 1,
+          "explain": "Jo measured across the shirt laid flat.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.2 · fictional exercise"
+            },
+            {
+              "id": "r1",
+              "loc": "Media gallery and product detail structure"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Will this tee fit?",
+          "q": "Which detail is missing?",
+          "options": [
+            "The letter M",
+            "Flat chest width for medium",
+            "The customer’s preferred tee"
+          ],
+          "answer": 1,
+          "explain": "The chart only gives body measurements.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.2 · fictional exercise"
+            },
+            {
+              "id": "r1",
+              "loc": "Media gallery and product detail structure"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Will this tee fit?",
+          "q": "A second chart gives inches. What comes first?",
+          "options": [
+            "Use matching units and methods",
+            "Compare raw numbers",
+            "Assume inches mean centimeters"
+          ],
+          "answer": 0,
+          "explain": "Different units can make similar widths look far apart.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.2 · fictional exercise"
+            },
+            {
+              "id": "r1",
+              "loc": "Media gallery and product detail structure"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Will this tee fit?",
+          "q": "What should Lina say before checking the width?",
+          "options": [
+            "Medium always fits",
+            "Double the width to find your ideal body size",
+            "I will verify the garment measurement"
+          ],
+          "answer": 2,
+          "explain": "Cut and ease affect fit, so a guarantee is premature.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.2 · fictional exercise"
+            },
+            {
+              "id": "r1",
+              "loc": "Media gallery and product detail structure"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Ask the supplier for comparable evidence.",
+          "model": "Please measure the medium tee laid flat across the chest, seam to seam, in centimeters.",
+          "keys": [
+            "Medium",
+            "Flat width",
+            "Centimeters"
+          ],
+          "explain": "Identify missing information before recommending a size.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.2 · fictional exercise"
+            },
+            {
+              "id": "r1",
+              "loc": "Media gallery and product detail structure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC03.3",
+      "title": "Where do visits drop off?",
+      "goal": "Calculate losses between consecutive steps.",
+      "cards": [
+        {
+          "say": "Follow one group of visits. Of 80 visits to the tee page, 20 include adding the tee to the cart.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.3 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        },
+        {
+          "say": "Eight of those 20 visits include a purchase. Count each visit once per step even if several items were bought.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.3 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        },
+        {
+          "say": "Subtract adjacent counts to find losses. A drop tells Lina where to investigate, but the counts alone cannot explain why.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.3 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Follow one group of visits.",
+        "Eight of those 20 visits include a purchase.",
+        "Subtract adjacent counts to find losses."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Where do visits drop off?",
+          "q": "How many visits reached the product page?",
+          "options": [
+            "80",
+            "20",
+            "8"
+          ],
+          "answer": 0,
+          "explain": "The starting group includes visitors who never added anything.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.3 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Where do visits drop off?",
+          "q": "How many visits stopped before adding the tee?",
+          "options": [
+            "72",
+            "60",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "Subtract 20 cart visits from 80 page visits.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.3 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Where do visits drop off?",
+          "q": "How many cart visits ended without a purchase?",
+          "options": [
+            "60",
+            "8",
+            "12"
+          ],
+          "answer": 2,
+          "explain": "Twenty reached the cart and eight purchased.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.3 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Where do visits drop off?",
+          "q": "Which step lost more visits by count?",
+          "options": [
+            "Page to cart",
+            "Cart to purchase",
+            "Both lost twelve"
+          ],
+          "answer": 0,
+          "explain": "The two losses are 60 and 12 visits.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.3 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Where do visits drop off?",
+          "q": "What can Lina conclude about fit information?",
+          "options": [
+            "It caused all losses",
+            "Investigate it as a possibility",
+            "It had no effect"
+          ],
+          "answer": 1,
+          "explain": "Counts show the drop but give no reason for leaving.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.3 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Brief Lina on the larger loss.",
+          "model": "We lost 60 visits before the cart and 12 after. Check the product page and ask shoppers why.",
+          "keys": [
+            "60",
+            "12",
+            "Investigate"
+          ],
+          "explain": "Calculate losses between consecutive steps.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC03.3 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

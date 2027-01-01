@@ -129,7 +129,16 @@ function chapterList(app, pack, curId) {
     const attrs = { class:"panel chapter", data:{chapter:c.id} };
     if (!app.retail) return el("section",attrs,heading,body);
     const open = !c.lessons.length || c.lessons.some(l=>l.id===curId || l.isNew);
-    return el("details",{...attrs,open},el("summary",null,heading),body);
+    const bridge = pack.id === "foundations" && ci === 0 && app.index.some(p => p.id === "ec-foundations")
+      ? el("details", { class: "review-notes digital-bridge" },
+          el("summary", null, "Optional · Is store pickup an online sale?"),
+          el("p", null, "Jo orders the blue tee online and collects it at the counter. Count one online order. The store handles the handoff."),
+          el("button", { type: "button", class: "btn ghost wide", onclick: () => {
+            app.commit({ ...app.save, currentPack: "ec-foundations" });
+            app.show("home");
+          } }, "Explore E-Commerce Foundations"))
+      : null;
+    return el("details",{...attrs,open},el("summary",null,heading),body,bridge);
   });
 }
 

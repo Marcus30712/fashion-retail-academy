@@ -1748,13 +1748,10 @@ def test_beta_help(open_page):
         assert save_of(page) == before
 
 
-def test_digital_pilot(open_page, tmp_path):
-    import shutil
-    packs = tmp_path / "packs"
-    shutil.copytree(os.path.join(ROOT, "data", "packs"), packs)
+def test_digital_course(open_page):
+    packs = os.path.join(ROOT, "data", "packs")
     slug = "ec-foundations"
-    shutil.copytree(os.path.join(ROOT, "tests", "fixtures", "digital", slug), packs / slug)
-    with dev_server(str(packs)) as url:
+    with dev_server(packs) as url:
         client = open_page(url)
         page = client.page
         page.set_viewport_size({"width": 320, "height": 640})
@@ -1764,7 +1761,7 @@ def test_digital_pilot(open_page, tmp_path):
         page.locator('[data-group="digital"] summary').click()
         fits(page, "Digital Commerce")
         page.locator('[data-pack="ec-foundations"]').click()
-        for lid in ["EC01.1", "EC01.2", "EC01.3"]:
+        for lid in [f"EC{m:02}.{n}" for m in range(1, 7) for n in range(1, 4)]:
             home_ready(page)
             page.locator("#now-start").click()
             play(page, load_lesson(packs, slug, lid))
@@ -1773,7 +1770,7 @@ def test_digital_pilot(open_page, tmp_path):
         home_ready(page)
         page.locator("#pack-chip").click()
         expect(page.locator(".course-group[open]")).to_have_attribute("data-group", "digital")
-        expect(page.locator(".on .picker-bar")).to_have_attribute("aria-valuenow", "3")
+        expect(page.locator(".on .picker-bar")).to_have_attribute("aria-valuenow", "18")
         page.locator('[data-group="core"] summary').click()
         page.locator('[data-pack="foundations"]').click()
         expect(page.locator(".course-bar")).to_have_attribute("aria-valuenow", "0")

@@ -1,0 +1,160 @@
+{
+  "id": "ec-foundations",
+  "name": "E-Commerce Foundations",
+  "role": "Beginner · 6 modules",
+  "summary": "Follow a blue tee from listing to delivery. Compare sellers, check fit and resolve a split shipment.",
+  "lang": "en",
+  "version": "1.0.0",
+  "focus": [
+    "Online orders",
+    "Retail channels",
+    "Fulfillment"
+  ],
+  "sources": [
+    {
+      "id": "studio",
+      "kind": "case",
+      "title": "Thread Lane · original order records"
+    },
+    {
+      "id": "r73",
+      "kind": "web",
+      "title": "openstax/osbooks-principles-marketing · The Supply Chain and Its Functions",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0/modules/m00114/index.cnxml"
+    },
+    {
+      "id": "r69",
+      "kind": "web",
+      "title": "openstax/osbooks-principles-marketing · The Use and Value of Marketing Channels",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0/modules/m00110/index.cnxml"
+    },
+    {
+      "id": "r49",
+      "kind": "web",
+      "title": "commercetools/commercetools-api-reference · Delivery",
+      "url": "https://github.com/commercetools/commercetools-api-reference/blob/2195970e4e5f3df29e8481ee2c7fbd38011f7979/api-specs/api/types/order/Delivery.raml"
+    },
+    {
+      "id": "r70",
+      "title": "openstax/osbooks-principles-marketing",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0/modules/m00111/index.cnxml",
+      "kind": "web"
+    },
+    {
+      "id": "r71",
+      "title": "openstax/osbooks-principles-marketing",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0/modules/m00112/index.cnxml",
+      "kind": "web"
+    },
+    {
+      "id": "r60",
+      "title": "openstax/osbooks-principles-marketing",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0/modules/m00076/index.cnxml",
+      "kind": "web"
+    },
+    {
+      "id": "r57",
+      "title": "openstax/osbooks-principles-marketing",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0/modules/m00004/index.cnxml",
+      "kind": "web"
+    },
+    {
+      "id": "r1",
+      "title": "Shopify/dawn",
+      "url": "https://github.com/Shopify/dawn/blob/ff017e5e8e628baecea4dd43fc94b6c1116fee3e/sections/main-product.liquid",
+      "kind": "web"
+    },
+    {
+      "id": "r67",
+      "title": "openstax/osbooks-principles-marketing",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0/modules/m00107/index.cnxml",
+      "kind": "web"
+    },
+    {
+      "id": "r3",
+      "title": "Shopify/dawn",
+      "url": "https://github.com/Shopify/dawn/blob/ff017e5e8e628baecea4dd43fc94b6c1116fee3e/sections/main-collection-product-grid.liquid",
+      "kind": "web"
+    },
+    {
+      "id": "r7",
+      "title": "Shopify/dawn",
+      "url": "https://github.com/Shopify/dawn/blob/ff017e5e8e628baecea4dd43fc94b6c1116fee3e/snippets/facets.liquid",
+      "kind": "web"
+    },
+    {
+      "id": "r6",
+      "title": "Shopify/dawn",
+      "url": "https://github.com/Shopify/dawn/blob/ff017e5e8e628baecea4dd43fc94b6c1116fee3e/snippets/product-variant-options.liquid",
+      "kind": "web"
+    },
+    {
+      "id": "r13",
+      "title": "woocommerce/woocommerce",
+      "url": "https://github.com/woocommerce/woocommerce/blob/6ca18a697e8d3d6dde3218722b2c7ef62779fa9f/docs/apis/store-api/resources-endpoints/cart-items.md",
+      "kind": "web"
+    },
+    {
+      "id": "r20",
+      "title": "w3c/wai-tutorials",
+      "url": "https://github.com/w3c/wai-tutorials/blob/ef7a612c0014bd1514bcd7e1d8d5f02fa5ed43d7/content/forms/notifications.md",
+      "kind": "web"
+    },
+    {
+      "id": "r39",
+      "title": "stripe/openapi",
+      "url": "https://github.com/stripe/openapi/blob/659d57df0bc18a5d473acdb5b2c42c667ba2485e/openapi/spec3.json",
+      "kind": "web"
+    },
+    {
+      "id": "r56",
+      "title": "commercetools/commercetools-api-reference",
+      "url": "https://github.com/commercetools/commercetools-api-reference/blob/2195970e4e5f3df29e8481ee2c7fbd38011f7979/api-specs/api/types/cart/EstimatedDelivery.raml",
+      "kind": "web"
+    },
+    {
+      "id": "r51",
+      "title": "commercetools/commercetools-api-reference",
+      "url": "https://github.com/commercetools/commercetools-api-reference/blob/2195970e4e5f3df29e8481ee2c7fbd38011f7979/api-specs/api/types/order/Parcel.raml",
+      "kind": "web"
+    },
+    {
+      "id": "r47",
+      "title": "commercetools/commercetools-api-reference",
+      "url": "https://github.com/commercetools/commercetools-api-reference/blob/2195970e4e5f3df29e8481ee2c7fbd38011f7979/api-specs/api/types/order/ReturnShipmentState.raml",
+      "kind": "web"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": "EC01 · The online sale",
+      "file": "ch1.json"
+    },
+    {
+      "id": 2,
+      "title": "EC02 · Business models",
+      "file": "ch2.json"
+    },
+    {
+      "id": 3,
+      "title": "EC03 · The customer journey",
+      "file": "ch3.json"
+    },
+    {
+      "id": 4,
+      "title": "EC04 · The digital storefront",
+      "file": "ch4.json"
+    },
+    {
+      "id": 5,
+      "title": "EC05 · Orders and payments",
+      "file": "ch5.json"
+    },
+    {
+      "id": 6,
+      "title": "EC06 · Delivery and returns",
+      "file": "ch6.json"
+    }
+  ]
+}

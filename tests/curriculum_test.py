@@ -7,7 +7,7 @@ CORE = "foundations affordable management premium luxury strategy simulation".sp
 
 
 def lessons():
-    for slug in CORE + ["store-floor"]:
+    for slug in CORE + ["store-floor", "ec-foundations"]:
         folder = ROOT / slug
         meta = json.loads((folder / "pack.json").read_text(encoding="utf-8"))
         sources = {s["id"] for s in meta["sources"]}
@@ -44,7 +44,7 @@ def test_content_coverage():
                 assert all(f"{term} — {definition}" in text for term, definition in i["pairs"])
             if slug in CORE[1:]:
                 assert lesson["summary"][0] != i["explain"]
-    assert total == 150
+    assert total == 168
 
 
 def test_case_calculations():
@@ -110,3 +110,12 @@ def test_unique_exercises_with_context():
             location = (slug, lesson["id"])
             assert key not in seen, (seen.get(key), location, key)
             seen[key] = location
+
+
+def test_digital_foundations_release():
+    course = [lesson for slug, lesson, _ in lessons() if slug == "ec-foundations"]
+    assert [l["id"] for l in course] == [f"EC{m:02}.{i}" for m in range(1, 7) for i in range(1, 4)]
+    for lesson in course:
+        assert len(lesson["cards"]) == 3
+        assert [q["type"] for q in lesson["items"]] == ["choice"] * 5 + ["speak"]
+        assert {q["answer"] for q in lesson["items"][:-1]} == {0, 1, 2}

@@ -1,0 +1,564 @@
+{
+  "id": 4,
+  "title": "EC04 · The digital storefront",
+  "lessons": [
+    {
+      "id": "EC04.1",
+      "title": "Find the right screen",
+      "goal": "Match a shopping task to a screen.",
+      "cards": [
+        {
+          "say": "A collection grid shows several products. Jo scans thumbnails of summer tops.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.1 · fictional exercise"
+            },
+            {
+              "id": "r3",
+              "loc": "Collection grid and sorting"
+            }
+          ]
+        },
+        {
+          "say": "A product page explains one style. Jo checks fabric, selects a color and chooses a size.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.1 · fictional exercise"
+            },
+            {
+              "id": "r3",
+              "loc": "Collection grid and sorting"
+            }
+          ]
+        },
+        {
+          "say": "The cart lists selected items. Jo reviews quantities before going to checkout.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.1 · fictional exercise"
+            },
+            {
+              "id": "r3",
+              "loc": "Collection grid and sorting"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "A collection grid shows several products.",
+        "A product page explains one style.",
+        "The cart lists selected items."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Find the right screen",
+          "q": "Where can Jo scan many tops together?",
+          "options": [
+            "Payment form",
+            "Order receipt",
+            "Collection grid"
+          ],
+          "answer": 2,
+          "explain": "A grid groups several products for browsing.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.1 · fictional exercise"
+            },
+            {
+              "id": "r3",
+              "loc": "Collection grid and sorting"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Find the right screen",
+          "q": "Where should Jo check the fabric of one tee?",
+          "options": [
+            "Product page",
+            "Delivery tracking",
+            "Payment history"
+          ],
+          "answer": 0,
+          "explain": "The style details belong with the product.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.1 · fictional exercise"
+            },
+            {
+              "id": "r3",
+              "loc": "Collection grid and sorting"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Find the right screen",
+          "q": "Where does Jo select the size in this shop?",
+          "options": [
+            "Receipt",
+            "Product page",
+            "Homepage banner"
+          ],
+          "answer": 1,
+          "explain": "The product page offers sizes for this style.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.1 · fictional exercise"
+            },
+            {
+              "id": "r3",
+              "loc": "Collection grid and sorting"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Find the right screen",
+          "q": "Which screen helps catch an extra tee before checkout?",
+          "options": [
+            "Cart",
+            "Category heading",
+            "Tracking page"
+          ],
+          "answer": 0,
+          "explain": "Cart quantities show how many units are selected.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.1 · fictional exercise"
+            },
+            {
+              "id": "r3",
+              "loc": "Collection grid and sorting"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Find the right screen",
+          "q": "The cart contains one tee. What confirms a purchase?",
+          "options": [
+            "The cart badge",
+            "A product thumbnail",
+            "A confirmed order record"
+          ],
+          "answer": 2,
+          "explain": "The cart can still be edited before ordering.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.1 · fictional exercise"
+            },
+            {
+              "id": "r3",
+              "loc": "Collection grid and sorting"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Guide a first-time shopper through the shop.",
+          "model": "Browse the grid, choose a size on the product page and check quantities in the cart.",
+          "keys": [
+            "Grid",
+            "Product page",
+            "Cart"
+          ],
+          "explain": "Match a shopping task to a screen.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.1 · fictional exercise"
+            },
+            {
+              "id": "r3",
+              "loc": "Collection grid and sorting"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC04.2",
+      "title": "Recover from zero results",
+      "goal": "Change one filter while preserving a priority.",
+      "cards": [
+        {
+          "say": "A filter narrows the visible selection. Jo needs navy for work and wants to see medium styles first.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.2 · fictional exercise"
+            },
+            {
+              "id": "r7",
+              "loc": "Active filters"
+            }
+          ]
+        },
+        {
+          "say": "Active filters work together here. Navy plus M shows no results even though the shop carries navy tops.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.2 · fictional exercise"
+            },
+            {
+              "id": "r7",
+              "loc": "Active filters"
+            }
+          ]
+        },
+        {
+          "say": "Clear one constraint to explore. Removing M reveals navy styles in other sizes. Confirm fit before suggesting any alternative.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.2 · fictional exercise"
+            },
+            {
+              "id": "r7",
+              "loc": "Active filters"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "A filter narrows the visible selection.",
+        "Active filters work together here.",
+        "Clear one constraint to explore."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Recover from zero results",
+          "q": "Which requirement is fixed for work?",
+          "options": [
+            "Medium",
+            "A specific brand",
+            "Navy"
+          ],
+          "answer": 2,
+          "explain": "Jo must keep the work color.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.2 · fictional exercise"
+            },
+            {
+              "id": "r7",
+              "loc": "Active filters"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Recover from zero results",
+          "q": "What does an empty result establish?",
+          "options": [
+            "The store is empty",
+            "Navy is discontinued",
+            "No matches for this combination"
+          ],
+          "answer": 2,
+          "explain": "The result describes only the current filters.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.2 · fictional exercise"
+            },
+            {
+              "id": "r7",
+              "loc": "Active filters"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Recover from zero results",
+          "q": "Which filter should Jo remove first to keep the required color?",
+          "options": [
+            "Navy",
+            "M",
+            "Both"
+          ],
+          "answer": 1,
+          "explain": "Keeping navy preserves the fixed requirement.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.2 · fictional exercise"
+            },
+            {
+              "id": "r7",
+              "loc": "Active filters"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Recover from zero results",
+          "q": "What could appear after clearing M?",
+          "options": [
+            "Only medium red tops",
+            "Navy in other sizes",
+            "All colors automatically"
+          ],
+          "answer": 1,
+          "explain": "The color filter remains active.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.2 · fictional exercise"
+            },
+            {
+              "id": "r7",
+              "loc": "Active filters"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Recover from zero results",
+          "q": "What should Lina verify before suggesting a different size?",
+          "options": [
+            "Garment measurements",
+            "Number of search results",
+            "Page position"
+          ],
+          "answer": 0,
+          "explain": "More results do not establish a suitable fit.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.2 · fictional exercise"
+            },
+            {
+              "id": "r7",
+              "loc": "Active filters"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain how to widen this search.",
+          "model": "Keep navy, clear M and compare garment measurements before switching sizes.",
+          "keys": [
+            "Navy",
+            "Clear M",
+            "Fit"
+          ],
+          "explain": "Change one filter while preserving a priority.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.2 · fictional exercise"
+            },
+            {
+              "id": "r7",
+              "loc": "Active filters"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC04.3",
+      "title": "Check the exact option",
+      "goal": "Avoid promising an unavailable variant.",
+      "cards": [
+        {
+          "say": "A variant is one specific combination. A navy medium and a navy large are different variants of the same tee.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.3 · fictional exercise"
+            },
+            {
+              "id": "r6",
+              "loc": "Disabled variant options"
+            }
+          ]
+        },
+        {
+          "say": "Availability can differ by variant. Navy M is sold out, navy L is available and black M is available.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.3 · fictional exercise"
+            },
+            {
+              "id": "r6",
+              "loc": "Disabled variant options"
+            }
+          ]
+        },
+        {
+          "say": "Confirm the shopper’s preference before switching. Lina can offer a restock alert if both navy and M are essential.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.3 · fictional exercise"
+            },
+            {
+              "id": "r6",
+              "loc": "Disabled variant options"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "A variant is one specific combination.",
+        "Availability can differ by variant.",
+        "Confirm the shopper’s preference before switching."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Check the exact option",
+          "q": "Which pair identifies one variant?",
+          "options": [
+            "Two customer names",
+            "Navy and M",
+            "A price and a review"
+          ],
+          "answer": 1,
+          "explain": "Color and size identify the option here.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.3 · fictional exercise"
+            },
+            {
+              "id": "r6",
+              "loc": "Disabled variant options"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Check the exact option",
+          "q": "Which variant is sold out?",
+          "options": [
+            "Black M",
+            "Navy L",
+            "Navy M"
+          ],
+          "answer": 2,
+          "explain": "Availability belongs to the exact combination.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.3 · fictional exercise"
+            },
+            {
+              "id": "r6",
+              "loc": "Disabled variant options"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Check the exact option",
+          "q": "Which available choice preserves size M?",
+          "options": [
+            "Black M",
+            "Navy L",
+            "Navy M"
+          ],
+          "answer": 0,
+          "explain": "Black M keeps the size but changes color.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.3 · fictional exercise"
+            },
+            {
+              "id": "r6",
+              "loc": "Disabled variant options"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Check the exact option",
+          "q": "Which available choice preserves navy?",
+          "options": [
+            "Navy L",
+            "Black M",
+            "Black L"
+          ],
+          "answer": 0,
+          "explain": "Only navy L is available in that color.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.3 · fictional exercise"
+            },
+            {
+              "id": "r6",
+              "loc": "Disabled variant options"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Check the exact option",
+          "q": "Both color and size are essential. What is appropriate?",
+          "options": [
+            "Offer an alert with permission",
+            "Ship large silently",
+            "Promise stock tomorrow"
+          ],
+          "answer": 0,
+          "explain": "An alert respects both requirements without inventing a date.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.3 · fictional exercise"
+            },
+            {
+              "id": "r6",
+              "loc": "Disabled variant options"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Respond to a shopper who must have navy M.",
+          "model": "Navy M is sold out. Would you like an alert when it returns?",
+          "keys": [
+            "Navy M",
+            "Sold out",
+            "Permission"
+          ],
+          "explain": "Avoid promising an unavailable variant.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC04.3 · fictional exercise"
+            },
+            {
+              "id": "r6",
+              "loc": "Disabled variant options"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

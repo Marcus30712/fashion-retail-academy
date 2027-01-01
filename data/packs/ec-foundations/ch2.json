@@ -1,0 +1,564 @@
+{
+  "id": 2,
+  "title": "EC02 · Business models",
+  "lessons": [
+    {
+      "id": "EC02.1",
+      "title": "Who sells directly?",
+      "goal": "Classify the sale by buyer and route.",
+      "cards": [
+        {
+          "say": "B2C means business to consumer. A shopper buys a tee for personal use from a business.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.1 · fictional exercise"
+            },
+            {
+              "id": "r70",
+              "loc": "Types of Marketing Channels"
+            }
+          ]
+        },
+        {
+          "say": "D2C means direct to consumer. Blue Mill sells its own brand to Jo through its own site, with no reseller.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.1 · fictional exercise"
+            },
+            {
+              "id": "r70",
+              "loc": "Types of Marketing Channels"
+            }
+          ]
+        },
+        {
+          "say": "Both labels can apply. If Thread Lane buys stock for resale, that first sale is business to business (B2B).",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.1 · fictional exercise"
+            },
+            {
+              "id": "r70",
+              "loc": "Types of Marketing Channels"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "B2C means business to consumer.",
+        "D2C means direct to consumer.",
+        "Both labels can apply."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Who sells directly?",
+          "q": "Who is the consumer when Jo buys a tee to wear?",
+          "options": [
+            "Jo",
+            "Blue Mill",
+            "Thread Lane"
+          ],
+          "answer": 0,
+          "explain": "Jo buys for personal use.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.1 · fictional exercise"
+            },
+            {
+              "id": "r70",
+              "loc": "Types of Marketing Channels"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Who sells directly?",
+          "q": "What makes the Blue Mill sale direct?",
+          "options": [
+            "The order is online",
+            "Delivery is fast",
+            "The brand sells to Jo itself"
+          ],
+          "answer": 2,
+          "explain": "An online reseller could also deliver quickly.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.1 · fictional exercise"
+            },
+            {
+              "id": "r70",
+              "loc": "Types of Marketing Channels"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Who sells directly?",
+          "q": "Which labels fit that direct sale to Jo?",
+          "options": [
+            "B2B only",
+            "D2C and B2C",
+            "D2C and B2B"
+          ],
+          "answer": 1,
+          "explain": "The route is direct and the buyer is a consumer.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.1 · fictional exercise"
+            },
+            {
+              "id": "r70",
+              "loc": "Types of Marketing Channels"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Who sells directly?",
+          "q": "Thread Lane buys 50 tees for resale. Which label fits?",
+          "options": [
+            "B2B",
+            "B2C",
+            "D2C"
+          ],
+          "answer": 0,
+          "explain": "Both parties are businesses buying or selling stock.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.1 · fictional exercise"
+            },
+            {
+              "id": "r70",
+              "loc": "Types of Marketing Channels"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Who sells directly?",
+          "q": "Thread Lane resells one Blue Mill tee to Jo. What is this final sale?",
+          "options": [
+            "B2C through a reseller",
+            "Blue Mill D2C",
+            "Wholesale"
+          ],
+          "answer": 0,
+          "explain": "The shop sells to the wearer after buying from the brand.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.1 · fictional exercise"
+            },
+            {
+              "id": "r70",
+              "loc": "Types of Marketing Channels"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain why a brand order can have two labels.",
+          "model": "Blue Mill sells directly to Jo, so the route is D2C. Jo buys for herself, so it is also B2C.",
+          "keys": [
+            "Brand",
+            "D2C",
+            "B2C"
+          ],
+          "explain": "Classify the sale by buyer and route.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.1 · fictional exercise"
+            },
+            {
+              "id": "r70",
+              "loc": "Types of Marketing Channels"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC02.2",
+      "title": "Read a marketplace listing",
+      "goal": "Identify who sells, hosts and delivers.",
+      "cards": [
+        {
+          "say": "A marketplace hosts offers from several sellers. Market Row shows two identical blue tees at different prices.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.2 · fictional exercise"
+            },
+            {
+              "id": "r71",
+              "loc": "Factors Influencing Channel Choice"
+            }
+          ]
+        },
+        {
+          "say": "Read the seller field for each offer. Offer A says “Sold by Thread Lane, shipped by Market Row.” Offer B says “Sold by Mill Outlet.”",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.2 · fictional exercise"
+            },
+            {
+              "id": "r71",
+              "loc": "Factors Influencing Channel Choice"
+            }
+          ]
+        },
+        {
+          "say": "Check the selected offer again at checkout. The same photograph can appear on a brand site and on several marketplace listings.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.2 · fictional exercise"
+            },
+            {
+              "id": "r71",
+              "loc": "Factors Influencing Channel Choice"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "A marketplace hosts offers from several sellers.",
+        "Read the seller field for each offer.",
+        "Check the selected offer again at checkout."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Read a marketplace listing",
+          "q": "Who hosts these offers?",
+          "options": [
+            "Mill Outlet",
+            "Market Row",
+            "Thread Lane"
+          ],
+          "answer": 1,
+          "explain": "Both sellers list on Market Row.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.2 · fictional exercise"
+            },
+            {
+              "id": "r71",
+              "loc": "Factors Influencing Channel Choice"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Read a marketplace listing",
+          "q": "Who sells offer A?",
+          "options": [
+            "Market Row",
+            "Thread Lane",
+            "Mill Outlet"
+          ],
+          "answer": 1,
+          "explain": "The shipping provider is listed separately.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.2 · fictional exercise"
+            },
+            {
+              "id": "r71",
+              "loc": "Factors Influencing Channel Choice"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Read a marketplace listing",
+          "q": "Which offer names Mill Outlet as seller?",
+          "options": [
+            "B",
+            "A",
+            "Both"
+          ],
+          "answer": 0,
+          "explain": "Only the second listing names Mill Outlet.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.2 · fictional exercise"
+            },
+            {
+              "id": "r71",
+              "loc": "Factors Influencing Channel Choice"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Read a marketplace listing",
+          "q": "What best links a purchase to its seller?",
+          "options": [
+            "Matching photo",
+            "Parcel color",
+            "Seller on the order confirmation"
+          ],
+          "answer": 2,
+          "explain": "The confirmation records the chosen offer.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.2 · fictional exercise"
+            },
+            {
+              "id": "r71",
+              "loc": "Factors Influencing Channel Choice"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Read a marketplace listing",
+          "q": "A shopper switches from A to B. What needs checking again?",
+          "options": [
+            "Only the site logo",
+            "Only the tee color",
+            "Seller and terms"
+          ],
+          "answer": 2,
+          "explain": "Different sellers can offer different terms on one site.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.2 · fictional exercise"
+            },
+            {
+              "id": "r71",
+              "loc": "Factors Influencing Channel Choice"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain who handles offer A.",
+          "model": "Thread Lane sells the tee. Market Row hosts the listing and ships it.",
+          "keys": [
+            "Seller",
+            "Host",
+            "Shipping"
+          ],
+          "explain": "Identify who sells, hosts and delivers.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.2 · fictional exercise"
+            },
+            {
+              "id": "r71",
+              "loc": "Factors Influencing Channel Choice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC02.3",
+      "title": "What does the shop keep?",
+      "goal": "Compare two channels after their stated fees.",
+      "cards": [
+        {
+          "say": "Start with the amount the customer pays. In this example both sites sell a tee for $40 before any fees.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.3 · fictional exercise"
+            },
+            {
+              "id": "r60",
+              "loc": "Pricing and Its Role in the Marketing Mix"
+            }
+          ]
+        },
+        {
+          "say": "Market Row charges 15% of the price. Multiply $40 by 0.15 to get $6, leaving $34.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.3 · fictional exercise"
+            },
+            {
+              "id": "r60",
+              "loc": "Pricing and Its Role in the Marketing Mix"
+            }
+          ]
+        },
+        {
+          "say": "Subtract only the costs you know. Our own site charges $4 per sale, leaving $36 before production, delivery and marketing.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.3 · fictional exercise"
+            },
+            {
+              "id": "r60",
+              "loc": "Pricing and Its Role in the Marketing Mix"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Start with the amount the customer pays.",
+        "Market Row charges 15% of the price.",
+        "Subtract only the costs you know."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "What does the shop keep?",
+          "q": "Which amount is the marketplace fee based on?",
+          "options": [
+            "$40",
+            "$34",
+            "$36"
+          ],
+          "answer": 0,
+          "explain": "Both channels charge the shopper $40.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.3 · fictional exercise"
+            },
+            {
+              "id": "r60",
+              "loc": "Pricing and Its Role in the Marketing Mix"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "What does the shop keep?",
+          "q": "How much is 15% of $40?",
+          "options": [
+            "$15",
+            "$6",
+            "$4"
+          ],
+          "answer": 1,
+          "explain": "Ten percent is $4 and five percent is $2.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.3 · fictional exercise"
+            },
+            {
+              "id": "r60",
+              "loc": "Pricing and Its Role in the Marketing Mix"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "What does the shop keep?",
+          "q": "What remains after the marketplace fee?",
+          "options": [
+            "$36",
+            "$46",
+            "$34"
+          ],
+          "answer": 2,
+          "explain": "Subtract the $6 fee from $40.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.3 · fictional exercise"
+            },
+            {
+              "id": "r60",
+              "loc": "Pricing and Its Role in the Marketing Mix"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "What does the shop keep?",
+          "q": "Which channel keeps more after these fees alone?",
+          "options": [
+            "Own site by $2",
+            "Marketplace by $2",
+            "Same amount"
+          ],
+          "answer": 0,
+          "explain": "Compare $36 with $34 for one sale.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.3 · fictional exercise"
+            },
+            {
+              "id": "r60",
+              "loc": "Pricing and Its Role in the Marketing Mix"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "What does the shop keep?",
+          "q": "Only the own site needs $3 extra advertising per sale. Which now keeps more?",
+          "options": [
+            "Own site by $2",
+            "They tie",
+            "Marketplace by $1"
+          ],
+          "answer": 2,
+          "explain": "The own site now keeps $33 versus $34 before other costs.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.3 · fictional exercise"
+            },
+            {
+              "id": "r60",
+              "loc": "Pricing and Its Role in the Marketing Mix"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Recommend a channel if volume and all other costs match and no advertising is needed.",
+          "model": "The own site keeps $36 versus $34. That leaves $2 more before other costs.",
+          "keys": [
+            "Own site",
+            "$2",
+            "Costs"
+          ],
+          "explain": "Compare two channels after their stated fees.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC02.3 · fictional exercise"
+            },
+            {
+              "id": "r60",
+              "loc": "Pricing and Its Role in the Marketing Mix"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
