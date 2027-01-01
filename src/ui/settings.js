@@ -1,3 +1,4 @@
+import { tutorialButton } from "./tutorial.js";
 import { offlinePanel } from "./updates.js";
 // 설정: 언어(한/영), 화면(시스템·밝게·어둡게), 소리, 하루 목표, 회사 바꾸기, 저장 내보내기/가져오기, 판 번호
 import { el, mount, dialog, toast, langPick, segment } from "./dom.js";
@@ -69,6 +70,7 @@ export function render(root, app) {
       row(t`소리`, segment(t`소리`, [[true, t`켜기`], [false, t`끄기`]], s.sound !== false,
         (v) => { app.commit({ ...app.save, settings: { ...app.save.settings, sound: v } }); rerender(); })),
       app.retail && sectionTitle("Learning"),
+      app.retail && tutorialButton(),
       row(t`하루 목표`, segment(t`하루 목표`, DAILY_GOALS.map((g) => [g, `${g} XP`]), pending ? pending.value : s.dailyGoal,
         (v) => { app.commit(setDailyGoal(app.save, v, app.today())); rerender(); }),
       pending ? t`새 목표 ${pending.value} XP는 내일부터 적용돼요.` : null),

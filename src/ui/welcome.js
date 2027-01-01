@@ -1,3 +1,4 @@
+import { tutorialButton } from "./tutorial.js";
 import { el, mount } from "./dom.js";
 import { lina } from "./lina.js";
 import { lang } from "../core/i18n.js";
@@ -33,6 +34,11 @@ export function dailyTip(day) {
 export function render(root, app) {
   const ko = lang() === "ko";
   const tip = pickTip(app.cfg.id + ".lastTip");
+  const start = () => {
+    if (!app.pack() && app.index.some(p => p.id === "foundations"))
+      app.commit({ ...app.save, currentPack: "foundations" });
+    app.show("home");
+  };
   mount(root, el("main", { class: "welcome" },
     lina("wave"),
     el("h1", null, app.cfg.shortName),
@@ -40,9 +46,6 @@ export function render(root, app) {
       el("strong", null, ko ? "리나의 패션 리테일 팁" : "Lina’s retail tip"),
       el("p", null, tip[ko ? 1 : 0])),
     el("button", { id: "welcome-start", class: "btn primary wide",
-      onclick: () => {
-        if (!app.pack() && app.index.some(p => p.id === "foundations"))
-          app.commit({ ...app.save, currentPack: "foundations" });
-        app.show("home");
-      } }, ko ? "시작하기" : "Get started")));
+      onclick: start }, ko ? "시작하기" : "Get started"),
+    tutorialButton(start)));
 }
