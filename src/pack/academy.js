@@ -83,3 +83,21 @@ export function learningReport(save) {
   practice.sort((a,b) => a.correct / a.total - b.correct / b.total);
   return { areas, practice: practice.slice(0,3) };
 }
+
+// Planning estimate: two minutes for notes, 30 seconds per question and one minute per speaking task.
+export function studyMinutes(lesson) {
+  return Math.ceil(2 + lesson.itemCount / 2 + lesson.speakCount);
+}
+
+export function moduleAward(pack, lessonId, before, after) {
+  const module = levels[tracks.indexOf(pack)]?.modules.find(m =>
+    m.lessons.some((_, i) => m.id + "-" + (i + 1) === lessonId));
+  if (!module || before.includes(lessonId)) return null;
+  return module.lessons.every((_, i) => after.includes(module.id + "-" + (i + 1))) ? module : null;
+}
+
+export function remainingText(save) {
+  const { count, total } = academyProgress(save);
+  const n = total - count;
+  return n === 0 ? "All core lessons complete" : n + " core lesson" + (n === 1 ? "" : "s") + " left to graduate";
+}

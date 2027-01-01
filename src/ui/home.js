@@ -1,4 +1,5 @@
 import { reviewCard, list as reviewList } from "./mistakes.js";
+import { studyMinutes, remainingText } from "../pack/academy.js";
 import { dailyTip } from "./welcome.js";
 import { tools } from "./academy.js";
 import { challenge } from "./shift.js";
@@ -46,6 +47,7 @@ function nowPanel(app, pack, curId) {
     ] : null,
     el("p", { class: "now-ch" }, moduleOffset(pack.id) ? t`모듈 ${ch.id + moduleOffset(pack.id)} · ${ch.title}` : t`${ch.id}장 · ${ch.title}`),
     el("p", { class: "now-title" }, l.title),
+    app.retail ? el("small", { class: "study-time" }, "About " + studyMinutes(l) + " min · " + l.itemCount + " questions" + (l.speakCount ? " + speaking" : "")) : null,
     l.goal ? el("p", { class: "muted" }, l.goal) : null,
     el("button", { type: "button", class: "btn primary wide", id: "now-start", onclick: () => app.show("lesson", { lessonId: curId }) },
       icon("play"), prog.completed_lessons.length ? t`이어서 하기` : t`첫 레슨 시작`));
@@ -167,6 +169,7 @@ export function render(root, app) {
     el("main", null,
       !app.retail && el("h1", { class: "sr" }, t`학습 길`),
       nowPanel(app, pack, curId),
+      app.retail ? el("p", { class: "center muted remaining" }, remainingText(app.save)) : null,
       reviewPanel(app, pack),
       app.retail ? reviewCard(app) : null,
       questPanel(app),

@@ -549,3 +549,10 @@ button, a { touch-action: manipulation; }
 .term-links .btn { min-height: 44px; max-width: 100%; padding: 6px 12px; font-size: 1rem; overflow-wrap: anywhere; }
 .review-notes summary { padding: 12px 0; cursor: pointer; font-weight: 700; }
 .review-notes p { white-space: pre-line; }
+
+.study-time { display: block; font-weight: 700; color: var(--ink-2); margin: 8px 0; }
+.module-award, .focus-area { background: var(--accent-soft); border-radius: 16px; padding: 16px; }
+.module-award { text-align: center; }
+.module-award p { margin-bottom: 0; }
+.recap summary { cursor: pointer; padding: 12px 0; font-weight: 700; }
+.recap details { border-top: 1px solid var(--line); margin-bottom: 8px; }

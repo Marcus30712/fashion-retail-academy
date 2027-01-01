@@ -594,8 +594,22 @@ def test_academy_path(open_page):
         page.locator(".module button").first.click()
         for lid in ("1-1", "1-2", "1-3"):
             home_ready(page)
+            expect(page.locator(".study-time")).to_contain_text("About 6 min")
             page.locator("#now-start").click()
-            play(page, load_lesson(packs, "foundations", lid))
+            lesson = load_lesson(packs, "foundations", lid)
+            if lid == "1-1":
+                for _ in lesson["cards"]:
+                    page.locator("#next").click()
+                answer(page, lesson["items"][0], correct=False)
+                page.locator("#next").click()
+            play(page, lesson)
+            expect(page.locator(".summary")).to_contain_text(lesson["summary"][0])
+            expect(page.locator(".module-award")).to_have_count(int(lid == "1-3"))
+            if lid == "1-1":
+                page.locator(".recap summary").click()
+                expect(page.locator(".recap")).to_contain_text(lesson["items"][0]["explain"])
+            if lid == "1-3":
+                expect(page.locator(".module-award")).to_contain_text("141 core lessons left")
             page.reload()
             page.locator("#welcome-start").click()
         home_ready(page)

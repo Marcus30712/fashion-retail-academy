@@ -1,3 +1,4 @@
+import { remainingText } from "../pack/academy.js";
 import { hasLina } from "../pack/tracks.js";
 import { lina } from "./lina.js";
 // 레슨·복습 끝: 얻은 XP, 연속 기록, 첫 시도 정답률, 레벨업, 끝낸 퀘스트·상자, 새 배지, 오늘 배운 것
@@ -34,6 +35,10 @@ export function render(root, app, params = {}) {
         hasLina(app.pack().id) ? lina("joy", app.save) : el("span", { class: "done-mark", "aria-hidden": "true" }, icon("check")),
         el("h1", null, review ? t`복습 완료!` : t`${lesson.id} 레슨 완료!`),
         review ? null : el("p", { class: "muted center" }, lesson.title)),
+      params.award ? el("section", { class: "panel module-award" },
+        el("h2", null, "Module " + params.award.id + " complete!"),
+        el("strong", null, params.award.title),
+        el("p", null, "Lina · You finished all " + params.award.lessons.length + " lessons. " + remainingText(app.save) + ".")) : null,
       g.level ? el("p", { class: "perk level" }, icon("star"), el("span", null, t`레벨 ${g.level.to} 달성: ${levelName(g.level.to)}`)) : null,
       g.milestone ? el("p", { class: "perk" }, icon("flame"), el("span", null, t`연속 ${g.milestone}일 달성!`)) : null,
       el("ul", { class: "tiles", "aria-label": t`받은 보상` }, tiles),
@@ -41,6 +46,12 @@ export function render(root, app, params = {}) {
       lesson && lesson.summary && lesson.summary.length
         ? el("section", { class: "panel summary" }, el("h2", null, t`오늘 배운 것`), el("ol", null, lesson.summary.map((s) => el("li", null, s))))
         : null,
+      app.retail && lesson && params.missed?.length ? el("section", { class: "panel recap" },
+        el("h2", null, "Worth another look"),
+        el("p", null, "These took more than one try. Recall the answer, then open the explanation."),
+        params.missed.map(item => el("details", null,
+          el("summary", null, item.q || item.concept || lesson.title), el("p", null, item.explain))),
+        el("button", { class: "btn ghost wide", onclick: () => app.show("mistakes") }, "Open mistake notebook")) : null,
       quests.length || g.chest
         ? el("section", { class: "panel" }, el("h2", null, t`끝낸 퀘스트`), el("ul", { class: "plain" },
           quests.map((q) => el("li", null, icon("check"), el("span", null, tx(`quest.${q.id}.name`, q.name)), el("b", { class: "plus" }, `+${q.reward}`))),

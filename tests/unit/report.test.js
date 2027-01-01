@@ -23,3 +23,15 @@ test("weight by questions and rank at most three scored lessons", () => {
   assert.deepEqual(report.areas[0],{correct:10,total:20,measured:4});
   assert.deepEqual(report.practice.map(p=>p.lessonId),["2-1","1-1","1-3"]);
 });
+
+import { moduleAward, remainingText, studyMinutes } from "../../src/pack/academy.js";
+
+test("A module celebration requires a new core completion, even with overlapping bonus IDs", () => {
+  const ids = ["1-1", "1-2", "1-3"];
+  assert.equal(moduleAward("foundations", "1-2", ["1-1"], ids.slice(0,2)), null);
+  assert.equal(moduleAward("foundations", "1-3", ids.slice(0,2), ids).id, 1);
+  assert.equal(moduleAward("foundations", "1-3", ids, ids), null);
+  assert.equal(moduleAward("store-floor", "1-1", [], ids), null);
+  assert.equal(remainingText({packs:{"store-floor":{completed_lessons:ids}}}), "144 core lessons left to graduate");
+  assert.equal(studyMinutes({itemCount:5,speakCount:1}), 6);
+});

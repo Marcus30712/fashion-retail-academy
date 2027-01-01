@@ -1,4 +1,5 @@
 import { termButtons } from "./terms.js";
+import { moduleAward, studyMinutes } from "../pack/academy.js";
 import { recordMiss } from "../lesson/mistakes.js";
 import { hasLina, tracks } from "../pack/tracks.js";
 import { lina } from "./lina.js";
@@ -105,6 +106,7 @@ function run(root, app, pack, lesson) {
     const classicPose = ["2-1", "4-1"].includes(lesson.id) ? "tag" : "notes";
     const pose = classicPose;
     mount(body, el("article", { class: "card-view" },
+      first && app.retail ? el("small", { class: "study-time" }, "About " + studyMinutes(lessonChapter(pack, lesson.id).lessons.find(l => l.id === lesson.id)) + " min") : null,
       first && lesson.goal ? el("p", { class: "goal-line" }, icon("book"), el("span", null, t`목표: ${lesson.goal}`)) : null,
       first ? character(pose) : null,
       el("h1", { class: "lesson-title" }, lesson.title),
@@ -181,6 +183,8 @@ function run(root, app, pack, lesson) {
     app.commit(res.save);
     app.sound.play(res.gained.level ? "levelup" : "done");
     app.show("done", {
+      award: moduleAward(pack.id, lesson.id, prev.packs[pack.id]?.completed_lessons || [], res.save.packs[pack.id].completed_lessons),
+      missed: lesson.items.filter((_, i) => S.flow.firstTry[i] === false),
       mode: "lesson", lesson, gained: res.gained, perfect: sum.perfect,
       accuracy: mainCount ? sum.firstTryCount / mainCount : 1,
       firstLessonEver: (prev.stats.lessons || 0) === 0,

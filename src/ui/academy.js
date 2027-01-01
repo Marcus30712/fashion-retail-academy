@@ -1,6 +1,6 @@
 import { el, mount, bar } from "./dom.js";
 import { lina } from "./lina.js";
-import { learningReport, academyProgress, coaching, starterTerms } from "../pack/academy.js";
+import { learningReport, academyProgress, remainingText, coaching, starterTerms } from "../pack/academy.js";
 import { tracks } from "../pack/tracks.js";
 
 const button = (text, onclick, id, primary = false) => el("button", {
@@ -84,14 +84,19 @@ function insights(app, areas, practice) {
   const sum = key => areas.reduce((n, area) => n + area[key], 0);
   const total = sum("total");
   const focus = practice[0];
+  const weakest = areas.map((a, i) => ({ ...a, i })).filter(a => a.total && a.correct < a.total)
+    .sort((a,b) => a.correct / a.total - b.correct / b.total)[0];
   return el("section", { class: "panel study learning-report" },
     el("h2", null, "First-try accuracy"),
+    weakest ? el("p", { class: "focus-area" }, "Lowest first-try accuracy · Level " + (weakest.i + 1) +
+      " · " + weakest.correct + "/" + weakest.total + " correct across " + weakest.measured +
+      (weakest.measured === 1 ? " scored lesson" : " scored lessons") + ". " + coaching[weakest.i]) : null,
     total ? accuracy(sum("correct"), total, "Overall") : null,
     el("small", null, "Based on the latest run of each scored core lesson. Retries and speaking cards are excluded. Replay older lessons to add scores."),
     total ? el("small", null, sum("measured") + " lessons scored") : null,
     el("div", null, lina(focus ? "notes" : "present"),
       el("b", null, focus ? "Lina’s review picks" : "Lina’s tip"),
-      el("p", null, focus ? "Start with " + focus.topic + ". " + coaching[focus.level]
+      el("p", null, focus ? "Start with " + focus.topic + ". These lessons had the lowest first-try scores."
         : total ? "Every recorded answer was right on the first try. Try a case study to apply what you know."
         : "Finish a lesson to see your first score. I’ll suggest up to three lessons with the lowest accuracy.")),
     practice.map(item => button("Review " + item.lessonId + " · " + item.title + " (" + item.correct + "/" + item.total + ")", () => {
@@ -125,6 +130,7 @@ export function render(root, app, { back = "chooser", glossary: showTerms = fals
       el("small", null, "CORE LESSONS"),
       el("h2", null, count + " / " + total + " · " + Math.round(1000 * count / total) / 10 + "%"),
       bar(count, total, "academy-bar", "Course progress"),
+      el("strong", { class: "remaining" }, remainingText(app.save)),
       el("p", null, graduated ? "You finished every core lesson. Choose one decision from your final challenge and explain its impact." : coaching[next.number - 1]),
       graduated ? button("Graduation certificate", () => certificate(main, app, null, back), "graduate", true)
         : button("Continue · " + next.next.id + " " + next.next.title, () => open(next), "continue-course", true)),
