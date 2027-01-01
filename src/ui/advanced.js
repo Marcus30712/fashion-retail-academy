@@ -36,8 +36,10 @@ export function render(root, app) {
         window.scrollTo(0, y);
         root.querySelector('[data-case="' + id + '"]').focus({ preventScroll: true });
       }
-      if (await dialog({ title, body: prompt, buttons: [{ label: ko ? "닫기" : "Close" }, { label: ko ? "해설 보기" : "See answer", kind: "primary", value: true }] }))
-        await dialog({ title, body: explanation, buttons: [{ label: ko ? "확인" : "Done", kind: "primary" }] });
+      while (await dialog({ title, body: prompt, buttons: [{ label: ko ? "닫기" : "Close" }, { label: ko ? "해설 보기" : "See answer", kind: "primary", value: true }] }))
+        if (!await dialog({ title, body: explanation, buttons: [
+          { label: t`문제로 돌아가기`, value: true },
+          { label: ko ? "확인" : "Done", kind: "primary" }] })) break;
     }
     return el("button", { class: "btn ghost wide insight", data: { case: id }, onclick: study, disabled: !open && balance < cost },
       el("span", null, title), el("small", null, label));

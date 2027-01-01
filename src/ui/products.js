@@ -21,8 +21,9 @@ function explore(options, initial, garment = false) {
   const buttons = options.map(([label, path, text]) => el("button", {
     type:"button", class:"btn ghost", "aria-pressed":"false",
     onclick(event) {
-      for (const b of buttons) b.setAttribute("aria-pressed", String(b === event.currentTarget));
-      response.textContent = text;
+      const selected = event.currentTarget.getAttribute("aria-pressed") !== "true";
+      for (const b of buttons) b.setAttribute("aria-pressed", String(selected && b === event.currentTarget));
+      response.textContent = selected ? text : initial;
     }
   }, path ? drawing(path, garment) : null, label));
   return [el("div", {class:"product-grid"}, buttons), response];

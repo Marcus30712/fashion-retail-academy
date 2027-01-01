@@ -37,6 +37,7 @@ export function renderSpeak(item, pack, onRate, tag = null) {
   card.append(...front.filter(Boolean));
 
   function flip() {
+    const original = [...card.childNodes];
     const rate = (r) => () => { card.querySelectorAll(".rate button").forEach((b) => { b.disabled = true; }); onRate(r); };
     card.dataset.side = "back";
     card.replaceChildren(...[
@@ -46,6 +47,11 @@ export function renderSpeak(item, pack, onRate, tag = null) {
       el("section", { class: "speak-sec keys" }, el("h2", null, t`핵심`),
         el("ul", { class: "key-list" }, item.keys.map((k) => el("li", null, icon("check"), el("span", null, k))))),
       el("div", { class: "speak-src" }, srcLine(pack, item.src), sourceButton(pack, item.src)),
+      el("button", { type: "button", class: "btn ghost wide back-question", onclick: () => {
+        card.dataset.side = "front";
+        card.replaceChildren(...original);
+        card.querySelector("#flip").focus();
+      } }, t`문제로 돌아가기`),
       el("p", { class: "rate-q" }, t`얼마나 말했나요?`),
       el("div", { class: "rate" },
         el("button", { type: "button", class: "btn primary", data: { rate: "full" }, onclick: rate("full") }, t`다 말했어요`),

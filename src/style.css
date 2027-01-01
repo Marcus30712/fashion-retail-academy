@@ -586,3 +586,4 @@ button, a { touch-action: manipulation; }
 .product-grid svg { width:58px; max-width:100%; }
 .product-grid [aria-pressed=true] { border-color:var(--accent); box-shadow:0 3px 0 var(--accent); }
 .product-grid + p { border-top:1px solid var(--line); padding:12px 0 0; }
+.visual-row .btn[aria-pressed=true] { border-color:var(--accent); box-shadow:0 3px 0 var(--accent); }

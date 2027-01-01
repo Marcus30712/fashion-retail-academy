@@ -14,9 +14,10 @@ function journey() {
     ["Shopper", "Try on a shirt and buy it for personal use. This is the retail sale."]
   ];
   const info = note(stages[0][1]);
-  const steps = stages.map(([label, text], i) => button((i + 1) + " · " + label, () => {
-    steps.forEach(b => b.setAttribute("aria-pressed", String(b === steps[i])));
-    info.textContent = text;
+  const steps = stages.map(([label], i) => button((i + 1) + " · " + label, () => {
+    const selected = steps[i].getAttribute("aria-pressed") === "true" ? 0 : i;
+    steps.forEach(b => b.setAttribute("aria-pressed", String(b === steps[selected])));
+    info.textContent = stages[selected][1];
   }));
   steps[0].setAttribute("aria-pressed", "true");
   return [el("div", { class: "shirt-art", "aria-hidden": "true" }),
@@ -40,20 +41,33 @@ function floor() {
 }
 
 function display() {
-  const info = note("The polo costs $15. Socks are sold separately.");
+  const initial = "The polo costs $15. Socks are sold separately.";
+  const info = note(initial);
+  const toggle = button("Show the outfit total", () => {
+    const show = info.textContent === initial;
+    info.textContent = show ? "$15 + $4 = $19. Each item still needs its own price label." : initial;
+    toggle.textContent = show ? "Show individual prices" : "Show the outfit total";
+  });
   return [row(el("div", null, el("div", {class:"shirt-art"}), "Polo · $15"),
     el("div", null, el("div", {class:"sock-art"}), "Socks · $4")),
-    button("Show the outfit total", () => { info.textContent = "$15 + $4 = $19. Each item still needs its own price label."; }), info];
+    toggle, info];
 }
 
 function tag() {
-  const info = note("Find the blue medium shirt priced at $20 in this practice shop.");
-  const ticket = (size, price) => button([el("small", null, "BLUE TEE"), el("strong", null, "BL-" + size), "$" + price], () => {
+  const initial = "Find the blue medium shirt priced at $20 in this practice shop.";
+  const info = note(initial);
+  const ticket = (size, price) => button([el("small", null, "BLUE TEE"), el("strong", null, "BL-" + size), "$" + price], event => {
+    const active = event.currentTarget;
+    const reset = active.getAttribute("aria-pressed") === "true";
+    tickets.forEach(b => b.setAttribute("aria-pressed", String(!reset && b === active)));
+    if (reset) { info.textContent = initial; return; }
     info.textContent = size === "L" ? "L means large. Look for M." : price !== 20 ?
       "The size matches, but the price differs. Check the register before charging." :
       "Correct. BL means blue, M means medium and $20 is the price. Codes vary by shop.";
   });
-  return [info, row(ticket("L",20), ticket("M",18), ticket("M",20))];
+  const tickets = [ticket("L",20), ticket("M",18), ticket("M",20)];
+  tickets.forEach(b => b.setAttribute("aria-pressed", "false"));
+  return [info, row(...tickets)];
 }
 
 function chart(rows, explanation) {
@@ -79,9 +93,12 @@ const guides = [
 ];
 
 function guide([,id,title,pose,prompt,build]) {
-  return el("details", {class:"visual-guide", data:{guide:id}},
+  const activity = el("div", null, build());
+  return el("details", {class:"visual-guide", data:{guide:id}, ontoggle(event) {
+    if (!event.currentTarget.open) activity.replaceChildren(...build());
+  }},
     el("summary", null, id + " · " + title),
-    el("div", {class:"visual-coach"}, lina(pose), el("p", null, prompt)), build());
+    el("div", {class:"visual-coach"}, lina(pose), el("p", null, prompt)), activity);
 }
 
 export function lessonGuide(pack, lesson) {
@@ -89,6 +106,11 @@ export function lessonGuide(pack, lesson) {
 }
 
 export function visualLibrary() {
-  return el("details", {class:"panel visual-library"}, el("summary", null, "Visual guides · " + guides.length),
+  return el("details", {class:"panel visual-library", ontoggle(event) {
+    const library = event.currentTarget;
+    if (!library.open) {
+      for (const child of library.querySelectorAll(".visual-guide[open]")) child.open = false;
+    }
+  }}, el("summary", null, "Visual guides · " + guides.length),
     el("p", null, "Explore with Lina. Practice here does not change your scores."), guides.map(guide));
 }

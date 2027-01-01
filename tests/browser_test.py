@@ -566,6 +566,10 @@ def test_learning_rewards(open_page):
         page.locator(".modal .primary").click()
         page.locator(".modal .primary").click()
         expect(page.locator(".modal")).to_contain_text("shoulders")
+        unlocked = save_of(page)
+        page.locator(".modal .ghost").click()
+        page.locator(".modal .primary").click()
+        assert save_of(page) == unlocked
         page.locator(".modal .primary").click()
         page.reload()
         page.locator("#welcome-start").click()
@@ -637,7 +641,10 @@ def test_foundations_notes_keep_selection(open_page):
         expect(page.get_by_role("dialog")).to_contain_text("commuter")
         page.get_by_role("button", name="Close", exact=True).click()
         assert save_of(page) == before
-        for _ in lesson["cards"]:
+        for i in range(len(lesson["cards"])):
+            if i == 1:
+                page.locator(".previous-notes summary").click()
+                expect(page.locator(".previous-notes")).to_contain_text("scarf")
             page.locator("#next").click()
         option = page.get_by_role("radio").first
         option.click()
@@ -800,6 +807,8 @@ def test_harbor_decisions(open_page):
         page.locator("#welcome-start").click()
         home_ready(page)
         expect(page.locator("#shift h2")).to_have_text("Premium fittings")
+        page.locator(".shift-briefs summary").click()
+        expect(page.locator(".shift-briefs")).to_contain_text("Fourteen shoppers")
         for n in [1, 1, 1, 0]:
             page.locator(f'[data-pick="{n}"]').click()
         expect(page.locator("#shift")).to_contain_text("$635")
@@ -883,6 +892,10 @@ def test_retail_review_case_context(open_page):
         page.locator(".study-notes").click()
         expect(page.locator(".notes-dialog")).to_contain_text("50 people")
         page.locator(".notes-dialog .primary").click()
+        before = save_of(page)
+        page.locator("#flip").click()
+        page.locator(".back-question").click()
+        assert save_of(page) == before
         expect(page.locator(".speak-card")).to_have_attribute("data-side", "front")
         page.locator("#flip").click()
         page.locator('[data-rate="full"]').click()
@@ -1004,10 +1017,14 @@ def test_visual_guides(open_page):
             expect(option.locator("../..").locator("[role=status]")).to_contain_text(result)
         page.locator(".visual-flow button").last.click()
         expect(page.locator(".visual-flow + p")).to_contain_text("retail sale")
+        page.locator(".visual-flow button").last.click()
+        expect(page.locator(".visual-flow + p")).to_contain_text("Sketch")
         tag = page.locator('[data-guide="7-1"]')
         for i, message in enumerate(["large", "price differs", "Correct"]):
             tag.locator("button").nth(i).click()
             expect(tag.locator('[role="status"]')).to_contain_text(message)
+        tag.locator("button").last.click()
+        expect(tag.locator('[role="status"]')).to_contain_text("Find the blue medium")
         floor = page.locator('[data-guide="11-3"]')
         floor.locator("button").click()
         expect(floor.locator(".floor-plan.clear")).to_be_visible()
@@ -1015,9 +1032,59 @@ def test_visual_guides(open_page):
         expect(floor.locator(".floor-plan.clear")).to_have_count(0)
         page.locator('[data-guide="11-1"] button').click()
         expect(page.locator('[data-guide="11-1"] [role="status"]')).to_contain_text("$19")
+        page.locator('[data-guide="11-1"] button').click()
+        expect(page.locator('[data-guide="11-1"] [role="status"]')).to_contain_text("sold separately")
         for key, result in [("5-1", "$70"), ("9-3", "Sand sold"), ("20-2", "40%")]:
             guide = page.locator(f'[data-guide="{key}"]')
             guide.locator("details summary").click()
             expect(guide.locator("details p")).to_contain_text(result)
         fits(page, "expanded guides")
+        assert save_of(page) == before
+
+
+def test_product_card_reset(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.locator("#welcome-start").click()
+        page.locator('[data-go="advanced"]').click()
+        before = save_of(page)
+        library = page.locator(".visual-library > summary")
+        library.click()
+        for guide in page.locator(".visual-guide").filter(has=page.locator(".product-grid")).all():
+            heading = guide.locator("summary")
+            heading.click()
+            status = guide.locator('[role="status"]')
+            initial = status.inner_text()
+            cards = guide.locator("button")
+            cards.first.click()
+            expect(status).not_to_have_text(initial)
+            cards.first.click()
+            expect(status).to_have_text(initial)
+            expect(guide.locator('[aria-pressed=true]')).to_have_count(0)
+            cards.last.click()
+            heading.click()
+            heading.click()
+            expect(status).to_have_text(initial)
+            expect(guide.locator('[aria-pressed=true]')).to_have_count(0)
+        guide = page.locator(".visual-guide").filter(has_text="Read a care label")
+        guide.get_by_role("button", name="Tub").click()
+        library.click()
+        library.click()
+        guide.locator("summary").click()
+        expect(guide.locator('[role="status"]')).to_contain_text("simplified examples")
+        assert save_of(page) == before
+
+
+def test_week_brief_preserves_decision(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.locator("#welcome-start").click()
+        page.locator('[data-go="advanced"]').click()
+        page.locator('[data-week="affordable"]').click()
+        tip = page.locator(".week-screen .last").inner_text()
+        page.locator(".week-choice").first.click()
+        page.locator(".week-row summary").click()
+        before = save_of(page)
+        expect(page.locator(".week-row details")).to_contain_text(tip)
+        page.locator(".week-row summary").click()
         assert save_of(page) == before

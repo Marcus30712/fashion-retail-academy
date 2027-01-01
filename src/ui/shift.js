@@ -25,6 +25,10 @@ export function challenge(app) {
         lina(finished ? (success ? "joy" : "think") : "busy", app.save)),
       el("div", { class: "shift-stats" }, stat("Sales", money(sales)), stat("Profit", money(profit)), stat("Stock", stock), stat("Guests", guests + "/100"), stat("Team", team + "/100")),
       el("p", { class: "muted" }, "Targets · $600 profit · Guests 75+ · Team 75+"),
+      log.length ? el("details", { class: "review-notes shift-briefs" },
+        el("summary", null, "Previous shift briefs"),
+        log.map((entry, i) => el("section", null, el("strong", null, shifts[i].title),
+          el("p", null, shifts[i].brief), el("small", null, "Your choice · " + entry.label)))) : null,
       finished ? [
         el("p", null, success ? "You balanced earnings, service and team health. Try another mix and compare." : [
           profit < 600 ? "Find " + money(600 - profit) + " more profit. Compare extra sales with fees." : "",

@@ -115,7 +115,11 @@ function run(root, app, pack, lesson) {
       el("div", { class: "say" }, el("p", null, cur.card.say)),
       first ? lessonGuide(pack.id, lesson.id) : null,
       hasLina(pack.id) ? termButtons(lesson, cur.card.say) : null,
-      srcLine(pack, cur.card.src)));
+      srcLine(pack, cur.card.src),
+      app.retail && !first ? el("details", { class: "review-notes previous-notes" },
+        el("summary", null, "Previous notes"),
+        lesson.cards.slice(0, cur.index).map((card, i) => el("section", null,
+          el("strong", null, "Note " + (i + 1)), el("p", null, card.say)))) : null));
     footButton(t`다음`, "primary", () => { S.flow = nextCard(S.flow); step(); });
   }
 

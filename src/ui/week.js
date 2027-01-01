@@ -26,12 +26,14 @@ export function weekPanel(app) {
     }));
 }
 
-function daily(row, i) {
+function daily(row, i, week) {
   const {option, branches, transfer, sold, missed, revenue, gain, guests, team} = row;
   const stockNote = !transfer ? "No stock moved" : branches.length === 1 ? "Received "+transfer :
     Math.abs(transfer)+(transfer>0 ? " North → South" : " South → North");
   return el("article",{class:"week-row"},
     el("b",null,"Day "+(i+1)+" · "+row.label),
+    el("details",null,el("summary",null,"Day brief"),el("p",null,week.days[i].name),
+      week.id==="affordable" ? el("p",null,"Lina’s tip · "+tips[i]) : null),
     option.move ? el("small",null,stockNote) : null,
     branches.map((b,j)=>el("p",null,branches.length===2 ? (j ? "South · ":"North · "):"",b.units+" of "+b.requests+" served · "+b.left+" left")),
     el("p",null,sold+" sold · "+missed+" missed · "+money(revenue)+" sales"),
@@ -87,7 +89,7 @@ export function render(root, app, {id}) {
         w.id==="regional" ? el("p",null,"The day-four response costs $12 for staff time, even if South has no stock and the team can only call the group. Keeping the allocation costs nothing.") : null,
         el("p",null,"Unit cost "+money(w.cost)+". Profit equals sales less the cost of sold units and fees. Stock carries over. Transfers happen before sales and cannot exceed available stock."),
         el("p",null,"Both scores start at "+w.start+"/100. Each missed request costs two guest points. Guests at 80+ add one request per store tomorrow. Team below 72 reduces tomorrow’s capacity by one per store. These are fictional assumptions.")),
-      log.length ? el("section",{class:"panel study"},el("h2",null,"Trading history"),log.map(daily).reverse()) : null));
+      log.length ? el("section",{class:"panel study"},el("h2",null,"Trading history"),log.map((row,i)=>daily(row,i,w)).reverse()) : null));
     window.scrollTo(0,0);
   }
   show(r.active.length?r.active:r.report);
