@@ -15,6 +15,7 @@ export function mathPanel(app) {
     el("div", null, lina("measure"), el("small", null, ko ? "무료 연습" : "FREE PRACTICE"),
       el("h2", null, "Retail Math"), el("b", null, done.length + " / " + drills.length, ko ? " 완료" : " solved")),
     bar(done.length, drills.length, "", "Retail Math"),
+    app.retail ? button("Formula dictionary", () => app.show("advanced", {section:"dictionary"})) : null,
     button(index < 0 ? (ko ? "다시 연습하기" : "Practice again") : done.length ? (ko ? "이어서 풀기" : "Continue practice") : (ko ? "계산 연습 시작" : "Start practice"),
       () => app.show("math", { index: Math.max(0, index) }), true),
     el("details", null, el("summary", null, ko ? "전체 문제 보기" : "Choose an exercise"),

@@ -1,3 +1,5 @@
+import { metrics } from "./calculator.js";
+import { extra } from "../pack/formulas.js";
 import { el, mount } from "./dom.js";
 import { tracks } from "../pack/tracks.js";
 import { drills } from "../pack/math.js";
@@ -47,6 +49,8 @@ function practice(app) {
     label:"Special insights", notes:[cost+" XP to unlock"], open:()=>app.show("advanced",{section:"insights"})});
   for (const [section,title] of [["calculator","Retail Calculator"],["shift","Harbor Hall"]])
     rows.push({key:"tool:"+section,title,label:"Advanced",notes:[],open:()=>app.show("advanced",{section})});
+  for (const [title] of [...metrics,...extra]) rows.push({key:"formula:"+title, title, label:"Formula Dictionary",
+    notes:[],open:()=>{app.formula=title; app.show("advanced",{section:"dictionary"});}});
   return rows;
 }
 

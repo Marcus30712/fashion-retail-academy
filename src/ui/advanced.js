@@ -1,3 +1,4 @@
+import { dictionary, workshop, inventory, workforce, manager } from "./store.js";
 import { lina } from "./lina.js";
 import { solved, drills } from "../pack/math.js";
 import { completedCases, studies } from "../pack/studies.js";
@@ -78,11 +79,17 @@ function directory(app) {
       app.retail && link("service","chat","Customer service",serviceReport(app.save).completed + " / " + visits.length),
       link("math","star","Retail Math",solved(app.save).length + " / " + drills.length),
       link("studies","book","Case Studies",completedCases(app.save).length + " / " + studies.length)),
-    group("Store management",
+    app.retail && group("Management labs",
+      link("workshop","book","P&L Workshop","10 exercises"),
+      link("inventory","hanger","Inventory & Buying","12 decisions"),
+      link("workforce","chat","Workforce Planning","12 decisions")),
+    group("Simulations",
+      app.retail && link("manager","star","Store Manager","4 weeks"),
       link("decisions","path","Decision Making",decisions.filter(d => runs[d.id]?.length === 2).length + " / " + decisions.length),
       link("week","review","Business Simulation",weeks.filter(w => record(app.save,w).report.length).length + " / " + weeks.length),
       link("shift","hanger","Harbor Hall","5 shifts")),
     group("Reference tools",
+      app.retail && link("dictionary","book","Formula Dictionary","31 formulas"),
       app.retail && link("visuals","play","Visual guides",""),
       link("calculator","gear","Retail Calculator",""),
       link("glossary","book","Glossary","")),
@@ -92,7 +99,7 @@ function directory(app) {
 }
 
 export function render(root, app, {section} = {}) {
-  const panels = {
+  const panels = { dictionary, workshop, inventory, workforce, manager,
     service: servicePanel, math: mathPanel, studies: studyPanel, decisions: decisionPanel,
     week: weekPanel, shift: challenge, calculator, visuals: visualLibrary,
     insights: () => insights(root, app)

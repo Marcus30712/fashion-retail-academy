@@ -1140,11 +1140,11 @@ def test_practice_directory(open_page):
         page.set_viewport_size({"width":320, "height":640})
         page.locator("#welcome-start").click()
         page.locator('[data-go="advanced"]').click()
-        expect(page.locator(".practice-group")).to_have_count(4)
-        expect(page.locator(".practice-link")).to_have_count(10)
+        expect(page.locator(".practice-group")).to_have_count(5)
+        expect(page.locator(".practice-link")).to_have_count(15)
         fits(page, "advanced directory")
         before = save_of(page)
-        for name in ["calculator", "shift", "week", "math", "insights", "visuals", "service", "studies", "decisions"]:
+        for name in ["dictionary","workshop","inventory","workforce","manager","calculator", "shift", "week", "math", "insights", "visuals", "service", "studies", "decisions"]:
             link = page.locator(f'[data-activity="{name}"]')
             link.click()
             fits(page, name)
@@ -1155,7 +1155,7 @@ def test_practice_directory(open_page):
         page.locator('[data-activity="glossary"]').click()
         expect(page.locator(".definitions")).to_contain_text("Retail")
         page.locator(".academy-screen .top button").click()
-        expect(page.locator(".practice-link")).to_have_count(10)
+        expect(page.locator(".practice-link")).to_have_count(15)
         assert save_of(page) == before
 
 
@@ -1460,3 +1460,71 @@ def test_brand_and_guided_practice(open_page):
         page.get_by_text("A delivery between branches", exact=True).click()
         page.locator("#check").click()
         expect(page.locator(".coach-tip")).to_contain_text("Both branches")
+
+
+def test_store_cycle(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.set_viewport_size({"width":320, "height":640})
+
+        def start():
+            page.locator("#welcome-start").click()
+            page.locator('[data-go="advanced"]').click()
+
+        def panel(name):
+            page.locator(f'[data-activity="{name}"]').click()
+            fits(page, name)
+
+        def back():
+            page.locator('.practice-back').click()
+
+        start()
+        xp = save_of(page)["xp"]
+        panel("dictionary")
+        page.locator(".store select").select_option(label="Break-even units")
+        expect(page.locator(".store [role=status]")).to_contain_text("20 units")
+        page.locator(".store input").last.fill("0")
+        expect(page.locator(".store [role=status]")).to_contain_text("greater than zero")
+        page.locator(".store .mark").click()
+        back()
+        panel("workshop")
+        page.locator(".store input").first.fill("110000")
+        expect(page.locator(".store-ledger").first).to_contain_text("10%")
+        back()
+        panel("inventory")
+        page.locator(".store input").nth(4).fill("500")
+        page.locator(".store input").nth(3).fill("500")
+        expect(page.locator(".store")).to_contain_text("Reduce the order")
+        back()
+        panel("workforce")
+        page.get_by_text("Saturday · build a schedule").click()
+        page.get_by_text("Alex",exact=True).last.click()
+        page.locator(".store input[type=checkbox]").first.click()
+        expect(page.locator(".store")).to_contain_text("09–11 needs a lead")
+        fits(page,"schedule")
+        back()
+        panel("manager")
+        for week in range(4):
+            expect(page.locator(".store h2").first).to_contain_text("Week "+str(week+1))
+            page.get_by_text("1 · Pricing & orders").click()
+            page.locator(".store input").first.fill("30")
+            page.get_by_text("3 · Store decisions").click()
+            submit = page.get_by_role("button",name="Confirm week "+str(week+1))
+            expect(submit).to_be_disabled()
+            choices = page.locator(".store details").filter(has_text="3 · Store decisions").locator("button")
+            for n in range(5):
+                choices.nth(n*2).click()
+            fits(page,"weekly plan")
+            submit.click()
+            assert len(save_of(page)["storePlans"]) == week+1
+            if week == 0:
+                page.reload()
+                start()
+                panel("manager")
+        expect(page.locator(".store")).to_contain_text("Safety review required")
+        fits(page,"manager report")
+        page.get_by_role("button",name="Start over").click()
+        page.get_by_role("button",name="Restart",exact=True).click()
+        assert save_of(page)["storePlans"] == []
+        assert save_of(page)["xp"] == xp
+        assert "formula:Break-even units" in save_of(page)["bookmarks"]
