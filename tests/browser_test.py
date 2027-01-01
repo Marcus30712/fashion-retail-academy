@@ -597,6 +597,9 @@ def test_academy_path(open_page):
             expect(page.locator(".study-time")).to_contain_text("About 6 min")
             page.locator("#now-start").click()
             lesson = load_lesson(packs, "foundations", lid)
+            if lid == "1-3":
+                page.locator('.card-view [data-guide="1-3"] > summary').click()
+                expect(page.locator(".visual-flow")).to_be_visible()
             if lid == "1-1":
                 for _ in lesson["cards"]:
                     page.locator("#next").click()
@@ -975,3 +978,38 @@ def test_lina_review_notes(open_page):
         page.locator(".review-notes summary").click()
         expect(page.locator(".review-notes p").first).to_contain_text("scarf")
         fits(page, "review notes")
+
+
+def test_visual_guides(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.set_viewport_size({"width": 320, "height": 640})
+        page.locator("#welcome-start").click()
+        page.locator('[data-go="advanced"]').click()
+        before = save_of(page)
+        page.locator(".visual-library > summary").click()
+        guides = page.locator(".visual-guide")
+        expect(guides).to_have_count(7)
+        for guide in guides.all():
+            guide.locator(":scope > summary").click()
+            expect(guide.locator('.lina[data-outfit="classic"]')).to_be_visible()
+            fits(page, "visual guide")
+        page.locator(".visual-flow button").last.click()
+        expect(page.locator(".visual-flow + p")).to_contain_text("retail sale")
+        tag = page.locator('[data-guide="7-1"]')
+        for i, message in enumerate(["large", "price differs", "Correct"]):
+            tag.locator("button").nth(i).click()
+            expect(tag.locator('[role="status"]')).to_contain_text(message)
+        floor = page.locator('[data-guide="11-3"]')
+        floor.locator("button").click()
+        expect(floor.locator(".floor-plan.clear")).to_be_visible()
+        floor.locator("button").click()
+        expect(floor.locator(".floor-plan.clear")).to_have_count(0)
+        page.locator('[data-guide="11-1"] button').click()
+        expect(page.locator('[data-guide="11-1"] [role="status"]')).to_contain_text("$19")
+        for key, result in [("5-1", "$70"), ("9-3", "Sand sold"), ("20-2", "40%")]:
+            guide = page.locator(f'[data-guide="{key}"]')
+            guide.locator("details summary").click()
+            expect(guide.locator("details p")).to_contain_text(result)
+        fits(page, "expanded guides")
+        assert save_of(page) == before

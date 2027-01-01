@@ -556,3 +556,27 @@ button, a { touch-action: manipulation; }
 .module-award p { margin-bottom: 0; }
 .recap summary { cursor: pointer; padding: 12px 0; font-weight: 700; }
 .recap details { border-top: 1px solid var(--line); margin-bottom: 8px; }
+
+.visual-library summary, .visual-guide summary { cursor:pointer; font-weight:700; padding:12px 0; }
+.visual-guide { clear:both; margin:12px 0; padding:0 12px; border-radius:16px; background:var(--accent-soft); overflow-wrap:anywhere; }
+.visual-guide[open] { padding-bottom:12px; }
+.visual-guide details summary { font-size:.94rem; }
+.visual-coach, .visual-row { display:flex; align-items:center; gap:8px; margin:10px 0; }
+.visual-coach .lina { flex:0 0 64px; float:none; margin:0; }
+.visual-guide p { margin:8px 0; font-size:.96rem; line-height:1.5; }
+.visual-row { flex-wrap:wrap; text-align:center; }
+.visual-row > * { flex:1 1 68px; }
+.visual-guide .btn { padding:9px 6px; min-height:44px; width:100%; font-size:.95rem; background:var(--card); }
+.visual-row .btn { display:grid; gap:5px; border-top:4px solid #bf7854; }
+.visual-flow { display:grid; text-align:center; }
+.visual-flow [aria-pressed=true] { background:var(--ink); color:var(--paper); }
+.shirt-art, .sock-art { width:68px; height:64px; margin:8px auto; background:#4b78a9; clip-path:polygon(30% 0,40% 10%,60% 10%,70% 0,100% 20%,87% 42%,77% 36%,77% 100%,23% 100%,23% 36%,13% 42%,0 20%); }
+.sock-art { background:linear-gradient(#b95832 12%,#fff 12% 18%,#b95832 18%); clip-path:polygon(42% 0,80% 0,80% 77%,29% 100%,15% 74%,42% 58%); }
+.floor-plan { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; padding:8px; margin-bottom:12px; border:2px solid var(--ink-2); border-radius:12px; }
+.floor-plan > * { display:grid; place-items:center; text-align:center; background:var(--card); min-height:50px; font-size:.86rem; border-radius:6px; }
+.floor-plan .aisle { grid-area:2/1; font-size:1.6rem; }
+.floor-plan > :nth-child(4) { grid-area:2/2; }
+.floor-plan .rail { grid-area:2/1; z-index:1; background:#914020; color:white; margin-left:25%; }
+.floor-plan.clear .rail { grid-column:2; margin:0; background:#176353; }
+.visual-metric { padding:7px 0; font-size:.95rem; }
+.visual-metric .bar { margin-top:6px; height:12px; background:var(--card); }
