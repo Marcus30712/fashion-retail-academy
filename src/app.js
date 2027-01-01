@@ -1,3 +1,4 @@
+import { installSwipeBack } from "./ui/swipe.js";
 import * as service from "./ui/service.js";
 import * as mistakes from "./ui/mistakes.js";
 import * as week from "./ui/week.js";
@@ -167,6 +168,7 @@ async function boot() {
 
   root.setAttribute("aria-busy", "false");
   if (!index.length) { emptyScreen(cfg); return; }
+  if (app.retail) installSwipeBack(root);
   app.show(app.retail ? "welcome" : "home");
 }
 

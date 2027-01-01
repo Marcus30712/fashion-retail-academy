@@ -639,3 +639,12 @@ button, a { touch-action: manipulation; }
 .roadmap-heading { display:flex; align-items:center; justify-content:space-between; gap:8px; }
 .home-screen .roadmap-heading h2 { margin:0; }
 .roadmap-heading button { min-height:44px; color:var(--accent-ink); border:none; background:transparent; font-weight:700; }
+
+/* A paper fold follows the finger without moving the scroll container. */
+.page-turn {
+  position: fixed; inset: 0; z-index: 999; pointer-events: none;
+  background: linear-gradient(to left, var(--line), var(--card) 12px, var(--paper) 44px);
+  box-shadow: 6px 0 20px #0003;
+  color: var(--accent-ink); text-align: right; font: bold 28px/1 sans-serif;
+  padding: clamp(12px, calc(var(--finger) - 14px), 90dvh) 22px 0 0;
+}

@@ -1220,3 +1220,46 @@ def test_learn_returns_to_compact_home(open_page):
           app.show("home");
         }""")
         expect(page.locator("#review-start")).to_be_visible()
+
+
+def test_edge_turn(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.set_viewport_size({"width":390, "height":700})
+        page.locator("#welcome-start").click()
+        page.locator("#pack-chip").click()
+        page.evaluate("scrollTo(0, 400)")
+        session = page.context.new_cdp_session(page)
+
+        def touch(kind, x=None, y=320):
+            session.send("Input.dispatchTouchEvent", {
+                "type": "touch" + kind,
+                "touchPoints": [] if x is None else [{"x": x, "y": y}]
+            })
+
+        fold = page.locator(".page-turn")
+        for end in ["End", "Cancel"]:
+            touch("Start", 24)
+            touch("Move", 85 if end == "End" else 150)
+            expect(fold).to_be_visible()
+            touch(end)
+            expect(fold).to_have_count(0)
+            expect(page.locator(".chooser-screen")).to_be_visible()
+            assert page.evaluate("scrollY") > 0
+        page.evaluate("addEventListener('scrollend', () => window.settled = true, {once:true})")
+        touch("Start", 24)
+        touch("Move", 28, 210)
+        touch("End")
+        expect(fold).to_have_count(0)
+        page.wait_for_function("window.settled", timeout=4000)
+        for x in [150, 240]:
+            touch("Start", 24)
+            touch("Move", x)
+            if x == 150:
+                expect(fold).to_be_visible()
+                touch("End")
+            expect(page.locator(".home-screen")).to_be_visible()
+            if x == 240:
+                touch("End")
+            else:
+                page.locator("#pack-chip").click()
