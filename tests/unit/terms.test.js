@@ -22,3 +22,29 @@ test("Every published lesson has a term available in its notes", () => {
         assert.ok(lesson.cards.some(card => termsFor(lesson, card.say).length), pack + " " + lesson.id);
   }
 });
+
+import { starterTerms } from "../../src/pack/academy.js";
+
+test("Every starter example is reachable in its linked lesson", () => {
+  const lessons = new Map();
+  for (const pack of [...tracks, "store-floor"]) {
+    const read = file => JSON.parse(readFileSync(new URL("../../data/packs/" + pack + "/" + file, import.meta.url)));
+    for (const chapter of read("pack.json").chapters)
+      for (const lesson of read(chapter.file).lessons)
+        lessons.set((pack === "store-floor" ? "Store floor " : "") + lesson.id, lesson);
+  }
+  assert.equal(new Set(starterTerms.map(([name]) => name.toLowerCase())).size, starterTerms.length);
+  for (const [name, meaning, id] of starterTerms) {
+    const lesson = lessons.get(id);
+    assert.ok(lesson?.cards.some(card => termsFor(lesson, card.say)
+      .some(([term, text]) => term === name && text === meaning)), name + " " + id);
+  }
+});
+
+test("Recognize beginner acronyms and avoid unrelated meanings of range", () => {
+  const lesson = {id:"41-3",items:[]};
+  const names = text => termsFor(lesson, text).map(([name]) => name);
+  assert.deepEqual(names("Mean absolute error (MAE)"), ["MAE"]);
+  assert.deepEqual(names("Standard operating procedures (SOPs)"), ["SOP"]);
+  assert.deepEqual(names("a range of forecasts"), []);
+});

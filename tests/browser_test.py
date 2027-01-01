@@ -1368,3 +1368,26 @@ def test_beginner_notes_mobile(open_page):
                 page.locator("#next").click()
             expect(page.locator(".say")).to_contain_text(phrase)
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+
+
+def test_starter_examples_across_screens(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.set_viewport_size({"width": 320, "height": 640})
+        page.locator("#welcome-start").click()
+        page.locator("#now-start").click()
+        before = save_of(page)
+        page.locator(".more-terms summary").click()
+        page.locator(".term-links").get_by_text("Final customer", exact=True).click()
+        expect(page.get_by_role("dialog")).to_contain_text("eight scarves")
+        page.get_by_role("button", name="Close", exact=True).click()
+        fits(page, "expanded terms")
+        assert save_of(page) == before
+        page.evaluate("window.__app.show('academy',{glossary:true})")
+        page.get_by_role("searchbox").fill("Final customer")
+        expect(page.locator(".definitions")).to_contain_text("eight scarves")
+        page.evaluate("window.__app.show('library')")
+        page.get_by_role("searchbox").fill("Final customer")
+        row = page.locator(".library-row").filter(has_text="Glossary").filter(has_text="Final customer")
+        row.locator("summary").click()
+        expect(row).to_contain_text("eight scarves")

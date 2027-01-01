@@ -665,3 +665,6 @@ button, a { touch-action: manipulation; }
 .library-row summary { cursor:pointer; min-height:44px; }
 .library-row strong { display:block; }
 .library-row p { white-space:pre-line; }
+.more-terms { width:100%; }
+.more-terms summary { cursor:pointer; padding:12px 0; font-weight:700; color:var(--accent-ink); }
+.more-terms .term-links { margin:0; }

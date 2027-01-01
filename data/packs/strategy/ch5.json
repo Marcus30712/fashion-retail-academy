@@ -20,7 +20,7 @@
           }
         },
         {
-          "say": "Dee browses a shirt on a phone, pays on the website and collects it at Central. One order number follows the purchase. Central logs the handover without creating another sale. The chain reports the online order and the branch’s collection work separately.",
+          "say": "Omnichannel retail connects different ways of shopping so the customer can move between them.\n\nDee browses a shirt on a phone, pays on the website and collects it at Central. One order number follows the purchase. Central logs the handover without creating another sale. The chain reports the online order and the branch’s collection work separately.",
           "src": {
             "id": "lane",
             "loc": "40-1 · Shift brief"
