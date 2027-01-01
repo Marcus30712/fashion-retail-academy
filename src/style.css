@@ -631,3 +631,11 @@ button, a { touch-action: manipulation; }
 .month-grid [aria-current] { outline:2px solid var(--ink); }
 .home-screen .now-panel .study-time { color:#e1ebe6; clear:both; }
 .module-scores section { margin:14px 0; gap:4px; }
+
+.home-screen .tools-body { padding:0 12px 12px; }
+.home-extra .tools-body details { border-top:1px solid var(--line); }
+.home-extra .tools-body summary { padding:10px 4px; }
+.home-screen .due-today h2 { margin:0; font-size:1rem; }
+.roadmap-heading { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.home-screen .roadmap-heading h2 { margin:0; }
+.roadmap-heading button { min-height:44px; color:var(--accent-ink); border:none; background:transparent; font-weight:700; }

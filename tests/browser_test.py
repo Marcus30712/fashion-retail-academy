@@ -829,11 +829,13 @@ def test_academy_tools(open_page):
     with dev_server(packs) as url:
         page = open_page(url).page
         page.locator("#welcome-start").click()
+        page.locator(".home-extra > summary").click()
         page.locator("#dashboard").click()
         expect(page.locator(".academy-bar").first).to_have_attribute("aria-valuenow", "0")
         expect(page.locator("#graduate")).to_have_count(0)
         page.locator("#continue-course").click()
         home_ready(page)
+        page.locator(".home-extra > summary").click()
         page.locator("#glossary").click()
         page.locator("input").fill("SKU")
         expect(page.locator(".definitions")).to_contain_text("Stock keeping unit")
@@ -855,6 +857,7 @@ def test_academy_tools(open_page):
         page.evaluate(f"s => localStorage.setItem({SAVE_KEY!r}, JSON.stringify(s))", save)
         page.reload()
         page.locator("#welcome-start").click()
+        page.locator(".home-extra > summary").click()
         page.locator("#dashboard").click()
         expect(page.locator("[id^=award-]")).to_have_count(7)
         page.locator("#graduate").click()
@@ -1168,6 +1171,7 @@ def test_core_calendar(open_page):
             scores:{"1-1":{correct:3,total:5},"1-2":{correct:4,total:5},"1-3":{correct:5,total:5}}};
           app.commit({...app.save,packs:{foundations},lessonDays:{[today]:{runs:4,fresh:3},[earlier]:{runs:2,fresh:1}}});
         }""")
+        page.locator(".home-extra > summary").click()
         page.locator("#dashboard").click()
         calendar = page.locator(".activity-calendar")
         expect(calendar).to_contain_text("This week · 4")
@@ -1181,3 +1185,38 @@ def test_core_calendar(open_page):
         fits(page, "calendar")
         page.locator('[id="review-1-1"]').click()
         expect(page.locator(".lesson-title")).to_have_text("What Is Retail?")
+
+
+def test_learn_returns_to_compact_home(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.set_viewport_size({"width":320, "height":640})
+        page.locator("#welcome-start").click()
+        page.evaluate("""() => {
+          const app = window.__app;
+          const review = [{lessonId:"1-1",index:5,due:"2099-12-31",step:1,streak:0}];
+          app.commit({...app.save,currentPack:"foundations",packs:{foundations:{
+            ...app.progress("foundations"),completed_lessons:["1-1"],review}}});
+          app.show("home");
+        }""")
+        before = save_of(page)
+        expect(page.locator(".due-today, .review-panel, #smart-review, .home-screen .remaining")).to_have_count(0)
+        expect(page.locator("#dashboard")).not_to_be_visible()
+        page.locator("#pack-chip").click()
+        page.evaluate("window.scrollTo(0, 500)")
+        page.locator('[data-go="home"]').click()
+        home_ready(page)
+        expect(page.locator(".now-title")).to_contain_text("What Is Fashion Retail?")
+        assert page.evaluate("window.scrollY") == 0
+        page.locator(".home-extra > summary").click()
+        expect(page.locator(".tools-body")).to_contain_text("Upcoming speaking cards · 1")
+        page.evaluate("window.scrollTo(0, 500)")
+        page.locator('[data-go="home"]').click()
+        assert page.evaluate("window.scrollY") == 0
+        assert save_of(page) == before
+        page.evaluate("""() => {
+          const app=window.__app;
+          app.save.packs.foundations.review[0].due=app.today();
+          app.show("home");
+        }""")
+        expect(page.locator("#review-start")).to_be_visible()

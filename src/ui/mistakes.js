@@ -15,16 +15,6 @@ export function list(app) {
     .sort((a,b) => (a.due || "z").localeCompare(b.due || "z"));
 }
 
-export function reviewCard(app) {
-  const all = list(app);
-  const due = all.filter(m => m.due && m.due <= app.today());
-  return el("section", { class: "panel study", id: "smart-review" },
-    el("h2", null, "Smart review"),
-    el("small", null, due.length + " due today · " + all.filter(m => !m.due).length + " mastered"),
-    due.length ? button("Review today · " + due.length, () => app.show("mistakes", { queue: due }), true) : null,
-    button("Mistake notebook", () => app.show("mistakes")));
-}
-
 export function render(root, app, { queue, finished = false } = {}) {
   const main = el("main");
   const home = () => app.show("home");

@@ -1,7 +1,6 @@
-import { reviewCard, list as reviewList } from "./mistakes.js";
-import { studyMinutes, remainingText } from "../pack/academy.js";
+import { list as reviewList } from "./mistakes.js";
+import { studyMinutes } from "../pack/academy.js";
 import { dailyTip } from "./welcome.js";
-import { tools } from "./academy.js";
 import { challenge } from "./shift.js";
 import { hasLina, moduleOffset } from "../pack/tracks.js";
 import { lina } from "./lina.js";
@@ -138,24 +137,35 @@ export function badgePanel(app) {
       el("span", { class: "sr" }, have.has(b.id) ? t`받음` : t`아직`)))));
 }
 
-function recommendations(app, pack) {
+function learningTools(app, pack) {
   const missed = reviewList(app).filter(m => m.due && m.due <= app.today());
-  const due = dueToday(app.progress(pack.id).review, app.today()).length;
+  const queue = app.progress(pack.id).review;
+  const speaking = dueToday(queue, app.today()).length;
   const practice = app.progress(pack.id).completed_lessons.length > 0;
-  return el("section", { class: "panel daily" },
-    lina("present"),
-    el("b", null, "Lina’s next step"),
-    el("p", null, missed.length ? "Revisit " + missed[0].topic + " in your mistake notebook. Read the lesson notes after answering." : due ? "Refresh today’s review items before starting a new lesson." : practice
-      ? "Try a short Retail Math exercise. Use the hint before checking your answer."
-      : "Start with Retail and Wholesale. Who will use the item, and who will sell it again?"),
-    el("h2", null, t`오늘의 리테일 팁`),
-    el("p", null, dailyTip(app.today())),
-    el("button", { class: "btn ghost wide", onclick: () => {
-      if (missed.length) app.show("mistakes", { queue: missed });
-      else if (due) app.show("review");
-      else if (practice) app.show("advanced", { section: "math" });
-      else app.show("academy", { back: "home", glossary: true });
-    } }, missed.length ? "Practice missed questions" : due ? t`복습하기` : practice ? t`추천 실습 보기` : t`기초 용어 살펴보기`));
+  const glossary = () => app.show("academy", {back:"home", glossary:true});
+  const action = (label, onclick, id) => el("button", {type:"button", class:"btn ghost wide", id, onclick}, label);
+  return [
+    speaking || missed.length ? el("section", {class:"panel study due-today"},
+      el("h2",null,"Due today"),
+      speaking ? action("Speaking practice · " + speaking, () => app.show("review"), "review-start") : null,
+      missed.length ? action("Practice missed questions", () => app.show("mistakes", {queue:missed})) : null) : null,
+    el("details", {class:"home-extra"},
+      el("summary",null,"Study tools & progress"),
+      el("div", {class:"study tools-body"},
+        el("div", {class:"academy-tools"},
+          action("My progress", () => app.show("academy", {back:"home"}), "dashboard"),
+          action("Glossary", glossary, "glossary")),
+        action("Mistake notebook", () => app.show("mistakes")),
+        queue.length > speaking ? el("small", {class:"muted"}, "Upcoming speaking cards · " + (queue.length-speaking)) : null,
+        el("details",null,el("summary",null,"Daily quests"), questPanel(app)),
+        el("details",null,el("summary",null,"Lina’s next step & daily tip"),
+          el("section",{class:"panel daily"}, lina("present"),
+            el("p",null, missed.length ? "Revisit " + missed[0].topic + " in your mistake notebook."
+              : speaking ? "Practice today’s speaking cards before your next lesson."
+              : practice ? "Try a short Retail Math exercise." : "Compare Retail and Wholesale in the glossary."),
+            el("h2",null,t`오늘의 리테일 팁`), el("p",null,dailyTip(app.today())),
+            !speaking && !missed.length && practice ? action(t`추천 실습 보기`, () => app.show("advanced", {section:"math"})) : null))))
+  ];
 }
 
 export function render(root, app) {
@@ -169,15 +179,11 @@ export function render(root, app) {
     el("main", null,
       !app.retail && el("h1", { class: "sr" }, t`학습 길`),
       nowPanel(app, pack, curId),
-      app.retail ? el("p", { class: "center muted remaining" }, remainingText(app.save)) : null,
-      app.index.some(p => p.id === "foundations") ? tools(app, "home") : null,
-      reviewPanel(app, pack),
-      app.retail ? reviewCard(app) : null,
-      app.retail ? el("details", {class:"home-extra"}, el("summary",null,"Daily quests"), questPanel(app)) : questPanel(app),
-      app.retail ? recommendations(app, pack) : null,
-      app.retail ? el("h2", { class: "path-heading" }, t`학습 로드맵`) : null,
+      app.retail ? learningTools(app, pack) : [reviewPanel(app, pack), questPanel(app)],
+      app.retail ? el("div", {class:"roadmap-heading"},
+        el("h2", {class:"path-heading"}, t`학습 로드맵`),
+        el("button", {type:"button", onclick:()=>app.show("chooser")}, t`과정 목록`, " ›")) : null,
       pack.id === "simulation" ? challenge(app) : null,
-      app.index.some(p => p.id === "foundations") ? el("button", { type: "button", class: "btn ghost wide", onclick: () => app.show("chooser") }, t`과정 목록`) : null,
       chapterList(app, pack, curId)),
-    tabBar("home", (id) => app.show(id))));
+    tabBar("home", id => id === "home" ? window.scrollTo(0, 0) : app.show(id), true)));
 }

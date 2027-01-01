@@ -55,5 +55,5 @@ export function render(root, app) {
       academy ? tools(app, "chooser") : null,
       el("ul", { class: "pack-list" }, cards),
       academy ? roadmap(choose) : el("p", { class: "muted small-note" }, t`회사를 더하려면 회사 자료를 data/packs 폴더에 넣어요(README 참고).`)),
-    academy ? tabBar("home", id => app.show(id)) : null));
+    academy ? tabBar("home", id => app.show(id), true) : null));
 }
