@@ -1,3 +1,4 @@
+import { labs } from "./labs.js";
 import { productGuides } from "./products.js";
 import { el, bar } from "./dom.js";
 import { lina } from "./lina.js";
@@ -78,6 +79,7 @@ function chart(rows, explanation) {
 
 export const guides = [
   ...productGuides,
+  ...labs,
   ["foundations","1-3","Follow a shirt","present","Tap each step to trace this shirt from sketch to sale.", journey],
   ["foundations","5-1","Where did the sales go?","notes","Compare each amount with the same $200 in sales.", () =>
     chart([["Sales",200,200,"$"],["Gross profit",120,200,"$"],["Operating profit",70,200,"$"]],
@@ -112,5 +114,6 @@ export function visualLibrary() {
       for (const child of library.querySelectorAll(".visual-guide[open]")) child.open = false;
     }
   }}, el("summary", null, "Visual guides · " + guides.length),
-    el("p", null, "Explore with Lina. Practice here does not change your scores."), guides.map(guide));
+    el("p", null, "Explore with Lina. Practice here does not change your scores."),
+    [...guides].sort((a,b) => a[1].localeCompare(b[1], "en", {numeric:true})).map(guide));
 }

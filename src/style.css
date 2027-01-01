@@ -668,3 +668,25 @@ button, a { touch-action: manipulation; }
 .more-terms { width:100%; }
 .more-terms summary { cursor:pointer; padding:12px 0; font-weight:700; color:var(--accent-ink); }
 .more-terms .term-links { margin:0; }
+
+/* Interactive visual guides */
+.lab { display:grid; gap:14px; padding:10px; color:var(--ink); background:var(--card); border-radius:14px; }
+.lab [role=status] { display:grid; gap:8px; }
+.lab .lab-line { display:flex; gap:6px; flex-wrap:wrap; }
+.lab-line > * { flex:1 1 66px; min-width:0; }
+.lab .lab-line .btn { font-size:.88rem; line-height:1.25; padding:8px 4px; white-space:normal; height:auto; }
+.lab .btn[aria-pressed=true] { background:var(--accent-soft); border-color:var(--accent-ink); box-shadow:inset 0 -3px var(--accent-ink); }
+.lab-cell { display:grid; align-content:space-between; text-align:center; background:var(--paper); padding:8px 3px; border-radius:8px; }
+.lab-cell strong { font-size:1.2rem; }
+.lab svg { width:100%; max-width:340px; justify-self:center; background:#f7edda; border-radius:10px; }
+.lab-map,.lab-stock { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:4px; }
+.lab-map b { display:grid; place-items:center; font-size:.8rem; min-height:60px; text-align:center; border-radius:6px; background:var(--paper); }
+.lab-flow { display:grid; gap:18px; padding:0; margin:0; list-style:none; }
+.lab-flow li { display:grid; position:relative; background:var(--paper); border-radius:8px; padding:6px 10px; text-align:center; font-size:.9rem; }
+.lab-flow li+li::before { content:"↓"; position:absolute; top:-18px; left:48%; line-height:18px; color:var(--ink); }
+.lab .lab-alert { background:#f9d7bc; color:#653510; }
+.lab .lab-route { background:var(--accent-soft); color:var(--accent-ink); }
+.lab-track { height:16px; border-radius:6px; background:var(--line); overflow:hidden; }
+.lab-track div,.lab-stock .filled { background:var(--accent-ink); height:100%; }
+.lab-stock { grid-template-columns:repeat(8,1fr); }
+.lab-stock i { aspect-ratio:1; background:var(--line); border-radius:4px; }

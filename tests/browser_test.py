@@ -1012,7 +1012,7 @@ def test_visual_guides(open_page):
         page.locator('[data-activity="visuals"]').click()
         before = save_of(page)
         guides = page.locator(".visual-guide")
-        expect(guides).to_have_count(12)
+        expect(guides).to_have_count(18)
         for guide in guides.all():
             guide.locator(":scope > summary").click()
             expect(guide.locator('.lina[data-outfit="classic"]')).to_be_visible()
@@ -1065,7 +1065,7 @@ def test_product_card_reset(open_page):
             heading = guide.locator("summary")
             heading.click()
             status = guide.locator('[role="status"]')
-            initial = status.inner_text()
+            initial = status.text_content()
             cards = guide.locator("button")
             cards.first.click()
             expect(status).not_to_have_text(initial)
@@ -1391,3 +1391,41 @@ def test_starter_examples_across_screens(open_page):
         row = page.locator(".library-row").filter(has_text="Glossary").filter(has_text="Final customer")
         row.locator("summary").click()
         expect(row).to_contain_text("eight scarves")
+
+
+def test_interactive_labs(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.set_viewport_size({"width": 320, "height": 640})
+        page.locator("#welcome-start").click()
+        page.locator('[data-go="advanced"]').click()
+        page.locator('[data-activity="visuals"]').click()
+        before = save_of(page)
+        for key, choices in {
+            "2-1": [("Late fabric", "0 ready"), ("Split shipment", "16 ready")],
+            "3-2": [("Knit", "Loops"), ("Seam", "gap")],
+            "11-2": [("Wall display", "clear"), ("Outfit display", "Look 01")],
+            "5-2": [("20% off", "37.5%"), ("50% off", "margin · 0%")],
+            "5-3": [("Busy hour", "$300"), ("More items", "$400")],
+            "10-1": [("Receive 4", "12 / 16"), ("Sell 1", "11 / 16"), ("Reset", "8 / 16")],
+        }.items():
+            panel = page.locator(f'[data-guide="{key}"]').filter(has=page.locator(".lab"))
+            summary = panel.locator("summary")
+            summary.click()
+            status = panel.get_by_role("status")
+            initial = status.text_content()
+            for label, result in choices:
+                panel.get_by_role("button", name=label, exact=True).click()
+                expect(status).to_contain_text(result)
+                fits(page, key)
+            if key == "10-1":
+                for _ in range(9):
+                    panel.get_by_text("Sell 1").click()
+                expect(status).to_contain_text("No stock")
+            else:
+                panel.get_by_role("button", name=label, exact=True).click()
+                expect(status).to_have_text(initial)
+            summary.click()
+            summary.click()
+            expect(status).to_have_text(initial)
+        assert save_of(page) == before
