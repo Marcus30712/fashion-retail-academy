@@ -42,7 +42,7 @@ function nowPanel(app, pack, curId) {
   return el("section", { class: "panel now-panel" }, head,
     hasLina(pack.id) ? [
       lina("wave", app.save),
-      el("p", { class: "lina-intro" }, count ? t`리나와 이어서 학습해요` : t`안녕하세요, 리나예요!`),
+      !app.retail && el("p", { class: "lina-intro" }, count ? t`리나와 이어서 학습해요` : t`안녕하세요, 리나예요!`),
     ] : null,
     el("p", { class: "now-ch" }, moduleOffset(pack.id) ? t`모듈 ${ch.id + moduleOffset(pack.id)} · ${ch.title}` : t`${ch.id}장 · ${ch.title}`),
     el("p", { class: "now-title" }, l.title),
@@ -118,13 +118,18 @@ function chapterList(app, pack, curId) {
   const chapters = curriculum({ chapters: pack.chapters, completed: prog.completed_lessons, currentId: curId, seenUpdates: prog.seen_updates });
   return chapters.map((c, ci) => {
     const allLocked = c.lessons.length > 0 && c.lessons.every((l) => l.status === "locked");
-    return el("section", { class: "panel chapter", data: { chapter: c.id } },
+    const heading =
       el("h2", { class: "chapter-title" },
         el("span", { class: "ch-no" }, moduleOffset(pack.id) ? t`모듈 ${c.id + moduleOffset(pack.id)}` : t`${c.id}장`), el("span", { class: "ch-name" }, c.title),
-        el("span", { class: "ch-count" }, `${c.done}/${c.total}`)),
+        el("span", { class: "ch-count" }, `${c.done}/${c.total}`));
+    const body =
       c.lessons.length
         ? el("ol", { class: "lesson-list" }, c.lessons.map((l) => lessonRow(app, l, ci > 0 && allLocked)))
-        : el("p", { class: "muted ch-error" }, t`이 장을 불러오지 못했어요.`));
+        : el("p", { class: "muted ch-error" }, t`이 장을 불러오지 못했어요.`);
+    const attrs = { class:"panel chapter", data:{chapter:c.id} };
+    if (!app.retail) return el("section",attrs,heading,body);
+    const open = !c.lessons.length || c.lessons.some(l=>l.id===curId || l.isNew);
+    return el("details",{...attrs,open},el("summary",null,heading),body);
   });
 }
 

@@ -594,13 +594,13 @@ button, a { touch-action: manipulation; }
 
 .practice-title, .practice-link { display:flex; align-items:center; gap:10px; }
 .practice-title { justify-content:space-between; }
-.practice-title .lina { width:68px; }
+.practice-title .lina { width:52px; }
 .practice-title h1 { font:700 1.85rem Georgia,serif; margin:0; }
 .practice-title p { margin:4px 0 0; color:var(--ink-2); }
 .practice-group h2 { margin:0 0 6px 4px; font-size:.83rem; color:var(--accent-ink); letter-spacing:.06em; text-transform:uppercase; }
 .practice-list { padding:0 12px; border-radius:16px; border:1px solid var(--line); background:var(--card); }
 .practice-link { width:100%; min-height:52px; padding:8px 0; background:transparent; text-align:left; border:0; color:var(--ink); }
-.practice-link + .practice-link { border-top:1px solid var(--line); }
+.practice-link:not([hidden]) ~ .practice-link { border-top:1px solid var(--line); }
 .practice-link strong { flex:1; font-size:1rem; overflow-wrap:anywhere; }
 .practice-link small { color:var(--ink-2); font-size:.85rem; font-variant-numeric:tabular-nums; }
 .practice-link > span:last-child { font-size:1.4rem; color:var(--ink-2); }
@@ -725,3 +725,31 @@ button, a { touch-action: manipulation; }
 .inline-term:focus-visible { outline:2px solid var(--accent-ink); }
 .summary li,.notes-dialog li { margin-block:10px; line-height:1.55; }
 .result-in .worked { margin-bottom:12px; }
+
+/* Mobile course navigation and reading rhythm */
+.home-screen details.chapter { padding:0 14px; }
+.chapter > summary { cursor:pointer; list-style:none; }
+.chapter > summary::-webkit-details-marker { display:none; }
+.chapter > summary .chapter-title { align-items:center; min-height:54px; padding:12px 0; margin:0; font-size:1rem; line-height:1.35; }
+.chapter > summary .chapter-title::after { content:"+"; color:var(--accent-ink); font-size:1.2rem; }
+.chapter[open] > summary .chapter-title::after { content:"−"; }
+.chapter[open] > .lesson-list { padding-bottom:12px; }
+.home-screen:has(.academy-name) .course-progress { margin-bottom:14px; }
+.home-screen:has(.academy-name) .lina-wave { width:27%; margin:0 0 0 8px; }
+.home-screen:has(.academy-name) .now-ch { margin:0; }
+.practice-filters { display:grid; grid-template-columns:1fr 1.15fr; gap:8px; }
+.practice-filters :is(input,select) { min-width:0; width:100%; min-height:46px; color:var(--ink); font:inherit; font-size:1rem; background:var(--card); border-radius:14px; border:1px solid var(--line); padding:8px; }
+.practice-filters input::placeholder { color:var(--ink-2); opacity:1; }
+.practice-group > small { display:block; margin:8px 4px; }
+.card-view .card-count { font-size:.9rem; margin:6px 0; }
+.card-view .lesson-title { margin:8px 0; }
+.card-view .lina { width:min(22%,64px); }
+.card-view .say p { line-height:1.55; margin:12px 0; }
+.card-view .review-notes { border-top:1px solid var(--line); }
+.card-view .review-notes summary { min-height:44px; padding:10px 0; color:var(--accent-ink); font-size:.95rem; }
+.card-view .src-line { margin-top:4px; }
+@media(max-width:360px) {
+  .practice-filters { grid-template-columns:1fr; }
+  .practice-link { gap:6px; }
+  .practice-link small { max-width:30%; text-align:right; }
+}

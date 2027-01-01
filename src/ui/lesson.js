@@ -112,11 +112,11 @@ function run(root, app, pack, lesson) {
     const classicPose = ["2-1", "4-1"].includes(lesson.id) ? "tag" : "notes";
     const pose = classicPose;
     mount(body, el("article", { class: "card-view" },
-      first && app.retail ? el("small", { class: "study-time" }, "About " + studyMinutes(lessonChapter(pack, lesson.id).lessons.find(l => l.id === lesson.id)) + " min") : null,
       first && lesson.goal ? el("p", { class: "goal-line" }, icon("book"), el("span", null, t`목표: ${lesson.goal}`)) : null,
       first ? character(pose) : null,
       el("h1", { class: "lesson-title" }, lesson.title),
-      el("p", { class: "card-count" }, t`설명 ${cur.index + 1}/${lesson.cards.length}`),
+      el("p", { class: "card-count" }, t`설명 ${cur.index + 1}/${lesson.cards.length}`,
+        first && app.retail ? " · About " + studyMinutes(lessonChapter(pack, lesson.id).lessons.find(l => l.id === lesson.id)) + " min" : null),
       el("div", { class: "say" }, el("p", null, tracks.includes(pack.id) ? annotated(lesson,cur.card.say) : cur.card.say)),
       path ? example(lesson) : null,
       path ? el("details", {class:"review-notes study-path"},

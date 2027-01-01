@@ -114,10 +114,14 @@ function createApp(cfg, index, loaded) {
     back(name, params) {
       const previous = { nodes: [...root.childNodes], screen: app.screen, y: window.scrollY, save: app.save };
       const restore = app.returnPoint;
+      if (restore?.screen==="advanced" && name==="advanced" && !params?.section)
+        params={...params,filter:restore.filter};
       app.show(name, params);
       if (restore?.screen === name && !params?.section && restore.pack === app.pack()?.id) {
         const tools = root.querySelector(".home-extra");
         if (tools) tools.open = restore.tools;
+        if (restore.chapters) for (const chapter of root.querySelectorAll("details.chapter"))
+          chapter.open=restore.chapters.includes(chapter.dataset.chapter);
         window.scrollTo(0, restore.y);
         app.returnPoint = null;
       }
@@ -137,6 +141,8 @@ function createApp(cfg, index, loaded) {
       app.forward = null;
       if (app.retail && (app.screen === "home" || (app.screen === "advanced" && !root.querySelector(".practice-back")))) {
         app.returnPoint = { screen: app.screen, pack: app.pack()?.id, y: window.scrollY,
+          filter: {query:root.querySelector("#practice-search")?.value,category:root.querySelector("#practice-category")?.value},
+          chapters: [...root.querySelectorAll("details.chapter[open]")].map(c=>c.dataset.chapter),
           tools: Boolean(root.querySelector(".home-extra[open]")) };
       }
       let screen = SCREENS[name] ? name : "home";

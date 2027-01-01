@@ -639,6 +639,7 @@ def test_foundations_notes_keep_selection(open_page):
         page.locator("#now-start").click()
         lesson = load_lesson(packs, "foundations", "1-1")
         before = save_of(page)
+        page.locator(".more-terms summary").click()
         page.locator(".term-links").get_by_text("Retail", exact=True).click()
         expect(page.get_by_role("dialog")).to_contain_text("commuter")
         page.get_by_role("button", name="Close", exact=True).click()
@@ -1605,3 +1606,34 @@ def test_beginner_tools(open_page):
         expect(page.locator(".summary ol")).to_be_hidden()
         page.locator(".summary button.wide").click()
         expect(page.locator(".summary ol")).to_be_visible()
+
+
+def test_mobile_navigation_filters(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.set_viewport_size({"width":320,"height":640})
+        page.locator("#welcome-start").click()
+        home_ready(page)
+        before = save_of(page)
+        expect(page.locator("details.chapter[open]")).to_have_count(1)
+        expect(page.locator('[data-lesson="1-1"]')).to_be_visible()
+        page.locator('details.chapter > summary').nth(1).click()
+        expect(page.locator('[data-lesson="2-1"]')).to_be_visible()
+        page.locator(".home-extra > summary").click()
+        page.locator("#dashboard").click()
+        page.locator(".academy-screen .top button").click()
+        expect(page.locator('details.chapter[open]')).to_have_count(2)
+        page.locator('[data-go="advanced"]').click()
+        page.locator("#practice-category").select_option(label="Management labs")
+        expect(page.locator(".practice-link:visible")).to_have_count(3)
+        page.locator("#practice-search").fill("Stock")
+        expect(page.locator(".practice-link:visible")).to_have_count(1)
+        page.locator('[data-activity="inventory"]').click()
+        page.locator(".practice-back").click()
+        expect(page.locator("#practice-search")).to_have_value("Stock")
+        expect(page.locator("#practice-category")).to_have_value("Management labs")
+        page.locator("#practice-search").fill("unknown")
+        fits(page, "no matching practice")
+        page.get_by_text("Clear filters").click()
+        expect(page.locator(".practice-link:visible")).to_have_count(15)
+        assert save_of(page) == before

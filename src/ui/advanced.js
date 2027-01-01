@@ -61,7 +61,7 @@ function insights(root, app) {
           el("h3", null, label), ids.map(id => activity(cases.find(c => c[0] === id))))));
 }
 
-function directory(app) {
+function directory(app, filter = {}) {
   const runs = history(app.save);
   const { balance, owned } = wallet(app.save);
   const link = (id, glyph, title, meta) => el("button", {
@@ -72,9 +72,7 @@ function directory(app) {
     el("small", null, meta), el("span", {"aria-hidden":"true"}, "›"));
   const group = (heading, ...links) => el("section", {class:"practice-group"},
     el("h2", null, heading), el("div", {class:"practice-list"}, links));
-  return [
-    el("header", {class:"practice-title"}, el("div", null,
-      el("h1", null, t`심화학습`), el("p", null, "Choose a skill to practice.")), lina("present")),
+  const groups = [
     group("Everyday practice",
       app.retail && link("service","chat","Customer service",serviceReport(app.save).completed + " / " + visits.length),
       link("math","star","Retail Math",solved(app.save).length + " / " + drills.length),
@@ -93,12 +91,42 @@ function directory(app) {
       app.retail && link("visuals","play","Visual guides",""),
       link("calculator","gear","Retail Calculator",""),
       link("glossary","book","Glossary","")),
-    group("Optional · Use XP", link("insights","chest","Special insights",balance + " XP")),
-    el("small", {class:"muted"}, owned.size + " of " + cases.length + " unlocked · Revisit for free")
-  ];
+    group("Optional · Use XP", link("insights","chest","Special insights",balance + " XP"))
+  ].filter(Boolean);
+  groups.at(-1).append(el("small", {class:"muted"}, owned.size + " of " + cases.length + " unlocked · Revisit for free"));
+  const search = el("input",{id:"practice-search",type:"search",placeholder:"Find practice","aria-label":"Find practice"});
+  const category = el("select",{id:"practice-category","aria-label":"Practice category"},
+    el("option",{value:""},"All topics"),groups.map(g=>el("option",null,g.querySelector("h2").textContent)));
+  const empty = el("div",{class:"panel study",role:"status"},"No matching activities.",
+    el("button",{class:"btn ghost",type:"button",onclick:()=>{
+      search.value=category.value="";
+      apply();
+      search.focus();
+    }},"Clear filters"));
+  const keywords={workshop:"profit loss costs",math:"numbers calculations",inventory:"stock orders",
+    workforce:"staff hours schedule",manager:"store management",visuals:"diagrams charts vmd",
+    glossary:"terms definitions",service:"customers returns",insights:"rewards"};
+  function apply(){
+    const words=search.value.toLowerCase().trim().split(/\s+/);
+    for(const group of groups){
+      const name=group.querySelector("h2").textContent;
+      for(const link of group.querySelectorAll(".practice-link")){
+        const text=[name,link.querySelector("strong").textContent,keywords[link.dataset.activity]].join(" ").toLowerCase();
+        link.hidden=!words.every(word=>text.includes(word));
+      }
+      group.hidden=Boolean(category.value && category.value!==name)||!group.querySelector(".practice-link:not([hidden])");
+    }
+    empty.hidden=groups.some(g=>!g.hidden);
+  }
+  search.value=filter.query||"";
+  category.value=filter.category||"";
+  search.oninput=category.onchange=apply;
+  apply();
+  return [el("header",{class:"practice-title"},el("h1",null,t`심화학습`),lina("present")),
+    el("div",{class:"practice-filters"},search,category),empty,...groups];
 }
 
-export function render(root, app, {section} = {}) {
+export function render(root, app, {section,filter} = {}) {
   const panels = { dictionary, workshop, inventory, workforce, manager,
     service: servicePanel, math: mathPanel, studies: studyPanel, decisions: decisionPanel,
     week: weekPanel, shift: challenge, calculator, visuals: visualLibrary,
@@ -114,6 +142,6 @@ export function render(root, app, {section} = {}) {
       }}, "← Advanced"),
       section === "shift" ? el("h1", null, "Harbor Hall") : null,
       panel
-    ] : directory(app)),
+    ] : directory(app,filter)),
     tabBar("advanced", id => app.show(id), Boolean(panel))));
 }

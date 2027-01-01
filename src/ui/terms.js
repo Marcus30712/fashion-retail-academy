@@ -38,11 +38,9 @@ export function termButtons(lesson, text) {
   const buttons = terms.map(([title, body]) => el("button", { type: "button", class: "btn ghost",
       onclick: () => dialog({ title, body, buttons: [{ label: "Close", kind: "primary" }] })
     }, title));
-  return el("div", { class: "term-links" }, el("small", null, "Tap a term for its meaning"),
-    buttons.slice(0, 3),
-    buttons.length > 3 ? el("details", {class:"more-terms"},
-      el("summary",null,"More terms (" + (buttons.length - 3) + ")"),
-      el("div",{class:"term-links"},buttons.slice(3))) : null);
+  return el("details",{class:"more-terms review-notes"},
+    el("summary",null,"Key terms · "+buttons.length),
+    el("div",{class:"term-links"},buttons));
 }
 
 // Preserve punctuation and reading order. Longer phrases take priority.
