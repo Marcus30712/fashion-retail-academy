@@ -153,7 +153,7 @@ function recommendations(app, pack) {
     el("button", { class: "btn ghost wide", onclick: () => {
       if (missed.length) app.show("mistakes", { queue: missed });
       else if (due) app.show("review");
-      else if (practice) app.show("advanced");
+      else if (practice) app.show("advanced", { section: "math" });
       else app.show("academy", { back: "home", glossary: true });
     } }, missed.length ? "Practice missed questions" : due ? t`복습하기` : practice ? t`추천 실습 보기` : t`기초 용어 살펴보기`));
 }

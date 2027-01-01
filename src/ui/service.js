@@ -17,8 +17,7 @@ export function render(root, app, {index = 0}) {
   const v = visits[index];
   const log = [];
   const back = () => {
-    app.show("advanced");
-    root.querySelector(".service-cover").scrollIntoView();
+    app.show("advanced", { section: "service" });
   };
   function draw() {
     const step = v.turns[log.length];

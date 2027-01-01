@@ -591,3 +591,19 @@ button, a { touch-action: manipulation; }
 .service-screen .study > section + section { border-top:1px solid var(--line); padding-top:16px; margin-top:12px; }
 .service-screen .btn { white-space:normal; overflow-wrap:anywhere; }
 .service-screen h1:focus { outline:none; }
+
+.practice-title, .practice-link { display:flex; align-items:center; gap:10px; }
+.practice-title { justify-content:space-between; }
+.practice-title .lina { width:68px; }
+.practice-title h1 { font:700 1.85rem Georgia,serif; margin:0; }
+.practice-title p { margin:4px 0 0; color:var(--ink-2); }
+.practice-group h2 { margin:0 0 6px 4px; font-size:.83rem; color:var(--accent-ink); letter-spacing:.06em; text-transform:uppercase; }
+.practice-list { padding:0 12px; border-radius:16px; border:1px solid var(--line); background:var(--card); }
+.practice-link { width:100%; min-height:52px; padding:8px 0; background:transparent; text-align:left; border:0; color:var(--ink); }
+.practice-link + .practice-link { border-top:1px solid var(--line); }
+.practice-link strong { flex:1; font-size:1rem; overflow-wrap:anywhere; }
+.practice-link small { color:var(--ink-2); font-size:.85rem; font-variant-numeric:tabular-nums; }
+.practice-link > span:last-child { font-size:1.4rem; color:var(--ink-2); }
+.practice-icon { display:grid; place-items:center; background:var(--accent-soft); color:var(--accent-ink); width:32px; height:32px; border-radius:10px; }
+.practice-link:active, .practice-link:hover { color:var(--accent-ink); background:var(--accent-soft); }
+.practice-back { align-self:flex-start; min-height:44px; }

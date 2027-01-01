@@ -1,3 +1,9 @@
+import { lina } from "./lina.js";
+import { solved, drills } from "../pack/math.js";
+import { completedCases, studies } from "../pack/studies.js";
+import { decisions, history } from "../pack/decisions.js";
+import { weeks, record } from "../pack/week.js";
+import { visits } from "../pack/service.js";
 import { servicePanel } from "./service.js";
 import { visualLibrary } from "./visuals.js";
 import { calculator } from "./calculator.js";
@@ -5,13 +11,13 @@ import { weekPanel } from "./week.js";
 import { decisionPanel } from "./decisions.js";
 import { studyPanel } from "./studies.js";
 import { mathPanel } from "./math.js";
-import { el, mount, dialog } from "./dom.js";
+import { el, mount, dialog, icon } from "./dom.js";
 import { tabBar } from "./nav.js";
 import { challenge } from "./shift.js";
 import { cases, wallet } from "../reward/insights.js";
 import { t, lang } from "../core/i18n.js";
 
-export function render(root, app) {
+function insights(root, app) {
   const ko = lang() === "ko";
   const { balance, owned } = wallet(app.save);
   const groups = [
@@ -33,7 +39,7 @@ export function render(root, app) {
           if (current.balance < cost || !app.commit({ ...app.save, insights: [...current.owned, id] }, true)) return;
         }
         const y = window.scrollY;
-        render(root, app);
+        render(root, app, { section: "insights" });
         window.scrollTo(0, y);
         root.querySelector('[data-case="' + id + '"]').focus({ preventScroll: true });
       }
@@ -45,24 +51,62 @@ export function render(root, app) {
     return el("button", { class: "btn ghost wide insight", data: { case: id }, onclick: study, disabled: !open && balance < cost },
       el("span", null, title), el("small", null, label));
   }
-  mount(root, el("div", { class: "screen with-tabs" },
-    el("main", null, el("h1", null, t`심화학습`),
-      app.retail ? visualLibrary() : null,
-      app.retail ? servicePanel(app) : null,
-      calculator(),
-      mathPanel(app),
-      studyPanel(app),
-      decisionPanel(app),
-      weekPanel(app),
-      el("button", { class: "btn ghost wide", onclick: () => app.show("academy", { back: "advanced", glossary: true }) }, ko ? "용어 사전" : "Glossary"),
-      el("section", { class: "panel study insights-panel" },
+  return el("section", { class: "panel study insights-panel" },
         el("h2", null, ko ? "특별 학습" : "Special insights"),
         el("strong", null, t`사용 가능 ${balance} XP`),
         el("p", { class: "muted" }, ko ? "XP는 처음 열 때만 사용해요. 다시 볼 때는 무료이며 레벨은 그대로 유지돼요." : "Optional practice. Spend XP once and revisit anytime. Your level stays the same."),
         el("small", null, owned.size + " / " + cases.length + (ko ? "개 열림" : " unlocked")),
         groups.map(([label, ids]) => el("section", { class: "study" },
-          el("h3", null, label), ids.map(id => activity(cases.find(c => c[0] === id)))))),
+          el("h3", null, label), ids.map(id => activity(cases.find(c => c[0] === id))))));
+}
 
-      el("h2", null, ko ? "매장 운영 시뮬레이션 · 무료" : "Store simulation · Free"), challenge(app)),
-    tabBar("advanced", id => app.show(id))));
+function directory(app) {
+  const runs = history(app.save);
+  const { balance, owned } = wallet(app.save);
+  const link = (id, glyph, title, meta) => el("button", {
+    type: "button", class: "practice-link", data: { activity: id },
+    onclick: () => id === "glossary" ? app.show("academy", { back: "advanced", glossary: true })
+      : app.show("advanced", {section:id})
+  }, el("span", {class:"practice-icon"}, icon(glyph)), el("strong", null, title),
+    el("small", null, meta), el("span", {"aria-hidden":"true"}, "›"));
+  const group = (heading, ...links) => el("section", {class:"practice-group"},
+    el("h2", null, heading), el("div", {class:"practice-list"}, links));
+  return [
+    el("header", {class:"practice-title"}, el("div", null,
+      el("h1", null, t`심화학습`), el("p", null, "Choose a skill to practice.")), lina("present")),
+    group("Everyday practice",
+      app.retail && link("service","chat","Customer service",visits.length + " visits"),
+      link("math","star","Retail Math",solved(app.save).length + " / " + drills.length),
+      link("studies","book","Case Studies",completedCases(app.save).length + " / " + studies.length)),
+    group("Store management",
+      link("decisions","path","Decision Making",decisions.filter(d => runs[d.id]?.length === 2).length + " / " + decisions.length),
+      link("week","review","Business Simulation",weeks.filter(w => record(app.save,w).report.length).length + " / " + weeks.length),
+      link("shift","hanger","Harbor Hall","5 shifts")),
+    group("Reference tools",
+      app.retail && link("visuals","play","Visual guides",""),
+      link("calculator","gear","Retail Calculator",""),
+      link("glossary","book","Glossary","")),
+    group("Optional · Use XP", link("insights","chest","Special insights",balance + " XP")),
+    el("small", {class:"muted"}, owned.size + " of " + cases.length + " unlocked · Revisit for free")
+  ];
+}
+
+export function render(root, app, {section} = {}) {
+  const panels = {
+    service: servicePanel, math: mathPanel, studies: studyPanel, decisions: decisionPanel,
+    week: weekPanel, shift: challenge, calculator, visuals: visualLibrary,
+    insights: () => insights(root, app)
+  };
+  const panel = Object.hasOwn(panels,section) ? panels[section](app) : null;
+  if (panel?.tagName === "DETAILS") panel.open = true;
+  mount(root, el("div", {class:"screen with-tabs practice-screen"},
+    el("main", null, panel ? [
+      el("button", {type:"button", class:"btn ghost practice-back", onclick: () => {
+        app.show("advanced");
+        root.querySelector('[data-activity="' + section + '"]')?.focus();
+      }}, "← Advanced"),
+      section === "shift" ? el("h1", null, "Harbor Hall") : null,
+      panel
+    ] : directory(app)),
+    tabBar("advanced", id => app.show(id), Boolean(panel))));
 }

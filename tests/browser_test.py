@@ -558,6 +558,7 @@ def test_learning_rewards(open_page):
         expect(page.locator('.now-panel [data-outfit="classic"]')).to_be_visible()
         expect(page.locator('[data-go="wardrobe"]')).to_have_count(0)
         page.locator('[data-go="advanced"]').click()
+        page.locator('[data-activity="insights"]').click()
         expect(page.locator("main")).to_contain_text("50 XP available")
         page.locator('[data-case="fit"]').click()
         page.locator(".modal .ghost").click()
@@ -580,6 +581,7 @@ def test_learning_rewards(open_page):
         assert save["xp"] == 50 and save["wardrobe"]["outfit"] == "academy"
         assert save["insights"] == ["fit"]
         page.locator('[data-go="advanced"]').click()
+        page.locator('[data-activity="insights"]').click()
         expect(page.locator('[data-case="fit"]')).to_contain_text("Study again")
         expect(page.locator('[data-case="margin"]')).to_be_disabled()
 
@@ -907,6 +909,7 @@ def test_free_retail_math(open_page):
         page = open_page(url).page
         page.locator("#welcome-start").click()
         page.locator('[data-go="advanced"]').click()
+        page.locator('[data-activity="math"]').click()
         page.locator(".math-cover .primary").click()
         field = page.locator("#math-answer")
         for value in ["", "20"]:
@@ -924,6 +927,7 @@ def test_free_retail_math(open_page):
         page.reload()
         page.locator("#welcome-start").click()
         page.locator('[data-go="advanced"]').click()
+        page.locator('[data-activity="math"]').click()
         expect(page.locator(".math-cover")).to_contain_text("2 / 15 solved")
         assert save_of(page)["xp"] == 0
 
@@ -933,6 +937,7 @@ def test_free_case_studies(open_page):
         page = open_page(url).page
         page.locator("#welcome-start").click()
         page.locator('[data-go="advanced"]').click()
+        page.locator('[data-activity="studies"]').click()
         page.locator(".case-cover .primary").click()
         page.locator(".case-options button").first.click()
         assert not save_of(page).get("caseStudies")
@@ -942,6 +947,7 @@ def test_free_case_studies(open_page):
         page.reload()
         page.locator("#welcome-start").click()
         page.locator('[data-go="advanced"]').click()
+        page.locator('[data-activity="studies"]').click()
         expect(page.locator(".case-cover")).to_contain_text("1 / 15 solved")
         page.locator(".case-cover .primary").click()
         expect(page.locator("h1")).to_have_text("The missing medium")
@@ -954,6 +960,7 @@ def test_decision_making(open_page):
         for step in range(2):
             page.locator("#welcome-start").click()
             page.locator('[data-go="advanced"]').click()
+            page.locator('[data-activity="decisions"]').click()
             page.locator(".decision-cover .primary").click()
             if not step:
                 page.get_by_text("Bring in relief for $20", exact=True).click()
@@ -999,8 +1006,8 @@ def test_visual_guides(open_page):
         page.set_viewport_size({"width": 320, "height": 640})
         page.locator("#welcome-start").click()
         page.locator('[data-go="advanced"]').click()
+        page.locator('[data-activity="visuals"]').click()
         before = save_of(page)
-        page.locator(".visual-library > summary").click()
         guides = page.locator(".visual-guide")
         expect(guides).to_have_count(12)
         for guide in guides.all():
@@ -1047,9 +1054,10 @@ def test_product_card_reset(open_page):
         page = open_page(url).page
         page.locator("#welcome-start").click()
         page.locator('[data-go="advanced"]').click()
+        page.locator('[data-activity="visuals"]').click()
         before = save_of(page)
         library = page.locator(".visual-library > summary")
-        library.click()
+        expect(page.locator(".visual-library")).to_have_attribute("open", "")
         for guide in page.locator(".visual-guide").filter(has=page.locator(".product-grid")).all():
             heading = guide.locator("summary")
             heading.click()
@@ -1080,6 +1088,7 @@ def test_week_brief_preserves_decision(open_page):
         page = open_page(url).page
         page.locator("#welcome-start").click()
         page.locator('[data-go="advanced"]').click()
+        page.locator('[data-activity="week"]').click()
         page.locator('[data-week="affordable"]').click()
         tip = page.locator(".week-screen .last").inner_text()
         page.locator(".week-choice").first.click()
@@ -1096,6 +1105,7 @@ def test_customer_visits(open_page):
         page.set_viewport_size({"width": 320, "height": 640})
         page.locator("#welcome-start").click()
         page.locator('[data-go="advanced"]').click()
+        page.locator('[data-activity="service"]').click()
         before = save_of(page)
         for index, keys in enumerate([[1, 0, 1], [0, 1, 0], [1, 0, 1], [0, 1, 0]]):
             page.locator(".service-cover button").nth(index).click()
@@ -1112,4 +1122,29 @@ def test_customer_visits(open_page):
                 if not attempt:
                     page.get_by_text("Try this visit again").click()
             page.get_by_text("Choose another customer").click()
+        assert save_of(page) == before
+
+
+def test_practice_directory(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.set_viewport_size({"width":320, "height":640})
+        page.locator("#welcome-start").click()
+        page.locator('[data-go="advanced"]').click()
+        expect(page.locator(".practice-group")).to_have_count(4)
+        expect(page.locator(".practice-link")).to_have_count(10)
+        fits(page, "advanced directory")
+        before = save_of(page)
+        for name in ["calculator", "shift", "week", "math", "insights", "visuals", "service", "studies", "decisions"]:
+            link = page.locator(f'[data-activity="{name}"]')
+            link.click()
+            fits(page, name)
+            page.locator(".practice-back").click()
+            expect(link).to_be_focused()
+        page.locator('[data-activity="visuals"]').click()
+        page.locator('[data-go="advanced"]').click()
+        page.locator('[data-activity="glossary"]').click()
+        expect(page.locator(".definitions")).to_contain_text("Retail")
+        page.locator(".academy-screen .top button").click()
+        expect(page.locator(".practice-link")).to_have_count(10)
         assert save_of(page) == before

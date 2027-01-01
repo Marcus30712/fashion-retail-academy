@@ -27,10 +27,10 @@ export function statusBar(save, today) {
       el("span", { class: "sr" }, top ? t`가장 높은 레벨이에요` : t`다음 레벨까지 ${p.need - p.into} XP`)));
 }
 
-export function tabBar(active, go) {
+export function tabBar(active, go, allowReselect = false) {
   const tabs = [["home", t`학습`, "book"], ["advanced", t`심화학습`, "star"], ["badges", t`배지`, "badge"], ["settings", t`설정`, "gear"]];
   return el("nav", { class: "tabbar", "aria-label": t`화면 이동` }, tabs.map(([id, label, ic]) => el("button", {
     type: "button", class: `tab${id === active ? " on" : ""}`, data: { go: id }, "aria-current": id === active ? "page" : null,
-    onclick: () => { if (id !== active) go(id); },
+    onclick: () => { if (id !== active || allowReselect) go(id); },
   }, icon(ic), el("span", null, label))));
 }
