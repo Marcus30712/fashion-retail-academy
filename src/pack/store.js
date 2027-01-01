@@ -109,7 +109,7 @@ export function results(state) {
     ["Customer experience",Math.round(state.guest/5),20,"4-2"],
     ["Workforce",Math.round(15*state.team/100*Math.min(1,20000/Math.max(1,report.wages))),15,"18-2"],
     ["Strategy",Math.round(15*(20-misses.length)/20),15,"48-1"],
-    ["Risk & compliance",safe?5:0,5,"34-1"]
+    ["Risk & compliance",safe?5:0,5,"22-2"]
   ];
   const score=sum(scores.map(s=>s[1]));
   const grade=["S","A","B","C","D","F"][[95,85,75,65,50,0].findIndex(v=>score>=v)];

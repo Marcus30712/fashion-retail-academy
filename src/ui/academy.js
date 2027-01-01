@@ -1,3 +1,4 @@
+import { personal } from "./personal.js";
 import { calendar } from "./calendar.js";
 import { el, mount, bar } from "./dom.js";
 import { lina } from "./lina.js";
@@ -135,6 +136,7 @@ export function render(root, app, { back = "chooser", glossary: showTerms = fals
       el("p", null, graduated ? "You finished every core lesson. Choose one decision from your final challenge and explain its impact." : coaching[next.number - 1]),
       graduated ? button("Graduation certificate", () => certificate(main, app, null, back), "graduate", true)
         : button("Continue · " + next.next.id + " " + next.next.title, () => open(next), "continue-course", true)),
+    personal(app,practice[0]),
     calendar(app, total-count),
     insights(app, areas, practice),
     subjects.length ? el("details", {class:"panel review-notes module-scores"},

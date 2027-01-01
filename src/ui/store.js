@@ -1,3 +1,4 @@
+import { lessonNotes } from "./personal.js";
 import {el,mount,dialog} from "./dom.js";
 import {lina} from "./lina.js";
 import {bookmark} from "./library.js";
@@ -302,7 +303,7 @@ export function manager(app) {
         p(!safe?"Revisit safety and privacy decisions before retrying.":score>=65?"Simulation passed.":"Practice again to reach 65."),
         dashboard,statement(report),scores.map(([name,n,max])=>row(name,n+" / "+max)),
         title("Lina’s review"),p("Strongest area · "+[...scores].sort((a,b)=>b[1]/b[2]-a[1]/a[2])[0][0]),
-        priorities.length?priorities.slice(0,2).map(([name,,,id])=>p(name+" · Search lesson "+id+" in Learn.")):p("Full score. Compare your results with the targets above, then try a different price plan."),
+        priorities.length?priorities.slice(0,2).map(([name,,,id])=>lessonNotes(app,name,id)):p("Full score. Compare your results with the targets above, then try a different price plan."),
         title("Review decisions"),history,reset);
       return;
     }

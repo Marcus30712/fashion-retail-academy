@@ -833,6 +833,9 @@ def test_academy_tools(open_page):
         page.locator("#dashboard").click()
         expect(page.locator(".academy-bar").first).to_have_attribute("aria-valuenow", "0")
         expect(page.locator("#graduate")).to_have_count(0)
+        page.locator("#weekly-report summary").click()
+        expect(page.locator("#weekly-report")).to_contain_text("No open questions")
+        fits(page,"weekly report")
         page.locator("#continue-course").click()
         home_ready(page)
         page.locator(".home-extra > summary").click()
@@ -1528,8 +1531,37 @@ def test_store_cycle(open_page):
                 fits(page,"week feedback")
         expect(page.locator(".store")).to_contain_text("Safety review required")
         fits(page,"manager report")
+        page.get_by_text("Risk & compliance · Read lesson 22-2").click()
+        expect(page.locator(".notes-dialog")).to_contain_text("Store Safety")
+        page.get_by_role("button",name="Close", exact=True).last.click()
         page.get_by_role("button",name="Start over").click()
         page.get_by_role("button",name="Restart",exact=True).click()
         assert save_of(page)["storePlans"] == []
         assert save_of(page)["xp"] == xp
         assert "formula:Break-even units" in save_of(page)["bookmarks"]
+
+
+def test_weekly_focus(open_page):
+    packs = os.path.join(ROOT, "data", "packs")
+    with dev_server(packs) as url:
+        page = open_page(url).page
+        page.locator("#welcome-start").click()
+        home_ready(page)
+        save = save_of(page)
+        lesson = load_lesson(packs, "foundations", "1-1")
+        item = lesson["items"][0]
+        prompt = json.dumps([item.get(k) for k in ("type", "q", "text", "customer", "concept")],
+                            separators=(",", ":"), ensure_ascii=False)
+        save["mistakes"] = [dict(pack="foundations", lesson="1-1", index=0, stage=0,
+                                 due="2020-01-01", topic="Retail", prompt=prompt, question=item["q"])]
+        page.evaluate(f"s => localStorage.setItem({SAVE_KEY!r}, JSON.stringify(s))", save)
+        page.reload()
+        page.locator("#welcome-start").click()
+        page.set_viewport_size({"width":320, "height":640})
+        page.locator(".home-extra > summary").click()
+        page.locator("#dashboard").click()
+        page.locator("#weekly-report summary").click()
+        expect(page.locator("#weekly-report")).to_contain_text("Multiple choice · 1 open · 1 due")
+        fits(page,"weekly focus")
+        page.locator("#weekly-report button").click()
+        expect(page.get_by_role("radio").first).to_be_visible()
