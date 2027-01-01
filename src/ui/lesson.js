@@ -1,3 +1,4 @@
+import { bookmark } from "./library.js";
 import { lessonGuide } from "./visuals.js";
 import { termButtons } from "./terms.js";
 import { moduleAward, studyMinutes } from "../pack/academy.js";
@@ -80,6 +81,7 @@ function run(root, app, pack, lesson) {
     el("header", { class: "lesson-top" },
       el("button", { type: "button", class: "icon-btn", id: "quit", "aria-label": t`레슨 나가기`, onclick: quit }, icon("close")),
       progress,
+      app.retail ? bookmark(app, pack.id + ":" + lesson.id, lesson.title) : null,
       el("span", { class: "lesson-tag" }, lesson.id)),
     body, foot, result));
 

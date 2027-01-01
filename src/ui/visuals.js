@@ -76,7 +76,7 @@ function chart(rows, explanation) {
     bar(value,total,"",name))), el("details", null, el("summary", null, "How to read this"), el("p", null, explanation))];
 }
 
-const guides = [
+export const guides = [
   ...productGuides,
   ["foundations","1-3","Follow a shirt","present","Tap each step to trace this shirt from sketch to sale.", journey],
   ["foundations","5-1","Where did the sales go?","notes","Compare each amount with the same $200 in sales.", () =>
@@ -92,7 +92,7 @@ const guides = [
       "$800 ÷ $2,000 × 100 = 40% gross margin. The $300 rent is an operating expense, deducted later.")]
 ];
 
-function guide([,id,title,pose,prompt,build]) {
+export function guide([,id,title,pose,prompt,build]) {
   const activity = el("div", null, build());
   return el("details", {class:"visual-guide", data:{guide:id}, ontoggle(event) {
     if (!event.currentTarget.open) activity.replaceChildren(...build());

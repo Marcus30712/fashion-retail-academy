@@ -103,7 +103,7 @@ export function render(root, app, {section} = {}) {
     el("main", null, panel ? [
       el("button", {type:"button", class:"btn ghost practice-back", onclick: () => {
         app.back("advanced");
-        root.querySelector('[data-activity="' + section + '"]')?.focus();
+        root.querySelector('[data-activity="' + section + '"]')?.focus({preventScroll:true});
       }}, "← Advanced"),
       section === "shift" ? el("h1", null, "Harbor Hall") : null,
       panel

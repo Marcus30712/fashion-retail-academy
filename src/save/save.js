@@ -19,6 +19,7 @@ export function newSave() {
     streak: { days: 0, best: 0, lastGoalDate: null, todayDate: null, todayXp: 0 },
     quests: { date: null, ids: [], progress: {}, done: [], chest: false },
     badges: [],
+    bookmarks: [],
     stats: { lessons: 0, perfect: 0, speak_full: 0, review_items: 0 },
     // New learners start in English and keep that default. Existing saves with langChosen:false
     // retain their legacy device-language behavior during migration.
@@ -129,6 +130,7 @@ function cleanPacks(raw) {
 
 // 값의 범위·종류를 맞춘다(타입은 fill에서 이미 맞춰져 있음).
 function clean(s) {
+  s.bookmarks = [...new Set(strs(s.bookmarks).filter(k => k.length <= 160))].slice(0, 1000);
   s.xp = nonNegInt(s.xp);
   s.streak.days = nonNegInt(s.streak.days);
   s.streak.best = nonNegInt(s.streak.best);

@@ -7,7 +7,13 @@ const actions = [
 ].join(",");
 
 export function installPageTurns(root, app) {
-  let drag;
+  let drag, turning;
+  function interrupt() {
+    drag = null;
+    turning?.cancel();
+    turning = null;
+    sheet.remove();
+  }
   const sheet = document.createElement("div");
   sheet.className = "page-turn";
   sheet.setAttribute("aria-hidden", "true");
@@ -30,11 +36,13 @@ export function installPageTurns(root, app) {
       { transform: sheet.style.transform },
       { transform: `translateX(${commit ? 0 : -width * direction}px)` }
     ], {duration: commit ? 420 : 260, easing: "ease-out"});
-    animation.onfinish = done;
-    animation.oncancel = () => sheet.remove();
+    turning = animation;
+    animation.onfinish = () => { if (turning === animation) { turning = null; done(); } };
+
   }
 
   document.addEventListener("touchstart", e => {
+    if (e.touches.length > 1) return interrupt();
     if (drag) finish();
     if (e.touches.length !== 1 || sheet.isConnected || blocked()) return;
     const { clientX: x, clientY: y } = e.touches[0];
@@ -68,6 +76,8 @@ export function installPageTurns(root, app) {
   document.addEventListener("touchend", () => {
     if (drag) finish(drag.distance >= Math.min(96, drag.width / 4));
   });
-  document.addEventListener("touchcancel", () => finish());
-  window.addEventListener("resize", () => finish());
+  document.addEventListener("touchcancel", interrupt);
+  window.addEventListener("resize", interrupt);
+  document.addEventListener("visibilitychange", interrupt);
+  window.addEventListener("pagehide", interrupt);
 }

@@ -21,7 +21,7 @@ test("constants and new save shape", () => {
   assert.equal(SAVE_VER, 1);
   const s = newSave();
   assert.deepEqual(Object.keys(s).sort(), [
-    "badges", "currentPack", "foundationsRevision", "levels", "packs", "quests", "saveVer", "settings", "stats", "streak", "xp",
+    "badges", "bookmarks", "currentPack", "foundationsRevision", "levels", "packs", "quests", "saveVer", "settings", "stats", "streak", "xp",
   ]);
   assert.equal(s.saveVer, 1);
   assert.equal(s.foundationsRevision, 2);
@@ -331,4 +331,10 @@ test("quests.chest: 새 저장은 false, 옛 저장은 false로 채우고 이상
   assert.equal(migrate({ quests: { date: null, ids: [], progress: {}, done: [] } }).quests.chest, false);
   assert.equal(migrate({ quests: { chest: "yes" } }).quests.chest, false);
   assert.equal(migrate({ quests: { chest: true } }).quests.chest, true);
+});
+
+test("bookmarks migrate and remain separate across packs", () => {
+  assert.deepEqual(migrate({ saveVer: 1 }).bookmarks, []);
+  const keys = ["foundations:1-1", "store-floor:1-1"];
+  assert.deepEqual(migrate({ bookmarks: [...keys, keys[0], null, 42] }).bookmarks, keys);
 });

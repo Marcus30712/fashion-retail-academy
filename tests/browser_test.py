@@ -1291,3 +1291,57 @@ def test_edge_turn(open_page):
         page.locator(".math-screen > button").first.click()
         page.evaluate("window.__app.show('home')")
         assert page.evaluate("window.__app.forward === null")
+
+
+def test_library_bookmarks(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.set_viewport_size({"width":320, "height":640})
+
+        def library():
+            page.locator(".home-extra > summary").click()
+            page.locator("#library-open").click()
+            expect(page.locator(".library [role=status]")).to_contain_text("results",timeout=15000)
+
+        page.locator("#welcome-start").click()
+        before = save_of(page)
+        library()
+        assert page.locator(".library-row").count() > 200
+        field = page.get_by_role("searchbox")
+        field.fill("wholesale scarf")
+        row = page.locator(".library-row").filter(has_text="What Is Retail?")
+        row.locator("summary").click()
+        expect(row).to_contain_text("Imagine buying a scarf")
+        row.locator(".mark").click()
+        field.fill("conversion rate")
+        expect(page.locator(".library-row").filter(has_text="Retail Math").first).to_be_visible()
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        page.reload()
+        page.locator("#welcome-start").click()
+        library()
+        page.locator(".library > button").click()
+        expect(page.locator(".library-row")).to_have_count(1)
+        page.locator(".academy-screen .top button").click()
+        expect(page.locator("#library-open")).to_be_visible()
+        page.locator("#now-start").click()
+        expect(page.locator(".lesson-top .mark")).to_have_attribute("aria-pressed","true")
+        page.locator(".lesson-top .mark").click()
+        assert save_of(page)["bookmarks"] == []
+        assert save_of(page)["xp"] == before["xp"]
+
+
+def test_turn_interrupted(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.locator("#welcome-start").click()
+        page.locator("#pack-chip").click()
+        page.evaluate("""() => {
+          const point = x => new Touch({identifier:1,target:document.body,clientX:x,clientY:220});
+          for (const [type,x] of [['touchstart',20],['touchmove',innerWidth*.8]])
+            document.body.dispatchEvent(new TouchEvent(type,{touches:[point(x)],bubbles:true,cancelable:true}));
+          if (!document.querySelector('.page-turn')) throw Error('Missing page turn');
+          window.dispatchEvent(new Event('resize'));
+        }""")
+        expect(page.locator(".page-turn")).to_have_count(0)
+        page.wait_for_timeout(500)
+        expect(page.locator(".chooser-screen")).to_be_visible()

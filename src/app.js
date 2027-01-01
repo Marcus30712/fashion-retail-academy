@@ -1,3 +1,4 @@
+import * as library from "./ui/library.js";
 import { installPageTurns } from "./ui/swipe.js";
 import * as service from "./ui/service.js";
 import * as mistakes from "./ui/mistakes.js";
@@ -29,7 +30,7 @@ import * as settings from "./ui/settings.js";
 
 import * as advanced from "./ui/advanced.js";
 import * as badges from "./ui/badges.js";
-const SCREENS = { service, mistakes, week, decisions, studies, math, welcome, academy, advanced, badges, chooser, home, lesson, review, done, settings };
+const SCREENS = { library, service, mistakes, week, decisions, studies, math, welcome, academy, advanced, badges, chooser, home, lesson, review, done, settings };
 const root = document.getElementById("app");
 
 async function fetchJson(url) {
@@ -112,7 +113,15 @@ function createApp(cfg, index, loaded) {
     // Keep one live screen so a mistaken exit can be undone without replaying rewards.
     back(name, params) {
       const previous = { nodes: [...root.childNodes], screen: app.screen, y: window.scrollY, save: app.save };
+      const restore = app.returnPoint;
       app.show(name, params);
+      if (restore?.screen === name && !params?.section && restore.pack === app.pack()?.id) {
+        const tools = root.querySelector(".home-extra");
+        if (tools) tools.open = restore.tools;
+        window.scrollTo(0, restore.y);
+        app.returnPoint = null;
+      }
+      previous.returnPoint = restore;
       if (app.retail) app.forward = previous;
     },
     restoreForward() {
@@ -120,11 +129,16 @@ function createApp(cfg, index, loaded) {
       if (!page || page.save !== app.save) return;
       app.forward = null;
       app.screen = page.screen;
+      app.returnPoint = page.returnPoint;
       root.replaceChildren(...page.nodes);
       window.scrollTo(0, page.y);
     },
     show(name, params = {}) {
       app.forward = null;
+      if (app.retail && (app.screen === "home" || (app.screen === "advanced" && !root.querySelector(".practice-back")))) {
+        app.returnPoint = { screen: app.screen, pack: app.pack()?.id, y: window.scrollY,
+          tools: Boolean(root.querySelector(".home-extra[open]")) };
+      }
       let screen = SCREENS[name] ? name : "home";
       if ((screen === "home" || screen === "lesson" || screen === "review") && !app.pack()) screen = "chooser";
       app.screen = screen;

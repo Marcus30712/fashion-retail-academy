@@ -152,6 +152,7 @@ function learningTools(app, pack) {
     el("details", {class:"home-extra"},
       el("summary",null,"Study tools & progress"),
       el("div", {class:"study tools-body"},
+        action("Search & bookmarks", () => app.show("library"), "library-open"),
         el("div", {class:"academy-tools"},
           action("My progress", () => app.show("academy", {back:"home"}), "dashboard"),
           action("Glossary", glossary, "glossary")),

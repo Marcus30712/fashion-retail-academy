@@ -658,3 +658,10 @@ button, a { touch-action: manipulation; }
   border-radius:50% 0 0 50%;
 }
 .page-turn.forward::after { inset:0 auto 0 0; border-radius:0 50% 50% 0; }
+.mark { min-width:44px; min-height:44px; font-size:26px; background:none; color:var(--accent-ink); border:none; }
+.library input { width:100%; min-width:0; box-sizing:border-box; font-size:16px; padding:13px; border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:14px; }
+.library [aria-pressed=true].btn { background:var(--accent-soft); border-color:var(--accent); }
+.library .library-row { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:start; gap:6px; }
+.library-row summary { cursor:pointer; min-height:44px; }
+.library-row strong { display:block; }
+.library-row p { white-space:pre-line; }
