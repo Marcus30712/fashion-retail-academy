@@ -18,6 +18,7 @@ async function glossary(main, app) {
   const status = el("small", { role: "status" }, "Loading course terms…");
   const input = el("input", { type: "search", placeholder: "Try SKU, margin or 38-1", "aria-label": "Search terms and lessons" });
   const entries = [...starterTerms];
+  // Show bundled essentials while the remaining chapters load.
   let missing = 0;
   const filter = () => {
     const query = input.value.toLowerCase().trim();
@@ -35,7 +36,7 @@ async function glossary(main, app) {
     mount(list, matches.length ? matches.map(({ term, meanings }) => {
       const rows = [...meanings];
       return el("section", { class: "panel" }, el("h2", null, term),
-        el("small", null, "Lesson " + rows[0][0]), el("p", null, rows[0][1]),
+        el("small", null, rows[0][0].startsWith("Store floor") ? rows[0][0] : "Lesson " + rows[0][0]), el("p", null, rows[0][1]),
         rows.length > 1 ? el("details", null, el("summary", null, "Also in " + rows.slice(1).map(r => r[0]).join(", ")),
           rows.slice(1).map(([id, text]) => el("p", null, id + " · " + text))) : null);
     })
@@ -43,6 +44,7 @@ async function glossary(main, app) {
   };
   input.addEventListener("input", filter);
   main.append(el("h1", null, "Retail glossary"), input, status, list);
+  filter();
   const packs = tracks.map(id => app.index.find(p => p.id === id)).filter(Boolean);
   for (const pack of packs) {
     if (!main.isConnected) return;

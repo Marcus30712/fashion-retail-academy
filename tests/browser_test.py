@@ -615,6 +615,11 @@ def test_foundations_notes_keep_selection(open_page):
         page.locator('[data-pack="foundations"]').click()
         page.locator("#now-start").click()
         lesson = load_lesson(packs, "foundations", "1-1")
+        before = save_of(page)
+        page.locator(".term-links").get_by_text("Retail", exact=True).click()
+        expect(page.get_by_role("dialog")).to_contain_text("commuter")
+        page.get_by_role("button", name="Close", exact=True).click()
+        assert save_of(page) == before
         for _ in lesson["cards"]:
             page.locator("#next").click()
         option = page.get_by_role("radio").first
@@ -932,3 +937,27 @@ def test_decision_making(open_page):
         expect(page.locator(".decision-screen")).to_contain_text("What to improve")
         assert save_of(page)["decisionRuns"]["rush"] == [1, 1]
         assert save_of(page)["xp"] == 0
+
+
+def test_lina_review_notes(open_page):
+    packs = os.path.join(ROOT, "data", "packs")
+    with dev_server(packs) as url:
+        page = open_page(url).page
+        page.locator("#welcome-start").click()
+        home_ready(page)
+        save = save_of(page)
+        lesson = load_lesson(packs, "foundations", "1-1")
+        item = lesson["items"][0]
+        prompt = json.dumps([item.get(k) for k in ("type", "q", "text", "customer", "concept")],
+                            separators=(",", ":"), ensure_ascii=False)
+        save["mistakes"] = [dict(pack="foundations", lesson="1-1", index=0, stage=0,
+                                 due="2020-01-01", topic="Retail", prompt=prompt, question=item["q"])]
+        page.evaluate(f"s => localStorage.setItem({SAVE_KEY!r}, JSON.stringify(s))", save)
+        page.reload()
+        page.locator("#welcome-start").click()
+        page.get_by_text("Practice missed questions", exact=True).click()
+        page.get_by_role("radio").first.click()
+        page.get_by_text("Check answer", exact=True).click()
+        page.locator(".review-notes summary").click()
+        expect(page.locator(".review-notes p").first).to_contain_text("scarf")
+        fits(page, "review notes")

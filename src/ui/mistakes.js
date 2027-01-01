@@ -1,3 +1,4 @@
+import { termButtons } from "./terms.js";
 import { entries, prompt, reviewAnswer } from "../lesson/mistakes.js";
 import { lessonChapter } from "../appstate.js";
 import { judge } from "../lesson/judge.js";
@@ -9,7 +10,7 @@ import { lina } from "./lina.js";
 const button = (label, onclick, primary = false) =>
   el("button", { class: "btn wide " + (primary ? "primary" : "ghost"), onclick }, label);
 
-function list(app) {
+export function list(app) {
   return entries(app.save).filter(m => lessonChapter(app.index.find(p => p.id === m.pack), m.lesson))
     .sort((a,b) => (a.due || "z").localeCompare(b.due || "z"));
 }
@@ -60,7 +61,8 @@ async function question(main, app, queue) {
   main.textContent = "Loading question…";
   const r = await app.loadChapter(pack, ch.id);
   if (!main.isConnected) return;
-  const item = r.ok && r.chapter.lessons.find(l => l.id === entry.lesson)?.items[entry.index];
+  const lesson = r.ok && r.chapter.lessons.find(l => l.id === entry.lesson);
+  const item = lesson?.items?.[entry.index];
   if (!r.ok) return mount(main, "Reconnect to load this question.", button("Retry", () => question(main, app, queue)));
   if (!item || prompt(item) !== entry.prompt) return mount(main, "This question has changed.",
     button("Remove outdated question", () => {
@@ -75,6 +77,9 @@ async function question(main, app, queue) {
     const feedback = el("section", { class: "panel study", role: "status" },
       el("h2", null, ok ? "Correct!" : "Let’s try again tomorrow."),
       ok ? null : answerNode(item), el("p", null, item.explain),
+      termButtons(lesson, item.explain),
+      el("details", { class: "review-notes" }, el("summary", null, "Review lesson · " + lesson.title),
+        lesson.cards.map(card => el("p", null, card.say))),
       el("b", null, result.due ? "Next review · " + result.due : "Mastered"),
       button(rest.length ? "Next question" : "Finish review", next, true));
     check.replaceWith(feedback);

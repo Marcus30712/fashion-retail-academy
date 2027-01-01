@@ -1,4 +1,4 @@
-import { reviewCard } from "./mistakes.js";
+import { reviewCard, list as reviewList } from "./mistakes.js";
 import { dailyTip } from "./welcome.js";
 import { tools } from "./academy.js";
 import { challenge } from "./shift.js";
@@ -137,17 +137,23 @@ export function badgePanel(app) {
 }
 
 function recommendations(app, pack) {
+  const missed = reviewList(app).filter(m => m.due && m.due <= app.today());
   const due = dueToday(app.progress(pack.id).review, app.today()).length;
   const practice = app.progress(pack.id).completed_lessons.length > 0;
   return el("section", { class: "panel daily" },
     lina("present"),
+    el("b", null, "Lina’s next step"),
+    el("p", null, missed.length ? "Revisit " + missed[0].topic + " in your mistake notebook. Read the lesson notes after answering." : due ? "Refresh today’s review items before starting a new lesson." : practice
+      ? "Try a short Retail Math exercise. Use the hint before checking your answer."
+      : "Start with Retail and Wholesale. Who will use the item, and who will sell it again?"),
     el("h2", null, t`오늘의 리테일 팁`),
     el("p", null, dailyTip(app.today())),
     el("button", { class: "btn ghost wide", onclick: () => {
-      if (due) app.show("review");
+      if (missed.length) app.show("mistakes", { queue: missed });
+      else if (due) app.show("review");
       else if (practice) app.show("advanced");
       else app.show("academy", { back: "home", glossary: true });
-    } }, due ? t`복습하기` : practice ? t`추천 실습 보기` : t`기초 용어 살펴보기`));
+    } }, missed.length ? "Practice missed questions" : due ? t`복습하기` : practice ? t`추천 실습 보기` : t`기초 용어 살펴보기`));
 }
 
 export function render(root, app) {

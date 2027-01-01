@@ -1,3 +1,4 @@
+import { termButtons } from "./terms.js";
 import { recordMiss } from "../lesson/mistakes.js";
 import { hasLina, tracks } from "../pack/tracks.js";
 import { lina } from "./lina.js";
@@ -109,6 +110,7 @@ function run(root, app, pack, lesson) {
       el("h1", { class: "lesson-title" }, lesson.title),
       el("p", { class: "card-count" }, t`설명 ${cur.index + 1}/${lesson.cards.length}`),
       el("div", { class: "say" }, el("p", null, cur.card.say)),
+      hasLina(pack.id) ? termButtons(lesson, cur.card.say) : null,
       srcLine(pack, cur.card.src)));
     footButton(t`다음`, "primary", () => { S.flow = nextCard(S.flow); step(); });
   }

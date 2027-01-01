@@ -543,3 +543,9 @@ button, a { touch-action: manipulation; }
 .math-steps { margin:0; padding-inline-start:1.6em; line-height:1.55 }
 .math-steps li + li { margin-top:10px }
 .math-steps li:last-child { color:var(--accent-ink); font-weight:700 }
+
+.term-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 1rem 0; }
+.term-links small { width: 100%; color: var(--ink-2); }
+.term-links .btn { min-height: 44px; max-width: 100%; padding: 6px 12px; font-size: 1rem; overflow-wrap: anywhere; }
+.review-notes summary { padding: 12px 0; cursor: pointer; font-weight: 700; }
+.review-notes p { white-space: pre-line; }
