@@ -242,15 +242,15 @@
           "type": "choice",
           "concept": "Daily Management Routines",
           "q": "What should Lina do if the rail is still unstable?",
-          "explain": "A note cannot protect shoppers from an unstable fixture. Isolate the area under store procedure.",
+          "explain": "An entry in a log or a warning sign still leaves the rail within reach. Keep people clear until the supervisor confirms it is safe.",
           "src": {
             "id": "lane",
             "loc": "16-2 · Shift brief"
           },
           "options": [
-            "Cover it with coats",
+            "Place a warning sign and reopen the aisle",
             "Keep people away and notify the supervisor",
-            "Leave the note for tonight"
+            "Record the fault for the evening inspection"
           ],
           "answer": 1
         },

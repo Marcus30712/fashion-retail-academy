@@ -80,7 +80,7 @@
           "type": "order",
           "concept": "Sustainable Fashion Retail",
           "q": "Put Lina’s actions in the order shown in the plan.",
-          "explain": "Convert kilograms to grams → Divide each month by its pickups → Report both rate and total",
+          "explain": "Use one unit of weight for both months. Pair each weight with its own pickup count so a busier month does not distort the comparison.",
           "src": {
             "id": "lane",
             "loc": "42-1 · Action plan"
@@ -95,14 +95,14 @@
           "type": "choice",
           "concept": "Sustainable Fashion Retail",
           "q": "What changed?",
-          "explain": "10,000 ÷ 100 is 100 and 12,000 ÷ 150 is 80. The total still rose by 2 kg.",
+          "explain": "The second month had 150 pickups. Dividing 12,000 grams by 100 instead gives a misleading 120. Use 150 to get 80 grams, even as total use rose by 2 kg.",
           "src": {
             "id": "lane",
             "loc": "42-1 · Shift brief"
           },
           "options": [
-            "Total packaging fell by 20%",
-            "Grams per pickup rose to 120",
+            "Grams per pickup fell from 100 to 80 and total kilograms fell",
+            "Grams per pickup rose from 100 to 120 and total kilograms rose",
             "Grams per pickup fell from 100 to 80 while total kilograms rose"
           ],
           "answer": 2
@@ -215,7 +215,7 @@
           "type": "order",
           "concept": "Responsible Sourcing",
           "q": "Put Lina’s actions in the order shown in the plan.",
-          "explain": "Match the purchase order to the site → Check the assessment coverage → Request missing evidence for review",
+          "explain": "A valid report can cover the wrong factory. Match the order to the facility before deciding what evidence is missing.",
           "src": {
             "id": "lane",
             "loc": "42-2 · Action plan"
@@ -230,14 +230,14 @@
           "type": "choice",
           "concept": "Responsible Sourcing",
           "q": "What should Lina do next?",
-          "explain": "A current report for A cannot establish conditions at B. The gap calls for verification.",
+          "explain": "The purchase order names B. A report for A leaves B unverified, so approval must wait. Missing records alone do not establish wrongdoing.",
           "src": {
             "id": "lane",
             "loc": "42-2 · Shift brief"
           },
           "options": [
-            "Treat both sites as covered",
-            "Accuse site B publicly",
+            "Use the supplier’s assessment of A to approve both sites",
+            "Approve B now and request its records at the next review",
             "Ask the sourcing lead to review site B records before approval"
           ],
           "answer": 2

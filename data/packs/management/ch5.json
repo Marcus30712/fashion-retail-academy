@@ -374,7 +374,7 @@
           "type": "order",
           "concept": "Budget Management",
           "q": "Put Lina’s actions in the order shown in the plan.",
-          "explain": "Compare ledger with plan → Calculate the difference → Verify the invoice before acting",
+          "explain": "A variance flags a difference, not its cause. Check the invoice before correcting the ledger so a genuine expense stays on record.",
           "src": {
             "id": "lane",
             "loc": "20-3 · Action plan"
@@ -389,15 +389,15 @@
           "type": "choice",
           "concept": "Budget Management",
           "q": "What should the report show now?",
-          "explain": "460 − 400 = 60. Keep recorded spending until the possible duplicate is verified.",
+          "explain": "The ledger is the record of spending. It shows $460 against $400 planned, so report $60 over until the invoice is checked.",
           "src": {
             "id": "lane",
             "loc": "20-3 · Shift brief"
           },
           "options": [
             "$60 over plan pending review",
-            "$60 saved",
-            "Exactly on plan"
+            "$60 under plan after correction",
+            "On plan until review ends"
           ],
           "answer": 0
         },

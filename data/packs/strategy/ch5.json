@@ -230,14 +230,14 @@
           "type": "choice",
           "concept": "Integrated Customer Journeys",
           "q": "Which line belongs on the initial receipt?",
-          "explain": "The initial receipt confirms the order. The final scan establishes readiness at the assigned location.",
+          "explain": "Payment confirms the purchase. Only the final scan confirms that the item is ready at the assigned location.",
           "src": {
             "id": "lane",
             "loc": "40-2 · Shift brief"
           },
           "options": [
-            "Your item is ready now.",
-            "Collect from any branch immediately.",
+            "Travel once your card payment has been approved.",
+            "Bring this receipt to collect your order right away.",
             "Please wait for a separate ready message before traveling."
           ],
           "answer": 2

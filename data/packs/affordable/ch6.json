@@ -215,7 +215,7 @@
           "type": "order",
           "concept": "Handling Customer Complaints",
           "q": "Put Lina’s actions in the order shown in the plan.",
-          "explain": "Hear the full account → Confirm the reported fault → Invite the authorized supervisor",
+          "explain": "Listening first helps you distinguish what failed from what the customer wants. The supervisor needs both details to assess a remedy.",
           "src": {
             "id": "lane",
             "loc": "13-2 · Action plan"
@@ -230,15 +230,15 @@
           "type": "choice",
           "concept": "Handling Customer Complaints",
           "q": "Which response fits your role?",
-          "explain": "Neither a blanket refusal nor a specific refund is justified before review. Acknowledge the problem and arrange help.",
+          "explain": "Acknowledge the fault without promising a remedy. The supervisor reviews the case under store policy and applicable consumer law.",
           "src": {
             "id": "lane",
             "loc": "13-2 · Shift brief"
           },
           "options": [
             "I’m sorry that happened. May I call the supervisor to review this with you?",
-            "We never refund worn items",
-            "I guarantee a cash refund"
+            "I’m sorry about the zipper. I can authorize a replacement right here.",
+            "Let me get your receipt and arrange a cash refund before we call the lead."
           ],
           "answer": 0
         },

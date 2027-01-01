@@ -350,7 +350,7 @@
           "type": "order",
           "concept": "Store Layout and Customer Flow",
           "q": "Put Lina’s actions in the order shown in the plan.",
-          "explain": "Protect the affected path → Move the rail to the approved bay → Observe the same route again",
+          "explain": "Keep the route safe while moving the rail. Observing the same path afterward makes it easier to tell whether shoppers can get through.",
           "src": {
             "id": "lane",
             "loc": "11-3 · Action plan"
@@ -365,15 +365,15 @@
           "type": "choice",
           "concept": "Store Layout and Customer Flow",
           "q": "What should you check before judging the change?",
-          "explain": "Turnbacks relate to movement. Traffic counts put them in context. Sales and color alone cannot show whether the path improved.",
+          "explain": "Compare turnbacks per shopper on the same route at similar times. Six turnbacks among 60 shoppers mean something different from six among 12.",
           "src": {
             "id": "lane",
             "loc": "11-3 · Shift brief"
           },
           "options": [
-            "Only total daily sales",
+            "Total daily sales before and after moving the rail",
             "Turnbacks and traffic in comparable periods",
-            "Only the rail’s color"
+            "Turnbacks at rush hour versus a quiet morning"
           ],
           "answer": 1
         },

@@ -86,7 +86,7 @@
           "type": "order",
           "concept": "Area and Regional Management",
           "q": "Put Lina’s actions in the order shown in the plan.",
-          "explain": "Define the shared verification step → Assign each manager a local layout review → Check compliance weekly",
+          "explain": "Separating the common rule from local layout decisions gives every manager the same check to report each week.",
           "src": {
             "id": "lane",
             "loc": "43-1 · Action plan"
@@ -101,7 +101,7 @@
           "type": "choice",
           "concept": "Area and Regional Management",
           "q": "Which instruction fits all three sites?",
-          "explain": "Verification protects every customer. A fixed desk position may create access problems in a different layout.",
+          "explain": "Every site must check the order. A single entrance layout could obstruct Hill, so managers review access locally.",
           "src": [
             {
               "id": "lane",
@@ -113,9 +113,9 @@
             }
           ],
           "options": [
-            "Install every desk at the entrance",
+            "Require verification and one standard entrance desk at every site",
             "Use the same verification rule and approve a suitable desk locally",
-            "Let each site decide whether to verify"
+            "Let each manager choose the desk and when to skip verification"
           ],
           "answer": 1
         },

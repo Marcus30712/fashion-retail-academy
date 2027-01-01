@@ -230,15 +230,15 @@
           "type": "choice",
           "concept": "Conflict Management",
           "q": "Which change addresses the cause?",
-          "explain": "Explicit roles resolve the ambiguity that left the desk empty.",
+          "explain": "An earlier message still leaves responsibility unclear. A named owner and a backup who both confirm the plan close that gap.",
           "src": {
             "id": "lane",
             "loc": "23-2 · Shift brief"
           },
           "options": [
-            "Remove both names",
+            "List both names again and send the rota earlier",
             "List Jo as owner and Min as backup with both confirming",
-            "Ask customers to choose an employee"
+            "Ask whoever is closest at two to cover the desk"
           ],
           "answer": 1
         },
@@ -350,7 +350,7 @@
           "type": "order",
           "concept": "Building a High-Performance Culture",
           "q": "Put Lina’s actions in the order shown in the plan.",
-          "explain": "Recognize the availability gain → Discuss the missed wait target → Assign a revised trial and review date",
+          "explain": "Recognizing the gain helps Jo see what to keep. Naming the missed wait target gives the team a concrete reason to test a new time.",
           "src": {
             "id": "lane",
             "loc": "23-3 · Action plan"
@@ -365,15 +365,15 @@
           "type": "choice",
           "concept": "Building a High-Performance Culture",
           "q": "What should the team do next?",
-          "explain": "Misses fell to 15%, but the six-minute wait exceeded the four-minute limit. A second trial can test a better schedule.",
+          "explain": "Misses fell to 15%, but waits exceeded the limit by two minutes. Test another time and record staffing and traffic before attributing the delay to Jo.",
           "src": {
             "id": "lane",
             "loc": "23-3 · Shift brief"
           },
           "options": [
             "Test quieter check times and monitor both results",
-            "Declare complete success",
-            "Stop tracking waits"
+            "Keep checks at peak times and track size misses alone",
+            "End size checks and measure checkout waits alone"
           ],
           "answer": 0
         },

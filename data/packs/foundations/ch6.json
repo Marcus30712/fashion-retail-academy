@@ -361,12 +361,12 @@
           "concept": "Inventory",
           "q": "Which figure describes inventory?",
           "options": [
-            "Number of visitors",
+            "Number of coats sold yesterday",
             "Number of coats held for sale",
-            "Daily sales goal"
+            "Number of coats ordered for next month"
           ],
           "answer": 1,
-          "explain": "Coats held for sale are inventory. Visitors measure traffic and a goal describes a target.",
+          "explain": "Inventory here means stock held for sale now. Yesterday’s sales have left the shop and next month’s order has yet to arrive.",
           "src": {
             "id": "roles",
             "loc": "Tasks · supervision and customer service"

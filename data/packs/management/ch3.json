@@ -215,7 +215,7 @@
           "type": "order",
           "concept": "Shift Scheduling",
           "q": "Put Lina’s actions in the order shown in the plan.",
-          "explain": "Mark the break → Compare it with Min’s start → Book the lead for the gap",
+          "explain": "Start with the protected break. Comparing it with the next cashier’s start time tells you exactly how much relief to book.",
           "src": {
             "id": "lane",
             "loc": "18-2 · Action plan"
@@ -230,14 +230,14 @@
           "type": "choice",
           "concept": "Shift Scheduling",
           "q": "When must the lead cover?",
-          "explain": "Min starts at one. The shared hour starts after the break.",
+          "explain": "Jo can cover until 12:30. Min takes over at 1, leaving a 30-minute gap. The lead covers that gap, not the overlap.",
           "src": {
             "id": "lane",
             "loc": "18-2 · Shift brief"
           },
           "options": [
-            "1–2",
-            "2–3",
+            "12:00–12:30",
+            "1:00–1:30",
             "12:30–1"
           ],
           "answer": 2

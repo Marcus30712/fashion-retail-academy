@@ -86,7 +86,7 @@
           "type": "order",
           "concept": "Market Research",
           "q": "Put Lina’s actions in the order shown in the plan.",
-          "explain": "Define eligible visitors → Invite people across shifts → Compare buyer and nonbuyer responses",
+          "explain": "Define who qualifies before inviting anyone. Otherwise an exit survey could count people who never looked for a shirt.",
           "src": {
             "id": "lane",
             "loc": "37-1 · Action plan"
@@ -101,7 +101,7 @@
           "type": "choice",
           "concept": "Market Research",
           "q": "Which change addresses the missing group?",
-          "explain": "An exit invitation reaches people who left without paying. More receipts would still miss them.",
+          "explain": "Even a sample spread across shifts misses nonbuyers if it starts with receipts. Ask departing visitors whether they looked for shirts.",
           "src": [
             {
               "id": "lane",
@@ -113,8 +113,8 @@
             }
           ],
           "options": [
-            "Print more receipt surveys",
-            "Survey only loyalty members",
+            "Invite every fifth buyer across all opening hours",
+            "Survey receipt holders who returned a shirt",
             "Invite departing shoppers regardless of purchase"
           ],
           "answer": 2

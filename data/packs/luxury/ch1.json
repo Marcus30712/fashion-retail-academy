@@ -101,7 +101,7 @@
           "type": "choice",
           "concept": "Understanding Luxury Retail",
           "q": "What can Lina promise?",
-          "explain": "The inspection is included. Repair fees depend on the quote and future resale is unknown.",
+          "explain": "The annual inspection covers a check of the case. Repairs need a separate quote, and the shop cannot predict resale value.",
           "src": [
             {
               "id": "lane",
@@ -114,8 +114,8 @@
           ],
           "options": [
             "An annual inspection at no charge",
-            "Free repairs forever",
-            "A higher resale price"
+            "One free repair at each inspection",
+            "A guaranteed resale price after a year"
           ],
           "answer": 0
         },

@@ -91,12 +91,12 @@
           "concept": "Resale",
           "q": "Which question helps classify a large order?",
           "options": [
-            "What color is it?",
+            "Do you need a discount for buying so many?",
             "Will you use these or resell them?",
-            "How heavy is the box?"
+            "Should we ship to a business address?"
           ],
           "answer": 1,
-          "explain": "Intended use distinguishes these orders. Color and shipping weight tell you nothing about resale.",
+          "explain": "A family can buy many items at once and a reseller can use a home address. Ask what happens to the goods after purchase.",
           "src": {
             "id": "studio",
             "loc": "Lesson 1.1 · note 2"
@@ -186,7 +186,7 @@
           }
         },
         {
-          "say": "A shopper needs shoes for a long shift and can spend up to $70. Lina has $55 everyday flats and an $85 pair with extra cushioning. The shopper also asks what makes a nearby luxury salon different. It offers private appointments and limited designs.",
+          "say": "Positioning is how a shop wants customers to see it. A shopper needs shoes for a long shift and can spend up to $70. Lina has $55 everyday flats and an $85 pair with extra cushioning. The shopper also asks what makes a nearby luxury salon different. It offers private appointments and limited designs.",
           "src": {
             "id": "studio",
             "loc": "Lesson 1.2 · note 3"
@@ -263,12 +263,12 @@
           "concept": "Luxury",
           "q": "What supports the salon’s exclusive positioning?",
           "options": [
-            "A high price by itself",
-            "Selling shoes",
+            "A higher price for the same everyday flats",
+            "A wide range of shoes for every budget",
             "Private appointments and limited designs"
           ],
           "answer": 2,
-          "explain": "Limited access and personal attention support this example. A price or a product category alone cannot establish the segment.",
+          "explain": "Limited designs and one-to-one appointments make this salon feel exclusive. Price alone cannot show that.",
           "src": {
             "id": "studio",
             "loc": "Lesson 1.2 · note 3"

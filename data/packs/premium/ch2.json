@@ -350,7 +350,7 @@
           "type": "order",
           "concept": "Product Storytelling",
           "q": "Put Lina’s actions in the order shown in the plan.",
-          "explain": "Read the maker’s card → Connect the pleat to reaching → Invite a movement test",
+          "explain": "Check the written claim first. Then let Kim test the feature in a movement that resembles lifting a bag into a luggage rack.",
           "src": {
             "id": "lane",
             "loc": "25-3 · Action plan"
@@ -365,15 +365,15 @@
           "type": "choice",
           "concept": "Product Storytelling",
           "q": "Which story is supported?",
-          "explain": "Assembly location does not identify the mill or the source of all materials.",
+          "explain": "The card confirms where the jacket was sewn. It gives no evidence about weaving or cloth origin. Kim can test the pleat by reaching up.",
           "src": {
             "id": "lane",
             "loc": "25-3 · Shift brief"
           },
           "options": [
             "Sewn in Porto, with a back pleat you can try while reaching",
-            "Handwoven in Porto by one family",
-            "Made entirely from local materials"
+            "Woven and sewn in Porto, with a pleat for reaching overhead",
+            "Sewn in Porto from local cloth, with a pleat for movement"
           ],
           "answer": 0
         },

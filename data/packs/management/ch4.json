@@ -215,7 +215,7 @@
           "type": "order",
           "concept": "Performance Coaching",
           "q": "Put Lina’s actions in the order shown in the plan.",
-          "explain": "Describe the pattern privately → Ask what feels difficult → Practice and set a review",
+          "explain": "Ask about the barrier before prescribing a solution. Jo needs an opening question to practice, not another list of sizes.",
           "src": {
             "id": "lane",
             "loc": "19-2 · Action plan"
@@ -230,15 +230,15 @@
           "type": "choice",
           "concept": "Performance Coaching",
           "q": "What should Lina track next?",
-          "explain": "The sequence of questions directly reflects the skill being practiced.",
+          "explain": "Observe whether Jo asks about fit before suggesting a size. Sales and the number of sizes tried can change for other reasons.",
           "src": {
             "id": "lane",
             "loc": "19-2 · Shift brief"
           },
           "options": [
-            "Total store revenue",
+            "How many sizes Jo brings per visit",
             "How often Jo asks about fit first",
-            "Jo’s years in retail"
+            "How often shoppers buy after a fitting"
           ],
           "answer": 1
         },

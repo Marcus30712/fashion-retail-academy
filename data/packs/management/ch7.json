@@ -377,15 +377,15 @@
           "type": "choice",
           "concept": "Operational Risk Management",
           "q": "What evidence best tests the new arrangement?",
-          "explain": "Checks after deliveries capture the time when the hazard usually appears.",
+          "explain": "Check the walkway after each delivery. A morning photo can miss later obstructions, and a carton count cannot show where boxes were left.",
           "src": {
             "id": "lane",
             "loc": "22-3 · Shift brief"
           },
           "options": [
             "Dated checks showing whether the path stayed clear",
-            "A photo before deliveries began",
-            "The number of cartons purchased"
+            "A photo of the clear path before the first delivery",
+            "A signed record of how many boxes arrived each day"
           ],
           "answer": 0
         },

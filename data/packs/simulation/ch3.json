@@ -230,14 +230,14 @@
           "type": "choice",
           "concept": "Protecting Brand Value",
           "q": "Which wording is supported if no holds remain?",
-          "explain": "Five minus four leaves one locally. Local sales cannot establish global availability.",
+          "explain": "Five pieces arrived here from an edition of 80. Four sold, leaving one locally. Other boutiques have separate records.",
           "src": {
             "id": "lane",
             "loc": "46-2 · Shift brief"
           },
           "options": [
-            "Only one left in the world",
-            "Only five were ever made",
+            "Last piece available across all boutiques",
+            "One of five pieces made by the workshop",
             "One available here from an edition of 80"
           ],
           "answer": 2

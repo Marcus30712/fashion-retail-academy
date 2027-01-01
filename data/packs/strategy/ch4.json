@@ -86,7 +86,7 @@
           "type": "order",
           "concept": "Fashion Supply Chain Fundamentals",
           "q": "Put Lina’s actions in the order shown in the plan.",
-          "explain": "Complete sewing → Move cartons to the shop → Check and release the shipment",
+          "explain": "Arrival and availability are separate milestones. Staff need time to check quantities and condition before promising a shirt to a customer.",
           "src": {
             "id": "lane",
             "loc": "39-1 · Action plan"
@@ -101,7 +101,7 @@
           "type": "choice",
           "concept": "Fashion Supply Chain Fundamentals",
           "q": "When can the team first release the shirts?",
-          "explain": "Sewing occupies Monday and Tuesday. Transport takes Wednesday and receiving takes Thursday.",
+          "explain": "Sewing ends Tuesday. Wednesday brings the cartons to the shop, but the full receiving day must finish before Thursday’s release.",
           "src": [
             {
               "id": "lane",
@@ -113,9 +113,9 @@
             }
           ],
           "options": [
-            "Wednesday morning",
+            "Wednesday at the end of transport",
             "Thursday at the end of receiving",
-            "Tuesday evening"
+            "Thursday at the start of receiving"
           ],
           "answer": 1
         },

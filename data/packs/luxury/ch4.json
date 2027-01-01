@@ -80,7 +80,7 @@
           "type": "order",
           "concept": "Craftsmanship and Product Knowledge",
           "q": "Put Lina’s actions in the order shown in the plan.",
-          "explain": "Check the workshop card → Distinguish the two techniques → Read the approved care advice",
+          "explain": "The workshop card supports claims about construction. A separate care guide tells you how to protect the finish after purchase.",
           "src": {
             "id": "lane",
             "loc": "33-1 · Action plan"
@@ -95,15 +95,15 @@
           "type": "choice",
           "concept": "Craftsmanship and Product Knowledge",
           "q": "Which description is accurate?",
-          "explain": "The card describes two different techniques. The care guide gives no permission to soak the case.",
+          "explain": "Only the edges are painted by hand. The panels are machine stitched, and the care guide recommends a dry cloth rather than soaking.",
           "src": {
             "id": "lane",
             "loc": "33-1 · Shift brief"
           },
           "options": [
-            "Entirely hand stitched",
+            "Hand-stitched panels with machine-painted edges",
             "Hand-painted edges and machine-stitched panels",
-            "Safe to soak in water"
+            "Hand-painted edges suitable for a warm soak"
           ],
           "answer": 1
         },

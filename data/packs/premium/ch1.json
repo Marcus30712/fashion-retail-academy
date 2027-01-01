@@ -221,7 +221,7 @@
           "type": "order",
           "concept": "Product and Service Differentiation",
           "q": "Put Lina’s actions in the order shown in the plan.",
-          "explain": "Confirm the travel problem → Show the pocket in use → Explain the adjustment window",
+          "explain": "Start with Kim’s travel problem. A pocket demonstration shows immediate value, while the deadline tells Kim when to arrange the fitting.",
           "src": {
             "id": "lane",
             "loc": "24-2 · Action plan"
@@ -236,7 +236,7 @@
           "type": "choice",
           "concept": "Product and Service Differentiation",
           "q": "What explains the extra value for Kim?",
-          "explain": "The pocket addresses a travel problem and the adjustment addresses fit. Neither fabric superiority nor lifetime service is documented.",
+          "explain": "Both jackets use the same fabric. The extra $50 buys a pocket for the boarding pass and one adjustment within 30 days.",
           "src": [
             {
               "id": "lane",
@@ -248,9 +248,9 @@
             }
           ],
           "options": [
-            "A more expensive fabric",
+            "A stronger fabric and a secure inside pocket",
             "A secure pocket and an included sleeve adjustment",
-            "Unlimited alterations for life"
+            "An inside zip pocket and lifetime alterations"
           ],
           "answer": 1
         },
