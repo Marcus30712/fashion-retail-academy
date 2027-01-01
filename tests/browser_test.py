@@ -1015,7 +1015,7 @@ def test_visual_guides(open_page):
         page.locator('[data-activity="visuals"]').click()
         before = save_of(page)
         guides = page.locator(".visual-guide")
-        expect(guides).to_have_count(18)
+        expect(guides).to_have_count(23)
         for guide in guides.all():
             guide.locator(":scope > summary").click()
             expect(guide.locator('.lina[data-outfit="classic"]')).to_be_visible()
@@ -1043,10 +1043,10 @@ def test_visual_guides(open_page):
         expect(floor.locator(".floor-plan.clear")).to_be_visible()
         floor.locator("button").click()
         expect(floor.locator(".floor-plan.clear")).to_have_count(0)
-        page.locator('[data-guide="11-1"] button').click()
-        expect(page.locator('[data-guide="11-1"] [role="status"]')).to_contain_text("$19")
-        page.locator('[data-guide="11-1"] button').click()
-        expect(page.locator('[data-guide="11-1"] [role="status"]')).to_contain_text("sold separately")
+        page.locator('[data-guide="11-1"]:not(:has(.lab)) button').click()
+        expect(page.locator('[data-guide="11-1"]:not(:has(.lab)) [role="status"]')).to_contain_text("$19")
+        page.locator('[data-guide="11-1"]:not(:has(.lab)) button').click()
+        expect(page.locator('[data-guide="11-1"]:not(:has(.lab)) [role="status"]')).to_contain_text("sold separately")
         for key, result in [("5-1", "$70"), ("9-3", "Sand sold"), ("20-2", "40%")]:
             guide = page.locator(f'[data-guide="{key}"]')
             guide.locator("details summary").click()
@@ -1405,6 +1405,11 @@ def test_interactive_labs(open_page):
         page.locator('[data-activity="visuals"]').click()
         before = save_of(page)
         for key, choices in {
+            "2-2": [("Direct", "$30 on its own site"), ("Partners", "Brand receives · $27")],
+            "39-1": [("Late start", "Release · Fri close"), ("Late truck", "Waiting for truck")],
+            "11-1": [("Aisle", "Path blocked"), ("Side bay", "Clear route")],
+            "20-1": [("15 sales", "Operating result · $90"), ("5 sales", "Operating result · −$30")],
+            "10-3": [("Peak", "12 left"), ("Clearance", "3 left")],
             "2-1": [("Late fabric", "0 ready"), ("Split shipment", "16 ready")],
             "3-2": [("Knit", "Loops"), ("Seam", "gap")],
             "11-2": [("Wall display", "clear"), ("Outfit display", "Look 01")],

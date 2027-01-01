@@ -122,7 +122,84 @@ function kpis() {
   });
 }
 
+function channels() {
+  return compare(["Wholesale","Direct","Partners"],i=>{
+    const route=[
+      [["Factory","Makes the shirt"],["Brand","Sells stock to a shop"],["Retailer","Buys for $12 and sells for $30"]],
+      [["Factory","Makes the shirt"],["Brand","Sells for $30 on its own site"]],
+      [["Factory","Makes the shirt"],["Brand","Lists the shirt for $30"],["Marketplace","Hosts checkout for a $3 fee"]]
+    ][i];
+    return [el("ol",{class:"lab-flow"},[...route,["Shopper","Pays $30"]].map(([role,action])=>
+      el("li",null,el("strong",null,role),action))),
+      el("strong",null,"Brand receives · $"+[12,30,27][i]),
+      el("small",null,["The retailer keeps an $18 gross spread before shop expenses. The brand still pays the factory.",
+        "The brand handles orders and returns. Higher receipts do not guarantee more profit.",
+        "Here the brand remains the seller. The platform passes on $30 minus its $3 fee."][i]),
+      el("small",null,"Illustrative channels before production and delivery costs. Follow the shirt down and payments back up.")];
+  });
+}
+
+function timeline() {
+  return compare(["On time","Late start","Late truck"],i=>{
+    const start=i===1?1:0, arrival=start+2+Number(i===2);
+    const days=["Mon","Tue","Wed","Thu","Fri"];
+    return [el("div",{class:"shirt-week"},days.map((day,n)=>{
+      const action=n<start?"Waiting for fabric":n<start+2?"Cut and sew":n<arrival?"Waiting for truck":
+        n===arrival?"Transport":n===arrival+1?"Receive and check":"On sale";
+      return el("div",{class:action.startsWith("Waiting")?"lab-alert":""},el("b",null,day),action);
+    })),el("strong",null,"Release · "+days[arrival+1]+" close"),
+    el("small",null,["Sewing starts Monday. Each stage starts the next working morning. Check the cartons before releasing stock.",
+      "Fabric arrives Tuesday morning. Both sewing days and the truck booking move forward by one day.",
+      "The shirts are ready Tuesday evening but miss Wednesday’s truck. Transport moves to Thursday."][i])];
+  });
+}
+
+function displayZone() {
+  return compare(["Window","Aisle","Side bay"],i=>{
+    const slots=["Till","↑","Sizes","Denim","↑","Bay","Window","Entry","Mirror"];
+    const target=[6,4,5][i];
+    slots[target]="New look";
+    return [el("div",{class:"lab-map"},slots.map((label,n)=>el("b",
+      {class:n===target?"lab-alert":[1,4,7].includes(n)?"lab-route":""},label))),
+      el("strong",null,["Visible from outside","Path blocked","Clear route · sizes nearby"][i]),
+      el("p",null,["A window attracts attention, but the matching sizes are across the store. Try moving the outfit closer.",
+        "The outfit catches the eye but interrupts the route to the till. Keep this aisle open.",
+        "The side bay pairs the outfit with nearby sizes. Show each price and check that people can reach the rail."][i])];
+  });
+}
+
+function earnings() {
+  return compare(["10 sales","15 sales","5 sales"],i=>{
+    const units=[10,15,5][i], net=units*20, gross=net-units*8, operating=gross-90;
+    return [line(cell("Visits",50),cell("Conversion",pct(units,50))),
+      ...[["Net sales",net],["Gross profit",gross],["Operating result",operating]].flatMap(([name,n])=>[
+        el("strong",null,name+" · "+(n<0?"−":"")+"$"+Math.abs(n)),
+        el("div",{class:n<0?"loss-bar":""},meter(Math.abs(n),300))]),
+      el("small",null,"Bar length shows magnitude on a $300 scale. One $20 shirt per buying visit, no returns."),
+      el("p",null,"Deduct $"+units*8+" for shirts sold, then $90 in fixed expenses. "+
+        (operating<0?"Gross profit falls short by $"+(-operating)+".":"Operating margin · "+pct(operating,net)))];
+  });
+}
+
+function season() {
+  return compare(["Launch","Peak","Clearance"],i=>{
+    const opening=[40,32,12][i], received=[0,10,0][i], sold=[8,30,9][i], left=opening+received-sold;
+    return [el("strong",null,"Seasonal jackets · "+[1,2,3][i]+" / 3"),
+      line(cell("Opening",opening),cell("In","+"+received),cell("Sold","−"+sold)),
+      el("div",{class:"lab-stock","aria-hidden":"true"},Array.from({length:48},(_,j)=>el("i",{class:j<left?"filled":""}))),
+      el("b",null,left+" left · 48 spaces"),
+      el("p",null,["Eight jackets sold. Carry the remaining 32 into peak season.",
+        "Ten more arrive before the rush. Without them, selling 30 would leave just two jackets.",
+        "A markdown helps move nine of the last 12. Compare transfer costs with a further discount on the final three."][i])];
+  });
+}
+
 export const labs = [
+  ["foundations","2-2","Who earns what?","present","Follow a $30 shirt through three ways of selling.",channels],
+  ["strategy","39-1","From sewing to sale","busy","Can the store release the shirts by Thursday evening?",timeline],
+  ["affordable","11-1","Place the new look","think","Move the display near sizes and keep the path to checkout open.",displayZone],
+  ["management","20-1","From visits to profit","notes","What happens when more visitors buy a shirt?",earnings],
+  ["affordable","10-3","A jacket through the season","tag","How many jackets carry over to the next stage?",season],
   ["foundations","2-1","Trace a delivery","busy","Where can a shipment of 24 shirts get delayed?",supply],
   ["foundations","3-2","Inspect fabric construction","measure","Compare cotton fabrics and spot a missed stitch.",textiles],
   ["affordable","11-2","Plan the sales floor","present","Can shoppers see the outfit and reach checkout?",floor],

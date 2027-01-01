@@ -716,3 +716,7 @@ button, a { touch-action: manipulation; }
 .store-ledger {padding:6px 12px; background:var(--paper); border-radius:14px;}
 .store-ledger .store-row:nth-child(3),.store-ledger .store-row:nth-child(5),.store-ledger .store-row:nth-child(8) {color:var(--accent-ink); font-weight:bold;}
 .store meter { width:100%; height:18px; accent-color:var(--accent); }
+
+.shirt-week { display:grid; gap:4px; }
+.shirt-week > div { display:grid; grid-template-columns:3em 1fr; padding:8px; border-radius:8px; background:var(--paper); font-size:.9rem; }
+.loss-bar .lab-track div { background:#c55735; }
