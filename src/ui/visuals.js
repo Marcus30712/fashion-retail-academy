@@ -1,3 +1,4 @@
+import { productGuides } from "./products.js";
 import { el, bar } from "./dom.js";
 import { lina } from "./lina.js";
 
@@ -62,6 +63,7 @@ function chart(rows, explanation) {
 }
 
 const guides = [
+  ...productGuides,
   ["foundations","1-3","Follow a shirt","present","Tap each step to trace this shirt from sketch to sale.", journey],
   ["foundations","5-1","Where did the sales go?","notes","Compare each amount with the same $200 in sales.", () =>
     chart([["Sales",200,200,"$"],["Gross profit",120,200,"$"],["Operating profit",70,200,"$"]],
@@ -83,8 +85,7 @@ function guide([,id,title,pose,prompt,build]) {
 }
 
 export function lessonGuide(pack, lesson) {
-  const entry = guides.find(([slug,id]) => slug === pack && id === lesson);
-  return entry ? guide(entry) : null;
+  return guides.filter(([slug,id]) => slug === pack && id === lesson).map(guide);
 }
 
 export function visualLibrary() {

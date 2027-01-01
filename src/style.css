@@ -580,3 +580,9 @@ button, a { touch-action: manipulation; }
 .floor-plan.clear .rail { grid-column:2; margin:0; background:#176353; }
 .visual-metric { padding:7px 0; font-size:.95rem; }
 .visual-metric .bar { margin-top:6px; height:12px; background:var(--card); }
+
+.product-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(92px,100%),1fr)); gap:10px; margin:14px 0; }
+.product-grid .btn { display:flex; flex-direction:column; min-width:0; padding:12px 5px; overflow-wrap:anywhere; }
+.product-grid svg { width:58px; max-width:100%; }
+.product-grid [aria-pressed=true] { border-color:var(--accent); box-shadow:0 3px 0 var(--accent); }
+.product-grid + p { border-top:1px solid var(--line); padding:12px 0 0; }

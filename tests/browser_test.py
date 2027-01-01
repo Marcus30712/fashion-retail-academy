@@ -989,11 +989,19 @@ def test_visual_guides(open_page):
         before = save_of(page)
         page.locator(".visual-library > summary").click()
         guides = page.locator(".visual-guide")
-        expect(guides).to_have_count(7)
+        expect(guides).to_have_count(12)
         for guide in guides.all():
             guide.locator(":scope > summary").click()
             expect(guide.locator('.lina[data-outfit="classic"]')).to_be_visible()
             fits(page, "visual guide")
+        for label, result in [("Straight", "thigh"), ("Cardigan", "Apparel"), ("Trainer", "Footwear"),
+                              ("Tote", "Accessories"), ("Linen", "flax"), ("Dryer", "Do not tumble dry"),
+                              ("Triangle", "Do not bleach"), ("Claim local fabric", "Try again"),
+                              ("Show the pleat", "Good choice")]:
+            option = page.locator(".product-grid").get_by_role("button", name=label, exact=True)
+            option.click()
+            expect(option).to_have_attribute("aria-pressed", "true")
+            expect(option.locator("../..").locator("[role=status]")).to_contain_text(result)
         page.locator(".visual-flow button").last.click()
         expect(page.locator(".visual-flow + p")).to_contain_text("retail sale")
         tag = page.locator('[data-guide="7-1"]')
