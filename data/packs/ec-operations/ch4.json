@@ -1,0 +1,564 @@
+{
+  "id": 4,
+  "title": "EC10 · Stock availability",
+  "lessons": [
+    {
+      "id": "EC10.1",
+      "title": "What can we promise?",
+      "goal": "Calculate sellable units without subtracting a hold twice.",
+      "cards": [
+        {
+          "say": "The shelf holds ten navy medium tees. Three are reserved for confirmed orders and a separate tee is damaged.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.1 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        },
+        {
+          "say": "Sellable stock excludes both groups here. Ten minus three minus one leaves six units for new orders.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.1 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        },
+        {
+          "say": "Check the starting figure before subtracting. If a screen already excludes reservations, subtract only remaining exclusions.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.1 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Start with a clearly defined stock count.",
+        "Remove distinct holds and damaged units once.",
+        "Recheck released stock before offering it."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "What can we promise?",
+          "q": "How many physical tees are on the shelf?",
+          "options": [
+            "6",
+            "7",
+            "10"
+          ],
+          "answer": 2,
+          "explain": "Reserved and damaged units are still physically present.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.1 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "What can we promise?",
+          "q": "How many different units are excluded?",
+          "options": [
+            "3",
+            "1",
+            "4"
+          ],
+          "answer": 2,
+          "explain": "The damaged tee is separate from the three holds.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.1 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "What can we promise?",
+          "q": "What quantity can Lina offer now?",
+          "options": [
+            "7",
+            "6",
+            "9"
+          ],
+          "answer": 1,
+          "explain": "Remove four excluded units from ten.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.1 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "What can we promise?",
+          "q": "A screen shows seven after holds. What still needs removing?",
+          "options": [
+            "One damaged tee",
+            "Three holds again",
+            "All seven"
+          ],
+          "answer": 0,
+          "explain": "The screen has already removed reservations.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.1 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "What can we promise?",
+          "q": "One hold expires and that tee passes inspection. What is available now?",
+          "options": [
+            "5",
+            "10",
+            "7"
+          ],
+          "answer": 2,
+          "explain": "One sound unit returns to the previous six.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.1 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Reconcile the shelf for the next shift.",
+          "model": "Ten physical units include three holds and one damaged tee. Six remain sellable.",
+          "keys": [
+            "Physical",
+            "Holds",
+            "Damage"
+          ],
+          "explain": "Calculate sellable units without subtracting a hold twice.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.1 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC10.2",
+      "title": "Four requested, three available",
+      "goal": "Resolve a shortfall without changing an order silently.",
+      "cards": [
+        {
+          "say": "A team requests four matching sand tees in medium. Lina verifies three sellable units at her location.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.2 · fictional exercise"
+            },
+            {
+              "id": "r30",
+              "loc": "Salable quantity checks"
+            }
+          ]
+        },
+        {
+          "say": "The shortfall is one unit. Another branch lists two, but its count has not been confirmed.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.2 · fictional exercise"
+            },
+            {
+              "id": "r30",
+              "loc": "Salable quantity checks"
+            }
+          ]
+        },
+        {
+          "say": "Ask the branch to verify and reserve one before promising all four. Confirm any split delivery, extra cost and timing with the buyer.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.2 · fictional exercise"
+            },
+            {
+              "id": "r30",
+              "loc": "Salable quantity checks"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Compare requested units with verified local stock.",
+        "Confirm the missing quantity before promising fulfillment.",
+        "Agree on timing and costs before splitting a delivery."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Four requested, three available",
+          "q": "How many matching units are verified locally?",
+          "options": [
+            "4",
+            "5",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "Only the local three are confirmed sellable.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.2 · fictional exercise"
+            },
+            {
+              "id": "r30",
+              "loc": "Salable quantity checks"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Four requested, three available",
+          "q": "How many more units does the team need?",
+          "options": [
+            "1",
+            "2",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "Four requested minus three verified leaves one.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.2 · fictional exercise"
+            },
+            {
+              "id": "r30",
+              "loc": "Salable quantity checks"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Four requested, three available",
+          "q": "Which action supports a firm promise?",
+          "options": [
+            "Rely on yesterday’s count",
+            "Swap in a large",
+            "Confirm and reserve the missing tee"
+          ],
+          "answer": 2,
+          "explain": "The branch must confirm that the matching tee is available.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.2 · fictional exercise"
+            },
+            {
+              "id": "r30",
+              "loc": "Salable quantity checks"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Four requested, three available",
+          "q": "What should Lina discuss before splitting delivery?",
+          "options": [
+            "The warehouse rent",
+            "Timing and any extra cost",
+            "Supplier profit"
+          ],
+          "answer": 1,
+          "explain": "The buyer needs to know how the split affects the order.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.2 · fictional exercise"
+            },
+            {
+              "id": "r30",
+              "loc": "Salable quantity checks"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Four requested, three available",
+          "q": "The branch has none. What is the best reply?",
+          "options": [
+            "Confirm four anyway",
+            "Offer three and ask about alternatives",
+            "Ship a different color silently"
+          ],
+          "answer": 1,
+          "explain": "The customer should decide whether to change the request.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.2 · fictional exercise"
+            },
+            {
+              "id": "r30",
+              "loc": "Salable quantity checks"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Give a careful stock update.",
+          "model": "I can confirm three locally. I will check one more at the branch before promising four.",
+          "keys": [
+            "Three",
+            "Branch",
+            "Confirmation"
+          ],
+          "explain": "Resolve a shortfall without changing an order silently.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.2 · fictional exercise"
+            },
+            {
+              "id": "r30",
+              "loc": "Salable quantity checks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC10.3",
+      "title": "Set a low-stock alert",
+      "goal": "Distinguish a notification from a replenishment order.",
+      "cards": [
+        {
+          "say": "Thread Lane flags a SKU when available stock reaches four or fewer units. Five sand tees remain.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.3 · fictional exercise"
+            },
+            {
+              "id": "r31",
+              "loc": "Alert thresholds"
+            }
+          ]
+        },
+        {
+          "say": "A sale of one drops availability to four. The alert tells Lina to investigate demand and inbound deliveries.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.3 · fictional exercise"
+            },
+            {
+              "id": "r31",
+              "loc": "Alert thresholds"
+            }
+          ]
+        },
+        {
+          "say": "An alert does not place an order in this shop. Check confirmed incoming quantities and delivery dates before buying more.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.3 · fictional exercise"
+            },
+            {
+              "id": "r31",
+              "loc": "Alert thresholds"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "A threshold of four includes four.",
+        "An alert prompts review, not automatic buying.",
+        "Check inbound stock before ordering more."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Set a low-stock alert",
+          "q": "Which count first triggers the alert as stock falls from five?",
+          "options": [
+            "5",
+            "6",
+            "4"
+          ],
+          "answer": 2,
+          "explain": "The rule includes the threshold itself.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.3 · fictional exercise"
+            },
+            {
+              "id": "r31",
+              "loc": "Alert thresholds"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Set a low-stock alert",
+          "q": "Two more sell after the first alert. How many remain?",
+          "options": [
+            "3",
+            "4",
+            "2"
+          ],
+          "answer": 2,
+          "explain": "Subtract two from the four remaining units.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.3 · fictional exercise"
+            },
+            {
+              "id": "r31",
+              "loc": "Alert thresholds"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Set a low-stock alert",
+          "q": "What did the alert create here?",
+          "options": [
+            "A supplier order",
+            "A notification",
+            "A confirmed delivery"
+          ],
+          "answer": 1,
+          "explain": "Buying still requires a separate decision.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.3 · fictional exercise"
+            },
+            {
+              "id": "r31",
+              "loc": "Alert thresholds"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Set a low-stock alert",
+          "q": "Which record helps avoid duplicate buying?",
+          "options": [
+            "The hero image",
+            "Customer email count",
+            "Confirmed inbound orders"
+          ],
+          "answer": 2,
+          "explain": "Stock may already be on its way.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.3 · fictional exercise"
+            },
+            {
+              "id": "r31",
+              "loc": "Alert thresholds"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Set a low-stock alert",
+          "q": "Eight arrive and pass inspection when two remain. What is the new count?",
+          "options": [
+            "10",
+            "8",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "Add eight received units to the two already available.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.3 · fictional exercise"
+            },
+            {
+              "id": "r31",
+              "loc": "Alert thresholds"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain how to respond at four units.",
+          "model": "Review demand and incoming deliveries before placing a new order.",
+          "keys": [
+            "Threshold",
+            "Inbound",
+            "Decision"
+          ],
+          "explain": "Distinguish a notification from a replenishment order.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC10.3 · fictional exercise"
+            },
+            {
+              "id": "r31",
+              "loc": "Alert thresholds"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

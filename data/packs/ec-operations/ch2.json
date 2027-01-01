@@ -1,0 +1,564 @@
+{
+  "id": 2,
+  "title": "EC08 · Product detail pages",
+  "lessons": [
+    {
+      "id": "EC08.1",
+      "title": "Make measurements comparable",
+      "goal": "Label body and garment measurements clearly.",
+      "cards": [
+        {
+          "say": "The body chart gives chest circumference around a person. The garment chart gives width across a tee laid flat.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.1 · fictional exercise"
+            },
+            {
+              "id": "r19",
+              "loc": "Input instructions"
+            }
+          ]
+        },
+        {
+          "say": "Lina measures the medium tee from underarm seam to underarm seam without stretching it. The width is 52 cm.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.1 · fictional exercise"
+            },
+            {
+              "id": "r19",
+              "loc": "Input instructions"
+            }
+          ]
+        },
+        {
+          "say": "A favorite tee measures 50 cm by the same method. The Tide tee is 2 cm wider across the front, though fabric and cut also affect fit.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.1 · fictional exercise"
+            },
+            {
+              "id": "r19",
+              "loc": "Input instructions"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Label body circumference and flat garment width separately.",
+        "Match measurement points, method and units.",
+        "A 2 cm width difference alone cannot predict fit."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Make measurements comparable",
+          "q": "Which measurement goes around a person?",
+          "options": [
+            "Flat tee width",
+            "Sleeve length",
+            "Body chest circumference"
+          ],
+          "answer": 2,
+          "explain": "Circumference follows the body all the way around.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.1 · fictional exercise"
+            },
+            {
+              "id": "r19",
+              "loc": "Input instructions"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Make measurements comparable",
+          "q": "How should Lina measure the comparison tee?",
+          "options": [
+            "Flat and unstretched",
+            "Pulled tight",
+            "Folded in half"
+          ],
+          "answer": 0,
+          "explain": "Use the same method for both shirts.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.1 · fictional exercise"
+            },
+            {
+              "id": "r19",
+              "loc": "Input instructions"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Make measurements comparable",
+          "q": "Which label best describes the recorded 52?",
+          "options": [
+            "Body size",
+            "Flat chest width in cm",
+            "Chest"
+          ],
+          "answer": 1,
+          "explain": "The label states what was measured and the unit.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.1 · fictional exercise"
+            },
+            {
+              "id": "r19",
+              "loc": "Input instructions"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Make measurements comparable",
+          "q": "How much wider is Tide laid flat?",
+          "options": [
+            "2 cm",
+            "4 cm",
+            "102 cm"
+          ],
+          "answer": 0,
+          "explain": "Subtract 50 from 52 without doubling.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.1 · fictional exercise"
+            },
+            {
+              "id": "r19",
+              "loc": "Input instructions"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Make measurements comparable",
+          "q": "Can Lina promise the same fit from width alone?",
+          "options": [
+            "No, cut and fabric matter",
+            "Yes, both are medium",
+            "Yes, width determines everything"
+          ],
+          "answer": 0,
+          "explain": "Other dimensions and stretch can change the fit.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.1 · fictional exercise"
+            },
+            {
+              "id": "r19",
+              "loc": "Input instructions"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Write a clear size note.",
+          "model": "Medium measures 52 cm across the chest, laid flat from seam to seam.",
+          "keys": [
+            "Medium",
+            "52 cm",
+            "Flat"
+          ],
+          "explain": "Label body and garment measurements clearly.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.1 · fictional exercise"
+            },
+            {
+              "id": "r19",
+              "loc": "Input instructions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC08.2",
+      "title": "Describe the image’s job",
+      "goal": "Choose useful text for product photos and controls.",
+      "cards": [
+        {
+          "say": "Alternative text communicates what an image contributes. A side photo shows the Tide hem falling below the hip.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.2 · fictional exercise"
+            },
+            {
+              "id": "r26",
+              "loc": "Choosing an image alternative"
+            }
+          ]
+        },
+        {
+          "say": "A decorative wave adds no information. Give it empty alternative text so screen readers can skip it.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.2 · fictional exercise"
+            },
+            {
+              "id": "r26",
+              "loc": "Choosing an image alternative"
+            }
+          ]
+        },
+        {
+          "say": "An image-only button needs an accessible name describing its action. A magnifier that enlarges the photo can be called Zoom product photo.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.2 · fictional exercise"
+            },
+            {
+              "id": "r26",
+              "loc": "Choosing an image alternative"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Describe details a shopper needs from an image.",
+        "Give purely decorative images empty alternative text.",
+        "Name an image button by its action."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Describe the image’s job",
+          "q": "Which detail helps someone understand the side photo?",
+          "options": [
+            "IMG230.jpg",
+            "Nice image",
+            "Hem ends below the hip"
+          ],
+          "answer": 2,
+          "explain": "The hem position conveys information about length.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.2 · fictional exercise"
+            },
+            {
+              "id": "r26",
+              "loc": "Choosing an image alternative"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Describe the image’s job",
+          "q": "What should a purely decorative wave receive?",
+          "options": [
+            "A full product description",
+            "Empty alternative text",
+            "A price label"
+          ],
+          "answer": 1,
+          "explain": "Decorative artwork contributes no new meaning.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.2 · fictional exercise"
+            },
+            {
+              "id": "r26",
+              "loc": "Choosing an image alternative"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Describe the image’s job",
+          "q": "Which name helps a shopper use the magnifier?",
+          "options": [
+            "Silver circle",
+            "Zoom product photo",
+            "Graphic"
+          ],
+          "answer": 1,
+          "explain": "An action name tells the shopper what happens.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.2 · fictional exercise"
+            },
+            {
+              "id": "r26",
+              "loc": "Choosing an image alternative"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Describe the image’s job",
+          "q": "A new back photo reveals a pleat. What should the description mention?",
+          "options": [
+            "The back pleat",
+            "The file format",
+            "Only the brand"
+          ],
+          "answer": 0,
+          "explain": "The pleat is useful information unique to this view.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.2 · fictional exercise"
+            },
+            {
+              "id": "r26",
+              "loc": "Choosing an image alternative"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Describe the image’s job",
+          "q": "What determines the right description?",
+          "options": [
+            "File size",
+            "Upload date",
+            "Purpose in context"
+          ],
+          "answer": 2,
+          "explain": "A button and a product view serve different purposes.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.2 · fictional exercise"
+            },
+            {
+              "id": "r26",
+              "loc": "Choosing an image alternative"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Brief the photo editor.",
+          "model": "Describe the hem, skip the decorative wave and name the zoom action.",
+          "keys": [
+            "Hem",
+            "Decoration",
+            "Zoom"
+          ],
+          "explain": "Choose useful text for product photos and controls.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.2 · fictional exercise"
+            },
+            {
+              "id": "r26",
+              "loc": "Choosing an image alternative"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC08.3",
+      "title": "Audit a listing before release",
+      "goal": "Remove claims that lack evidence.",
+      "cards": [
+        {
+          "say": "The signed sample sheet lists 95% cotton and 5% elastane. The draft says pure cotton.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.3 · fictional exercise"
+            },
+            {
+              "id": "r79",
+              "loc": "Ethical Issues in Retailing and Wholesaling"
+            }
+          ]
+        },
+        {
+          "say": "The care label specifies a cold wash. The draft promises the tee will never shrink, but no test supports that claim.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.3 · fictional exercise"
+            },
+            {
+              "id": "r79",
+              "loc": "Ethical Issues in Retailing and Wholesaling"
+            }
+          ]
+        },
+        {
+          "say": "Thread Lane’s fictional policy gives 14 days for eligible unworn returns. Replace the draft’s unconditional promise with the verified terms and a policy link.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.3 · fictional exercise"
+            },
+            {
+              "id": "r79",
+              "loc": "Ethical Issues in Retailing and Wholesaling"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Verify fiber percentages against the sample sheet.",
+        "Use supported care instructions.",
+        "Check return eligibility before making a promise."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Audit a listing before release",
+          "q": "Which source verifies fiber composition here?",
+          "options": [
+            "Signed sample sheet",
+            "Product nickname",
+            "Photo color"
+          ],
+          "answer": 0,
+          "explain": "The sheet records both fibers and their percentages.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.3 · fictional exercise"
+            },
+            {
+              "id": "r79",
+              "loc": "Ethical Issues in Retailing and Wholesaling"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Audit a listing before release",
+          "q": "Which wording matches the sheet?",
+          "options": [
+            "Pure cotton",
+            "95% cotton and 5% elastane",
+            "95% elastane"
+          ],
+          "answer": 1,
+          "explain": "The blend includes a small amount of elastane.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.3 · fictional exercise"
+            },
+            {
+              "id": "r79",
+              "loc": "Ethical Issues in Retailing and Wholesaling"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Audit a listing before release",
+          "q": "What can Lina safely say about care?",
+          "options": [
+            "Guaranteed shrink-free",
+            "Hot wash tested",
+            "Cold wash as labeled"
+          ],
+          "answer": 2,
+          "explain": "Only the cold wash instruction has support.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.3 · fictional exercise"
+            },
+            {
+              "id": "r79",
+              "loc": "Ethical Issues in Retailing and Wholesaling"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Audit a listing before release",
+          "q": "What is missing from “all returns accepted” here?",
+          "options": [
+            "Time and condition limits",
+            "Ad spend",
+            "Supplier name"
+          ],
+          "answer": 0,
+          "explain": "The case policy limits timing and eligibility.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.3 · fictional exercise"
+            },
+            {
+              "id": "r79",
+              "loc": "Ethical Issues in Retailing and Wholesaling"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Audit a listing before release",
+          "q": "When should Lina approve the page?",
+          "options": [
+            "Before reviewing the draft",
+            "After checking corrected copy",
+            "As soon as photos load"
+          ],
+          "answer": 1,
+          "explain": "Check the final visible wording against the evidence.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.3 · fictional exercise"
+            },
+            {
+              "id": "r79",
+              "loc": "Ethical Issues in Retailing and Wholesaling"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Give the editor three corrections.",
+          "model": "State the blend, keep the cold wash instruction and link the return conditions.",
+          "keys": [
+            "Fabric",
+            "Care",
+            "Returns"
+          ],
+          "explain": "Remove claims that lack evidence.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC08.3 · fictional exercise"
+            },
+            {
+              "id": "r79",
+              "loc": "Ethical Issues in Retailing and Wholesaling"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

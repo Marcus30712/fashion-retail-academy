@@ -1,0 +1,162 @@
+{
+  "id": "ec-operations",
+  "name": "Fashion E-Commerce Operations",
+  "role": "Intermediate · 6 modules",
+  "summary": "Launch the Tide tee with Lina. Check the listing, manage stock and resolve a damaged return.",
+  "lang": "en",
+  "version": "1.0.0",
+  "focus": [
+    "Catalog",
+    "Merchandising",
+    "Inventory",
+    "Pricing",
+    "Fulfillment"
+  ],
+  "sources": [
+    {
+      "id": "studio",
+      "kind": "case",
+      "title": "Thread Lane · original operations cases"
+    },
+    {
+      "id": "r54",
+      "title": "commercetools/commercetools-api-reference",
+      "url": "https://github.com/commercetools/commercetools-api-reference/blob/2195970e4e5f3df29e8481ee2c7fbd38011f7979/api-specs/api/types/product/ProductVariant.raml",
+      "kind": "web"
+    },
+    {
+      "id": "r38",
+      "title": "schemaorg/schemaorg",
+      "url": "https://github.com/schemaorg/schemaorg/blob/a7e6c9c8d7dc5d89032473f4e6740cce17363e71/data/releases/29.0/schemaorg-current-https.ttl",
+      "kind": "web"
+    },
+    {
+      "id": "r12",
+      "title": "woocommerce/woocommerce",
+      "url": "https://github.com/woocommerce/woocommerce/blob/6ca18a697e8d3d6dde3218722b2c7ef62779fa9f/docs/apis/store-api/resources-endpoints/products.md",
+      "kind": "web"
+    },
+    {
+      "id": "r19",
+      "title": "w3c/wai-tutorials",
+      "url": "https://github.com/w3c/wai-tutorials/blob/ef7a612c0014bd1514bcd7e1d8d5f02fa5ed43d7/content/forms/instructions.md",
+      "kind": "web"
+    },
+    {
+      "id": "r26",
+      "title": "w3c/wai-tutorials",
+      "url": "https://github.com/w3c/wai-tutorials/blob/ef7a612c0014bd1514bcd7e1d8d5f02fa5ed43d7/content/images/decision-tree.md",
+      "kind": "web"
+    },
+    {
+      "id": "r79",
+      "title": "openstax/osbooks-principles-marketing",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0/modules/m00123/index.cnxml",
+      "kind": "web"
+    },
+    {
+      "id": "r77",
+      "title": "openstax/osbooks-principles-marketing",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0/modules/m00119/index.cnxml",
+      "kind": "web"
+    },
+    {
+      "id": "r8",
+      "title": "Shopify/dawn",
+      "url": "https://github.com/Shopify/dawn/blob/ff017e5e8e628baecea4dd43fc94b6c1116fee3e/snippets/price.liquid",
+      "kind": "web"
+    },
+    {
+      "id": "r4",
+      "title": "Shopify/dawn",
+      "url": "https://github.com/Shopify/dawn/blob/ff017e5e8e628baecea4dd43fc94b6c1116fee3e/sections/related-products.liquid",
+      "kind": "web"
+    },
+    {
+      "id": "r28",
+      "title": "magento/devdocs",
+      "url": "https://github.com/magento/devdocs/blob/f99b4927ca0b0c75eb4910ecd718da00957f9491/src/guides/v2.3/inventory/reservations.md",
+      "kind": "web"
+    },
+    {
+      "id": "r30",
+      "title": "magento/devdocs",
+      "url": "https://github.com/magento/devdocs/blob/f99b4927ca0b0c75eb4910ecd718da00957f9491/src/guides/v2.3/rest/modules/inventory/check-salable-quantity.md",
+      "kind": "web"
+    },
+    {
+      "id": "r31",
+      "title": "magento/devdocs",
+      "url": "https://github.com/magento/devdocs/blob/f99b4927ca0b0c75eb4910ecd718da00957f9491/src/guides/v2.3/rest/modules/inventory/manage-low-quantity.md",
+      "kind": "web"
+    },
+    {
+      "id": "r61",
+      "title": "openstax/osbooks-principles-marketing",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0/modules/m00080/index.cnxml",
+      "kind": "web"
+    },
+    {
+      "id": "r55",
+      "title": "commercetools/commercetools-api-reference",
+      "url": "https://github.com/commercetools/commercetools-api-reference/blob/2195970e4e5f3df29e8481ee2c7fbd38011f7979/api-specs/api/types/cart/DiscountCodeState.raml",
+      "kind": "web"
+    },
+    {
+      "id": "r41",
+      "title": "openstax/osbooks-principles-accounting-bundle",
+      "url": "https://github.com/openstax/osbooks-principles-accounting-bundle/blob/2165bf6454c0279c1284e19ac7febc101f7956ad/modules/m67866/index.cnxml",
+      "kind": "web"
+    },
+    {
+      "id": "r49",
+      "title": "commercetools/commercetools-api-reference",
+      "url": "https://github.com/commercetools/commercetools-api-reference/blob/2195970e4e5f3df29e8481ee2c7fbd38011f7979/api-specs/api/types/order/Delivery.raml",
+      "kind": "web"
+    },
+    {
+      "id": "r45",
+      "title": "commercetools/commercetools-api-reference",
+      "url": "https://github.com/commercetools/commercetools-api-reference/blob/2195970e4e5f3df29e8481ee2c7fbd38011f7979/api-specs/api/types/order/ShipmentState.raml",
+      "kind": "web"
+    },
+    {
+      "id": "r35",
+      "title": "woocommerce/woocommerce",
+      "url": "https://github.com/woocommerce/woocommerce/blob/6ca18a697e8d3d6dde3218722b2c7ef62779fa9f/plugins/woocommerce/includes/wc-order-functions.php",
+      "kind": "web"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": "EC07 · Product registration",
+      "file": "ch1.json"
+    },
+    {
+      "id": 2,
+      "title": "EC08 · Product detail pages",
+      "file": "ch2.json"
+    },
+    {
+      "id": 3,
+      "title": "EC09 · Digital merchandising",
+      "file": "ch3.json"
+    },
+    {
+      "id": 4,
+      "title": "EC10 · Stock availability",
+      "file": "ch4.json"
+    },
+    {
+      "id": 5,
+      "title": "EC11 · Pricing and promotions",
+      "file": "ch5.json"
+    },
+    {
+      "id": 6,
+      "title": "EC12 · Fulfillment and service",
+      "file": "ch6.json"
+    }
+  ]
+}

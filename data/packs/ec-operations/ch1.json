@@ -1,0 +1,564 @@
+{
+  "id": 1,
+  "title": "EC07 · Product registration",
+  "lessons": [
+    {
+      "id": "EC07.1",
+      "title": "Build a size and color grid",
+      "goal": "Assign one stock code to each sellable combination.",
+      "cards": [
+        {
+          "say": "Thread Lane launches the Tide tee in navy and sand. Each color comes in S, M and L.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.1 · fictional exercise"
+            },
+            {
+              "id": "r54",
+              "loc": "Product Variant"
+            }
+          ]
+        },
+        {
+          "say": "A stock keeping unit (SKU) identifies a specific option in Lina’s inventory. Her code T-N-M means Tide, navy, medium.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.1 · fictional exercise"
+            },
+            {
+              "id": "r54",
+              "loc": "Product Variant"
+            }
+          ]
+        },
+        {
+          "say": "Multiply colors by sizes when every combination exists. Two colors times three sizes give six distinct codes.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.1 · fictional exercise"
+            },
+            {
+              "id": "r54",
+              "loc": "Product Variant"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Count each offered color and size pair once.",
+        "Assign one SKU per distinct option.",
+        "Count identical pieces as units of the same SKU."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Build a size and color grid",
+          "q": "How many codes cover this launch?",
+          "options": [
+            "6",
+            "5",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "Each of two colors needs three size codes.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.1 · fictional exercise"
+            },
+            {
+              "id": "r54",
+              "loc": "Product Variant"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Build a size and color grid",
+          "q": "What does T-N-M identify?",
+          "options": [
+            "Sand medium",
+            "Navy small",
+            "Navy medium"
+          ],
+          "answer": 2,
+          "explain": "N selects navy and M selects medium.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.1 · fictional exercise"
+            },
+            {
+              "id": "r54",
+              "loc": "Product Variant"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Build a size and color grid",
+          "q": "Which code follows Lina’s pattern for sand large?",
+          "options": [
+            "T-L-S",
+            "T-S-L",
+            "T-N-L"
+          ],
+          "answer": 1,
+          "explain": "The color comes before the size.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.1 · fictional exercise"
+            },
+            {
+              "id": "r54",
+              "loc": "Product Variant"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Build a size and color grid",
+          "q": "Five identical navy mediums arrive. How many distinct SKUs do they represent?",
+          "options": [
+            "1",
+            "5",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "Quantity changes while the option stays the same.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.1 · fictional exercise"
+            },
+            {
+              "id": "r54",
+              "loc": "Product Variant"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Build a size and color grid",
+          "q": "Adding XL only in sand brings the total to what?",
+          "options": [
+            "7",
+            "8",
+            "12"
+          ],
+          "answer": 0,
+          "explain": "Only one extra combination joins the six.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.1 · fictional exercise"
+            },
+            {
+              "id": "r54",
+              "loc": "Product Variant"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Brief the stock team on the grid.",
+          "model": "Two colors and three sizes give six SKUs. T-N-M identifies navy medium.",
+          "keys": [
+            "Colors",
+            "Sizes",
+            "SKU"
+          ],
+          "explain": "Assign one stock code to each sellable combination.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.1 · fictional exercise"
+            },
+            {
+              "id": "r54",
+              "loc": "Product Variant"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC07.2",
+      "title": "Catch a duplicate SKU",
+      "goal": "Separate shared details from variant records.",
+      "cards": [
+        {
+          "say": "The Tide range shares a cotton fabric and crew neckline. Lina records these once for the style.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.2 · fictional exercise"
+            },
+            {
+              "id": "r38",
+              "loc": "ProductGroup, isVariantOf, sku, material, size, OfferShippingDetails and MerchantReturnPolicy"
+            }
+          ]
+        },
+        {
+          "say": "Each option has its own size, color, stock and price fields. Navy M costs $24 while sand M costs $22.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.2 · fictional exercise"
+            },
+            {
+              "id": "r38",
+              "loc": "ProductGroup, isVariantOf, sku, material, size, OfferShippingDetails and MerchantReturnPolicy"
+            }
+          ]
+        },
+        {
+          "say": "A copied row gives both mediums the code T-N-M. Pause publication and check the physical tags before correcting the sand row.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.2 · fictional exercise"
+            },
+            {
+              "id": "r38",
+              "loc": "ProductGroup, isVariantOf, sku, material, size, OfferShippingDetails and MerchantReturnPolicy"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Keep shared fabric details at style level.",
+        "Check price and stock for each variant.",
+        "Resolve duplicate codes against physical tags before launch."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Catch a duplicate SKU",
+          "q": "Which field is shared across this range?",
+          "options": [
+            "Color",
+            "Fabric",
+            "Stock count"
+          ],
+          "answer": 1,
+          "explain": "Every Tide tee uses the same cotton fabric.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.2 · fictional exercise"
+            },
+            {
+              "id": "r38",
+              "loc": "ProductGroup, isVariantOf, sku, material, size, OfferShippingDetails and MerchantReturnPolicy"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Catch a duplicate SKU",
+          "q": "Which detail differs between the two mediums?",
+          "options": [
+            "Neckline",
+            "Price",
+            "Size"
+          ],
+          "answer": 1,
+          "explain": "The sand tee costs two dollars less.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.2 · fictional exercise"
+            },
+            {
+              "id": "r38",
+              "loc": "ProductGroup, isVariantOf, sku, material, size, OfferShippingDetails and MerchantReturnPolicy"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Catch a duplicate SKU",
+          "q": "What could a duplicate code cause?",
+          "options": [
+            "Stock assigned to the wrong color",
+            "An automatic price cut",
+            "A larger size range"
+          ],
+          "answer": 0,
+          "explain": "Both colors would point to one identifier.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.2 · fictional exercise"
+            },
+            {
+              "id": "r38",
+              "loc": "ProductGroup, isVariantOf, sku, material, size, OfferShippingDetails and MerchantReturnPolicy"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Catch a duplicate SKU",
+          "q": "What should Lina inspect before changing the code?",
+          "options": [
+            "Ad budget",
+            "Customer ratings",
+            "Tags and variant records"
+          ],
+          "answer": 2,
+          "explain": "Match physical stock to the intended record.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.2 · fictional exercise"
+            },
+            {
+              "id": "r38",
+              "loc": "ProductGroup, isVariantOf, sku, material, size, OfferShippingDetails and MerchantReturnPolicy"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Catch a duplicate SKU",
+          "q": "Which correction preserves separate inventory?",
+          "options": [
+            "Combine both quantities",
+            "Rename both navy",
+            "Give sand M its verified code"
+          ],
+          "answer": 2,
+          "explain": "Distinct identifiers let the shop track each color.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.2 · fictional exercise"
+            },
+            {
+              "id": "r38",
+              "loc": "ProductGroup, isVariantOf, sku, material, size, OfferShippingDetails and MerchantReturnPolicy"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain why the launch is paused.",
+          "model": "Both mediums share one code. Check tags and correct the sand SKU before publishing.",
+          "keys": [
+            "Duplicate",
+            "Tags",
+            "Correction"
+          ],
+          "explain": "Separate shared details from variant records.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.2 · fictional exercise"
+            },
+            {
+              "id": "r38",
+              "loc": "ProductGroup, isVariantOf, sku, material, size, OfferShippingDetails and MerchantReturnPolicy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC07.3",
+      "title": "Why is nobody buying?",
+      "goal": "Check listing visibility before judging demand.",
+      "cards": [
+        {
+          "say": "A saved draft can appear in the staff dashboard while shoppers cannot see it. Lina sees zero orders for Tide.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.3 · fictional exercise"
+            },
+            {
+              "id": "r12",
+              "loc": "Visibility and filtering"
+            }
+          ]
+        },
+        {
+          "say": "The shop has separate settings for publication and catalog visibility. Tide is published but excluded from collection results.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.3 · fictional exercise"
+            },
+            {
+              "id": "r12",
+              "loc": "Visibility and filtering"
+            }
+          ]
+        },
+        {
+          "say": "Test as a shopper after fixing the setting. Check the collection, search results and product link before evaluating sales.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.3 · fictional exercise"
+            },
+            {
+              "id": "r12",
+              "loc": "Visibility and filtering"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "A staff preview can include hidden products.",
+        "Check publication and catalog visibility separately.",
+        "Try search, collection and direct links signed out."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Why is nobody buying?",
+          "q": "What does a staff preview establish?",
+          "options": [
+            "Staff can view the item",
+            "Everyone can buy it",
+            "The item ranks first"
+          ],
+          "answer": 0,
+          "explain": "Preview access alone says little about public access.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.3 · fictional exercise"
+            },
+            {
+              "id": "r12",
+              "loc": "Visibility and filtering"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Why is nobody buying?",
+          "q": "Why is Tide missing from the collection here?",
+          "options": [
+            "A proven lack of demand",
+            "Catalog exclusion",
+            "Too many photos"
+          ],
+          "answer": 1,
+          "explain": "The visibility setting excludes the listing.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.3 · fictional exercise"
+            },
+            {
+              "id": "r12",
+              "loc": "Visibility and filtering"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Why is nobody buying?",
+          "q": "Which check best reflects a shopper’s view?",
+          "options": [
+            "Refresh the staff editor",
+            "Read the supplier invoice",
+            "Open a signed-out browser"
+          ],
+          "answer": 2,
+          "explain": "A signed-out session avoids staff privileges.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.3 · fictional exercise"
+            },
+            {
+              "id": "r12",
+              "loc": "Visibility and filtering"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Why is nobody buying?",
+          "q": "A direct link works. What remains to test?",
+          "options": [
+            "Search and collection placement",
+            "Only staff permissions",
+            "Only the cost price"
+          ],
+          "answer": 0,
+          "explain": "A working link does not establish discoverability.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.3 · fictional exercise"
+            },
+            {
+              "id": "r12",
+              "loc": "Visibility and filtering"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Why is nobody buying?",
+          "q": "What should happen before cutting the price?",
+          "options": [
+            "Assume poor demand",
+            "Remove all sizes",
+            "Restore visibility and observe visits"
+          ],
+          "answer": 2,
+          "explain": "Shoppers need a chance to see the offer.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.3 · fictional exercise"
+            },
+            {
+              "id": "r12",
+              "loc": "Visibility and filtering"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Describe a launch check.",
+          "model": "Publish Tide, check catalog visibility and try the link as a shopper.",
+          "keys": [
+            "Publish",
+            "Visibility",
+            "Shopper"
+          ],
+          "explain": "Check listing visibility before judging demand.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC07.3 · fictional exercise"
+            },
+            {
+              "id": "r12",
+              "loc": "Visibility and filtering"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

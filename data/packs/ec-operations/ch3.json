@@ -1,0 +1,564 @@
+{
+  "id": 3,
+  "title": "EC09 · Digital merchandising",
+  "lessons": [
+    {
+      "id": "EC09.1",
+      "title": "Choose a featured style",
+      "goal": "Balance seasonal relevance with size availability.",
+      "cards": [
+        {
+          "say": "The first large image on a collection page is the hero placement. Lina needs a summer workwear feature.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.1 · fictional exercise"
+            },
+            {
+              "id": "r77",
+              "loc": "Retailing Strategy Decisions"
+            }
+          ]
+        },
+        {
+          "say": "Tide is available in S, M and L. The linen shirt has only S left, and a heavy coat has all sizes.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.1 · fictional exercise"
+            },
+            {
+              "id": "r77",
+              "loc": "Retailing Strategy Decisions"
+            }
+          ]
+        },
+        {
+          "say": "The brief prioritizes warm weather and broad size coverage. Feature Tide and keep the linen shirt discoverable with its available size shown.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.1 · fictional exercise"
+            },
+            {
+              "id": "r77",
+              "loc": "Retailing Strategy Decisions"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Choose a feature that fits the season.",
+        "Check stock across the sizes shoppers need.",
+        "Revisit placement when available sizes change."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Choose a featured style",
+          "q": "Which placement gets the first large image?",
+          "options": [
+            "Checkout footer",
+            "Order history",
+            "Hero"
+          ],
+          "answer": 2,
+          "explain": "The hero introduces the collection.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.1 · fictional exercise"
+            },
+            {
+              "id": "r77",
+              "loc": "Retailing Strategy Decisions"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Choose a featured style",
+          "q": "Which option fits summer but has limited sizes?",
+          "options": [
+            "Linen shirt",
+            "Heavy coat",
+            "Tide"
+          ],
+          "answer": 0,
+          "explain": "Only small remains for linen.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.1 · fictional exercise"
+            },
+            {
+              "id": "r77",
+              "loc": "Retailing Strategy Decisions"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Choose a featured style",
+          "q": "Why does the coat lose despite full stock?",
+          "options": [
+            "No sizes",
+            "Poor seasonal fit",
+            "Missing price"
+          ],
+          "answer": 1,
+          "explain": "The brief calls for warm-weather options.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.1 · fictional exercise"
+            },
+            {
+              "id": "r77",
+              "loc": "Retailing Strategy Decisions"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Choose a featured style",
+          "q": "Which item meets both priorities?",
+          "options": [
+            "Tide",
+            "Linen shirt",
+            "Heavy coat"
+          ],
+          "answer": 0,
+          "explain": "Tide combines summer use and three sizes.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.1 · fictional exercise"
+            },
+            {
+              "id": "r77",
+              "loc": "Retailing Strategy Decisions"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Choose a featured style",
+          "q": "Tide sells down to S. What should Lina revisit?",
+          "options": [
+            "Past receipts",
+            "Return deadlines",
+            "Featured placement"
+          ],
+          "answer": 2,
+          "explain": "The original coverage advantage has changed.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.1 · fictional exercise"
+            },
+            {
+              "id": "r77",
+              "loc": "Retailing Strategy Decisions"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Defend the feature choice.",
+          "model": "Tide suits summer and covers three sizes. Linen has only small left.",
+          "keys": [
+            "Summer",
+            "Coverage",
+            "Linen"
+          ],
+          "explain": "Balance seasonal relevance with size availability.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.1 · fictional exercise"
+            },
+            {
+              "id": "r77",
+              "loc": "Retailing Strategy Decisions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC09.2",
+      "title": "Match the card to the price",
+      "goal": "Prevent confusion when variants cost different amounts.",
+      "cards": [
+        {
+          "say": "Sand costs $22 and navy costs $24. Both options are currently available.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.2 · fictional exercise"
+            },
+            {
+              "id": "r8",
+              "loc": "Price ranges and comparison prices"
+            }
+          ]
+        },
+        {
+          "say": "A collection card showing navy with an unqualified $22 can mislead. Show a range or clearly identify the lowest-priced option.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.2 · fictional exercise"
+            },
+            {
+              "id": "r8",
+              "loc": "Price ranges and comparison prices"
+            }
+          ]
+        },
+        {
+          "say": "After a shopper selects navy, the product page and cart should agree on $24. Check both screens before launch.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.2 · fictional exercise"
+            },
+            {
+              "id": "r8",
+              "loc": "Price ranges and comparison prices"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Explain which option qualifies for the lowest price.",
+        "Match the selected variant’s price to the cart.",
+        "Review starting prices when cheaper options sell out."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Match the card to the price",
+          "q": "What is the current price range?",
+          "options": [
+            "$20–$22",
+            "$24–$26",
+            "$22–$24"
+          ],
+          "answer": 2,
+          "explain": "Use the lowest and highest available prices.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.2 · fictional exercise"
+            },
+            {
+              "id": "r8",
+              "loc": "Price ranges and comparison prices"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Match the card to the price",
+          "q": "Which card gives clear pricing for both colors?",
+          "options": [
+            "Every color $22",
+            "Navy $22",
+            "Sand $22, navy $24"
+          ],
+          "answer": 2,
+          "explain": "Listing each price removes ambiguity.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.2 · fictional exercise"
+            },
+            {
+              "id": "r8",
+              "loc": "Price ranges and comparison prices"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Match the card to the price",
+          "q": "What should appear after selecting navy?",
+          "options": [
+            "$22",
+            "$24",
+            "$23"
+          ],
+          "answer": 1,
+          "explain": "The selected variant determines the displayed price.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.2 · fictional exercise"
+            },
+            {
+              "id": "r8",
+              "loc": "Price ranges and comparison prices"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Match the card to the price",
+          "q": "The cart shows $22 for navy without a deal. What next?",
+          "options": [
+            "Hide the cart price",
+            "Investigate the mismatch",
+            "Change the photo only"
+          ],
+          "answer": 1,
+          "explain": "The two screens disagree on the same variant.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.2 · fictional exercise"
+            },
+            {
+              "id": "r8",
+              "loc": "Price ranges and comparison prices"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Match the card to the price",
+          "q": "Sand sells out. Which claim needs review?",
+          "options": [
+            "Available from $22",
+            "Navy costs $24",
+            "Navy is blue"
+          ],
+          "answer": 0,
+          "explain": "The cheapest available option has changed.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.2 · fictional exercise"
+            },
+            {
+              "id": "r8",
+              "loc": "Price ranges and comparison prices"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Report the pricing check.",
+          "model": "Show both prices and verify navy stays at $24 in the cart.",
+          "keys": [
+            "Range",
+            "Navy",
+            "Cart"
+          ],
+          "explain": "Prevent confusion when variants cost different amounts.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.2 · fictional exercise"
+            },
+            {
+              "id": "r8",
+              "loc": "Price ranges and comparison prices"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC09.3",
+      "title": "Recommend a useful layer",
+      "goal": "Choose a relevant and available companion item.",
+      "cards": [
+        {
+          "say": "Jo has chosen a sleeveless dress for an air-conditioned office. She asks for a light layer under $35.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.3 · fictional exercise"
+            },
+            {
+              "id": "r4",
+              "loc": "Related product placement"
+            }
+          ]
+        },
+        {
+          "say": "The recommendation shelf offers a $32 cotton cardigan in her size, a $29 jacket sold out in her size and another dress.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.3 · fictional exercise"
+            },
+            {
+              "id": "r4",
+              "loc": "Related product placement"
+            }
+          ]
+        },
+        {
+          "say": "Recommend one item with a clear reason. Verify the chosen size again if Jo adds it to the cart.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.3 · fictional exercise"
+            },
+            {
+              "id": "r4",
+              "loc": "Related product placement"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Identify the customer’s actual need.",
+        "Check price, size and availability together.",
+        "Explain one relevant recommendation."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Recommend a useful layer",
+          "q": "What need should guide the recommendation?",
+          "options": [
+            "Another dress",
+            "A light office layer",
+            "A winter coat"
+          ],
+          "answer": 1,
+          "explain": "Jo wants extra coverage in a cool office.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.3 · fictional exercise"
+            },
+            {
+              "id": "r4",
+              "loc": "Related product placement"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Recommend a useful layer",
+          "q": "Which option meets the stated limits?",
+          "options": [
+            "Sold-out jacket",
+            "Second dress",
+            "Cotton cardigan"
+          ],
+          "answer": 2,
+          "explain": "The cardigan is available and within budget.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.3 · fictional exercise"
+            },
+            {
+              "id": "r4",
+              "loc": "Related product placement"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Recommend a useful layer",
+          "q": "Why skip the cheaper jacket?",
+          "options": [
+            "Her size is unavailable",
+            "It exceeds $35",
+            "It is a dress"
+          ],
+          "answer": 0,
+          "explain": "A lower price cannot solve the stock constraint.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.3 · fictional exercise"
+            },
+            {
+              "id": "r4",
+              "loc": "Related product placement"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Recommend a useful layer",
+          "q": "How far below $35 is the cardigan?",
+          "options": [
+            "$3",
+            "$6",
+            "$32"
+          ],
+          "answer": 0,
+          "explain": "Subtract the $32 price from the budget ceiling.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.3 · fictional exercise"
+            },
+            {
+              "id": "r4",
+              "loc": "Related product placement"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Recommend a useful layer",
+          "q": "What should Lina recheck when Jo adds it?",
+          "options": [
+            "Chosen size availability",
+            "Campaign impressions",
+            "Last year’s sales"
+          ],
+          "answer": 0,
+          "explain": "Stock can change after the recommendation appears.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.3 · fictional exercise"
+            },
+            {
+              "id": "r4",
+              "loc": "Related product placement"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Pitch the companion item.",
+          "model": "The $32 cardigan is a light office layer and your size is available.",
+          "keys": [
+            "Price",
+            "Use",
+            "Size"
+          ],
+          "explain": "Choose a relevant and available companion item.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC09.3 · fictional exercise"
+            },
+            {
+              "id": "r4",
+              "loc": "Related product placement"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

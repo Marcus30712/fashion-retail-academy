@@ -1748,9 +1748,9 @@ def test_beta_help(open_page):
         assert save_of(page) == before
 
 
-def test_digital_course(open_page):
+@pytest.mark.parametrize("slug,start", [("ec-foundations", 1), ("ec-operations", 7)])
+def test_digital_course(open_page, slug, start):
     packs = os.path.join(ROOT, "data", "packs")
-    slug = "ec-foundations"
     with dev_server(packs) as url:
         client = open_page(url)
         page = client.page
@@ -1760,8 +1760,8 @@ def test_digital_course(open_page):
         expect(page.locator(".course-group[open]")).to_have_attribute("data-group", "core")
         page.locator('[data-group="digital"] summary').click()
         fits(page, "Digital Commerce")
-        page.locator('[data-pack="ec-foundations"]').click()
-        for lid in [f"EC{m:02}.{n}" for m in range(1, 7) for n in range(1, 4)]:
+        page.locator(f'[data-pack="{slug}"]').click()
+        for lid in [f"EC{m:02}.{n}" for m in range(start, start + 6) for n in range(1, 4)]:
             home_ready(page)
             page.locator("#now-start").click()
             play(page, load_lesson(packs, slug, lid))
@@ -1776,3 +1776,29 @@ def test_digital_course(open_page):
         expect(page.locator(".course-bar")).to_have_attribute("aria-valuenow", "0")
         assert save_of(page)["xp"] > 0
         assert not client.errors
+
+
+def test_commerce_course_switch(open_page):
+    packs = os.path.join(ROOT, "data", "packs")
+    with dev_server(packs) as url:
+        page = open_page(url).page
+        page.locator("#welcome-start").click()
+        page.locator("#pack-chip").click()
+        page.locator('[data-group="digital"] > summary').click()
+        page.locator('[data-pack="ec-foundations"]').click()
+        page.locator("#now-start").click()
+        play(page, load_lesson(packs, "ec-foundations", "EC01.1"))
+        page.reload()
+        page.locator("#welcome-start").click()
+        xp = save_of(page)["xp"]
+        page.locator("#pack-chip").click()
+        page.locator('[data-pack="ec-operations"]').click()
+        expect(page.locator(".course-bar")).to_have_attribute("aria-valuenow", "0")
+        page.locator("#now-start").click()
+        play(page, load_lesson(packs, "ec-operations", "EC07.1"))
+        page.reload()
+        page.locator("#welcome-start").click()
+        saved = save_of(page)
+        assert saved["xp"] > xp > 0
+        assert saved["packs"]["ec-foundations"]["completed_lessons"] == ["EC01.1"]
+        assert saved["packs"]["ec-operations"]["completed_lessons"] == ["EC07.1"]

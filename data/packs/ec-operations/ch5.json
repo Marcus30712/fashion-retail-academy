@@ -1,0 +1,564 @@
+{
+  "id": 5,
+  "title": "EC11 · Pricing and promotions",
+  "lessons": [
+    {
+      "id": "EC11.1",
+      "title": "Which discount goes first?",
+      "goal": "Calculate sequential discounts in the stated order.",
+      "cards": [
+        {
+          "say": "A jacket costs $50. This promotion applies 20% off first and then a $5 voucher.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.1 · fictional exercise"
+            },
+            {
+              "id": "r61",
+              "loc": "Pricing Strategies and Tactics for Existing Products"
+            }
+          ]
+        },
+        {
+          "say": "Twenty percent of $50 is $10. The price falls to $40 and the voucher brings it to $35.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.1 · fictional exercise"
+            },
+            {
+              "id": "r61",
+              "loc": "Pricing Strategies and Tactics for Existing Products"
+            }
+          ]
+        },
+        {
+          "say": "Reverse the steps to check the rule. Taking $5 off first leaves $45, then 20% off that amount leaves $36.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.1 · fictional exercise"
+            },
+            {
+              "id": "r61",
+              "loc": "Pricing Strategies and Tactics for Existing Products"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Apply discounts in the published sequence.",
+        "A fixed discount changes the base for later percentages.",
+        "Here, percentage first saves the shopper one extra dollar."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Which discount goes first?",
+          "q": "What is the first saving under the advertised rule?",
+          "options": [
+            "$5",
+            "$10",
+            "$20"
+          ],
+          "answer": 1,
+          "explain": "Multiply $50 by 0.20 to get $10.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.1 · fictional exercise"
+            },
+            {
+              "id": "r61",
+              "loc": "Pricing Strategies and Tactics for Existing Products"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Which discount goes first?",
+          "q": "What price enters the voucher step?",
+          "options": [
+            "$45",
+            "$35",
+            "$40"
+          ],
+          "answer": 2,
+          "explain": "The percentage reduction has already been applied.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.1 · fictional exercise"
+            },
+            {
+              "id": "r61",
+              "loc": "Pricing Strategies and Tactics for Existing Products"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Which discount goes first?",
+          "q": "How much does the shopper pay under the advertised rule?",
+          "options": [
+            "$36",
+            "$35",
+            "$30"
+          ],
+          "answer": 1,
+          "explain": "Subtract the voucher from $40.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.1 · fictional exercise"
+            },
+            {
+              "id": "r61",
+              "loc": "Pricing Strategies and Tactics for Existing Products"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Which discount goes first?",
+          "q": "If the voucher comes first, how much does the percentage step save?",
+          "options": [
+            "$10",
+            "$5",
+            "$9"
+          ],
+          "answer": 2,
+          "explain": "Twenty percent of $45 equals $9.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.1 · fictional exercise"
+            },
+            {
+              "id": "r61",
+              "loc": "Pricing Strategies and Tactics for Existing Products"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Which discount goes first?",
+          "q": "Which sequence costs the shopper less here?",
+          "options": [
+            "Percentage first by $1",
+            "Voucher first by $1",
+            "Both cost the same"
+          ],
+          "answer": 0,
+          "explain": "Compare the final amounts of $35 and $36.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.1 · fictional exercise"
+            },
+            {
+              "id": "r61",
+              "loc": "Pricing Strategies and Tactics for Existing Products"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain the dollar difference.",
+          "model": "The percentage saves $10 on $50 but $9 on $45. Percentage first leaves $35.",
+          "keys": [
+            "Base",
+            "Saving",
+            "Total"
+          ],
+          "explain": "Calculate sequential discounts in the stated order.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.1 · fictional exercise"
+            },
+            {
+              "id": "r61",
+              "loc": "Pricing Strategies and Tactics for Existing Products"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC11.2",
+      "title": "Why was the code rejected?",
+      "goal": "Check dates, product eligibility and discount combinations.",
+      "cards": [
+        {
+          "say": "The fictional TIDE5 code runs June 1 through June 7 inclusive. It gives $5 off one full-price Tide tee.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.2 · fictional exercise"
+            },
+            {
+              "id": "r55",
+              "loc": "Discount Code State"
+            }
+          ]
+        },
+        {
+          "say": "Sale items are excluded and the code cannot combine with another discount. Jo tries it on June 4 with a sale tee.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.2 · fictional exercise"
+            },
+            {
+              "id": "r55",
+              "loc": "Discount Code State"
+            }
+          ]
+        },
+        {
+          "say": "Change one condition at a time to diagnose the rejection. Test a full-price Tide tee with no other offer during the valid dates.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.2 · fictional exercise"
+            },
+            {
+              "id": "r55",
+              "loc": "Discount Code State"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Check dates and product eligibility.",
+        "Look for restrictions on combining discounts.",
+        "Change one condition at a time to isolate a rejection."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Why was the code rejected?",
+          "q": "Is June 4 within the offer period?",
+          "options": [
+            "Only after June 7",
+            "Only before June 1",
+            "Yes"
+          ],
+          "answer": 2,
+          "explain": "June 4 falls between the stated dates.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.2 · fictional exercise"
+            },
+            {
+              "id": "r55",
+              "loc": "Discount Code State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Why was the code rejected?",
+          "q": "Why does Jo’s sale tee fail?",
+          "options": [
+            "Sale items are excluded",
+            "The code expired",
+            "All tees are excluded"
+          ],
+          "answer": 0,
+          "explain": "The date qualifies but the discounted product does not.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.2 · fictional exercise"
+            },
+            {
+              "id": "r55",
+              "loc": "Discount Code State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Why was the code rejected?",
+          "q": "Which cart should qualify on June 4?",
+          "options": [
+            "One full-price Tide tee alone",
+            "A sale Tide tee",
+            "A full-price jacket"
+          ],
+          "answer": 0,
+          "explain": "Only the first cart matches all product conditions.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.2 · fictional exercise"
+            },
+            {
+              "id": "r55",
+              "loc": "Discount Code State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Why was the code rejected?",
+          "q": "A full-price tee has a loyalty discount applied. What needs checking?",
+          "options": [
+            "The combination restriction",
+            "The fabric label",
+            "The parcel weight"
+          ],
+          "answer": 0,
+          "explain": "TIDE5 cannot stack with another discount.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.2 · fictional exercise"
+            },
+            {
+              "id": "r55",
+              "loc": "Discount Code State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Why was the code rejected?",
+          "q": "What changes on June 8?",
+          "options": [
+            "All sale items qualify",
+            "The offer has expired",
+            "The voucher doubles"
+          ],
+          "answer": 1,
+          "explain": "June 7 is the last eligible day.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.2 · fictional exercise"
+            },
+            {
+              "id": "r55",
+              "loc": "Discount Code State"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain the rejection without blaming Jo.",
+          "model": "The dates are valid, but sale items are excluded. Try a full-price Tide tee without another discount.",
+          "keys": [
+            "Dates",
+            "Eligibility",
+            "Combination"
+          ],
+          "explain": "Check dates, product eligibility and discount combinations.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.2 · fictional exercise"
+            },
+            {
+              "id": "r55",
+              "loc": "Discount Code State"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC11.3",
+      "title": "Who pays for free shipping?",
+      "goal": "Calculate the contribution left after delivery.",
+      "cards": [
+        {
+          "say": "Thread Lane receives $40 for a jacket that costs the shop $22. This exercise ignores tax and other costs.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.3 · fictional exercise"
+            },
+            {
+              "id": "r41",
+              "loc": "Describe and Prepare Multi-Step and Simple Income Statements for Merchandising Companies"
+            }
+          ]
+        },
+        {
+          "say": "The carrier charges the shop $6 even when the customer pays no delivery fee. Subtract the carrier bill once.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.3 · fictional exercise"
+            },
+            {
+              "id": "r41",
+              "loc": "Describe and Prepare Multi-Step and Simple Income Statements for Merchandising Companies"
+            }
+          ]
+        },
+        {
+          "say": "The order contributes $12 before other expenses. If the customer instead pays the full $6 delivery fee, that fee offsets the carrier bill.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.3 · fictional exercise"
+            },
+            {
+              "id": "r41",
+              "loc": "Describe and Prepare Multi-Step and Simple Income Statements for Merchandising Companies"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Free shipping still costs the shop money.",
+        "Subtract product and delivery costs once.",
+        "Contribution must still cover other expenses."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Who pays for free shipping?",
+          "q": "What remains before paying the carrier?",
+          "options": [
+            "$18",
+            "$12",
+            "$22"
+          ],
+          "answer": 0,
+          "explain": "Subtract $22 product cost from $40 revenue.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.3 · fictional exercise"
+            },
+            {
+              "id": "r41",
+              "loc": "Describe and Prepare Multi-Step and Simple Income Statements for Merchandising Companies"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Who pays for free shipping?",
+          "q": "Who pays the carrier in this example?",
+          "options": [
+            "Thread Lane",
+            "Nobody",
+            "The manufacturer"
+          ],
+          "answer": 0,
+          "explain": "The shop receives the carrier invoice.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.3 · fictional exercise"
+            },
+            {
+              "id": "r41",
+              "loc": "Describe and Prepare Multi-Step and Simple Income Statements for Merchandising Companies"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Who pays for free shipping?",
+          "q": "How much remains with free shipping?",
+          "options": [
+            "$18",
+            "$12",
+            "$6"
+          ],
+          "answer": 1,
+          "explain": "The $6 carrier cost reduces $18 to $12.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.3 · fictional exercise"
+            },
+            {
+              "id": "r41",
+              "loc": "Describe and Prepare Multi-Step and Simple Income Statements for Merchandising Companies"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Who pays for free shipping?",
+          "q": "What remains if the shopper also pays $6 delivery?",
+          "options": [
+            "$24",
+            "$10",
+            "$18"
+          ],
+          "answer": 2,
+          "explain": "Receipts of $46 less $22 and $6 leave $18.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.3 · fictional exercise"
+            },
+            {
+              "id": "r41",
+              "loc": "Describe and Prepare Multi-Step and Simple Income Statements for Merchandising Companies"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Who pays for free shipping?",
+          "q": "Why avoid calling the $12 net profit?",
+          "options": [
+            "Shipping was counted twice",
+            "Other expenses remain",
+            "No sale occurred"
+          ],
+          "answer": 1,
+          "explain": "The exercise omits expenses such as rent.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.3 · fictional exercise"
+            },
+            {
+              "id": "r41",
+              "loc": "Describe and Prepare Multi-Step and Simple Income Statements for Merchandising Companies"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Brief the manager on the free shipping offer.",
+          "model": "The $40 sale covers $22 cost and $6 shipping, leaving $12 before other expenses.",
+          "keys": [
+            "Revenue",
+            "Shipping",
+            "Contribution"
+          ],
+          "explain": "Calculate the contribution left after delivery.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC11.3 · fictional exercise"
+            },
+            {
+              "id": "r41",
+              "loc": "Describe and Prepare Multi-Step and Simple Income Statements for Merchandising Companies"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

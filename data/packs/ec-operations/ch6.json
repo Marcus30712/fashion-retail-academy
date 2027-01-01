@@ -1,0 +1,564 @@
+{
+  "id": 6,
+  "title": "EC12 · Fulfillment and service",
+  "lessons": [
+    {
+      "id": "EC12.1",
+      "title": "Check the parcel before sealing",
+      "goal": "Reconcile picked variants and quantities with the order.",
+      "cards": [
+        {
+          "say": "Order TL42 calls for two navy medium tees and one sand large tee. The pick list records T-N-M twice and T-S-L once.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.1 · fictional exercise"
+            },
+            {
+              "id": "r49",
+              "loc": "Delivery"
+            }
+          ]
+        },
+        {
+          "say": "The packing table holds two T-N-M units and one T-S-M. The total is correct but the sand tee is the wrong size.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.1 · fictional exercise"
+            },
+            {
+              "id": "r49",
+              "loc": "Delivery"
+            }
+          ]
+        },
+        {
+          "say": "Pause packing and replace the mismatch with a verified T-S-L. Recheck all three tags against TL42 before sealing.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.1 · fictional exercise"
+            },
+            {
+              "id": "r49",
+              "loc": "Delivery"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Match order, variant and quantity before sealing.",
+        "A correct piece count can hide a size error.",
+        "Pause and verify any replacement."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Check the parcel before sealing",
+          "q": "How many pieces should TL42 contain?",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 1,
+          "explain": "Two navy tees and one sand tee make three.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.1 · fictional exercise"
+            },
+            {
+              "id": "r49",
+              "loc": "Delivery"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Check the parcel before sealing",
+          "q": "Which picked code conflicts with the list?",
+          "options": [
+            "T-N-M",
+            "T-S-L",
+            "T-S-M"
+          ],
+          "answer": 2,
+          "explain": "The sand medium was picked instead of large.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.1 · fictional exercise"
+            },
+            {
+              "id": "r49",
+              "loc": "Delivery"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Check the parcel before sealing",
+          "q": "Why did a simple count miss the issue?",
+          "options": [
+            "A tee was missing",
+            "The order was cancelled",
+            "The total still matched"
+          ],
+          "answer": 2,
+          "explain": "Counting pieces alone ignores the size code.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.1 · fictional exercise"
+            },
+            {
+              "id": "r49",
+              "loc": "Delivery"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Check the parcel before sealing",
+          "q": "Which replacement matches the requested sand tee?",
+          "options": [
+            "T-S-L",
+            "T-N-L",
+            "T-S-M"
+          ],
+          "answer": 0,
+          "explain": "S in the middle means sand and L means large.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.1 · fictional exercise"
+            },
+            {
+              "id": "r49",
+              "loc": "Delivery"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Check the parcel before sealing",
+          "q": "What if no matching large can be found?",
+          "options": [
+            "Send medium anyway",
+            "Mark it complete",
+            "Hold the parcel and escalate"
+          ],
+          "answer": 2,
+          "explain": "An unresolved mismatch requires a stock check and customer decision.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.1 · fictional exercise"
+            },
+            {
+              "id": "r49",
+              "loc": "Delivery"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Hand over the packing exception.",
+          "model": "TL42 needs sand large. We picked sand medium, so replace it and verify all tags.",
+          "keys": [
+            "TL42",
+            "Size",
+            "Recheck"
+          ],
+          "explain": "Reconcile picked variants and quantities with the order.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.1 · fictional exercise"
+            },
+            {
+              "id": "r49",
+              "loc": "Delivery"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC12.2",
+      "title": "Write an honest delay update",
+      "goal": "Communicate the last verified event and next action.",
+      "cards": [
+        {
+          "say": "TL42 was collected Monday and expected Wednesday. On Wednesday the carrier marks it delayed without a revised arrival date.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.2 · fictional exercise"
+            },
+            {
+              "id": "r45",
+              "loc": "Shipment State"
+            }
+          ]
+        },
+        {
+          "say": "A useful update separates known status from an estimate. Lina can promise a tracking check by Thursday noon.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.2 · fictional exercise"
+            },
+            {
+              "id": "r45",
+              "loc": "Shipment State"
+            }
+          ]
+        },
+        {
+          "say": "Offer a real option under the case policy. If the event is urgent, Lina can check local pickup stock before arranging a replacement.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.2 · fictional exercise"
+            },
+            {
+              "id": "r45",
+              "loc": "Shipment State"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Report the last confirmed carrier event.",
+        "Distinguish your follow-up time from the arrival date.",
+        "Offer to verify alternatives and keep the update commitment."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Write an honest delay update",
+          "q": "What is the last verified status?",
+          "options": [
+            "Delivered",
+            "Lost",
+            "Delayed"
+          ],
+          "answer": 2,
+          "explain": "The carrier has reported a delay only.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.2 · fictional exercise"
+            },
+            {
+              "id": "r45",
+              "loc": "Shipment State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Write an honest delay update",
+          "q": "What arrival date can Lina confirm now?",
+          "options": [
+            "None yet",
+            "Thursday noon",
+            "Friday morning"
+          ],
+          "answer": 0,
+          "explain": "The carrier has supplied no revised date.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.2 · fictional exercise"
+            },
+            {
+              "id": "r45",
+              "loc": "Shipment State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Write an honest delay update",
+          "q": "What does Thursday noon refer to?",
+          "options": [
+            "Guaranteed delivery",
+            "The next update",
+            "A refund deadline"
+          ],
+          "answer": 1,
+          "explain": "Lina controls the follow-up time.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.2 · fictional exercise"
+            },
+            {
+              "id": "r45",
+              "loc": "Shipment State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Write an honest delay update",
+          "q": "Which offer is appropriate for an urgent event?",
+          "options": [
+            "Promise a replacement immediately",
+            "Check pickup availability",
+            "Ignore the deadline"
+          ],
+          "answer": 1,
+          "explain": "Local stock needs verification before a commitment.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.2 · fictional exercise"
+            },
+            {
+              "id": "r45",
+              "loc": "Shipment State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Write an honest delay update",
+          "q": "Tracking is unchanged at noon. What should Lina do?",
+          "options": [
+            "Send the promised update anyway",
+            "Wait silently for delivery",
+            "Declare the parcel lost"
+          ],
+          "answer": 0,
+          "explain": "Keep the communication commitment even without a new scan.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.2 · fictional exercise"
+            },
+            {
+              "id": "r45",
+              "loc": "Shipment State"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Write a brief message for TL42.",
+          "model": "Your parcel is delayed. I will update you by Thursday noon and can check local pickup options.",
+          "keys": [
+            "Delay",
+            "Next check",
+            "Option"
+          ],
+          "explain": "Communicate the last verified event and next action.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.2 · fictional exercise"
+            },
+            {
+              "id": "r45",
+              "loc": "Shipment State"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC12.3",
+      "title": "Close a damaged return",
+      "goal": "Verify the refund amount and route the returned unit.",
+      "cards": [
+        {
+          "say": "For the final launch review, match the live Tide listing to its approved size chart and price. For this later season, TL42 included two navy tees at $30 each with a $10 discount split equally across them.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.3 · fictional exercise"
+            },
+            {
+              "id": "r35",
+              "loc": "Refund and restock operations"
+            }
+          ]
+        },
+        {
+          "say": "After the delay, one navy tee comes back with a torn seam. Record the reason and check the original line, discount allocation and earlier refunds. No earlier refund exists in this case.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.3 · fictional exercise"
+            },
+            {
+              "id": "r35",
+              "loc": "Refund and restock operations"
+            }
+          ]
+        },
+        {
+          "say": "Each navy tee cost the customer $25 after discount. Under this exercise policy, refund the damaged unit once and keep it out of sellable stock pending inspection.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.3 · fictional exercise"
+            },
+            {
+              "id": "r35",
+              "loc": "Refund and restock operations"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Verify the listing and original transaction.",
+        "Refund only the eligible amount after allocated discounts.",
+        "Check for duplicate refunds and hold damaged stock for inspection."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Close a damaged return",
+          "q": "Which launch check helps avoid a misleading offer?",
+          "options": [
+            "Check only the logo",
+            "Compare the live size chart and price with approved records",
+            "Count page views"
+          ],
+          "answer": 1,
+          "explain": "The live details must match the approved product information.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.3 · fictional exercise"
+            },
+            {
+              "id": "r35",
+              "loc": "Refund and restock operations"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Close a damaged return",
+          "q": "How much discount belongs to one navy tee?",
+          "options": [
+            "$5",
+            "$10",
+            "$15"
+          ],
+          "answer": 0,
+          "explain": "Divide the $10 discount equally between the two navy tees.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.3 · fictional exercise"
+            },
+            {
+              "id": "r35",
+              "loc": "Refund and restock operations"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Close a damaged return",
+          "q": "What is the refund for the one damaged unit?",
+          "options": [
+            "$25",
+            "$30",
+            "$50"
+          ],
+          "answer": 0,
+          "explain": "Subtract its allocated $5 discount from the $30 unit price.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.3 · fictional exercise"
+            },
+            {
+              "id": "r35",
+              "loc": "Refund and restock operations"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Close a damaged return",
+          "q": "How many sellable units does this damaged return add now?",
+          "options": [
+            "1",
+            "2",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "A torn seam requires inspection before any resale.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.3 · fictional exercise"
+            },
+            {
+              "id": "r35",
+              "loc": "Refund and restock operations"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Close a damaged return",
+          "q": "An identical claim arrives after the refund. What happens first?",
+          "options": [
+            "Refund another $25",
+            "Return the tee to stock",
+            "Check the recorded refund and block duplicate credit"
+          ],
+          "answer": 2,
+          "explain": "Match the claim to the already refunded unit before processing anything else.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.3 · fictional exercise"
+            },
+            {
+              "id": "r35",
+              "loc": "Refund and restock operations"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Brief Lina on the resolution after the refund posts.",
+          "model": "We recorded the torn seam, refunded $25 once and held the damaged tee for inspection.",
+          "keys": [
+            "Reason",
+            "Refund",
+            "Inspection"
+          ],
+          "explain": "Verify the refund amount and route the returned unit.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC12.3 · fictional exercise"
+            },
+            {
+              "id": "r35",
+              "loc": "Refund and restock operations"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
