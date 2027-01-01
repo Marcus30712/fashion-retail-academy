@@ -1719,3 +1719,26 @@ def test_academy_backup_round_trip(open_page):
         restored = save_of(page)
         for key in ["xp", "packs", "bookmarks", "stats", "lessonDays", "streak", "badges"]:
             assert restored[key] == original[key], key
+
+
+def test_beta_help(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.set_viewport_size({"width": 320, "height": 640})
+        page.locator("#welcome-start").click()
+        page.locator('[data-go="settings"]').click()
+        before = save_of(page)
+        help_panel = page.locator(".beta-help")
+        for summary in help_panel.locator("summary").all():
+            summary.click()
+        fits(page, "Beta help")
+        copy = help_panel.get_by_text("Copy report", exact=True)
+        copy.click()
+        expect(help_panel.get_by_role("status")).to_contain_text("Describe")
+        page.evaluate("Object.defineProperty(navigator,'clipboard',{value:{writeText:t=>window.report=t}})")
+        page.locator("#report-text").fill("Test idea")
+        copy.click()
+        assert page.evaluate("window.report").endswith("\nTest idea")
+        assert "Test idea" not in help_panel.locator("a").first.get_attribute("href")
+        help_panel.get_by_role("checkbox").first.check()
+        assert save_of(page) == before

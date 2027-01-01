@@ -777,3 +777,8 @@ body:has(.academy-tour[open]) { overflow:hidden; }
 .tour-body .btn[aria-pressed=true] { color:var(--accent-ink); border-color:currentColor; background:var(--accent-soft); }
 .tour-body p:last-child { margin-bottom:0; }
 @media(max-height:700px) { .tour-body .lina { width:54px; margin:8px auto; } }
+
+.beta-help details + details { border-top: 1px solid var(--line); }
+.beta-help label { display: flex; gap: .7rem; align-items: center; min-height: 44px; margin-block: .6rem; }
+.beta-help textarea { display: block; width: 100%; box-sizing: border-box; padding: .7rem; font: inherit; font-size: 1rem; color: inherit; background: transparent; border: 1px solid currentColor; border-radius: .7rem; }
+.beta-help a { display: inline-block; color: var(--accent-ink); padding-block: .8rem; }

@@ -1,3 +1,4 @@
+import { betaHelp } from "./betaHelp.js";
 import { tutorialButton } from "./tutorial.js";
 import { offlinePanel } from "./updates.js";
 // 설정: 언어(한/영), 화면(시스템·밝게·어둡게), 소리, 하루 목표, 회사 바꾸기, 저장 내보내기/가져오기, 판 번호
@@ -97,6 +98,7 @@ export function render(root, app) {
             el("p", { class: "muted" }, t`처음에는 온라인으로 실행하세요. 설치 전에 설정에서 학습 기록을 내보내 두세요.`)),
           buttons: [{ label: t`알겠어요`, kind: "primary" }]
         }) }, t`홈 화면에 추가하는 방법`)),
+      app.retail && betaHelp(VERSION()),
       el("p", { class: "muted center version" }, t`판 ${VERSION()}`, pack && pack.version ? ` · ${t`자료 ${pack.version}`}` : "")),
     tabBar("settings", (id) => app.show(id))));
 }
