@@ -1,3 +1,4 @@
+import { calendar } from "./calendar.js";
 import { el, mount, bar } from "./dom.js";
 import { lina } from "./lina.js";
 import { learningReport, academyProgress, remainingText, coaching, starterTerms } from "../pack/academy.js";
@@ -118,7 +119,7 @@ export function render(root, app, { back = "chooser", glossary: showTerms = fals
       el("b", null, "My academy")), main));
   if (showTerms) return glossary(main, app);
   const { rows, count, total, graduated } = academyProgress(app.save);
-  const { areas, practice } = learningReport(app.save);
+  const { areas, practice, subjects } = learningReport(app.save);
   const next = rows.find(r => r.next);
   const open = row => {
     app.commit({ ...app.save, currentPack: row.id });
@@ -134,7 +135,13 @@ export function render(root, app, { back = "chooser", glossary: showTerms = fals
       el("p", null, graduated ? "You finished every core lesson. Choose one decision from your final challenge and explain its impact." : coaching[next.number - 1]),
       graduated ? button("Graduation certificate", () => certificate(main, app, null, back), "graduate", true)
         : button("Continue · " + next.next.id + " " + next.next.title, () => open(next), "continue-course", true)),
+    calendar(app, total-count),
     insights(app, areas, practice),
+    subjects.length ? el("details", {class:"panel review-notes module-scores"},
+      el("summary",null,"Module accuracy · " + subjects.length + " scored"),
+      el("small",null,"Lowest first. Only completed lessons with recorded scores count."),
+      subjects.map(s => el("section",{class:"study"}, el("strong",null, s.number + " · " + s.title),
+        accuracy(s.correct,s.total,s.title)))) : null,
     el("small", null, "Bonus lessons and challenge replays are separate. Finish a level to unlock its certificate."),
     ...rows.map((row, i) => el("section", { class: "panel academy-level" },
       el("small", null, "LEVEL " + row.number + " · " + row.count + " / " + row.total),

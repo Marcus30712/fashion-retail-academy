@@ -1122,7 +1122,13 @@ def test_customer_visits(open_page):
                 if not attempt:
                     page.get_by_text("Try this visit again").click()
             page.get_by_text("Choose another customer").click()
-        assert save_of(page) == before
+        saved = save_of(page)
+        assert saved["xp"] == before["xp"]
+        assert saved["serviceResults"]["Maya"] == [True]*3
+        page.reload()
+        page.locator("#welcome-start").click()
+        page.locator('[data-go="badges"]').click()
+        expect(page.locator(".service-badges")).to_contain_text("Beginner service · 4 / 5")
 
 
 def test_practice_directory(open_page):
@@ -1148,3 +1154,30 @@ def test_practice_directory(open_page):
         page.locator(".academy-screen .top button").click()
         expect(page.locator(".practice-link")).to_have_count(10)
         assert save_of(page) == before
+
+
+def test_core_calendar(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.locator("#welcome-start").click()
+        page.evaluate("""() => {
+          const app = window.__app;
+          const today = app.today();
+          const earlier = new Date(Date.parse(today)-35*86400000).toISOString().slice(0,10);
+          const foundations = {...app.progress("foundations"), completed_lessons:["1-1","1-2","1-3"],
+            scores:{"1-1":{correct:3,total:5},"1-2":{correct:4,total:5},"1-3":{correct:5,total:5}}};
+          app.commit({...app.save,packs:{foundations},lessonDays:{[today]:{runs:4,fresh:3},[earlier]:{runs:2,fresh:1}}});
+        }""")
+        page.locator("#dashboard").click()
+        calendar = page.locator(".activity-calendar")
+        expect(calendar).to_contain_text("This week · 4")
+        expect(calendar).to_contain_text("Estimated finish")
+        expect(calendar.locator(".studied")).to_have_count(1)
+        calendar.get_by_label("Previous month").click()
+        calendar.get_by_label("Next month").click()
+        expect(calendar.locator('[aria-current="date"]')).to_be_visible()
+        page.locator(".module-scores summary").click()
+        expect(page.locator(".module-scores")).to_contain_text("12/15 correct")
+        fits(page, "calendar")
+        page.locator('[id="review-1-1"]').click()
+        expect(page.locator(".lesson-title")).to_have_text("What Is Retail?")

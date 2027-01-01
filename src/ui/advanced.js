@@ -3,7 +3,7 @@ import { solved, drills } from "../pack/math.js";
 import { completedCases, studies } from "../pack/studies.js";
 import { decisions, history } from "../pack/decisions.js";
 import { weeks, record } from "../pack/week.js";
-import { visits } from "../pack/service.js";
+import { visits, serviceReport } from "../pack/service.js";
 import { servicePanel } from "./service.js";
 import { visualLibrary } from "./visuals.js";
 import { calculator } from "./calculator.js";
@@ -75,7 +75,7 @@ function directory(app) {
     el("header", {class:"practice-title"}, el("div", null,
       el("h1", null, t`심화학습`), el("p", null, "Choose a skill to practice.")), lina("present")),
     group("Everyday practice",
-      app.retail && link("service","chat","Customer service",visits.length + " visits"),
+      app.retail && link("service","chat","Customer service",serviceReport(app.save).completed + " / " + visits.length),
       link("math","star","Retail Math",solved(app.save).length + " / " + drills.length),
       link("studies","book","Case Studies",completedCases(app.save).length + " / " + studies.length)),
     group("Store management",

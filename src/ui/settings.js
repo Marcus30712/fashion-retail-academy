@@ -1,7 +1,7 @@
 import { offlinePanel } from "./updates.js";
 // 설정: 언어(한/영), 화면(시스템·밝게·어둡게), 소리, 하루 목표, 회사 바꾸기, 저장 내보내기/가져오기, 판 번호
 import { el, mount, dialog, toast, langPick, segment } from "./dom.js";
-import { tabBar } from "./nav.js";
+import { tabBar, sectionTitle } from "./nav.js";
 import { getTheme, setTheme } from "./theme.js";
 import { t, lang } from "../core/i18n.js";
 import { themeKey } from "../config.js";
@@ -57,22 +57,25 @@ export function render(root, app) {
   });
   const pack = app.pack();
   mount(root, el("div", { class: "screen settings-screen with-tabs" },
-    el("header", { class: "top" },
+    !app.retail && el("header", { class: "top" },
       el("span", { class: "app-mark", "aria-hidden": "true" }, app.cfg.iconText),
       el("span", { class: "app-name" }, app.cfg.name)),
     el("main", null,
       el("h1", null, t`설정`),
+      app.retail && sectionTitle("Preferences"),
       !app.retail && row(t`언어`, langPick(lang(), (l) => app.setLanguage(l)), t`화면 문구만 바뀌어요. 레슨 내용은 그대로예요.`),
       row(t`화면`, segment(t`화면`, [["system", t`시스템`], ["light", t`밝게`], ["dark", t`어둡게`]], getTheme(themeKey(app.cfg)),
         (v) => { setTheme(themeKey(app.cfg), v); rerender(); })),
       row(t`소리`, segment(t`소리`, [[true, t`켜기`], [false, t`끄기`]], s.sound !== false,
         (v) => { app.commit({ ...app.save, settings: { ...app.save.settings, sound: v } }); rerender(); })),
+      app.retail && sectionTitle("Learning"),
       row(t`하루 목표`, segment(t`하루 목표`, DAILY_GOALS.map((g) => [g, `${g} XP`]), pending ? pending.value : s.dailyGoal,
         (v) => { app.commit(setDailyGoal(app.save, v, app.today())); rerender(); }),
       pending ? t`새 목표 ${pending.value} XP는 내일부터 적용돼요.` : null),
       app.index.length > 1 && pack
         ? row(t`회사`, el("button", { type: "button", class: "btn ghost wide", onclick: () => app.show("chooser") }, t`회사 바꾸기 (지금: ${pack.name})`))
         : null,
+      app.retail && sectionTitle("Data & offline access"),
       row(t`저장`, el("div", { class: "btn-row" },
         el("button", { type: "button", class: "btn ghost", id: "export", onclick: () => exportSave(app) }, t`저장 내보내기`),
         el("button", { type: "button", class: "btn ghost", id: "import", onclick: () => fileInput.click() }, t`저장 가져오기`),

@@ -1,3 +1,4 @@
+import { logLesson } from "../pack/activity.js";
 // 레슨·복습이 끝났을 때 저장에 반영하는 순수 함수. 받은 저장은 바꾸지 않고 새 저장을 돌려준다.
 // 순서: 진도·복습 목록 → 보상 XP(하루 XP·연속 기록) → 퀘스트 집계(보상 XP는 한 번 더 넣음) → 배지
 import { lessonReward, reviewReward, earnXp } from "../core/rules.js";
@@ -62,6 +63,7 @@ export function finishLesson(save, packId, info, now = new Date(), ctx = {}) {
   const prog = packProgress(st.s, packId);          // 위험한 id면 여기서 예외
   const lessonId = info.lessonId;
   const firstTime = !prog.completed_lessons.includes(lessonId);
+  logLesson(st.s, packId, lessonId, today, firstTime);
   const perfect = !!info.perfect;
 
   // 진도

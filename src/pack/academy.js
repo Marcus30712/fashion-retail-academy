@@ -56,13 +56,14 @@ export const starterTerms = [
 
 // Each completed core lesson contributes its latest first-attempt results once.
 export function learningReport(save) {
-  const practice = [];
+  const practice = [], subjects = [];
   const areas = levels.map((level, i) => {
     const id = tracks[i];
     const pack = save.packs?.[id];
     const completed = new Set(pack?.completed_lessons);
     let correct = 0, total = 0, measured = 0;
     for (const module of level.modules) {
+      const subject = {number:module.id, title:module.title, correct:0, total:0};
       module.lessons.forEach((title, j) => {
         const lessonId = module.id + "-" + (j + 1);
         const score = pack?.scores?.[lessonId];
@@ -72,16 +73,20 @@ export function learningReport(save) {
         correct += score.correct;
         total += score.total;
         measured++;
+        subject.correct += score.correct;
+        subject.total += score.total;
         if (score.correct < score.total) practice.push({
           id, lessonId, title, topic: module.title, level: i,
           correct: score.correct, total: score.total
         });
       });
+      if (subject.total) subjects.push(subject);
     }
     return { correct, total, measured };
   });
   practice.sort((a,b) => a.correct / a.total - b.correct / b.total);
-  return { areas, practice: practice.slice(0,3) };
+  subjects.sort((a,b) => a.correct / a.total - b.correct / b.total);
+  return { areas, subjects, practice: practice.slice(0,3) };
 }
 
 // Planning estimate: two minutes for notes, 30 seconds per question and one minute per speaking task.

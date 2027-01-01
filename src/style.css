@@ -607,3 +607,27 @@ button, a { touch-action: manipulation; }
 .practice-icon { display:grid; place-items:center; background:var(--accent-soft); color:var(--accent-ink); width:32px; height:32px; border-radius:10px; }
 .practice-link:active, .practice-link:hover { color:var(--accent-ink); background:var(--accent-soft); }
 .practice-back { align-self:flex-start; min-height:44px; }
+
+.service-tier summary { cursor:pointer; padding:12px 0; font-weight:700; }
+.service-tier .btn { margin-bottom:8px; justify-content:flex-start; text-align:left; }
+.service-badges .earned { color:var(--accent-ink); background:var(--accent-soft); border-radius:10px; padding:8px; }
+
+.with-tabs :is(.panel,.home-extra) { border-width:1px; border-radius:16px; }
+.with-tabs .btn { border-radius:14px; min-height:46px; }
+:is(.awards-screen,.settings-screen) main > h1, .home-screen .academy-name { font:700 1.65rem/1.18 Georgia,serif; margin:8px 0 0; color:var(--ink); }
+.awards-screen .status { margin:0; }
+.section-title, .home-screen .path-heading { font-size:.83rem; color:var(--accent-ink); letter-spacing:.06em; text-transform:uppercase; margin:4px 0 -7px 4px; }
+.home-extra { border:1px solid var(--line); background:var(--card); }
+.home-extra summary { cursor:pointer; padding:14px 16px; font-weight:700; }
+.home-extra .quests { border:none; padding-top:0; }
+.home-extra .quests h2 { display:none; }
+.settings-screen .set-row h2 { font-size:1.05rem; }
+
+.calendar-nav { display:flex; align-items:center; justify-content:space-between; }
+.calendar-nav .btn { width:44px; height:44px; padding:0; font-size:1.4rem; }
+.month-grid { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:4px; text-align:center; }
+.month-grid > span { padding:6px 0; border-radius:10px; font-size:.94rem; }
+.month-grid .studied { color:white; background:var(--accent); font-weight:700; }
+.month-grid [aria-current] { outline:2px solid var(--ink); }
+.home-screen .now-panel .study-time { color:#e1ebe6; clear:both; }
+.module-scores section { margin:14px 0; gap:4px; }

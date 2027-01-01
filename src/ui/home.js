@@ -132,7 +132,7 @@ function chapterList(app, pack, curId) {
 export function badgePanel(app) {
   const have = new Set(app.save.badges);
   return el("section", { class: "panel badges" },
-    el("h2", null, t`배지 ${have.size}/${BADGES.length}`),
+    el("h2", null, app.retail ? "Learning badges · " + have.size + " / " + BADGES.length : t`배지 ${have.size}/${BADGES.length}`),
     el("ul", { class: "badge-list" }, BADGES.map((b) => el("li", { class: `badge${have.has(b.id) ? " got" : ""}`, title: tx(`badge.${b.id}.desc`, b.desc) },
       icon("badge"), el("span", null, tx(`badge.${b.id}.name`, b.name)),
       el("span", { class: "sr" }, have.has(b.id) ? t`받음` : t`아직`)))));
@@ -170,12 +170,12 @@ export function render(root, app) {
       !app.retail && el("h1", { class: "sr" }, t`학습 길`),
       nowPanel(app, pack, curId),
       app.retail ? el("p", { class: "center muted remaining" }, remainingText(app.save)) : null,
+      app.index.some(p => p.id === "foundations") ? tools(app, "home") : null,
       reviewPanel(app, pack),
       app.retail ? reviewCard(app) : null,
-      questPanel(app),
+      app.retail ? el("details", {class:"home-extra"}, el("summary",null,"Daily quests"), questPanel(app)) : questPanel(app),
       app.retail ? recommendations(app, pack) : null,
       app.retail ? el("h2", { class: "path-heading" }, t`학습 로드맵`) : null,
-      app.index.some(p => p.id === "foundations") ? tools(app, "home") : null,
       pack.id === "simulation" ? challenge(app) : null,
       app.index.some(p => p.id === "foundations") ? el("button", { type: "button", class: "btn ghost wide", onclick: () => app.show("chooser") }, t`과정 목록`) : null,
       chapterList(app, pack, curId)),

@@ -34,3 +34,7 @@ export function tabBar(active, go, allowReselect = false) {
     onclick: () => { if (id !== active || allowReselect) go(id); },
   }, icon(ic), el("span", null, label))));
 }
+
+export function sectionTitle(text) {
+  return el("h2", {class:"section-title"}, text);
+}

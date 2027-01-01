@@ -35,3 +35,9 @@ test("A module celebration requires a new core completion, even with overlapping
   assert.equal(remainingText({packs:{"store-floor":{completed_lessons:ids}}}), "144 core lessons left to graduate");
   assert.equal(studyMinutes({itemCount:5,speakCount:1}), 6);
 });
+
+test("Module scores exclude incomplete lessons and put the lowest rate first",()=>{
+  const scores={"1-1":{correct:4,total:5},"1-2":{correct:3,total:5},"2-1":{correct:2,total:5},"2-2":{correct:5,total:5}};
+  const {subjects}=learningReport({packs:{foundations:{completed_lessons:["1-1","1-2","2-1"],scores}}});
+  assert.deepEqual(subjects.map(s=>[s.number,s.correct,s.total]),[[2,2,5],[1,7,10]]);
+});
