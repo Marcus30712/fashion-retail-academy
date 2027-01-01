@@ -1,7 +1,8 @@
 import { studyPath, correction, clue } from "../pack/coaching.js";
 import { bookmark } from "./library.js";
 import { lessonGuide } from "./visuals.js";
-import { termButtons } from "./terms.js";
+import {example,walkthrough} from "./beginner.js";
+import { annotated, termButtons } from "./terms.js";
 import { moduleAward, studyMinutes } from "../pack/academy.js";
 import { recordMiss } from "../lesson/mistakes.js";
 import { hasLina, tracks } from "../pack/tracks.js";
@@ -116,7 +117,8 @@ function run(root, app, pack, lesson) {
       first ? character(pose) : null,
       el("h1", { class: "lesson-title" }, lesson.title),
       el("p", { class: "card-count" }, t`설명 ${cur.index + 1}/${lesson.cards.length}`),
-      el("div", { class: "say" }, el("p", null, cur.card.say)),
+      el("div", { class: "say" }, el("p", null, tracks.includes(pack.id) ? annotated(lesson,cur.card.say) : cur.card.say)),
+      path ? example(lesson) : null,
       path ? el("details", {class:"review-notes study-path"},
         el("summary",null,"How this lesson connects"),
         path.previous ? el("p",null,el("strong",null,"Recall · "+path.previous.id+" "+path.previous.title),
@@ -167,6 +169,7 @@ function run(root, app, pack, lesson) {
         ok ? null : answerNode(it),
         !ok && tracks.includes(pack.id) ? el("p", {class:"coach-tip"}, "Lina · ", correction(lesson, it, response)) : null,
         it.explain ? el("p", { class: "result-explain" }, it.explain) : null,
+        tracks.includes(pack.id) ? walkthrough(lesson,it) : null,
         el("div", { class: "result-actions" },
           sourceButton(pack, it.src),
           el("button", { type: "button", class: `btn ${ok ? "primary" : "coral"}`, id: "next", disabled: true, onclick: () => { S.flow = answer(S.flow, ok); step(); } }, t`계속`))));

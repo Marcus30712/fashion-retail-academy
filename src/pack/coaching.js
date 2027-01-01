@@ -1,3 +1,4 @@
+import { traps } from "./choice-feedback.js";
 import { tracks } from "./tracks.js";
 
 // Reuse earlier lesson summaries without loading another chapter or unlocking it.
@@ -15,25 +16,6 @@ export function studyPath(index, id) {
   const previous = lessons.find(l=>l.id===prerequisites[id]) || lessons[i-1];
   return {previous, next:lessons[i+1]};
 }
-
-const traps = {
-  "1-1":{"A carton sent to a reseller":"The buyer intends to sell again. Ask who will use the scarf.",
-    "A delivery between branches":"Both branches belong to the same business. No customer has bought the scarf."},
-  "5-2":{"$4":"That is the saving. Subtract it from the original price before deducting product cost.",
-    "$10":"That was the profit at full price. Use the price paid after the markdown."},
-  "5-3":{"5":"That divides visits by purchases. UPT starts with items sold.",
-    "0.2":"That is the fraction of visits that converted. UPT uses purchases as the denominator."},
-  "21-2":{"5 purchases":"A purchase count depends on traffic. The question asks for a difference between rates.",
-    "25 percentage points":"25% is the target. Subtract the actual rate to measure the gap."},
-  "29-2":{"$720":"That is revenue. Deduct variable costs on all six orders and acquisition cost once.",
-    "$270":"You found total contribution before the one-time cost of winning the customer."},
-  "39-3":{"Yes, on hand is only 22":"Include the confirmed delivery and subtract commitments before comparing.",
-    "Yes, the trigger is 30":"Multiply demand by delivery days first. Add the safety buffer only once."},
-  "43-2":{"76.7%":"That gives each store equal weight. Count each order equally instead.",
-    "90.0%":"Two stores achieved 90%. Include the smaller store’s orders as well."},
-  "48-2":{"$180 more":"That is the extra contribution before paying for the helper and transfer.",
-    "$30 less":"Check the original capacity of 18. The combined plan sells six extra units."}
-};
 
 export function correction(lesson, item, response) {
   if (item.type === "match") {

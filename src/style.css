@@ -720,3 +720,8 @@ button, a { touch-action: manipulation; }
 .shirt-week { display:grid; gap:4px; }
 .shirt-week > div { display:grid; grid-template-columns:3em 1fr; padding:8px; border-radius:8px; background:var(--paper); font-size:.9rem; }
 .loss-bar .lab-track div { background:#c55735; }
+
+.inline-term { display:inline; padding:0; background:none; border:0; font:inherit; color:inherit; text-decoration:underline dotted var(--accent-ink); text-underline-offset:.2em; cursor:pointer; }
+.inline-term:focus-visible { outline:2px solid var(--accent-ink); }
+.summary li,.notes-dialog li { margin-block:10px; line-height:1.55; }
+.result-in .worked { margin-bottom:12px; }

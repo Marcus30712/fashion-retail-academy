@@ -32,3 +32,28 @@ test("Wrong responses across the core curriculum receive feedback using original
     if(q.type==="choice") assert.equal(new Set(responses.map(r=>correction(lesson,q,r))).size,responses.length);
   }
 });
+
+import {steps,examples} from "../../src/pack/beginner.js";
+import {traps} from "../../src/pack/choice-feedback.js";
+
+test("Core support covers every distractor, module and recap with matching worked examples",()=>{
+  let count=0,worked=0;
+  for(const lesson of lessons){
+    assert.equal(lesson.summary.length,3);
+    assert.ok(examples[Number(lesson.id.split("-")[0])-1]);
+    lesson.items.forEach((q,i)=>{
+      if(q.type!=="choice") return;
+      q.options.forEach((opt,j)=>{
+        if(j===q.answer) return;
+        assert.ok(traps[lesson.id]?.[opt],lesson.id+" "+opt);
+        assert.equal(correction(lesson,q,j),traps[lesson.id][opt]);
+        count++;
+      });
+      const lines=steps[lesson.id+":"+i]||steps[lesson.id];
+      if(lines){assert.ok(lines.length>=2);worked++;}
+    });
+  }
+  assert.equal(count,312);
+  assert.equal(worked,Object.keys(steps).length);
+  assert.equal(new Set(examples).size,48);
+});

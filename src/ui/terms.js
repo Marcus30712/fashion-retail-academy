@@ -44,3 +44,27 @@ export function termButtons(lesson, text) {
       el("summary",null,"More terms (" + (buttons.length - 3) + ")"),
       el("div",{class:"term-links"},buttons.slice(3))) : null);
 }
+
+// Preserve punctuation and reading order. Longer phrases take priority.
+export function annotated(lesson,text) {
+  const names = new Map();
+  for (const pair of termsFor(lesson,text)) {
+    const key=pair[0].toLowerCase();
+    names.set(key,pair);
+    if (aliases[key]) names.set(aliases[key],pair);
+    if (plurals.has(key)) names.set(key+"s",pair);
+  }
+  if (!names.size) return text;
+  const patterns=[...names.keys()].sort((a,b)=>b.length-a.length)
+    .map(name=>name.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));
+  const match=new RegExp("\\b("+patterns.join("|")+")\\b","gi");
+  const used=new Set();
+  return text.split(match).map((word,i)=>{
+    const pair=names.get(word.toLowerCase());
+    if (!(i%2) || !pair || used.has(pair)) return word;
+    used.add(pair);
+    const [title,body]=pair;
+    return el("button",{type:"button",class:"inline-term","aria-haspopup":"dialog",
+      onclick:()=>dialog({title,body,buttons:[{label:"Close",kind:"primary"}]})},word);
+  });
+}

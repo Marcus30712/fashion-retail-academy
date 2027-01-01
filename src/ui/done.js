@@ -1,3 +1,5 @@
+import {takeaways} from "./beginner.js";
+import {tracks} from "../pack/tracks.js";
 import { remainingText } from "../pack/academy.js";
 import { hasLina } from "../pack/tracks.js";
 import { lina } from "./lina.js";
@@ -44,7 +46,7 @@ export function render(root, app, params = {}) {
       el("ul", { class: "tiles", "aria-label": t`받은 보상` }, tiles),
       !review && params.perfect ? el("p", { class: "perk" }, icon("star"), el("span", null, t`실수 없이 끝냈어요`)) : null,
       lesson && lesson.summary && lesson.summary.length
-        ? el("section", { class: "panel summary" }, el("h2", null, t`오늘 배운 것`), el("ol", null, lesson.summary.map((s) => el("li", null, s))))
+        ? tracks.includes(app.save.currentPack) ? takeaways(lesson) : el("section", { class: "panel summary" }, el("h2", null, t`오늘 배운 것`), el("ol", null, lesson.summary.map((s) => el("li", null, s))))
         : null,
       app.retail && lesson && params.missed?.length ? el("section", { class: "panel recap" },
         el("h2", null, "Worth another look"),

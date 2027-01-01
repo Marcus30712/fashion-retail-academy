@@ -1570,3 +1570,38 @@ def test_weekly_focus(open_page):
         fits(page,"weekly focus")
         page.locator("#weekly-report button").click()
         expect(page.get_by_role("radio").first).to_be_visible()
+
+
+def test_beginner_tools(open_page):
+    packs = os.path.join(ROOT, "data", "packs")
+    with dev_server(packs) as url:
+        page = open_page(url).page
+        page.set_viewport_size({"width":320,"height":640})
+        page.locator("#welcome-start").click()
+        page.locator("#now-start").click()
+        lesson = load_lesson(packs, "foundations", "1-1")
+        before = save_of(page)
+        page.locator(".say .inline-term",has_text="Retail").first.click()
+        expect(page.get_by_role("dialog")).to_contain_text("commuter")
+        page.get_by_role("button",name="Close",exact=True).click()
+        page.locator(".everyday summary").click()
+        expect(page.locator(".everyday")).to_contain_text("aunt")
+        fits(page,"example")
+        assert save_of(page) == before
+        for _ in lesson["cards"]:
+            page.locator("#next").click()
+        answer(page,lesson["items"][0],correct=False)
+        expect(page.locator(".coach-tip")).to_contain_text("reseller")
+        page.locator("#next").click()
+        answer(page,lesson["items"][1])
+        page.locator(".worked").click()
+        expect(page.get_by_role("dialog")).to_contain_text("1 × $20")
+        fits(page,"calculation")
+        page.get_by_role("button",name="Close",exact=True).click()
+        page.locator("#next").click()
+        play(page,lesson)
+        expect(page.locator(".summary li")).to_have_count(3)
+        page.locator(".summary button.wide").click()
+        expect(page.locator(".summary ol")).to_be_hidden()
+        page.locator(".summary button.wide").click()
+        expect(page.locator(".summary ol")).to_be_visible()
