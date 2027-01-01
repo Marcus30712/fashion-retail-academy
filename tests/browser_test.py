@@ -1088,3 +1088,28 @@ def test_week_brief_preserves_decision(open_page):
         expect(page.locator(".week-row details")).to_contain_text(tip)
         page.locator(".week-row summary").click()
         assert save_of(page) == before
+
+
+def test_customer_visits(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.set_viewport_size({"width": 320, "height": 640})
+        page.locator("#welcome-start").click()
+        page.locator('[data-go="advanced"]').click()
+        before = save_of(page)
+        for index, keys in enumerate([[1, 0, 1], [0, 1, 0], [1, 0, 1], [0, 1, 0]]):
+            page.locator(".service-cover button").nth(index).click()
+            for attempt in range(2):
+                for i, key in enumerate(keys):
+                    if i:
+                        page.locator(".service-screen summary").click()
+                        expect(page.locator(".service-screen details section")).to_have_count(i)
+                    fits(page, "customer visit")
+                    page.locator(".service-screen .case-options button").nth(key ^ attempt).click()
+                expect(page.locator(".service-screen small")).to_contain_text("0 / 3" if attempt else "3 / 3")
+                expect(page.locator(".service-report section")).to_have_count(3)
+                fits(page, "customer feedback")
+                if not attempt:
+                    page.get_by_text("Try this visit again").click()
+            page.get_by_text("Choose another customer").click()
+        assert save_of(page) == before

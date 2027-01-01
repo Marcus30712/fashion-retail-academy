@@ -587,3 +587,7 @@ button, a { touch-action: manipulation; }
 .product-grid [aria-pressed=true] { border-color:var(--accent); box-shadow:0 3px 0 var(--accent); }
 .product-grid + p { border-top:1px solid var(--line); padding:12px 0 0; }
 .visual-row .btn[aria-pressed=true] { border-color:var(--accent); box-shadow:0 3px 0 var(--accent); }
+
+.service-screen .study > section + section { border-top:1px solid var(--line); padding-top:16px; margin-top:12px; }
+.service-screen .btn { white-space:normal; overflow-wrap:anywhere; }
+.service-screen h1:focus { outline:none; }
