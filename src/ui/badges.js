@@ -1,10 +1,24 @@
 import { serviceBadges } from "./service.js";
-import { el, mount } from "./dom.js";
+import { digitalBadges } from "../reward/digital.js";
+import { el, mount, icon, bar } from "./dom.js";
 import { statusBar, tabBar, sectionTitle } from "./nav.js";
 import { badgePanel } from "./home.js";
 import { wallet } from "../reward/insights.js";
 import { academyProgress } from "../pack/academy.js";
 import { t, lang } from "../core/i18n.js";
+
+function commerceAwards(save) {
+  const awards = digitalBadges(save);
+  return el("section", {class:"panel study digital-awards"},
+    el("h2", null, "Digital Commerce · " + awards.filter(a => a.earned).length + " / " + awards.length),
+    el("small", null, "Completed lessons count automatically, including earlier progress."),
+    awards.map(a => el("div", {class:"digital-award" + (a.earned ? " earned" : "")},
+      icon(a.earned ? "badge" : "star"),
+      el("div", null, el("strong", null, a.name),
+        el("small", null, a.requirement),
+        el("small", null, (a.earned ? "Earned · " : "") + a.count + " / " + a.total + " lessons"),
+        bar(a.count, a.total, "map-bar", a.name)))));
+}
 
 export function render(root, app) {
   const ko = lang() === "ko";
@@ -21,6 +35,7 @@ export function render(root, app) {
         el("button", { class: "btn ghost wide", onclick: () => app.show("advanced", {section:"insights"}) }, "Open special insights")),
       badgePanel(app),
       sectionTitle("Milestones"),
+      app.retail ? commerceAwards(app.save) : null,
       app.retail ? serviceBadges(app.save) : null,
       el("section", { class: "panel study" },
         el("h2", null, ko ? "수료증" : "Certificates"),

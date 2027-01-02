@@ -1027,7 +1027,7 @@ def test_visual_guides(open_page):
         page.locator('[data-activity="visuals"]').click()
         before = save_of(page)
         guides = page.locator(".visual-guide")
-        expect(guides).to_have_count(23)
+        expect(guides).to_have_count(29)
         for guide in guides.all():
             guide.locator(":scope > summary").click()
             expect(guide.locator('.lina[data-outfit="classic"]')).to_be_visible()
@@ -1894,4 +1894,52 @@ def test_commerce_practice(open_page):
         saved = save_of(page)
         for key in ("mathSolved", "caseStudies", "xp", "packs"):
             assert saved.get(key) == before.get(key)
+        assert not client.errors
+
+
+def test_digital_guides_and_badges(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        client = open_page(url)
+        page = client.page
+        page.set_viewport_size({"width":320, "height":640})
+        page.locator("#welcome-start").click()
+        page.locator('[data-go="advanced"]').click()
+        page.locator('[data-activity="visuals"]').click()
+        before = save_of(page)
+        for lid, result in [("EC07.1","T-N-S"),("EC08.1","style"),("EC03.3","80 visits"),
+                            ("EC06.2","belt"),("EC16.3","ROAS"),("EC22.3","three sellable")]:
+            guide = page.locator(f'[data-guide="{lid}"]')
+            heading = guide.locator("summary")
+            heading.click()
+            status = guide.locator('[role="status"]')
+            initial = status.inner_text()
+            buttons = guide.locator("button")
+            buttons.first.click()
+            expect(status).to_contain_text(result)
+            buttons.first.click()
+            expect(status).to_have_text(initial)
+            buttons.last.click()
+            fits(page, lid)
+            heading.click()
+            heading.click()
+            expect(status).to_have_text(initial)
+            expect(guide.locator("[aria-pressed=true]")).to_have_count(0)
+        assert save_of(page) == before
+        page.locator('[data-go="badges"]').click()
+        expect(page.locator(".digital-award.earned")).to_have_count(0)
+        page.evaluate("""() => {
+          const app = window.__app, packs = {...app.save.packs};
+          for (const p of app.index.filter(p => p.id.startsWith("ec-"))) {
+            packs[p.id] = {...app.progress(p.id), completed_lessons:p.chapters.flatMap(c=>c.lessons.map(l=>l.id))};
+          }
+          app.commit({...app.save,packs});
+        }""")
+        page.reload()
+        page.locator("#welcome-start").click()
+        original = save_of(page)
+        page.locator('[data-go="badges"]').click()
+        expect(page.locator(".digital-award.earned")).to_have_count(6)
+        expect(page.locator(".digital-awards")).to_contain_text("72 / 72")
+        fits(page, "Digital badges")
+        assert save_of(page) == original
         assert not client.errors

@@ -1,3 +1,4 @@
+import { digitalGuides } from "./digitalGuides.js";
 import { labs } from "./labs.js";
 import { productGuides } from "./products.js";
 import { el, bar } from "./dom.js";
@@ -77,7 +78,7 @@ function chart(rows, explanation) {
     bar(value,total,"",name))), el("details", null, el("summary", null, "How to read this"), el("p", null, explanation))];
 }
 
-export const guides = [
+const coreGuides = [
   ...productGuides,
   ...labs,
   ["foundations","1-3","Follow a shirt","present","Tap each step to trace this shirt from sketch to sale.", journey],
@@ -93,6 +94,8 @@ export const guides = [
     chart([["Net sales",2000,2000,"$"],["Product cost",1200,2000,"$"],["Gross profit",800,2000,"$"]],
       "$800 ÷ $2,000 × 100 = 40% gross margin. The $300 rent is an operating expense, deducted later.")]
 ];
+
+export const guides = [...coreGuides, ...digitalGuides];
 
 export function guide([,id,title,pose,prompt,build]) {
   const activity = el("div", null, build());
@@ -115,5 +118,8 @@ export function visualLibrary() {
     }
   }}, el("summary", null, "Visual guides · " + guides.length),
     el("p", null, "Explore with Lina. Practice here does not change your scores."),
-    [...guides].sort((a,b) => a[1].localeCompare(b[1], "en", {numeric:true})).map(guide));
+    el("h3", null, "Digital Commerce · " + digitalGuides.length),
+    digitalGuides.map(guide),
+    el("h3", null, "Core Academy · " + coreGuides.length),
+    [...coreGuides].sort((a,b) => a[1].localeCompare(b[1], "en", {numeric:true})).map(guide));
 }

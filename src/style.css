@@ -796,3 +796,21 @@ body:has(.academy-tour[open]) { overflow:hidden; }
 .map-course { margin-inline-start: 10px; }
 .map-course summary[aria-current] { background: var(--accent-soft); padding-inline: 10px; border-radius: 12px; }
 .map-bar { width: 100%; height: 6px; margin: 9px 0; }
+
+.ec-diagram { display:grid; gap:8px; margin-block:12px; }
+.ec-diagram .btn { display:flex; flex-direction:column; gap:6px; min-width:0; }
+.ec-diagram .btn[aria-pressed=true] { outline:2px solid var(--accent-ink); outline-offset:-2px; }
+.ec-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.ec-grid .btn::before { content:""; width:26px; height:20px; background:#283951; border-radius:5px; }
+.ec-grid .btn:nth-child(n+4)::before { background:#dcc39b; }
+.ec-product { grid-template-columns:1fr 2fr; align-items:center; }
+.ec-product .shirt-art { grid-row:span 2; background:#283951; }
+.ec-product .btn:nth-last-child(-n+2), .ec-split .btn:first-child { grid-column:1/-1; }
+.ec-split { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.ec-scale { width:100%; background:var(--line); border-radius:4px; }
+.ec-scale span { display:block; background:var(--accent-ink); height:10px; border-radius:4px; }
+.ec-funnel .ec-scale span { margin:auto; }
+.digital-award { display:grid; grid-template-columns:24px 1fr; gap:10px; padding:10px; border:1px solid var(--line); border-radius:14px; }
+.digital-award.earned { background:var(--accent-soft); color:var(--accent-ink); }
+.digital-award small { display:block; margin-top:4px; }
+.digital-award .map-bar { margin-bottom:0; }
