@@ -1,0 +1,564 @@
+{
+  "id": 4,
+  "title": "EC16 · Paid acquisition",
+  "lessons": [
+    {
+      "id": "EC16.1",
+      "title": "Price a click",
+      "goal": "Calculate click-through rate and average cost per click.",
+      "cards": [
+        {
+          "say": "Thread Lane’s Tide ad records 10,000 impressions and 200 clicks in seven days. The campaign costs $100.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.1 · fictional exercise"
+            },
+            {
+              "id": "r40",
+              "loc": "ctr, average_cpc, cost_per_conversion and conversions_value_per_cost"
+            }
+          ]
+        },
+        {
+          "say": "Click-through rate (CTR) measures clicks per impression. Divide 200 by 10,000 and multiply by 100 to get 2%.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.1 · fictional exercise"
+            },
+            {
+              "id": "r40",
+              "loc": "ctr, average_cpc, cost_per_conversion and conversions_value_per_cost"
+            }
+          ]
+        },
+        {
+          "say": "Average cost per click (CPC) divides spend by clicks. Here $100 divided by 200 equals $0.50. With zero clicks, report CPC as unavailable.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.1 · fictional exercise"
+            },
+            {
+              "id": "r40",
+              "loc": "ctr, average_cpc, cost_per_conversion and conversions_value_per_cost"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Thread Lane’s Tide ad records 10,000 impressions and 200 clicks in seven days.",
+        "Click-through rate (CTR) measures clicks per impression.",
+        "Average cost per click (CPC) divides spend by clicks."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Price a click",
+          "q": "Which count goes below clicks in the CTR formula?",
+          "options": [
+            "Orders",
+            "New customers",
+            "Impressions"
+          ],
+          "answer": 2,
+          "explain": "Each impression is an opportunity for a click.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.1 · fictional exercise"
+            },
+            {
+              "id": "r40",
+              "loc": "ctr, average_cpc, cost_per_conversion and conversions_value_per_cost"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Price a click",
+          "q": "What is Tide’s CTR?",
+          "options": [
+            "2%",
+            "0.02%",
+            "20%"
+          ],
+          "answer": 0,
+          "explain": "The fraction 0.02 becomes 2% when expressed as a percentage.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.1 · fictional exercise"
+            },
+            {
+              "id": "r40",
+              "loc": "ctr, average_cpc, cost_per_conversion and conversions_value_per_cost"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Price a click",
+          "q": "What is the average CPC?",
+          "options": [
+            "$2.00",
+            "$0.50",
+            "$0.01"
+          ],
+          "answer": 1,
+          "explain": "Spread the $100 cost across 200 clicks.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.1 · fictional exercise"
+            },
+            {
+              "id": "r40",
+              "loc": "ctr, average_cpc, cost_per_conversion and conversions_value_per_cost"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Price a click",
+          "q": "The same spend now brings 100 clicks. What is CPC?",
+          "options": [
+            "$0.50",
+            "$0.25",
+            "$1.00"
+          ],
+          "answer": 2,
+          "explain": "Halving clicks at fixed spend doubles the cost per click.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.1 · fictional exercise"
+            },
+            {
+              "id": "r40",
+              "loc": "ctr, average_cpc, cost_per_conversion and conversions_value_per_cost"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Price a click",
+          "q": "Another ad gets zero clicks. How should Lina show its CPC?",
+          "options": [
+            "Unavailable",
+            "$0",
+            "100%"
+          ],
+          "answer": 0,
+          "explain": "Division by zero has no defined result.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.1 · fictional exercise"
+            },
+            {
+              "id": "r40",
+              "loc": "ctr, average_cpc, cost_per_conversion and conversions_value_per_cost"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Summarize Tide’s click performance.",
+          "model": "Over seven days 200 clicks from 10,000 impressions give 2% CTR. Each click costs $0.50 on average.",
+          "keys": [
+            "Impressions",
+            "CTR",
+            "CPC"
+          ],
+          "explain": "Calculate click-through rate and average cost per click.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.1 · fictional exercise"
+            },
+            {
+              "id": "r40",
+              "loc": "ctr, average_cpc, cost_per_conversion and conversions_value_per_cost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC16.2",
+      "title": "Orders versus new customers",
+      "goal": "Choose the right denominator for acquisition costs.",
+      "cards": [
+        {
+          "say": "Define the action first. For Tide, cost per action (CPA) uses ten credited paid orders and $100 in ad spend.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.2 · fictional exercise"
+            },
+            {
+              "id": "r40",
+              "loc": "ctr, average_cpc, cost_per_conversion and conversions_value_per_cost"
+            }
+          ]
+        },
+        {
+          "say": "Customer acquisition cost (CAC) uses newly acquired customers. Eight distinct first-time customers bought during the week. Assume the $100 is the entire acquisition cost.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.2 · fictional exercise"
+            },
+            {
+              "id": "r40",
+              "loc": "ctr, average_cpc, cost_per_conversion and conversions_value_per_cost"
+            }
+          ]
+        },
+        {
+          "say": "One customer can place multiple orders. The order CPA is $100 divided by ten, or $10. CAC is $100 divided by eight, or $12.50.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.2 · fictional exercise"
+            },
+            {
+              "id": "r40",
+              "loc": "ctr, average_cpc, cost_per_conversion and conversions_value_per_cost"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Define the action first.",
+        "Customer acquisition cost (CAC) uses newly acquired customers.",
+        "One customer can place multiple orders."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Orders versus new customers",
+          "q": "Which action defines CPA in this report?",
+          "options": [
+            "Page view",
+            "Email signup",
+            "Paid order"
+          ],
+          "answer": 2,
+          "explain": "The team chose a paid order before calculating the measure.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.2 · fictional exercise"
+            },
+            {
+              "id": "r40",
+              "loc": "ctr, average_cpc, cost_per_conversion and conversions_value_per_cost"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Orders versus new customers",
+          "q": "What is the cost per credited order?",
+          "options": [
+            "$12.50",
+            "$10",
+            "$8"
+          ],
+          "answer": 1,
+          "explain": "Ten credited orders share $100 of advertising cost.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.2 · fictional exercise"
+            },
+            {
+              "id": "r40",
+              "loc": "ctr, average_cpc, cost_per_conversion and conversions_value_per_cost"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Orders versus new customers",
+          "q": "Which count belongs in the CAC denominator?",
+          "options": [
+            "8 first-time customers",
+            "10 orders",
+            "200 clicks"
+          ],
+          "answer": 0,
+          "explain": "Count each new customer once regardless of order count.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.2 · fictional exercise"
+            },
+            {
+              "id": "r40",
+              "loc": "ctr, average_cpc, cost_per_conversion and conversions_value_per_cost"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Orders versus new customers",
+          "q": "What is CAC under the stated cost assumption?",
+          "options": [
+            "$10",
+            "$80",
+            "$12.50"
+          ],
+          "answer": 2,
+          "explain": "Divide the full $100 acquisition cost by eight.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.2 · fictional exercise"
+            },
+            {
+              "id": "r40",
+              "loc": "ctr, average_cpc, cost_per_conversion and conversions_value_per_cost"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Orders versus new customers",
+          "q": "A further $20 acquisition fee is discovered. What is revised CAC?",
+          "options": [
+            "$15",
+            "$12",
+            "$20"
+          ],
+          "answer": 0,
+          "explain": "Total acquisition cost becomes $120 for eight new customers.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.2 · fictional exercise"
+            },
+            {
+              "id": "r40",
+              "loc": "ctr, average_cpc, cost_per_conversion and conversions_value_per_cost"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain why the two costs differ.",
+          "model": "Ten orders give $10 CPA. Eight new customers give $12.50 CAC when $100 covers all acquisition costs.",
+          "keys": [
+            "Orders",
+            "Customers",
+            "Costs"
+          ],
+          "explain": "Choose the right denominator for acquisition costs.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.2 · fictional exercise"
+            },
+            {
+              "id": "r40",
+              "loc": "ctr, average_cpc, cost_per_conversion and conversions_value_per_cost"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC16.3",
+      "title": "Can a 4× campaign lose money?",
+      "goal": "Reconcile advertising revenue with variable costs.",
+      "cards": [
+        {
+          "say": "Return on ad spend (ROAS) divides credited revenue by ad spend. Tide has $400 of credited sales before returns on $100 of ads, giving 4× or 400%.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.3 · fictional exercise"
+            },
+            {
+              "id": "r37",
+              "loc": "Marketing return and modeling questions"
+            }
+          ]
+        },
+        {
+          "say": "Other variable costs total $320 for these orders. Subtract them from $400 to get $80 before advertising, then subtract $100 once to get a $20 loss on this contribution basis.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.3 · fictional exercise"
+            },
+            {
+              "id": "r37",
+              "loc": "Marketing return and modeling questions"
+            }
+          ]
+        },
+        {
+          "say": "Check the economics before increasing spend. This simplified calculation excludes fixed costs and cannot establish how many sales the ads caused.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.3 · fictional exercise"
+            },
+            {
+              "id": "r37",
+              "loc": "Marketing return and modeling questions"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Return on ad spend (ROAS) divides credited revenue by ad spend.",
+        "Other variable costs total $320 for these orders.",
+        "Check the economics before increasing spend."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Can a 4× campaign lose money?",
+          "q": "What is the reported ROAS?",
+          "options": [
+            "4×",
+            "0.25×",
+            "3×"
+          ],
+          "answer": 0,
+          "explain": "Divide $400 revenue by $100 ad spend.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.3 · fictional exercise"
+            },
+            {
+              "id": "r37",
+              "loc": "Marketing return and modeling questions"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Can a 4× campaign lose money?",
+          "q": "How much remains before advertising?",
+          "options": [
+            "$80",
+            "$300",
+            "$320"
+          ],
+          "answer": 0,
+          "explain": "Deduct the $320 in other variable costs from sales.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.3 · fictional exercise"
+            },
+            {
+              "id": "r37",
+              "loc": "Marketing return and modeling questions"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Can a 4× campaign lose money?",
+          "q": "What is contribution after advertising?",
+          "options": [
+            "$20",
+            "$80",
+            "−$20"
+          ],
+          "answer": 2,
+          "explain": "The $80 remaining cannot cover $100 of ads.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.3 · fictional exercise"
+            },
+            {
+              "id": "r37",
+              "loc": "Marketing return and modeling questions"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Can a 4× campaign lose money?",
+          "q": "At unchanged sales and other costs, what ad spend gives zero contribution?",
+          "options": [
+            "$100",
+            "$80",
+            "$320"
+          ],
+          "answer": 1,
+          "explain": "The maximum available to cover advertising is $80.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.3 · fictional exercise"
+            },
+            {
+              "id": "r37",
+              "loc": "Marketing return and modeling questions"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Can a 4× campaign lose money?",
+          "q": "What should Lina do before expanding?",
+          "options": [
+            "Scale solely on ROAS",
+            "Treat revenue as profit",
+            "Investigate costs and incremental demand"
+          ],
+          "answer": 2,
+          "explain": "The current contribution is negative and causality remains uncertain.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.3 · fictional exercise"
+            },
+            {
+              "id": "r37",
+              "loc": "Marketing return and modeling questions"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Give a budget recommendation for the seven-day campaign.",
+          "model": "Hold expansion. ROAS is 4× but contribution is negative $20 after costs. Investigate demand before spending more.",
+          "keys": [
+            "ROAS",
+            "Contribution",
+            "Decision"
+          ],
+          "explain": "Reconcile advertising revenue with variable costs.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC16.3 · fictional exercise"
+            },
+            {
+              "id": "r37",
+              "loc": "Marketing return and modeling questions"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

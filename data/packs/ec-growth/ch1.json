@@ -1,0 +1,564 @@
+{
+  "id": 1,
+  "title": "EC13 · Traffic acquisition",
+  "lessons": [
+    {
+      "id": "EC13.1",
+      "title": "Where did shoppers come from?",
+      "goal": "Classify visits using the evidence available.",
+      "cards": [
+        {
+          "say": "Traffic is a count of visits here. A shopper can visit Thread Lane several times.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.1 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        },
+        {
+          "say": "Record the route into each visit. Jo clicks an unpaid search result, returns through a social post and later opens a tagged newsletter link.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.1 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        },
+        {
+          "say": "Keep uncertain sources visible. In this exercise a known typed address counts as direct, while a missing campaign label alone leaves the campaign unknown.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.1 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Traffic is a count of visits here.",
+        "Record the route into each visit.",
+        "Keep uncertain sources visible."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Where did shoppers come from?",
+          "q": "How many visits did Jo make across the three routes?",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "The same person started three separate visits.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.1 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Where did shoppers come from?",
+          "q": "Which route brought Jo in first?",
+          "options": [
+            "Paid search",
+            "Email",
+            "Unpaid search"
+          ],
+          "answer": 2,
+          "explain": "The first result was explicitly unpaid.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.1 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Where did shoppers come from?",
+          "q": "How should Lina group the newsletter visit?",
+          "options": [
+            "Email",
+            "Social",
+            "Search"
+          ],
+          "answer": 0,
+          "explain": "The tagged newsletter identifies this entry route.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.1 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Where did shoppers come from?",
+          "q": "Jo types the shop address on a new visit. Which category fits the exercise?",
+          "options": [
+            "Referral",
+            "Direct",
+            "Paid social"
+          ],
+          "answer": 1,
+          "explain": "The typed address is known in this example.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.1 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Where did shoppers come from?",
+          "q": "The campaign label is missing. What should Lina record for the campaign?",
+          "options": [
+            "Unknown",
+            "Newsletter",
+            "Summer ad"
+          ],
+          "answer": 0,
+          "explain": "A missing label cannot identify a campaign.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.1 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain why three visits need not mean three shoppers.",
+          "model": "Jo visited through search, social and email. Count three visits from one shopper.",
+          "keys": [
+            "Search",
+            "Social",
+            "Email"
+          ],
+          "explain": "Classify visits using the evidence available.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.1 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC13.2",
+      "title": "Compare visits fairly",
+      "goal": "Apply one definition of a useful visit to two channels.",
+      "cards": [
+        {
+          "say": "Define a qualified visit before counting. For this launch, Lina counts a visit once if the shopper opens the size guide.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.2 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        },
+        {
+          "say": "Compare the same seven days. Search brought 100 visits with 30 qualified, while social brought 200 with 40 qualified.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.2 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        },
+        {
+          "say": "Separate volume from rate. Divide qualified visits by visits for that channel. Search reached 30% and social reached 20%.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.2 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Define a qualified visit before counting.",
+        "Compare the same seven days.",
+        "Separate volume from rate."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Compare visits fairly",
+          "q": "Jo opens the guide three times in one visit. How many qualify?",
+          "options": [
+            "1",
+            "3",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "The rule counts each visit once.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.2 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Compare visits fairly",
+          "q": "Which channel had more qualified visits?",
+          "options": [
+            "Search",
+            "They tied",
+            "Social"
+          ],
+          "answer": 2,
+          "explain": "Forty qualified social visits exceed thirty from search.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.2 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Compare visits fairly",
+          "q": "What share of search visits qualified?",
+          "options": [
+            "15%",
+            "30%",
+            "70%"
+          ],
+          "answer": 1,
+          "explain": "Thirty divided by one hundred gives 30%.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.2 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Compare visits fairly",
+          "q": "Which channel had the higher qualification rate?",
+          "options": [
+            "Social",
+            "Both reached 20%",
+            "Search"
+          ],
+          "answer": 2,
+          "explain": "Search reached 30% versus 20% for social.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.2 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Compare visits fairly",
+          "q": "What would make the comparison inconsistent?",
+          "options": [
+            "Using seven days for both",
+            "Counting likes for social instead",
+            "Counting each visit once"
+          ],
+          "answer": 1,
+          "explain": "Changing the qualifying action changes what the measure means.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.2 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Brief Lina on volume and rate.",
+          "model": "Social led with 40 qualified visits. Search had the higher rate at 30% under the same rule.",
+          "keys": [
+            "Volume",
+            "Rate",
+            "Rule"
+          ],
+          "explain": "Apply one definition of a useful visit to two channels.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.2 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC13.3",
+      "title": "Choose a campaign goal",
+      "goal": "Select a measure that matches the decision.",
+      "cards": [
+        {
+          "say": "Start with the business question. Thread Lane wants local shoppers to notice a new fitting service.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.3 · fictional exercise"
+            },
+            {
+              "id": "r63",
+              "loc": "Major Decisions in Developing an Advertising Plan"
+            }
+          ]
+        },
+        {
+          "say": "Reach estimates distinct people exposed. Impressions count displays, so one person can generate several impressions.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.3 · fictional exercise"
+            },
+            {
+              "id": "r63",
+              "loc": "Major Decisions in Developing an Advertising Plan"
+            }
+          ]
+        },
+        {
+          "say": "For a booking goal, count confirmed appointments. Exposure alone cannot show whether anyone remembered the message or made a booking.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.3 · fictional exercise"
+            },
+            {
+              "id": "r63",
+              "loc": "Major Decisions in Developing an Advertising Plan"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Start with the business question.",
+        "Reach estimates distinct people exposed.",
+        "For a booking goal, count confirmed appointments."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Choose a campaign goal",
+          "q": "Which measure estimates how many different people saw the ad?",
+          "options": [
+            "Impressions",
+            "Revenue",
+            "Reach"
+          ],
+          "answer": 2,
+          "explain": "Reach aims to count people once within its reporting scope.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.3 · fictional exercise"
+            },
+            {
+              "id": "r63",
+              "loc": "Major Decisions in Developing an Advertising Plan"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Choose a campaign goal",
+          "q": "One person sees the ad four times. How many impressions occur?",
+          "options": [
+            "1",
+            "4",
+            "0"
+          ],
+          "answer": 1,
+          "explain": "Every display adds an impression.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.3 · fictional exercise"
+            },
+            {
+              "id": "r63",
+              "loc": "Major Decisions in Developing an Advertising Plan"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Choose a campaign goal",
+          "q": "Which evidence best fits a booking target?",
+          "options": [
+            "Confirmed appointments",
+            "Views",
+            "Likes"
+          ],
+          "answer": 0,
+          "explain": "A completed booking directly matches the target action.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.3 · fictional exercise"
+            },
+            {
+              "id": "r63",
+              "loc": "Major Decisions in Developing an Advertising Plan"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Choose a campaign goal",
+          "q": "What can high reach alone establish?",
+          "options": [
+            "High recall",
+            "Profitable sales",
+            "Broad estimated exposure"
+          ],
+          "answer": 2,
+          "explain": "Recall and profit each need additional evidence.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.3 · fictional exercise"
+            },
+            {
+              "id": "r63",
+              "loc": "Major Decisions in Developing an Advertising Plan"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Choose a campaign goal",
+          "q": "When should Lina set the main measure?",
+          "options": [
+            "After choosing the best result",
+            "Before spending",
+            "Only after renewal"
+          ],
+          "answer": 1,
+          "explain": "Choosing in advance reduces the temptation to favor a flattering result.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.3 · fictional exercise"
+            },
+            {
+              "id": "r63",
+              "loc": "Major Decisions in Developing an Advertising Plan"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Recommend two measures for the fitting launch.",
+          "model": "Use reach for exposure and confirmed appointments for bookings. Check each against its own goal.",
+          "keys": [
+            "Reach",
+            "Appointments",
+            "Goal"
+          ],
+          "explain": "Select a measure that matches the decision.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC13.3 · fictional exercise"
+            },
+            {
+              "id": "r63",
+              "loc": "Major Decisions in Developing an Advertising Plan"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

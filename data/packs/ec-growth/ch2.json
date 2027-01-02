@@ -1,0 +1,564 @@
+{
+  "id": 2,
+  "title": "EC14 · Product discovery",
+  "lessons": [
+    {
+      "id": "EC14.1",
+      "title": "Write a searchable product title",
+      "goal": "Use verified details in a title shoppers can understand.",
+      "cards": [
+        {
+          "say": "Name the garment first in your working notes. The approved record lists a navy relaxed-fit tee made from a cotton blend.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.1 · fictional exercise"
+            },
+            {
+              "id": "r38",
+              "loc": "ProductGroup, isVariantOf, sku, material, size, OfferShippingDetails and MerchantReturnPolicy"
+            }
+          ]
+        },
+        {
+          "say": "Use the shopper’s vocabulary. A title such as Relaxed cotton-blend tee gives more information than Summer Dream.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.1 · fictional exercise"
+            },
+            {
+              "id": "r38",
+              "loc": "ProductGroup, isVariantOf, sku, material, size, OfferShippingDetails and MerchantReturnPolicy"
+            }
+          ]
+        },
+        {
+          "say": "Keep claims within the record. Clear wording helps shoppers judge relevance, but cannot guarantee a search position.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.1 · fictional exercise"
+            },
+            {
+              "id": "r38",
+              "loc": "ProductGroup, isVariantOf, sku, material, size, OfferShippingDetails and MerchantReturnPolicy"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Name the garment first in your working notes.",
+        "Use the shopper’s vocabulary.",
+        "Keep claims within the record."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Write a searchable product title",
+          "q": "Which term identifies the garment?",
+          "options": [
+            "Navy",
+            "Tee",
+            "Relaxed"
+          ],
+          "answer": 1,
+          "explain": "Tee tells the shopper what kind of product it is.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.1 · fictional exercise"
+            },
+            {
+              "id": "r38",
+              "loc": "ProductGroup, isVariantOf, sku, material, size, OfferShippingDetails and MerchantReturnPolicy"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Write a searchable product title",
+          "q": "Which fabric description is supported?",
+          "options": [
+            "Cotton blend",
+            "Pure cotton",
+            "Organic cotton"
+          ],
+          "answer": 0,
+          "explain": "The record confirms a blend without an organic claim.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.1 · fictional exercise"
+            },
+            {
+              "id": "r38",
+              "loc": "ProductGroup, isVariantOf, sku, material, size, OfferShippingDetails and MerchantReturnPolicy"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Write a searchable product title",
+          "q": "Which title includes type, fabric and fit?",
+          "options": [
+            "Relaxed cotton-blend tee",
+            "Relaxed summer style",
+            "Navy cotton blend"
+          ],
+          "answer": 0,
+          "explain": "Only one option names the garment and both requested features.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.1 · fictional exercise"
+            },
+            {
+              "id": "r38",
+              "loc": "ProductGroup, isVariantOf, sku, material, size, OfferShippingDetails and MerchantReturnPolicy"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Write a searchable product title",
+          "q": "What should Lina verify before adding organic?",
+          "options": [
+            "Search volume alone",
+            "A competitor’s wording",
+            "Evidence for the claim"
+          ],
+          "answer": 2,
+          "explain": "Popularity cannot establish how the fiber was produced.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.1 · fictional exercise"
+            },
+            {
+              "id": "r38",
+              "loc": "ProductGroup, isVariantOf, sku, material, size, OfferShippingDetails and MerchantReturnPolicy"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Write a searchable product title",
+          "q": "What is a realistic benefit of this edit?",
+          "options": [
+            "Guaranteed first place",
+            "Clearer product identification",
+            "Guaranteed sales"
+          ],
+          "answer": 1,
+          "explain": "A descriptive title helps a shopper understand the offer.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.1 · fictional exercise"
+            },
+            {
+              "id": "r38",
+              "loc": "ProductGroup, isVariantOf, sku, material, size, OfferShippingDetails and MerchantReturnPolicy"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Introduce the tee without overclaiming.",
+          "model": "This navy relaxed-fit tee uses a cotton blend. The listing describes the fit without promising search rank.",
+          "keys": [
+            "Tee",
+            "Fit",
+            "Fabric"
+          ],
+          "explain": "Use verified details in a title shoppers can understand.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.1 · fictional exercise"
+            },
+            {
+              "id": "r38",
+              "loc": "ProductGroup, isVariantOf, sku, material, size, OfferShippingDetails and MerchantReturnPolicy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC14.2",
+      "title": "Check a shared product link",
+      "goal": "Distinguish catalog data, filters and social previews.",
+      "cards": [
+        {
+          "say": "A product attribute records a fact such as color. Tide has a navy option in the catalog.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.2 · fictional exercise"
+            },
+            {
+              "id": "r11",
+              "loc": "Social preview title and price"
+            }
+          ]
+        },
+        {
+          "say": "A filter narrows the results shown in the shop. Selecting navy should show qualifying products.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.2 · fictional exercise"
+            },
+            {
+              "id": "r11",
+              "loc": "Social preview title and price"
+            }
+          ]
+        },
+        {
+          "say": "A social preview is the title and image shown with a shared link. Check the preview separately because it can display an older image.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.2 · fictional exercise"
+            },
+            {
+              "id": "r11",
+              "loc": "Social preview title and price"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "A product attribute records a fact such as color.",
+        "A filter narrows the results shown in the shop.",
+        "A social preview is the title and image shown with a shared link."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Check a shared product link",
+          "q": "Where should the team verify Tide’s recorded color?",
+          "options": [
+            "Catalog attribute",
+            "Campaign budget",
+            "Share count"
+          ],
+          "answer": 0,
+          "explain": "The catalog holds the product facts.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.2 · fictional exercise"
+            },
+            {
+              "id": "r11",
+              "loc": "Social preview title and price"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Check a shared product link",
+          "q": "Which control narrows the results to navy?",
+          "options": [
+            "Share button",
+            "Payment button",
+            "Color filter"
+          ],
+          "answer": 2,
+          "explain": "The filter limits which products appear.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.2 · fictional exercise"
+            },
+            {
+              "id": "r11",
+              "loc": "Social preview title and price"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Check a shared product link",
+          "q": "A shared link shows last season’s image. What needs checking?",
+          "options": [
+            "Preview image and saved preview",
+            "Supplier invoice",
+            "Shipping fee"
+          ],
+          "answer": 0,
+          "explain": "The shared card may still use an older image.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.2 · fictional exercise"
+            },
+            {
+              "id": "r11",
+              "loc": "Social preview title and price"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Check a shared product link",
+          "q": "A navy filter hides Tide even though the preview looks right. Where should Lina start?",
+          "options": [
+            "Creator follower count",
+            "Catalog color and filter mapping",
+            "Return window"
+          ],
+          "answer": 1,
+          "explain": "The filter relies on the store’s catalog setup.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.2 · fictional exercise"
+            },
+            {
+              "id": "r11",
+              "loc": "Social preview title and price"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Check a shared product link",
+          "q": "Which test checks the shopper’s destination?",
+          "options": [
+            "Count shares",
+            "Open the shared link and verify the item",
+            "Read only the caption"
+          ],
+          "answer": 1,
+          "explain": "A correct preview can still lead to the wrong page.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.2 · fictional exercise"
+            },
+            {
+              "id": "r11",
+              "loc": "Social preview title and price"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain the three checks.",
+          "model": "Verify the catalog color, try the navy filter and open the shared preview to check the destination.",
+          "keys": [
+            "Catalog",
+            "Filter",
+            "Preview"
+          ],
+          "explain": "Distinguish catalog data, filters and social previews.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.2 · fictional exercise"
+            },
+            {
+              "id": "r11",
+              "loc": "Social preview title and price"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC14.3",
+      "title": "Fix a search with no matches",
+      "goal": "Test a synonym and check the relevance of results.",
+      "cards": [
+        {
+          "say": "Inspect an unsuccessful query before assuming the shop lacks stock. Joggers returns zero results while sweatpants finds four styles.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.3 · fictional exercise"
+            },
+            {
+              "id": "r5",
+              "loc": "Search results and controls"
+            }
+          ]
+        },
+        {
+          "say": "Check the garments before linking terms. Two styles have the tapered cut shoppers here mean by joggers.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.3 · fictional exercise"
+            },
+            {
+              "id": "r5",
+              "loc": "Search results and controls"
+            }
+          ]
+        },
+        {
+          "say": "Test the change with the same query. Count useful matches and unrelated results separately to catch an overly broad rule.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.3 · fictional exercise"
+            },
+            {
+              "id": "r5",
+              "loc": "Search results and controls"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Inspect an unsuccessful query before assuming the shop lacks stock.",
+        "Check the garments before linking terms.",
+        "Test the change with the same query."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Fix a search with no matches",
+          "q": "What did the original joggers query return?",
+          "options": [
+            "Two results",
+            "Four results",
+            "Zero results"
+          ],
+          "answer": 2,
+          "explain": "The four styles appeared under sweatpants.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.3 · fictional exercise"
+            },
+            {
+              "id": "r5",
+              "loc": "Search results and controls"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Fix a search with no matches",
+          "q": "What should Lina check before treating the terms as equivalent?",
+          "options": [
+            "Ad price",
+            "Cut of the garments",
+            "Time of day"
+          ],
+          "answer": 1,
+          "explain": "Only some sweatpants match the intended shape.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.3 · fictional exercise"
+            },
+            {
+              "id": "r5",
+              "loc": "Search results and controls"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Fix a search with no matches",
+          "q": "How many styles match the intended cut?",
+          "options": [
+            "4",
+            "2",
+            "0"
+          ],
+          "answer": 1,
+          "explain": "The sample review identifies two tapered styles.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.3 · fictional exercise"
+            },
+            {
+              "id": "r5",
+              "loc": "Search results and controls"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Fix a search with no matches",
+          "q": "A broad rule shows all four. How many are unrelated here?",
+          "options": [
+            "0",
+            "4",
+            "2"
+          ],
+          "answer": 2,
+          "explain": "Subtract two relevant styles from four displayed.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.3 · fictional exercise"
+            },
+            {
+              "id": "r5",
+              "loc": "Search results and controls"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Fix a search with no matches",
+          "q": "Which test best checks the fix?",
+          "options": [
+            "Repeat joggers and inspect the matches",
+            "Search an unrelated coat",
+            "Count all catalog items"
+          ],
+          "answer": 0,
+          "explain": "Using the original query shows whether the problem was addressed.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.3 · fictional exercise"
+            },
+            {
+              "id": "r5",
+              "loc": "Search results and controls"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Propose a safer search rule.",
+          "model": "Connect joggers to the two tapered styles and repeat the query to check relevance.",
+          "keys": [
+            "Query",
+            "Cut",
+            "Relevance"
+          ],
+          "explain": "Test a synonym and check the relevance of results.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC14.3 · fictional exercise"
+            },
+            {
+              "id": "r5",
+              "loc": "Search results and controls"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

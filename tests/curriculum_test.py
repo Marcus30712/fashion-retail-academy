@@ -7,7 +7,7 @@ CORE = "foundations affordable management premium luxury strategy simulation".sp
 
 
 def lessons():
-    for slug in CORE + ["store-floor", "ec-foundations", "ec-operations"]:
+    for slug in CORE + ["store-floor", "ec-foundations", "ec-operations", "ec-growth"]:
         folder = ROOT / slug
         meta = json.loads((folder / "pack.json").read_text(encoding="utf-8"))
         sources = {s["id"] for s in meta["sources"]}
@@ -44,7 +44,7 @@ def test_content_coverage():
                 assert all(f"{term} — {definition}" in text for term, definition in i["pairs"])
             if slug in CORE[1:]:
                 assert lesson["summary"][0] != i["explain"]
-    assert total == 186
+    assert total == 204
 
 
 def test_case_calculations():
@@ -113,7 +113,7 @@ def test_unique_exercises_with_context():
 
 
 def test_digital_releases():
-    for course_id, first_module in [("ec-foundations", 1), ("ec-operations", 7)]:
+    for course_id, first_module in [("ec-foundations", 1), ("ec-operations", 7), ("ec-growth", 13)]:
         check_digital_course(course_id, first_module)
 
 
@@ -124,3 +124,30 @@ def check_digital_course(course_id, first_module):
         assert len(lesson["cards"]) == 3
         assert [q["type"] for q in lesson["items"]] == ["choice"] * 5 + ["speak"]
         assert {q["answer"] for q in lesson["items"][:-1]} == {0, 1, 2}
+
+
+def test_growth_metric_answers():
+    course = {lesson["id"]: lesson for slug, lesson, _ in lessons() if slug == "ec-growth"}
+
+    def answer(lid, number):
+        item = course[lid]["items"][number - 1]
+        return item["options"][item["answer"]]
+
+    assert answer("EC13.2", 3) == f"{30 / 100:.0%}"
+    assert answer("EC15.3", 4) == str(8 + 6 - 2)
+    spend, revenue, costs = 100, 400, 320
+    assert answer("EC16.1", 2) == f"{200 / 10000:.0%}"
+    assert answer("EC16.1", 3) == f"${spend / 200:.2f}"
+    assert answer("EC16.2", 2) == f"${spend / 10:g}"
+    assert answer("EC16.2", 4) == f"${spend / 8:.2f}"
+    assert answer("EC16.2", 5) == f"${(spend + 20) / 8:g}"
+    assert answer("EC16.3", 1) == f"{revenue / spend:g}×"
+    contribution = revenue - costs - spend
+    assert contribution < 0 and answer("EC16.3", 3) == f"−${abs(contribution)}"
+    assert answer("EC17.1", 2) == f"{6 / 200:.0%}"
+    assert answer("EC17.2", 2) == str(80 - 50)
+    assert answer("EC17.3", 4) == f"{45 - 40} percentage points"
+    assert answer("EC18.1", 2) == f"${600 / 12:g}"
+    assert answer("EC18.2", 3) == f"{10 / 40:.0%}"
+    assert answer("EC18.3", 3) == f"${3 * 12 - 8}"
+    assert answer("EC18.3", 4) == f"${12 - 8}"

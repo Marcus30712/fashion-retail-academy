@@ -1,0 +1,564 @@
+{
+  "id": 6,
+  "title": "EC18 · Customer retention",
+  "lessons": [
+    {
+      "id": "EC18.1",
+      "title": "Calculate average order value",
+      "goal": "Match eligible revenue with the same set of orders.",
+      "cards": [
+        {
+          "say": "Average order value (AOV) measures sales per eligible order. Lina uses merchandise sales after discounts, excluding shipping, tax and cancelled orders.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.1 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        },
+        {
+          "say": "For this completed week, twelve eligible orders from nine shoppers produced $600 in merchandise sales. There were no refunds.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.1 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        },
+        {
+          "say": "Divide $600 by twelve to get $50 per order. Dividing by nine would answer a different question about spend per shopper.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.1 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Average order value (AOV) measures sales per eligible order.",
+        "For this completed week, twelve eligible orders from nine shoppers produced $600 in merchandise sales.",
+        "Divide $600 by twelve to get $50 per order."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Calculate average order value",
+          "q": "Which count is the denominator for this AOV?",
+          "options": [
+            "9 shoppers",
+            "600 dollars",
+            "12 orders"
+          ],
+          "answer": 2,
+          "explain": "AOV uses the eligible order count.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.1 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Calculate average order value",
+          "q": "What is the week’s AOV?",
+          "options": [
+            "$50",
+            "$66.67",
+            "$12"
+          ],
+          "answer": 0,
+          "explain": "Twelve orders share $600 in merchandise sales.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.1 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Calculate average order value",
+          "q": "Should Lina add $30 of shipping fees here?",
+          "options": [
+            "Yes, always",
+            "No, the definition excludes shipping",
+            "Only for repeat buyers"
+          ],
+          "answer": 1,
+          "explain": "The agreed revenue definition excludes delivery charges.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.1 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Calculate average order value",
+          "q": "A cancelled order appears in the export. How should Lina handle it?",
+          "options": [
+            "Keep only its value",
+            "Exclude its value and count",
+            "Keep only its count"
+          ],
+          "answer": 1,
+          "explain": "The revenue and orders must describe the same set.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.1 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Calculate average order value",
+          "q": "Next week 15 eligible orders generate $600. What is AOV?",
+          "options": [
+            "$40",
+            "$50",
+            "$60"
+          ],
+          "answer": 0,
+          "explain": "The same sales spread over fifteen orders give $40 each.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.1 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Describe the weekly report.",
+          "model": "Merchandise sales were $600 across twelve eligible orders. AOV was $50 excluding shipping and tax.",
+          "keys": [
+            "Revenue",
+            "Orders",
+            "AOV"
+          ],
+          "explain": "Match eligible revenue with the same set of orders.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.1 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC18.2",
+      "title": "Who came back within 30 days?",
+      "goal": "Measure repeat purchase in a fixed customer group.",
+      "cards": [
+        {
+          "say": "A cohort is a group defined by a shared event. Lina follows 40 customers who first bought Tide in May.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.2 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        },
+        {
+          "say": "Give each customer 30 days after their first purchase. Ten customers place at least one further order within their own window, generating fourteen repeat orders.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.2 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        },
+        {
+          "say": "Count returning people once each. Ten divided by forty gives a 25% repeat purchase rate. Wait until the latest first buyer has had the full window.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.2 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "A cohort is a group defined by a shared event.",
+        "Give each customer 30 days after their first purchase.",
+        "Count returning people once each."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Who came back within 30 days?",
+          "q": "Who enters the original group?",
+          "options": [
+            "14 repeat orders",
+            "10 repeat buyers only",
+            "40 May first buyers"
+          ],
+          "answer": 2,
+          "explain": "Start with everyone meeting the first-purchase rule.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.2 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Who came back within 30 days?",
+          "q": "A shopper places four repeat orders in the window. How many returning people count?",
+          "options": [
+            "4",
+            "1",
+            "5"
+          ],
+          "answer": 1,
+          "explain": "The measure counts distinct returning customers.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.2 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Who came back within 30 days?",
+          "q": "What is the 30-day repeat purchase rate?",
+          "options": [
+            "25%",
+            "35%",
+            "10%"
+          ],
+          "answer": 0,
+          "explain": "Use ten returning customers divided by forty first buyers.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.2 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Who came back within 30 days?",
+          "q": "A customer returns only on day 35. How does this affect the 30-day numerator?",
+          "options": [
+            "Add one",
+            "No increase",
+            "Add five"
+          ],
+          "answer": 1,
+          "explain": "Day 35 falls outside the defined window.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.2 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Who came back within 30 days?",
+          "q": "Why delay reporting for late May buyers?",
+          "options": [
+            "Remove all late shoppers",
+            "Guarantee a higher rate",
+            "Give them the same follow-up time"
+          ],
+          "answer": 2,
+          "explain": "Shorter observation could miss later repeat purchases.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.2 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain the difference between ten and fourteen.",
+          "model": "Ten of forty people returned within thirty days, producing fourteen orders. The repeat rate is 25%.",
+          "keys": [
+            "People",
+            "Window",
+            "Orders"
+          ],
+          "explain": "Measure repeat purchase in a fixed customer group.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.2 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC18.3",
+      "title": "Estimate value before buying more ads",
+      "goal": "Separate a future scenario from observed customer value.",
+      "cards": [
+        {
+          "say": "Customer lifetime value (CLV) estimates what a customer may contribute over a relationship. Lina starts with a simplified three-order planning scenario.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.3 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        },
+        {
+          "say": "Assume each order leaves $12 after variable costs before acquisition. Three orders yield $36. Deduct the one-time $8 acquisition cost to leave $28.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.3 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        },
+        {
+          "say": "Stress-test the forecast. One order leaves only $4 after acquisition. Future orders are uncertain, so compare assumptions with observed repeat behavior before raising the budget.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.3 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Customer lifetime value (CLV) estimates what a customer may contribute over a relationship.",
+        "Assume each order leaves $12 after variable costs before acquisition.",
+        "Stress-test the forecast."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Estimate value before buying more ads",
+          "q": "What is contribution before acquisition for three orders?",
+          "options": [
+            "$36",
+            "$28",
+            "$12"
+          ],
+          "answer": 0,
+          "explain": "Multiply three orders by $12 each.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.3 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Estimate value before buying more ads",
+          "q": "How many times does this model deduct the acquisition cost per customer?",
+          "options": [
+            "Three times",
+            "Never",
+            "Once"
+          ],
+          "answer": 2,
+          "explain": "The $8 cost buys the initial relationship once.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.3 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Estimate value before buying more ads",
+          "q": "What remains in the three-order scenario?",
+          "options": [
+            "$36",
+            "$28",
+            "$12"
+          ],
+          "answer": 1,
+          "explain": "Subtract the $8 acquisition cost from $36.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.3 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Estimate value before buying more ads",
+          "q": "What if only one order occurs?",
+          "options": [
+            "$4",
+            "$8",
+            "$20"
+          ],
+          "answer": 0,
+          "explain": "One $12 contribution less $8 leaves $4.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.3 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Estimate value before buying more ads",
+          "q": "Which evidence helps challenge the three-order assumption?",
+          "options": [
+            "A single popular photo",
+            "Ad impressions alone",
+            "Observed repeat orders over a comparable period"
+          ],
+          "answer": 2,
+          "explain": "Past purchasing behavior helps assess the forecast.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.3 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Advise Lina on the next campaign budget.",
+          "model": "Three orders could leave $28, but one leaves $4. Check repeat behavior before increasing acquisition spend.",
+          "keys": [
+            "Scenario",
+            "Risk",
+            "Decision"
+          ],
+          "explain": "Separate a future scenario from observed customer value.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC18.3 · fictional exercise"
+            },
+            {
+              "id": "r58",
+              "loc": "Customer Relationship Management (CRM)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

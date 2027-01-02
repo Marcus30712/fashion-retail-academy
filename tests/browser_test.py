@@ -1748,7 +1748,7 @@ def test_beta_help(open_page):
         assert save_of(page) == before
 
 
-@pytest.mark.parametrize("slug,start", [("ec-foundations", 1), ("ec-operations", 7)])
+@pytest.mark.parametrize("slug,start", [("ec-foundations", 1), ("ec-operations", 7), ("ec-growth", 13)])
 def test_digital_course(open_page, slug, start):
     packs = os.path.join(ROOT, "data", "packs")
     with dev_server(packs) as url:
@@ -1802,3 +1802,15 @@ def test_commerce_course_switch(open_page):
         assert saved["xp"] > xp > 0
         assert saved["packs"]["ec-foundations"]["completed_lessons"] == ["EC01.1"]
         assert saved["packs"]["ec-operations"]["completed_lessons"] == ["EC07.1"]
+        page.locator("#pack-chip").click()
+        page.locator('[data-pack="ec-growth"]').click()
+        expect(page.locator(".course-bar")).to_have_attribute("aria-valuenow", "0")
+        page.locator("#now-start").click()
+        play(page, load_lesson(packs, "ec-growth", "EC13.1"))
+        page.reload()
+        page.locator("#welcome-start").click()
+        after = save_of(page)
+        assert after["xp"] > saved["xp"]
+        for slug in ("ec-foundations", "ec-operations"):
+            assert after["packs"][slug]["completed_lessons"] == saved["packs"][slug]["completed_lessons"]
+        assert after["packs"]["ec-growth"]["completed_lessons"] == ["EC13.1"]

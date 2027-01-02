@@ -1,0 +1,132 @@
+{
+  "id": "ec-growth",
+  "name": "Digital Marketing & Growth",
+  "role": "Intermediate · 6 modules",
+  "summary": "Track the Tide campaign from clicks to repeat purchases. Decide whether Lina should spend more.",
+  "lang": "en",
+  "version": "1.0.0",
+  "focus": [
+    "Traffic",
+    "Discovery",
+    "Advertising",
+    "Conversion",
+    "Retention"
+  ],
+  "sources": [
+    {
+      "id": "studio",
+      "kind": "case",
+      "title": "Thread Lane · original campaign cases"
+    },
+    {
+      "id": "r67",
+      "title": "openstax/osbooks-principles-marketing",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0/modules/m00107/index.cnxml",
+      "kind": "web"
+    },
+    {
+      "id": "r59",
+      "title": "openstax/osbooks-principles-marketing",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0/modules/m00036/index.cnxml",
+      "kind": "web"
+    },
+    {
+      "id": "r63",
+      "title": "openstax/osbooks-principles-marketing",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0/modules/m00090/index.cnxml",
+      "kind": "web"
+    },
+    {
+      "id": "r38",
+      "title": "schemaorg/schemaorg",
+      "url": "https://github.com/schemaorg/schemaorg/blob/a7e6c9c8d7dc5d89032473f4e6740cce17363e71/data/releases/29.0/schemaorg-current-https.ttl",
+      "kind": "web"
+    },
+    {
+      "id": "r11",
+      "title": "Shopify/dawn",
+      "url": "https://github.com/Shopify/dawn/blob/ff017e5e8e628baecea4dd43fc94b6c1116fee3e/snippets/meta-tags.liquid",
+      "kind": "web"
+    },
+    {
+      "id": "r5",
+      "title": "Shopify/dawn",
+      "url": "https://github.com/Shopify/dawn/blob/ff017e5e8e628baecea4dd43fc94b6c1116fee3e/sections/main-search.liquid",
+      "kind": "web"
+    },
+    {
+      "id": "r66",
+      "title": "openstax/osbooks-principles-marketing",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0/modules/m00106/index.cnxml",
+      "kind": "web"
+    },
+    {
+      "id": "r68",
+      "title": "openstax/osbooks-principles-marketing",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0/modules/m00108/index.cnxml",
+      "kind": "web"
+    },
+    {
+      "id": "r64",
+      "title": "openstax/osbooks-principles-marketing",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0/modules/m00091/index.cnxml",
+      "kind": "web"
+    },
+    {
+      "id": "r40",
+      "title": "googleapis/googleapis",
+      "url": "https://github.com/googleapis/googleapis/blob/376e6be375320fe2b5c3539e2de10752406fff4b/google/ads/googleads/v24/common/metrics.proto",
+      "kind": "web"
+    },
+    {
+      "id": "r37",
+      "title": "google/meridian",
+      "url": "https://github.com/google/meridian/blob/c87a5da15bde2e9f32e57d405c7e5e7bd04194fb/README.md",
+      "kind": "web"
+    },
+    {
+      "id": "r20",
+      "title": "w3c/wai-tutorials",
+      "url": "https://github.com/w3c/wai-tutorials/blob/ef7a612c0014bd1514bcd7e1d8d5f02fa5ed43d7/content/forms/notifications.md",
+      "kind": "web"
+    },
+    {
+      "id": "r58",
+      "title": "openstax/osbooks-principles-marketing",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0/modules/m00012/index.cnxml",
+      "kind": "web"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": "EC13 · Traffic acquisition",
+      "file": "ch1.json"
+    },
+    {
+      "id": 2,
+      "title": "EC14 · Product discovery",
+      "file": "ch2.json"
+    },
+    {
+      "id": 3,
+      "title": "EC15 · Social commerce",
+      "file": "ch3.json"
+    },
+    {
+      "id": 4,
+      "title": "EC16 · Paid acquisition",
+      "file": "ch4.json"
+    },
+    {
+      "id": 5,
+      "title": "EC17 · Conversion",
+      "file": "ch5.json"
+    },
+    {
+      "id": 6,
+      "title": "EC18 · Customer retention",
+      "file": "ch6.json"
+    }
+  ]
+}

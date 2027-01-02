@@ -1,0 +1,564 @@
+{
+  "id": 3,
+  "title": "EC15 · Social commerce",
+  "lessons": [
+    {
+      "id": "EC15.1",
+      "title": "Show how the jacket moves",
+      "goal": "Choose media that answers a specific shopping question.",
+      "cards": [
+        {
+          "say": "Start from a customer question. Jo wonders whether the jacket rides up when reaching overhead.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.1 · fictional exercise"
+            },
+            {
+              "id": "r66",
+              "loc": "Social Media and Mobile Marketing"
+            }
+          ]
+        },
+        {
+          "say": "Show movement with a short demonstration. Film the same wearer raising and lowering both arms with the hem visible.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.1 · fictional exercise"
+            },
+            {
+              "id": "r66",
+              "loc": "Social Media and Mobile Marketing"
+            }
+          ]
+        },
+        {
+          "say": "Use a close photo for a static detail such as stitching. Add a text description of what the demonstration shows and avoid promising identical fit.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.1 · fictional exercise"
+            },
+            {
+              "id": "r66",
+              "loc": "Social Media and Mobile Marketing"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Start from a customer question.",
+        "Show movement with a short demonstration.",
+        "Use a close photo for a static detail such as stitching."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Show how the jacket moves",
+          "q": "Which concern needs a movement demonstration?",
+          "options": [
+            "Hem rising during a reach",
+            "Button color",
+            "Stitch pattern"
+          ],
+          "answer": 0,
+          "explain": "The shopper wants to see how the jacket moves.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.1 · fictional exercise"
+            },
+            {
+              "id": "r66",
+              "loc": "Social Media and Mobile Marketing"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Show how the jacket moves",
+          "q": "What should stay visible during the reach?",
+          "options": [
+            "Only the face",
+            "Only the collar",
+            "The hem"
+          ],
+          "answer": 2,
+          "explain": "The hem provides the reference for judging movement.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.1 · fictional exercise"
+            },
+            {
+              "id": "r66",
+              "loc": "Social Media and Mobile Marketing"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Show how the jacket moves",
+          "q": "Which format helps inspect fine stitching?",
+          "options": [
+            "Close detail photo",
+            "Distant walking clip",
+            "Audio only"
+          ],
+          "answer": 0,
+          "explain": "A close view lets shoppers inspect individual stitches.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.1 · fictional exercise"
+            },
+            {
+              "id": "r66",
+              "loc": "Social Media and Mobile Marketing"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Show how the jacket moves",
+          "q": "Why keep the same wearer throughout?",
+          "options": [
+            "Guarantee fit for everyone",
+            "Reduce changes unrelated to movement",
+            "Increase the price"
+          ],
+          "answer": 1,
+          "explain": "Changing wearers can introduce differences in fit.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.1 · fictional exercise"
+            },
+            {
+              "id": "r66",
+              "loc": "Social Media and Mobile Marketing"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Show how the jacket moves",
+          "q": "Which caption is supported by one demonstration?",
+          "options": [
+            "The hem rose slightly on this wearer",
+            "Never rides up",
+            "Fits every body"
+          ],
+          "answer": 0,
+          "explain": "One example supports a specific observation.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.1 · fictional exercise"
+            },
+            {
+              "id": "r66",
+              "loc": "Social Media and Mobile Marketing"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Plan the post for Jo.",
+          "model": "Show the hem during a reach, describe the movement in text and add a close photo of the stitching.",
+          "keys": [
+            "Reach",
+            "Description",
+            "Detail"
+          ],
+          "explain": "Choose media that answers a specific shopping question.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.1 · fictional exercise"
+            },
+            {
+              "id": "r66",
+              "loc": "Social Media and Mobile Marketing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC15.2",
+      "title": "Make paid partnerships clear",
+      "goal": "Identify a commercial relationship and avoid unsupported claims.",
+      "cards": [
+        {
+          "say": "Thread Lane pays Kai to demonstrate Tide. The shop’s campaign brief requires a clear sponsorship statement at the start.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.2 · fictional exercise"
+            },
+            {
+              "id": "r68",
+              "loc": "Ethical Issues in Digital Marketing and Social Media"
+            }
+          ]
+        },
+        {
+          "say": "Put the relationship where viewers can notice it. Kai opens with “Thread Lane paid me to show this tee” and repeats it on screen.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.2 · fictional exercise"
+            },
+            {
+              "id": "r68",
+              "loc": "Ethical Issues in Digital Marketing and Social Media"
+            }
+          ]
+        },
+        {
+          "say": "Separate personal experience from evidence. Remove unverified claims and ask the local compliance lead about applicable requirements before release.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.2 · fictional exercise"
+            },
+            {
+              "id": "r68",
+              "loc": "Ethical Issues in Digital Marketing and Social Media"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Thread Lane pays Kai to demonstrate Tide.",
+        "Put the relationship where viewers can notice it.",
+        "Separate personal experience from evidence."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Make paid partnerships clear",
+          "q": "What relationship should Kai disclose?",
+          "options": [
+            "Payment from Thread Lane",
+            "The weather",
+            "Camera ownership"
+          ],
+          "answer": 0,
+          "explain": "Payment creates the commercial connection in this case.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.2 · fictional exercise"
+            },
+            {
+              "id": "r68",
+              "loc": "Ethical Issues in Digital Marketing and Social Media"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Make paid partnerships clear",
+          "q": "Which opening clearly describes the relationship?",
+          "options": [
+            "Thread Lane paid me to show this tee",
+            "Thanks everyone",
+            "A fun collaboration"
+          ],
+          "answer": 0,
+          "explain": "The wording names both the brand and the payment.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.2 · fictional exercise"
+            },
+            {
+              "id": "r68",
+              "loc": "Ethical Issues in Digital Marketing and Social Media"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Make paid partnerships clear",
+          "q": "Where does the campaign brief require the disclosure?",
+          "options": [
+            "At the start",
+            "After several hidden comments",
+            "Only in a private message"
+          ],
+          "answer": 0,
+          "explain": "Viewers should encounter it when the promotion begins.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.2 · fictional exercise"
+            },
+            {
+              "id": "r68",
+              "loc": "Ethical Issues in Digital Marketing and Social Media"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Make paid partnerships clear",
+          "q": "Kai has worn Tide once. Which claim is supportable?",
+          "options": [
+            "It lasts ten years",
+            "I wore this tee today",
+            "Nobody will return it"
+          ],
+          "answer": 1,
+          "explain": "One wear supports a limited personal observation.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.2 · fictional exercise"
+            },
+            {
+              "id": "r68",
+              "loc": "Ethical Issues in Digital Marketing and Social Media"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Make paid partnerships clear",
+          "q": "Who should review uncertain local disclosure rules?",
+          "options": [
+            "The most popular commenter",
+            "An unrelated shopper",
+            "Local compliance lead"
+          ],
+          "answer": 2,
+          "explain": "Requirements vary and need appropriate review.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.2 · fictional exercise"
+            },
+            {
+              "id": "r68",
+              "loc": "Ethical Issues in Digital Marketing and Social Media"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Give Kai a publication check.",
+          "model": "Name the paid relationship up front, limit claims to evidence and check local requirements.",
+          "keys": [
+            "Payment",
+            "Evidence",
+            "Review"
+          ],
+          "explain": "Identify a commercial relationship and avoid unsupported claims.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.2 · fictional exercise"
+            },
+            {
+              "id": "r68",
+              "loc": "Ethical Issues in Digital Marketing and Social Media"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC15.3",
+      "title": "When two creators claim one order",
+      "goal": "Compare equal reporting windows and remove duplicate orders.",
+      "cards": [
+        {
+          "say": "Attribution assigns credit under a reporting rule. Lina measures orders within seven days of each creator’s link click.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.3 · fictional exercise"
+            },
+            {
+              "id": "r64",
+              "loc": "The Use of Metrics to Measure Advertising Campaign Effectiveness"
+            }
+          ]
+        },
+        {
+          "say": "Two reports can include the same purchase. Kai has eight order IDs and Bea has six, with two IDs appearing in both lists.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.3 · fictional exercise"
+            },
+            {
+              "id": "r64",
+              "loc": "The Use of Metrics to Measure Advertising Campaign Effectiveness"
+            }
+          ]
+        },
+        {
+          "say": "Count each unique order once for the combined total. Eight plus six minus two gives twelve. Credit alone cannot prove the creators caused those purchases.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.3 · fictional exercise"
+            },
+            {
+              "id": "r64",
+              "loc": "The Use of Metrics to Measure Advertising Campaign Effectiveness"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Attribution assigns credit under a reporting rule.",
+        "Two reports can include the same purchase.",
+        "Count each unique order once for the combined total."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "When two creators claim one order",
+          "q": "What must match before comparing the reports?",
+          "options": [
+            "Creator names",
+            "Credit window",
+            "Garment colors"
+          ],
+          "answer": 1,
+          "explain": "A longer window can include more later purchases.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.3 · fictional exercise"
+            },
+            {
+              "id": "r64",
+              "loc": "The Use of Metrics to Measure Advertising Campaign Effectiveness"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "When two creators claim one order",
+          "q": "How many entries appear before removing overlap?",
+          "options": [
+            "12",
+            "14",
+            "16"
+          ],
+          "answer": 1,
+          "explain": "The raw lists contain eight plus six entries.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.3 · fictional exercise"
+            },
+            {
+              "id": "r64",
+              "loc": "The Use of Metrics to Measure Advertising Campaign Effectiveness"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "When two creators claim one order",
+          "q": "Which field identifies the repeated purchase?",
+          "options": [
+            "Order ID",
+            "Product name",
+            "Size"
+          ],
+          "answer": 0,
+          "explain": "Two shoppers may buy identical items under different order IDs.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.3 · fictional exercise"
+            },
+            {
+              "id": "r64",
+              "loc": "The Use of Metrics to Measure Advertising Campaign Effectiveness"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "When two creators claim one order",
+          "q": "How many distinct orders appear across both lists?",
+          "options": [
+            "14",
+            "10",
+            "12"
+          ],
+          "answer": 2,
+          "explain": "Remove one extra occurrence for each of the two shared IDs.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.3 · fictional exercise"
+            },
+            {
+              "id": "r64",
+              "loc": "The Use of Metrics to Measure Advertising Campaign Effectiveness"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "When two creators claim one order",
+          "q": "What remains unknown after removing duplicates?",
+          "options": [
+            "The distinct count",
+            "The window length",
+            "How many purchases would have happened anyway"
+          ],
+          "answer": 2,
+          "explain": "Deduplication cannot reveal the outcome without the campaign.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.3 · fictional exercise"
+            },
+            {
+              "id": "r64",
+              "loc": "The Use of Metrics to Measure Advertising Campaign Effectiveness"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain the corrected total.",
+          "model": "Both reports use seven days. Two shared IDs reduce fourteen entries to twelve distinct orders.",
+          "keys": [
+            "Window",
+            "Overlap",
+            "Total"
+          ],
+          "explain": "Compare equal reporting windows and remove duplicate orders.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC15.3 · fictional exercise"
+            },
+            {
+              "id": "r64",
+              "loc": "The Use of Metrics to Measure Advertising Campaign Effectiveness"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

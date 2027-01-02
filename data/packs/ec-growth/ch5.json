@@ -1,0 +1,564 @@
+{
+  "id": 5,
+  "title": "EC17 · Conversion",
+  "lessons": [
+    {
+      "id": "EC17.1",
+      "title": "Measure a purchasing session",
+      "goal": "Count sessions with at least one purchase.",
+      "cards": [
+        {
+          "say": "A session groups activity into one visit under the store’s reporting rule. Lina counts 200 sessions in a week.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.1 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        },
+        {
+          "say": "Six sessions contain purchases and one of those contains two orders. That makes seven orders across six purchasing sessions.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.1 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        },
+        {
+          "say": "Session conversion rate divides purchasing sessions by all eligible sessions. Six divided by 200 gives 3%. Keep the session rule consistent across reports.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.1 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "A session groups activity into one visit under the store’s reporting rule.",
+        "Six sessions contain purchases and one of those contains two orders.",
+        "Session conversion rate divides purchasing sessions by all eligible sessions."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Measure a purchasing session",
+          "q": "How many sessions included a purchase?",
+          "options": [
+            "7",
+            "6",
+            "200"
+          ],
+          "answer": 1,
+          "explain": "One session generated two orders but remains one visit.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.1 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Measure a purchasing session",
+          "q": "What is the session conversion rate?",
+          "options": [
+            "3%",
+            "3.5%",
+            "6%"
+          ],
+          "answer": 0,
+          "explain": "Use six purchasing sessions over 200 visits.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.1 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Measure a purchasing session",
+          "q": "What does seven divided by 200 represent?",
+          "options": [
+            "Share of sessions that purchased",
+            "Orders per session",
+            "Unique customers"
+          ],
+          "answer": 1,
+          "explain": "The numerator counts orders rather than qualifying sessions.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.1 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Measure a purchasing session",
+          "q": "A second order appears inside an existing purchasing session. What happens to session conversion?",
+          "options": [
+            "Rises to 4%",
+            "Falls to 2%",
+            "Stays at 3%"
+          ],
+          "answer": 2,
+          "explain": "No additional session crossed the purchase threshold.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.1 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Measure a purchasing session",
+          "q": "What should match across two weekly reports?",
+          "options": [
+            "Exactly equal traffic",
+            "Session and eligibility rules",
+            "Exactly equal orders"
+          ],
+          "answer": 1,
+          "explain": "Stable definitions allow comparison across different volumes.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.1 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain why seven orders give a 3% session rate.",
+          "model": "Six of 200 sessions purchased. One placed two orders, so the numerator stays six.",
+          "keys": [
+            "Sessions",
+            "Orders",
+            "Rate"
+          ],
+          "explain": "Count sessions with at least one purchase.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.1 · fictional exercise"
+            },
+            {
+              "id": "r67",
+              "loc": "Metrics Used to Evaluate the Success of Online Marketing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC17.2",
+      "title": "Find the checkout obstacle",
+      "goal": "Locate a drop and offer a useful recovery step.",
+      "cards": [
+        {
+          "say": "Track the same group through checkout. Of 100 sessions starting checkout, 80 reach the address step and 50 reach payment.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.2 · fictional exercise"
+            },
+            {
+              "id": "r20",
+              "loc": "Feedback after submission"
+            }
+          ]
+        },
+        {
+          "say": "Compare adjacent counts. Twenty stop before the address step and thirty stop between address and payment.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.2 · fictional exercise"
+            },
+            {
+              "id": "r20",
+              "loc": "Feedback after submission"
+            }
+          ]
+        },
+        {
+          "say": "Review observed errors before choosing a fix. A recording from a fictional test shows a missing postal code and the vague message “Invalid.” Identify the field and tell the shopper how to continue.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.2 · fictional exercise"
+            },
+            {
+              "id": "r20",
+              "loc": "Feedback after submission"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Track the same group through checkout.",
+        "Compare adjacent counts.",
+        "Review observed errors before choosing a fix."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Find the checkout obstacle",
+          "q": "How many stopped before the address step?",
+          "options": [
+            "30",
+            "20",
+            "50"
+          ],
+          "answer": 1,
+          "explain": "Subtract the 80 reaching address from 100 starts.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.2 · fictional exercise"
+            },
+            {
+              "id": "r20",
+              "loc": "Feedback after submission"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Find the checkout obstacle",
+          "q": "How many reached address but did not reach payment?",
+          "options": [
+            "50",
+            "80",
+            "30"
+          ],
+          "answer": 2,
+          "explain": "Subtract the 50 reaching payment from 80 at address.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.2 · fictional exercise"
+            },
+            {
+              "id": "r20",
+              "loc": "Feedback after submission"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Find the checkout obstacle",
+          "q": "Where was the larger loss by count?",
+          "options": [
+            "Address to payment",
+            "Start to address",
+            "Both equal"
+          ],
+          "answer": 0,
+          "explain": "Thirty sessions were lost versus twenty earlier.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.2 · fictional exercise"
+            },
+            {
+              "id": "r20",
+              "loc": "Feedback after submission"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Find the checkout obstacle",
+          "q": "Which prompt helps with a missing postal code?",
+          "options": [
+            "Invalid entry",
+            "Something happened",
+            "Enter your postal code to continue"
+          ],
+          "answer": 2,
+          "explain": "The message names the field and gives the next action.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.2 · fictional exercise"
+            },
+            {
+              "id": "r20",
+              "loc": "Feedback after submission"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Find the checkout obstacle",
+          "q": "Does the single test explain all thirty departures?",
+          "options": [
+            "Yes, all were postal errors",
+            "No, check more evidence",
+            "Yes, all disliked shipping"
+          ],
+          "answer": 1,
+          "explain": "One observed error suggests a hypothesis for further testing.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.2 · fictional exercise"
+            },
+            {
+              "id": "r20",
+              "loc": "Feedback after submission"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Propose a checkout improvement.",
+          "model": "Thirty visits stopped between address and payment. Test a specific postal code prompt and monitor completion.",
+          "keys": [
+            "Drop",
+            "Prompt",
+            "Measure"
+          ],
+          "explain": "Locate a drop and offer a useful recovery step.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.2 · fictional exercise"
+            },
+            {
+              "id": "r20",
+              "loc": "Feedback after submission"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC17.3",
+      "title": "Test one checkout change",
+      "goal": "Design a fair comparison and protect against returns.",
+      "cards": [
+        {
+          "say": "An A/B test compares two versions. Randomly assign eligible shoppers to the current prompt or the revised prompt and keep each shopper in one group.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.3 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        },
+        {
+          "say": "Choose the duration and outcome in advance. Run for fourteen days here and compare the share of assigned shoppers who complete checkout during the test.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.3 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        },
+        {
+          "say": "Watch a second measure for harm. Compare returned orders within the same follow-up period and allow time for returns before deciding. A small difference may reflect chance.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.3 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "An A/B test compares two versions.",
+        "Choose the duration and outcome in advance.",
+        "Watch a second measure for harm."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Test one checkout change",
+          "q": "What should differ between groups?",
+          "options": [
+            "Prompt and delivery price",
+            "Entire product range",
+            "Postal code prompt"
+          ],
+          "answer": 2,
+          "explain": "A single change makes the result easier to interpret.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.3 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Test one checkout change",
+          "q": "How should Lina assign eligible shoppers?",
+          "options": [
+            "By spending history alone",
+            "By preferred outcome",
+            "Randomly with stable assignment"
+          ],
+          "answer": 2,
+          "explain": "Random assignment helps balance other differences.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.3 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Test one checkout change",
+          "q": "Group A has 40 completions among 100 assigned shoppers. What is its rate?",
+          "options": [
+            "40%",
+            "60%",
+            "4%"
+          ],
+          "answer": 0,
+          "explain": "Forty of one hundred assigned shoppers completed checkout.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.3 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Test one checkout change",
+          "q": "Group B has 45% versus A at 40%. What is the absolute gap?",
+          "options": [
+            "5 orders regardless of sample size",
+            "5 percentage points",
+            "45 percentage points"
+          ],
+          "answer": 1,
+          "explain": "Subtract the two percentages to get the point difference.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.3 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Test one checkout change",
+          "q": "Why wait for the returns window?",
+          "options": [
+            "Waiting guarantees a win",
+            "Later returns may change the decision",
+            "It removes every source of bias"
+          ],
+          "answer": 1,
+          "explain": "Recent buyers need equal opportunity to return orders.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.3 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Outline a checkout test.",
+          "model": "Randomize shoppers for fourteen days, change only the prompt and compare completion plus later returns.",
+          "keys": [
+            "Assignment",
+            "Completion",
+            "Returns"
+          ],
+          "explain": "Design a fair comparison and protect against returns.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC17.3 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
