@@ -2187,3 +2187,39 @@ def test_buying_lab(open_page):
         lab.get_by_label("Supply").select_option(label="Seasonal")
         expect(lab).not_to_contain_text("Evidence ·")
         assert save_of(page) == before
+
+
+def test_achievement_report(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.set_viewport_size({"width":320,"height":640})
+        page.locator("#welcome-start").click()
+        home_ready(page)
+        page.evaluate("""() => {
+          const a=window.__app, p=a.index.find(p=>p.id==="ec-growth");
+          const completed_lessons=p.chapters.flatMap(c=>c.lessons.map(l=>l.id));
+          a.commit({...a.save,xp:30,packs:{...a.save.packs,[p.id]:{
+            ...a.progress(p.id),completed_lessons,scores:{[completed_lessons[0]]:{correct:0,total:5}}}}});
+        }""")
+        page.locator('[data-go="badges"]').click()
+        for title in ["Weekly report","Skill profile","Learning milestones","Badge requirements"]:
+            page.locator("summary").filter(has_text=title).click()
+        expect(page.locator("main")).to_contain_text("0 / 5 correct")
+        expect(page.locator("main")).to_contain_text("Unassessed")
+        fits(page,"achievement panels")
+        page.get_by_text("Open special insights").click()
+        page.locator('[data-case="pickup-risk"]').click()
+        page.locator(".modal .primary").click()
+        page.locator(".modal .ghost").click()
+        page.reload()
+        page.locator("#welcome-start").click()
+        page.locator('[data-go="badges"]').click()
+        expect(page.locator("main")).to_contain_text("30 lifetime XP · 30 spent")
+        before=save_of(page)
+        page.get_by_text("View progress & certificates").click()
+        page.locator(".extra-certificates summary").click()
+        page.locator("#record-ec-growth").click()
+        expect(page.locator(".award")).to_contain_text("18 required lessons completed")
+        expect(page.locator(".award")).to_contain_text("No accreditation")
+        fits(page,"digital certificate")
+        assert save_of(page)==before

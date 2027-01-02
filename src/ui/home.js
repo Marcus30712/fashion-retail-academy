@@ -1,3 +1,4 @@
+import {visibleBadges} from "../reward/profile.js";
 import {courseCheck} from "./finals.js";
 import { list as reviewList } from "./mistakes.js";
 import { studyMinutes } from "../pack/academy.js";
@@ -144,12 +145,15 @@ function chapterList(app, pack, curId) {
 }
 
 export function badgePanel(app) {
-  const have = new Set(app.save.badges);
+  const have = app.retail ? visibleBadges(app.index,app.save) : new Set(app.save.badges);
   return el("section", { class: "panel badges" },
     el("h2", null, app.retail ? "Learning badges · " + have.size + " / " + BADGES.length : t`배지 ${have.size}/${BADGES.length}`),
     el("ul", { class: "badge-list" }, BADGES.map((b) => el("li", { class: `badge${have.has(b.id) ? " got" : ""}`, title: tx(`badge.${b.id}.desc`, b.desc) },
       icon("badge"), el("span", null, tx(`badge.${b.id}.name`, b.name)),
-      el("span", { class: "sr" }, have.has(b.id) ? t`받음` : t`아직`)))));
+      el("span", { class: "sr" }, have.has(b.id) ? t`받음` : t`아직`)))),
+    app.retail && el("details",{class:"review-notes"},el("summary",null,"Badge requirements"),
+      BADGES.map(b=>el("p",null,el("strong",null,tx("badge."+b.id+".name",b.name)),
+        have.has(b.id)?" · Earned · ":" · ",tx("badge."+b.id+".desc",b.desc)))));
 }
 
 function learningTools(app, pack) {

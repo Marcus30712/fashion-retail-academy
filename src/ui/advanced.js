@@ -28,7 +28,8 @@ function insights(root, app) {
   const groups = [
     [ko ? "매장 응대" : "On the floor", ["fit", "care", "gift", "handoff", "queue"]],
     [ko ? "상품과 매출" : "Product & sales", ["stock", "margin", "returns", "size-mix", "display-test"]],
-    [ko ? "관리자 실습" : "Manager practice", ["freight", "capacity", "pilot", "allocation", "pop-up"]]
+    [ko ? "관리자 실습" : "Manager practice", ["freight", "capacity", "pilot", "allocation", "pop-up"]],
+    ["Digital Commerce", ["pickup-risk", "returns-cost", "campaign-test"]]
   ];
   function activity([id, cost, title, prompt, explanation]) {
     const open = owned.has(id);

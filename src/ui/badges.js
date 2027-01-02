@@ -1,3 +1,4 @@
+import {achievementReport} from "./profile.js";
 import { seasonAwards } from "../pack/seasons.js";
 import { serviceBadges } from "./service.js";
 import { digitalBadges } from "../reward/digital.js";
@@ -29,9 +30,11 @@ export function render(root, app) {
 
     el("main", null, el("h1", null, t`배지`),
       statusBar(app.save, app.today()),
+      app.retail && achievementReport(app),
       sectionTitle("Rewards"),
       el("section", { class: "panel study" },
         el("h2", null, t`사용 가능 ${balance} XP`),
+        app.retail && el("small",null,app.save.xp+" lifetime XP · "+(app.save.xp-balance)+" spent on insights"),
         el("p", null, ko ? "특별 학습 " + owned.size + "개 열림" : owned.size + " special insights unlocked"),
         el("button", { class: "btn ghost wide", onclick: () => app.show("advanced", {section:"insights"}) }, "Open special insights")),
       badgePanel(app),

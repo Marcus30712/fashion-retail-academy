@@ -74,10 +74,10 @@ function certificate(main, app, row, back) {
     el("small", null, "FASHION RETAIL MANAGEMENT ACADEMY"),
     el("div", { class: "award-seal" }, "FR"),
     el("h1", null, row ? "Certificate of Completion" : "Certificate of Graduation"),
-    recipient, el("p", null, row ? "Completed Level " + row.number : "Completed all seven levels"),
+    recipient, el("p", null, row ? (row.number ? "Completed Level " + row.number : "Completed course") : "Completed all seven levels"),
     el("h2", null, row?.name || "Fashion Retail Management"),
-    el("p", null, (row?.total || 144) + " lessons · Issued " + app.today()),
-    el("small", null, "Personal learning record based on saved progress")),
+    el("p", null, (row?.total || 144) + " required lessons completed · Issued " + app.today() + " · v" + (window.APP_VERSION || "dev")),
+    el("small", null, "Personal record based on saved progress. No accreditation or external verification.")),
     field, el("small", null, "Your name stays on this screen only. Use Print to save a PDF where supported."),
     button("Print certificate", () => window.print(), "print-award", true),
     button("Back to progress", () => app.show("academy", { back })));
@@ -145,6 +145,12 @@ export function render(root, app, { back = "chooser", glossary: showTerms = fals
         el("p", null, g.label + " · " + g.done + "/" + g.total),
         bar(g.done, g.total, "map-bar", g.label))),
       el("small", null, "Only Core Academy lessons count toward graduation.")),
+    el("details",{class:"panel review-notes extra-certificates"},
+      el("summary",null,"Digital & bonus certificates"),
+      el("small",null,"Complete every lesson in a course. The issue date is the day you generate the record."),
+      report.groups.filter(g=>["digital","bonus"].includes(g.key)).flatMap(g=>g.courses.map(({pack,done,total})=>
+        total && done===total ? button("Certificate · "+pack.name,()=>certificate(main,app,{name:pack.name,total},back),"record-"+pack.id)
+          : el("p",null,pack.name+" · "+done+" / "+total)))),
     personal(app,practice[0]),
     calendar(app, total-count),
     insights(app, areas, practice),
