@@ -1,3 +1,4 @@
+import { onlineStore } from "./onlineStore.js";
 import { commerceMath, commerceStudies } from "../pack/commerce.js";
 import { dictionary, workshop, inventory, workforce, manager } from "./store.js";
 import { lina } from "./lina.js";
@@ -79,6 +80,7 @@ function directory(app, filter = {}) {
       link("math","star","Retail Math",solved(app.save).length + " / " + drills.length),
       link("studies","book","Case Studies",completedCases(app.save).length + " / " + studies.length)),
     app.retail && group("Digital Commerce",
+      link("onlineStore","hanger","Online Store Simulator","Practice"),
       link("commerceMath","star",commerceMath.title,commerceMath.solved(app.save).length + " / " + commerceMath.drills.length),
       link("commerceCases","book",commerceStudies.title,commerceStudies.completedCases(app.save).length + " / " + commerceStudies.studies.length)),
     app.retail && group("Management labs",
@@ -107,7 +109,7 @@ function directory(app, filter = {}) {
       apply();
       search.focus();
     }},"Clear filters"));
-  const keywords={commerceMath:"ecommerce ctr cpc cvr cpa cac roas aov conversion ads returns pickup calculations",
+  const keywords={onlineStore:"ecommerce pricing ads inventory stock profit",commerceMath:"ecommerce ctr cpc cvr cpa cac roas aov conversion ads returns pickup calculations",
     commerceCases:"ecommerce case studies shipping stock returns checkout pricing ads creator clearance",workshop:"profit loss costs",math:"numbers calculations",inventory:"stock orders",
     workforce:"staff hours schedule",manager:"store management",visuals:"diagrams charts vmd",
     glossary:"terms definitions",service:"customers returns",insights:"rewards"};
@@ -132,7 +134,7 @@ function directory(app, filter = {}) {
 }
 
 export function render(root, app, {section,filter} = {}) {
-  const panels = { dictionary, workshop, inventory, workforce, manager,
+  const panels = { onlineStore, dictionary, workshop, inventory, workforce, manager,
     commerceMath: a => mathPanel(a, true), commerceCases: a => studyPanel(a, true),
     service: servicePanel, math: mathPanel, studies: studyPanel, decisions: decisionPanel,
     week: weekPanel, shift: challenge, calculator, visuals: visualLibrary,

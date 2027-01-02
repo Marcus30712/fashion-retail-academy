@@ -814,3 +814,10 @@ body:has(.academy-tour[open]) { overflow:hidden; }
 .digital-award.earned { background:var(--accent-soft); color:var(--accent-ink); }
 .digital-award small { display:block; margin-top:4px; }
 .digital-award .map-bar { margin-bottom:0; }
+
+.shop-lab label, .shop-row {display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap;margin:.5rem 0}
+.shop-lab select {font:inherit;font-size:1rem;color:inherit;background:transparent;border:1px solid currentColor;border-radius:.65rem;min-height:44px;padding:.35rem;max-width:100%}
+.shop-lab .btn {width:100%;margin-top:1rem}
+.shop-report {margin-top:1rem;scroll-margin-top:1rem}
+.shop-report[hidden] {display:none}
+.shop-row {border-bottom:1px solid #8885;padding-bottom:.3rem}

@@ -1156,10 +1156,10 @@ def test_practice_directory(open_page):
         page.locator("#welcome-start").click()
         page.locator('[data-go="advanced"]').click()
         expect(page.locator(".practice-group")).to_have_count(6)
-        expect(page.locator(".practice-link")).to_have_count(17)
+        expect(page.locator(".practice-link")).to_have_count(18)
         fits(page, "advanced directory")
         before = save_of(page)
-        for name in ["commerceMath","commerceCases","dictionary","workshop","inventory","workforce","manager","calculator", "shift", "week", "math", "insights", "visuals", "service", "studies", "decisions"]:
+        for name in ["onlineStore","commerceMath","commerceCases","dictionary","workshop","inventory","workforce","manager","calculator", "shift", "week", "math", "insights", "visuals", "service", "studies", "decisions"]:
             link = page.locator(f'[data-activity="{name}"]')
             link.click()
             fits(page, name)
@@ -1170,7 +1170,7 @@ def test_practice_directory(open_page):
         page.locator('[data-activity="glossary"]').click()
         expect(page.locator(".definitions")).to_contain_text("Retail")
         page.locator(".academy-screen .top button").click()
-        expect(page.locator(".practice-link")).to_have_count(17)
+        expect(page.locator(".practice-link")).to_have_count(18)
         assert save_of(page) == before
 
 
@@ -1646,7 +1646,7 @@ def test_mobile_navigation_filters(open_page):
         page.locator("#practice-search").fill("unknown")
         fits(page, "no matching practice")
         page.get_by_text("Clear filters").click()
-        expect(page.locator(".practice-link:visible")).to_have_count(17)
+        expect(page.locator(".practice-link:visible")).to_have_count(18)
         assert save_of(page) == before
 
 
@@ -1860,7 +1860,7 @@ def test_commerce_practice(open_page):
         before = save_of(page)
         page.locator('[data-go="advanced"]').click()
         page.locator("#practice-category").select_option(label="Digital Commerce")
-        expect(page.locator(".practice-link:visible")).to_have_count(2)
+        expect(page.locator(".practice-link:visible")).to_have_count(3)
         page.locator('[data-activity="commerceMath"]').click()
         page.locator(".math-cover .primary").click()
         field = page.locator("#math-answer")
@@ -1943,3 +1943,26 @@ def test_digital_guides_and_badges(open_page):
         fits(page, "Digital badges")
         assert save_of(page) == original
         assert not client.errors
+
+
+def test_online_store(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        client = open_page(url)
+        page = client.page
+        page.set_viewport_size({"width":320, "height":640})
+        page.locator("#welcome-start").click()
+        before = save_of(page)
+        page.locator('[data-go="advanced"]').click()
+        page.locator('[data-activity="onlineStore"]').click()
+        fits(page, "store controls")
+        page.get_by_text("Run week", exact=True).click()
+        report = page.locator(".shop-report")
+        expect(report).to_contain_text("Weekly contribution · $70")
+        page.get_by_text("Adjust listing").click()
+        page.get_by_label("Product", exact=True).select_option(index=1)
+        expect(report).to_be_hidden()
+        page.get_by_label("Listing", exact=True).select_option(index=1)
+        page.get_by_text("Run week", exact=True).click()
+        expect(report).to_contain_text("Change from last run · +$135")
+        fits(page, "store comparison")
+        assert save_of(page) == before
