@@ -1,3 +1,4 @@
+import { credits } from "./credits.js";
 import { betaHelp } from "./betaHelp.js";
 import { tutorialButton } from "./tutorial.js";
 import { offlinePanel } from "./updates.js";
@@ -109,6 +110,7 @@ export function render(root, app) {
           buttons: [{ label: t`알겠어요`, kind: "primary" }]
         }) }, t`홈 화면에 추가하는 방법`)),
       app.retail && betaHelp(VERSION()),
+      app.retail && credits(),
       el("p", { class: "muted center version" }, t`판 ${VERSION()}`, pack && pack.version ? ` · ${t`자료 ${pack.version}`}` : "")),
     tabBar("settings", (id) => app.show(id))));
 }

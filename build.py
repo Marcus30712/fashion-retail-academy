@@ -42,6 +42,7 @@ FILE_RE = re.compile(r"^[A-Za-z0-9_-]+\.json$")
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from check_pack import check_pack  # noqa: E402
 import icon  # noqa: E402
+from license_notice import include_license  # noqa: E402
 
 # esbuild를 JS API로 불러 앱과 CSS를 글자로 받는다
 NODE_BUNDLE = r"""
@@ -279,7 +280,7 @@ def build(out, packs_dir, config_path, standalone=False):
     if not portrait:
         icon.find_font()
     b = bundle()
-    html = make_html(config_raw, cfg, version, index, files, en, b)
+    html = include_license(make_html(config_raw, cfg, version, index, files, en, b))
 
     if portrait and not standalone:
         links = HEAD_LINKS.replace("icon-192.png", "lina-192.png").replace("apple-touch-icon.png", "lina-180.png")

@@ -1,3 +1,4 @@
+import { referenceTerms } from "./credits.js";
 // 근거(출처) 보기: 자료 이름 · 위치(쪽·글 제목) · 웹 주소.
 // 웹 주소는 http(s)만 고리로 만든다(javascript: 같은 주소는 글로만 보임). 새 탭에서 열고 rel="noopener".
 import { el, icon, dialog } from "./dom.js";
@@ -32,9 +33,11 @@ export function openSource(pack, src) {
   const rows = list(src).map((s) => {
     const def = sourceOf(pack, s.id);
     const href = def ? safeUrl(def.url) : null;
+    const terms = referenceTerms(href);
     return el("li", { class: "src-item" },
       el("b", { class: "src-title" }, def ? def.title : s.id),
       s.loc ? el("span", { class: "src-loc" }, t`위치: ${s.loc}`) : null,
+      terms ? el("small", {class:"src-loc"}, terms) : null,
       href ? el("a", { class: "src-url", href, target: "_blank", rel: "noopener noreferrer" }, icon("link"), el("span", null, href))
         : def && def.url ? el("span", { class: "src-loc" }, def.url) : null);
   });

@@ -453,3 +453,33 @@ def test_wrong_cached_shell_requires_repair(dist):
         page.reload()
         assert page.evaluate("window.APP_BUILD") == previous
         browser.close()
+
+
+def test_academy_license_available_offline(tmp_path):
+    from pathlib import Path
+    notice = Path(ROOT, "LICENSE").read_text(encoding="utf-8")
+    assert "Copyright (c) 2026 Fullcharge13" in notice
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch()
+        for mode in ("web", "standalone"):
+            out = tmp_path / mode
+            args = [sys.executable, BUILD, "--out", str(out)]
+            if mode == "standalone":
+                args.append("--standalone")
+            subprocess.run(args, cwd=ROOT, check=True)
+            assert notice in html_of(out)
+            with static_server(out) as (_, url):
+                page = browser.new_page(viewport={"width":320, "height":640})
+                page.goto(url if mode == "web" else (out/"index.html").as_uri())
+                if mode == "web":
+                    page.wait_for_function("!!navigator.serviceWorker.controller")
+                page.context.set_offline(True)
+                page.reload()
+                page.locator("#welcome-start").click()
+                page.locator('[data-go="settings"]').click()
+                page.get_by_text("Open source licenses",exact=True).click()
+                assert page.locator(".license-copy").inner_text().strip() == notice.strip()
+                page.get_by_text("Sources & educational use",exact=True).click()
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+                page.close()
+        browser.close()

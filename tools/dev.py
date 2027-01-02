@@ -19,6 +19,7 @@ import os
 import socketserver
 import sys
 import urllib.parse
+from license_notice import include_license
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "src")
@@ -71,7 +72,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         if path in ("/", "/index.html"):
             with open(os.path.join(SRC, "index.html"), encoding="utf-8") as f:
                 html = f.read()
-            return self._send(html.replace(CONFIG_MARK, config_script(self.config_path)), "text/html; charset=utf-8")
+            return self._send(include_license(html).replace(CONFIG_MARK, config_script(self.config_path)), "text/html; charset=utf-8")
         if path == "/packs/index.json":
             return self._send(json.dumps(pack_slugs(self.packs_dir)), "application/json")
         return super().do_GET()
