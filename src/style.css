@@ -831,3 +831,7 @@ body:has(.academy-tour[open]) { overflow:hidden; }
 
 .credits .license-copy {white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:.92rem;line-height:1.55}
 .credits .review-notes {margin-top:12px}
+
+.topic-review section {margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+.topic-review h3 {margin:0}
+.focus-pick,.topic-review,.recall-change {overflow-wrap:anywhere}

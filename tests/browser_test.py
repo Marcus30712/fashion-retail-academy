@@ -2095,3 +2095,42 @@ def test_digital_beginner_help(open_page):
         expect(page.locator(".result-in.bad")).to_be_visible()
         assert save_of(page) == before
         assert not client.errors
+
+
+def test_smart_review_focus(open_page):
+    packs = os.path.join(ROOT, "data", "packs")
+    with dev_server(packs) as url:
+        client = open_page(url)
+        page = client.page
+        page.set_viewport_size({"width":320,"height":640})
+        page.locator("#welcome-start").click()
+        home_ready(page)
+        save = save_of(page)
+        item = load_lesson(packs,"foundations","1-1")["items"][0]
+        key = json.dumps([item.get(k) for k in ("type","q","text","customer","concept")],
+                         separators=(",",":"),ensure_ascii=False)
+        save["mistakes"] = [dict(pack="foundations",lesson="1-1",index=0,stage=0,
+            due="2020-01-02",topic="Retail",prompt=key,question=item["q"],
+            misses=2,firstDate="2020-01-01",firstRecall=False)]
+        page.evaluate(f"s=>localStorage.setItem({SAVE_KEY!r},JSON.stringify(s))",save)
+        page.reload()
+        page.locator("#welcome-start").click()
+        page.locator(".home-extra > summary").click()
+        page.get_by_text("Mistake notebook",exact=True).click()
+        expect(page.locator(".focus-pick")).to_contain_text("more than once")
+        page.locator(".topic-review summary").click()
+        fits(page,"focus")
+        page.locator(".topic-review button").click()
+        page.get_by_role("radio",name=item["options"][item["answer"]],exact=True).click()
+        page.get_by_text("Check answer",exact=True).click()
+        expect(page.locator(".review-progress")).to_contain_text("0/3 → 1/3")
+        page.get_by_text("Finish review",exact=True).click()
+        expect(page.locator(".recall-change")).to_contain_text("0/1 → 1/1")
+        saved = save_of(page)
+        assert saved["xp"] == save["xp"]
+        page.get_by_text("Practice question",exact=True).click()
+        page.get_by_role("radio",name=item["options"][(item["answer"]+1)%len(item["options"])],exact=True).click()
+        page.get_by_text("Check answer",exact=True).click()
+        expect(page.locator(".review-progress")).to_contain_text("Schedule unchanged")
+        assert save_of(page)==saved
+        assert not client.errors

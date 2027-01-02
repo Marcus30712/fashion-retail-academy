@@ -42,3 +42,40 @@ test("Revised notebook items keep their exact review slot and timing after impor
     assert.deepEqual(updated.mistakes[i],{...m,question:item.q,prompt:prompt(item)});
   });
 });
+
+import { focusGroups, misses, recallChange } from "../../src/lesson/mistakes.js";
+
+test("count distinct miss days per prompt and keep courses separate",()=>{
+  let s=miss(miss(newSave()));
+  assert.equal(misses(s.mistakes[0]),1);
+  s=reviewAnswer(s,s.mistakes[0],false,"2027-01-01");
+  assert.equal(misses(s.mistakes[0]),2);
+  const [a]=s.mistakes;
+  const groups=focusGroups([{...a,pack:"other",misses:1},a,{...a,index:1,due:"2027-02-01"}],"2027-01-02");
+  assert.deepEqual(groups.map(g=>[g.pack,g.open.length,g.due.length]),[["foundations",2,1],["other",1,1]]);
+  s=recordMiss(s,"foundations","1-1",0,{q:"Replacement?"},"2027-01-02");
+  assert.equal(misses(s.mistakes[0]),1);
+  assert.equal(s.mistakes[0].firstDate,undefined);
+});
+
+test("early errors leave the due date and paired scores untouched",()=>{
+  let s=miss(newSave());
+  s=reviewAnswer(s,s.mistakes[0],true,"2027-01-01");
+  assert.deepEqual(reviewAnswer(s,s.mistakes[0],false,"2027-01-02"),s);
+  assert.equal(recallChange(entries(s)).total,0);
+  s=reviewAnswer(s,s.mistakes[0],false,"2027-01-06");
+  assert.deepEqual(recallChange(entries(s)),{total:1,first:1,latest:0});
+  s=reviewAnswer(s,s.mistakes[0],true,"2027-01-07");
+  assert.deepEqual(recallChange(entries(s)),{total:1,first:1,latest:1});
+});
+
+test("unknown legacy outcomes stay unknown and older work cannot starve",()=>{
+  const legacy=miss(newSave()).mistakes[0];
+  delete legacy.misses;
+  delete legacy.lastMiss;
+  const [again]=reviewAnswer({mistakes:[legacy]},legacy,false,"2027-01-01").mistakes;
+  assert.equal(again.partial,true);
+  assert.equal(recallChange([again]).total,0);
+  const old={...legacy,topic:"Earlier",due:"2026-12-30"};
+  assert.equal(focusGroups([again,old],"2027-01-03")[0].topic,"Earlier");
+});
