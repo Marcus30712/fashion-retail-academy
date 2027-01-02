@@ -1155,11 +1155,11 @@ def test_practice_directory(open_page):
         page.set_viewport_size({"width":320, "height":640})
         page.locator("#welcome-start").click()
         page.locator('[data-go="advanced"]').click()
-        expect(page.locator(".practice-group")).to_have_count(5)
-        expect(page.locator(".practice-link")).to_have_count(15)
+        expect(page.locator(".practice-group")).to_have_count(6)
+        expect(page.locator(".practice-link")).to_have_count(17)
         fits(page, "advanced directory")
         before = save_of(page)
-        for name in ["dictionary","workshop","inventory","workforce","manager","calculator", "shift", "week", "math", "insights", "visuals", "service", "studies", "decisions"]:
+        for name in ["commerceMath","commerceCases","dictionary","workshop","inventory","workforce","manager","calculator", "shift", "week", "math", "insights", "visuals", "service", "studies", "decisions"]:
             link = page.locator(f'[data-activity="{name}"]')
             link.click()
             fits(page, name)
@@ -1170,7 +1170,7 @@ def test_practice_directory(open_page):
         page.locator('[data-activity="glossary"]').click()
         expect(page.locator(".definitions")).to_contain_text("Retail")
         page.locator(".academy-screen .top button").click()
-        expect(page.locator(".practice-link")).to_have_count(15)
+        expect(page.locator(".practice-link")).to_have_count(17)
         assert save_of(page) == before
 
 
@@ -1646,7 +1646,7 @@ def test_mobile_navigation_filters(open_page):
         page.locator("#practice-search").fill("unknown")
         fits(page, "no matching practice")
         page.get_by_text("Clear filters").click()
-        expect(page.locator(".practice-link:visible")).to_have_count(15)
+        expect(page.locator(".practice-link:visible")).to_have_count(17)
         assert save_of(page) == before
 
 
@@ -1849,3 +1849,49 @@ def test_integrated_curriculum(open_page):
         expect(page.locator(".track-progress")).to_contain_text("All courses · 2/222")
         expect(page.locator(".track-progress")).to_contain_text("Digital Commerce · 1/72")
         expect(page.locator(".academy-bar").first).to_have_attribute("aria-valuenow", "0")
+
+
+def test_commerce_practice(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        client = open_page(url)
+        page = client.page
+        page.set_viewport_size({"width": 320, "height": 640})
+        page.locator("#welcome-start").click()
+        before = save_of(page)
+        page.locator('[data-go="advanced"]').click()
+        page.locator("#practice-category").select_option(label="Digital Commerce")
+        expect(page.locator(".practice-link:visible")).to_have_count(2)
+        page.locator('[data-activity="commerceMath"]').click()
+        page.locator(".math-cover .primary").click()
+        field = page.locator("#math-answer")
+        field.fill("200")
+        field.press("Enter")
+        page.locator(".math-feedback summary").click()
+        expect(page.locator(".math-feedback")).to_contain_text("320 ÷ 16,000")
+        assert not save_of(page).get("commerceMath")
+        for answer in ["2", "0,6", "4", "7.5", "12", "50", "4.5", "75", "215", "8", "66", "15", "30", "75", "32"]:
+            field.fill(answer)
+            field.press("Enter")
+            expect(page.locator(".math-ok")).to_be_visible()
+            fits(page, "Commerce worked solution")
+            page.locator(".math-feedback button").click()
+        page.locator('[data-activity="commerceCases"]').click()
+        page.locator(".case-cover .primary").click()
+        page.locator(".case-options button").first.click()
+        assert not save_of(page).get("commerceCases")
+        page.locator(".case-response button").click()
+        for answer in [1,0,2,2,0,1,0,2,1,0]:
+            page.locator(".case-options button").nth(answer).click()
+            expect(page.locator(".case-response")).to_contain_text("Good decision")
+            page.locator(".case-response summary").click()
+            fits(page, "Commerce case feedback")
+            page.locator(".case-response button").click()
+        page.reload()
+        page.locator("#welcome-start").click()
+        page.locator('[data-go="advanced"]').click()
+        expect(page.locator('[data-activity="commerceMath"]')).to_contain_text("15 / 15")
+        expect(page.locator('[data-activity="commerceCases"]')).to_contain_text("10 / 10")
+        saved = save_of(page)
+        for key in ("mathSolved", "caseStudies", "xp", "packs"):
+            assert saved.get(key) == before.get(key)
+        assert not client.errors

@@ -1,3 +1,4 @@
+import { commerceMath } from "../pack/commerce.js";
 import { guidance, drills, groups, solved, parseAnswer } from "../pack/math.js";
 import { el, mount, bar } from "./dom.js";
 import { lina } from "./lina.js";
@@ -7,31 +8,35 @@ const button = (label, onclick, primary = false) => el("button", {
   type: "button", class: "btn wide " + (primary ? "primary" : "ghost"), onclick
 }, label);
 
-export function mathPanel(app) {
+const standard = { drills, groups, solved, title: "Retail Math", key: "mathSolved" };
+
+export function mathPanel(app, commerce = false) {
+  const { drills, groups, solved, title } = commerce ? commerceMath : standard;
   const done = solved(app.save);
   const index = drills.findIndex(d => !done.includes(d.id));
   const ko = lang() === "ko";
   return el("section", { class: "panel study math-cover" },
     el("div", null, lina("measure"), el("small", null, ko ? "무료 연습" : "FREE PRACTICE"),
-      el("h2", null, "Retail Math"), el("b", null, done.length + " / " + drills.length, ko ? " 완료" : " solved")),
-    bar(done.length, drills.length, "", "Retail Math"),
-    app.retail ? button("Formula dictionary", () => app.show("advanced", {section:"dictionary"})) : null,
+      el("h2", null, title), el("b", null, done.length + " / " + drills.length, ko ? " 완료" : " solved")),
+    bar(done.length, drills.length, "", title),
+    app.retail && !commerce ? button("Formula dictionary", () => app.show("advanced", {section:"dictionary"})) : null,
     button(index < 0 ? (ko ? "다시 연습하기" : "Practice again") : done.length ? (ko ? "이어서 풀기" : "Continue practice") : (ko ? "계산 연습 시작" : "Start practice"),
-      () => app.show("math", { index: Math.max(0, index) }), true),
+      () => app.show("math", { commerce, index: Math.max(0, index) }), true),
     el("details", null, el("summary", null, ko ? "전체 문제 보기" : "Choose an exercise"),
       groups.map((name, group) => el("section", null, el("h3", null, name),
         drills.slice(group*5, group*5+5).map((d, i) => button(
           (done.includes(d.id) ? "✓ " : "") + (group*5+i+1) + ". " + d.title,
-          () => app.show("math", { index: group*5+i })))))));
+          () => app.show("math", { commerce, index: group*5+i })))))));
 }
 
-export function render(root, app, { index = 0 }) {
+export function render(root, app, { index = 0, commerce = false }) {
+  const { drills, groups, solved, title, key } = commerce ? commerceMath : standard;
   const d = drills[index];
   const back = () => app.back("advanced");
   const input = el("input", { id: "math-answer", inputmode: "decimal", autocomplete: "off", placeholder: "0", "aria-describedby": "math-guide" });
   const feedback = el("div", { class: "math-feedback", role: "status", tabindex: "-1" });
   const check = el("button", { class: "btn primary wide", type: "submit" }, "Check answer");
-  const [start, work] = guidance[d.id];
+  const [start, work] = commerce ? [d.hint, d.work] : guidance[d.id];
   const hint = el("details", null, el("summary", null, "Formula hint"), el("p", null, start), el("strong", null, d.formula));
   const reading = {
     profit: ["67866", "Gross profit"],
@@ -62,7 +67,7 @@ export function render(root, app, { index = 0 }) {
       return;
     }
     const done = solved(app.save);
-    const saved = done.includes(d.id) || app.commit({ ...app.save, mathSolved: [...done, d.id] }, true);
+    const saved = done.includes(d.id) || app.commit({ ...app.save, [key]: [...done, d.id] }, true);
     input.disabled = true;
     hint.open = false;
     check.hidden = true;
@@ -71,13 +76,13 @@ export function render(root, app, { index = 0 }) {
     const target = next < 0 ? index + 1 : (index + next + 1) % drills.length;
     mount(feedback, el("strong", { class: "math-ok" }, "Correct!"), solution(),
       saved ? null : el("p", null, "This result could not be saved."),
-      target < drills.length ? button("Next exercise", () => app.show("math", { index: target }), true)
+      target < drills.length ? button("Next exercise", () => app.show("math", { commerce, index: target }), true)
         : button("Back to Advanced", back, true));
     feedback.focus();
   }
   mount(root, el("main", { class: "screen study math-screen" },
     button("← Advanced", back),
-    el("strong", null, "Retail Math · " + (index + 1) + " / " + drills.length),
+    el("strong", null, title + " · " + (index + 1) + " / " + drills.length),
     bar(index+1, drills.length, "", "Exercise number"),
     el("form", { class: "panel study", onsubmit: submit },
       el("div", null, lina("measure"), el("small", null, groups[Math.floor(index / 5)]), el("h1", null, d.title)),
