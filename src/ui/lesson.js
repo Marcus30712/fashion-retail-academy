@@ -5,7 +5,7 @@ import {example,walkthrough} from "./beginner.js";
 import { annotated, termButtons } from "./terms.js";
 import { moduleAward, studyMinutes } from "../pack/academy.js";
 import { recordMiss } from "../lesson/mistakes.js";
-import { hasLina, tracks } from "../pack/tracks.js";
+import { hasLina, tracks, digitalTracks } from "../pack/tracks.js";
 import { lina } from "./lina.js";
 // 레슨 화면: 설명 카드(출처 줄) → 문제(종류별) → 해설·「근거 보기」 → 틀린 문제 다시 → 말해 보기 → 끝.
 // 진행 순서는 lesson/lessonflow.js 상태 기계가 정하고, 이 파일은 그리기만 한다.
@@ -44,6 +44,31 @@ export function notesButton(pack, lesson) {
       el("strong", null, t`설명 ${i + 1}/${lesson.cards.length}`), el("p", null, card.say))),
     buttons: [{ label: t`문제로 돌아가기`, kind: "primary", value: true }],
   }) }, icon("book"), t`레슨 설명 다시 보기`);
+}
+
+function previousNote(pack,id) {
+  const lessons=pack.chapters.flatMap(c=>c.lessons);
+  return lessons[lessons.findIndex(l=>l.id===id)-1];
+}
+
+function firstTip(id) {
+  return ({
+    "ec-foundations":"Think of your last online order. Who sold the item and who delivered it?",
+    "ec-operations":"Pick one shirt. Each size and color combination needs its own stock code.",
+    "ec-growth":"Separate visits from purchases. One shopper may visit several times.",
+    "ec-omnichannel":"Imagine buying online and collecting in a shop. Which details must travel with the order?",
+    "store-floor":"Ask where the shopper will wear the jacket before suggesting a style."
+  })[id] || "Think of a gift you bought. Who paid for it and who used it?";
+}
+
+function reviewConcept(lesson,item) {
+  return el("button",{type:"button",class:"btn ghost wide concept-review",onclick:()=>dialog({
+    cls:"notes-dialog",title:item.concept || lesson.title,
+    body:[el("strong",null,"Lina’s recap"),el("ul",null,lesson.summary.map(line=>el("li",null,line))),
+      lesson.cards.map((card,i)=>el("details",{class:"review-notes"},
+        el("summary",null,"Note "+(i+1)),el("p",null,card.say)))],
+    buttons:[{label:"Back to my answer",kind:"primary"}]
+  })},"Review this concept");
 }
 
 let renderToken = 0;
@@ -109,6 +134,7 @@ function run(root, app, pack, lesson) {
   function showCard(cur) {
     const first = cur.index === 0;
     const path = first && tracks.includes(pack.id) && studyPath(app.index, lesson.id);
+    const prior = first && hasLina(pack.id) && (path?.previous || previousNote(pack,lesson.id));
     const classicPose = ["2-1", "4-1"].includes(lesson.id) ? "tag" : "notes";
     const pose = classicPose;
     mount(body, el("article", { class: "card-view" },
@@ -117,20 +143,20 @@ function run(root, app, pack, lesson) {
       el("h1", { class: "lesson-title" }, lesson.title),
       el("p", { class: "card-count" }, t`설명 ${cur.index + 1}/${lesson.cards.length}`,
         first && app.retail ? " · About " + studyMinutes(lessonChapter(pack, lesson.id).lessons.find(l => l.id === lesson.id)) + " min" : null),
-      el("div", { class: "say" }, el("p", null, tracks.includes(pack.id) ? annotated(lesson,cur.card.say) : cur.card.say)),
+      first && hasLina(pack.id) ? el("details",{class:"review-notes prep-note study-path"},
+        el("summary",null,"Before you start"),
+        el("p",null,prior ? "Recall "+prior.id+" · "+prior.title : "No previous lesson required."),
+        el("p",null,"Lina · ", prior?.summary?.[0] || prior?.goal || firstTip(pack.id)),
+        path?.next ? el("p",null,"Next · "+path.next.id+" "+path.next.title) : null) : null,
+      el("div", { class: "say" }, el("p", null, hasLina(pack.id) ? annotated(lesson,cur.card.say) : cur.card.say)),
       path ? example(lesson) : null,
-      path ? el("details", {class:"review-notes study-path"},
-        el("summary",null,"How this lesson connects"),
-        path.previous ? el("p",null,el("strong",null,"Recall · "+path.previous.id+" "+path.previous.title),
-          el("br"),path.previous.summary[0] || path.previous.goal) : el("p",null,"Start with one purchase. Who will use the item?"),
-        path.next ? el("p",null,"Next · "+path.next.id+" "+path.next.title) : el("p",null,"Finish by explaining your decision and its effect on profit.")) : null,
       first ? lessonGuide(pack.id, lesson.id) : null,
       hasLina(pack.id) ? termButtons(lesson, cur.card.say) : null,
       srcLine(pack, cur.card.src),
       app.retail && !first ? el("details", { class: "review-notes previous-notes" },
         el("summary", null, "Previous notes"),
         lesson.cards.slice(0, cur.index).map((card, i) => el("section", null,
-          el("strong", null, "Note " + (i + 1)), el("p", null, card.say)))) : null));
+          el("strong", null, "Note " + (i + 1)), el("p", null, annotated(lesson,card.say))))) : null));
     footButton(t`다음`, "primary", () => { S.flow = nextCard(S.flow); step(); });
   }
 
@@ -144,7 +170,7 @@ function run(root, app, pack, lesson) {
       character(/[0-9].*[%$]|[$][0-9]|calculate|how many|how much/i.test(q) ? "measure" : "think"),
       cur.retry ? el("p", { class: "tag retry" }, icon("review"), t`다시 한 번`) : null,
       el("h1", { class: "q" }, q),
-      tracks.includes(pack.id) && (cur.retry || pack.id === "foundations") ?
+      (tracks.includes(pack.id) && (cur.retry || pack.id === "foundations")) || digitalTracks.includes(pack.id) ?
         el("details",{class:"review-notes guided-hint",open:cur.retry || lesson.id.startsWith("1-")},
           el("summary",null,cur.retry ? "Review before retrying" : "Need a clue?"),
           el("p",null,clue(it))) : null,
@@ -167,9 +193,10 @@ function run(root, app, pack, lesson) {
         character(ok ? "praise" : "think"),
         el("p", { class: "result-head" }, icon(ok ? "check" : "cross"), el("b", null, ok ? t`정답이에요!` : t`아쉬워요`)),
         ok ? null : answerNode(it),
-        !ok && tracks.includes(pack.id) ? el("p", {class:"coach-tip"}, "Lina · ", correction(lesson, it, response)) : null,
-        it.explain ? el("p", { class: "result-explain" }, it.explain) : null,
-        tracks.includes(pack.id) ? walkthrough(lesson,it) : null,
+        !ok && (tracks.includes(pack.id) || digitalTracks.includes(pack.id)) ? el("p", {class:"coach-tip"}, "Lina · ", correction(lesson, it, response)) : null,
+        it.explain ? el("p", { class: "result-explain" }, hasLina(pack.id) ? annotated(lesson,it.explain) : it.explain) : null,
+        !ok && hasLina(pack.id) ? reviewConcept(lesson,it) : null,
+        (tracks.includes(pack.id) || digitalTracks.includes(pack.id)) ? walkthrough(lesson,it) : null,
         el("div", { class: "result-actions" },
           sourceButton(pack, it.src),
           el("button", { type: "button", class: `btn ${ok ? "primary" : "coral"}`, id: "next", disabled: true, onclick: () => { S.flow = answer(S.flow, ok); step(); } }, t`계속`))));

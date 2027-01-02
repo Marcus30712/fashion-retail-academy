@@ -827,3 +827,4 @@ body:has(.academy-tour[open]) { overflow:hidden; }
 .practice-summary details[open] > * + * {margin-top:12px}
 .practice-summary small {display:block;color:var(--ink-2)}
 .practice-summary .btn {white-space:normal;overflow-wrap:anywhere}
+.result-in .concept-review {margin-bottom:10px}

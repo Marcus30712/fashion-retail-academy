@@ -2061,3 +2061,37 @@ def test_season_backup_protection(open_page):
         page.locator(".modal .primary").click()
         home_ready(page)
         assert save_of(page)["storeSeasons"] == saved["storeSeasons"]
+
+
+def test_digital_beginner_help(open_page):
+    packs = os.path.join(ROOT, "data", "packs")
+    with dev_server(packs) as url:
+        client = open_page(url)
+        page = client.page
+        page.set_viewport_size({"width":320,"height":640})
+        page.locator("#welcome-start").click()
+        page.locator("#pack-chip").click()
+        page.locator('[data-group="digital"] summary').click()
+        page.locator('[data-pack="ec-operations"]').click()
+        page.locator("#now-start").click()
+        page.locator(".prep-note summary").click()
+        expect(page.locator(".prep-note")).to_contain_text("stock code")
+        page.locator("#next").click()
+        page.locator(".say .inline-term").first.click()
+        expect(page.get_by_role("dialog")).to_contain_text("variant")
+        page.get_by_role("button",name="Close",exact=True).click()
+        page.locator("#next").click()
+        page.locator("#next").click()
+        page.locator(".guided-hint summary").click()
+        answer(page,load_lesson(packs,"ec-operations","EC07.1")["items"][0],correct=False)
+        before = save_of(page)
+        page.locator(".concept-review").click()
+        page.locator(".notes-dialog summary").first.click()
+        fits(page,"concept")
+        page.get_by_text("Back to my answer").click()
+        page.locator(".worked").click()
+        expect(page.get_by_role("dialog")).to_contain_text("2 × 3 = 6")
+        page.get_by_role("button",name="Close",exact=True).click()
+        expect(page.locator(".result-in.bad")).to_be_visible()
+        assert save_of(page) == before
+        assert not client.errors

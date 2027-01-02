@@ -1,7 +1,10 @@
 import { starterTerms } from "../pack/academy.js";
 import { el, dialog } from "./dom.js";
 
+import { commerceTerms } from "../pack/digitalHelp.js";
+
 const aliases = {
+  aov:"average order value", ctr:"click-through rate", cpc:"cost per click", cpa:"cost per action", roas:"return on ad spend",
   upt: "units per transaction", atv: "average transaction value",
   cogs: "cost of goods sold", clv: "customer lifetime value",
   kpi: "key performance indicator", otb: "open-to-buy",
@@ -12,7 +15,7 @@ const aliases = {
 };
 
 // Only expand forms with an unambiguous meaning in a retail note.
-const plurals = new Set(["final customer", "reseller", "supplier", "transaction", "variant",
+const plurals = new Set(["impression","voucher","final customer", "reseller", "supplier", "transaction", "variant",
   "constraint", "seam", "fiber", "touchpoint", "open question", "sku", "kpi", "sop", "vip"]);
 const localOnly = new Set(["range", "fit", "transfer", "season", "life cycle", "observation",
   "estimate", "commitment", "confirmation", "expectation", "availability", "follow-up", "premium"]);
@@ -22,7 +25,9 @@ export function termsFor(lesson, text) {
   const words = s => " " + s.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim() + " ";
   const body = words(text);
   const pairs = lesson.items.flatMap(i => i.pairs || []);
-  for (const [name, definition, source] of [...pairs, ...starterTerms]) {
+  const digital = lesson.id?.startsWith("EC") ? commerceTerms.filter(([name,,id]) =>
+    id === lesson.id || aliases[name.toLowerCase()] || ["Checkout","Pilot"].includes(name)) : [];
+  for (const [name, definition, source] of [...pairs, ...starterTerms, ...digital]) {
     const key = name.toLowerCase();
     if (key === "transaction" && !/\btransactions?\b/.test(body.replace(/units per transaction|average transaction value/g, ""))) continue;
     if (source && localOnly.has(key) && source !== lesson.id) continue;
@@ -49,7 +54,11 @@ export function annotated(lesson,text) {
   for (const pair of termsFor(lesson,text)) {
     const key=pair[0].toLowerCase();
     names.set(key,pair);
-    if (aliases[key]) names.set(aliases[key],pair);
+    if (key.includes(" ")) names.set(key.replaceAll(" ","-"),pair);
+    if (aliases[key]) {
+      names.set(aliases[key],pair);
+      names.set(aliases[key].replaceAll(" ","-"),pair);
+    }
     if (plurals.has(key)) names.set(key+"s",pair);
   }
   if (!names.size) return text;

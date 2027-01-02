@@ -1,3 +1,4 @@
+import { commerceTerms } from "../pack/digitalHelp.js";
 import { catalog } from "../pack/catalog.js";
 import { personal } from "./personal.js";
 import { calendar } from "./calendar.js";
@@ -20,7 +21,7 @@ async function glossary(main, app) {
   const list = el("div", { class: "definitions" });
   const status = el("small", { role: "status" }, "Loading course terms…");
   const input = el("input", { type: "search", placeholder: "Try SKU, margin or 38-1", "aria-label": "Search terms and lessons" });
-  const entries = [...starterTerms];
+  const entries = [...starterTerms, ...commerceTerms];
   // Show bundled essentials while the remaining chapters load.
   let missing = 0;
   const filter = () => {

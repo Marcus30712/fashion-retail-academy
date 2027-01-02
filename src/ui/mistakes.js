@@ -1,5 +1,5 @@
 import {walkthrough} from "./beginner.js";
-import {tracks} from "../pack/tracks.js";
+import {tracks,digitalTracks} from "../pack/tracks.js";
 import { correction } from "../pack/coaching.js";
 import { termButtons } from "./terms.js";
 import { entries, prompt, reviewAnswer } from "../lesson/mistakes.js";
@@ -71,7 +71,7 @@ async function question(main, app, queue) {
       el("h2", null, ok ? "Correct!" : "Let’s try again tomorrow."),
       ok ? null : answerNode(item),
       ok ? null : el("p",{class:"coach-tip"},correction(lesson,item,view.response())), el("p", null, item.explain),
-      tracks.includes(pack.id) ? walkthrough(lesson,item) : null,
+      (tracks.includes(pack.id) || digitalTracks.includes(pack.id)) ? walkthrough(lesson,item) : null,
       termButtons(lesson, item.explain),
       el("details", { class: "review-notes" }, el("summary", null, "Review lesson · " + lesson.title),
         lesson.cards.map(card => el("p", null, card.say))),

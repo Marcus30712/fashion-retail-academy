@@ -48,3 +48,28 @@ test("Recognize beginner acronyms and avoid unrelated meanings of range", () => 
   assert.deepEqual(names("Standard operating procedures (SOPs)"), ["SOP"]);
   assert.deepEqual(names("a range of forecasts"), []);
 });
+
+import { digitalTracks } from "../../src/pack/tracks.js";
+import { digitalSteps, commerceTerms } from "../../src/pack/digitalHelp.js";
+
+test("digital help links to real notes and numeric questions",()=>{
+  const lessons = new Map();
+  for(const pack of digitalTracks) {
+    const read=file=>JSON.parse(readFileSync(new URL("../../data/packs/"+pack+"/"+file,import.meta.url)));
+    for(const chapter of read("pack.json").chapters)
+      for(const lesson of read(chapter.file).lessons) lessons.set(lesson.id,lesson);
+  }
+  assert.equal(lessons.size,72);
+  for(const lesson of lessons.values())
+    assert.ok(lesson.cards.some(c=>termsFor(lesson,c.say).length),lesson.id);
+  for(const [name,,id] of commerceTerms) {
+    const lesson=lessons.get(id);
+    assert.ok(lesson.cards.some(c=>termsFor(lesson,c.say).some(([term])=>term===name)),name);
+  }
+  for(const [key,lines] of Object.entries(digitalSteps)) {
+    const [id,i]=key.split(":");
+    const q=lessons.get(id).items[i];
+    assert.equal(q.type,"choice");
+    assert.ok(lines.length>=2 && /[0-9]/.test(q.options[q.answer]),key);
+  }
+});

@@ -1,3 +1,4 @@
+import { digitalSteps } from "../pack/digitalHelp.js";
 import {el,dialog} from "./dom.js";
 import {examples,steps} from "../pack/beginner.js";
 import {annotated} from "./terms.js";
@@ -11,7 +12,8 @@ export function example(lesson) {
 
 export function walkthrough(lesson,item) {
   if(item.type!=="choice") return null;
-  const lines=steps[lesson.id+":"+lesson.items.indexOf(item)] || steps[lesson.id];
+  const key=lesson.id+":"+lesson.items.indexOf(item);
+  const lines=digitalSteps[key] || steps[key] || steps[lesson.id];
   if(!lines) return null;
   return el("button",{type:"button",class:"btn ghost wide worked",onclick:()=>dialog({
     title:"Step by step",cls:"notes-dialog",
