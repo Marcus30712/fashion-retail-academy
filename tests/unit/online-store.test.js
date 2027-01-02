@@ -48,3 +48,29 @@ test("season balances inventory and cash across both channels",()=>{
   assert.equal(s.contribution,s.net-(s.sold-s.returned)*10-s.sold*4-200-
     weeks.reduce((n,w)=>n+w.returned*(w.express?3:1),0));
 });
+
+import { checkpoint, seasons, seasonAwards } from "../../src/pack/seasons.js";
+
+test("checkpoints resume without counting unfinished seasons",()=>{
+  const saved = checkpoint({xp:70},[trade([],launch)]);
+  assert.equal(saved.xp,70);
+  assert.equal(seasons(saved).active.length,1);
+  assert.equal(seasonAwards(saved).some(a=>a[2]),false);
+  saved.storeSeasons.active[0].tier=10;
+  assert.deepEqual(seasons(saved).active,[]);
+});
+
+test("best season and awards survive rolling history and negative scores",()=>{
+  let save = {};
+  for(let i=0;i<12;i++){
+    const weeks=[];
+    for(let j=0;j<4;j++) weeks.push(trade(weeks,{...launch,product:1,guide:true,buy:i?0:32}));
+    save=checkpoint(save,weeks);
+  }
+  const {active,reports,best}=seasons(JSON.parse(JSON.stringify(save)));
+  assert.equal(active.length,0);
+  assert.equal(reports.length,10);
+  assert.equal(score(reports[0]).contribution,-200);
+  assert.ok(score(best).contribution>400);
+  assert.ok(seasonAwards(save).every(a=>a[2]));
+});

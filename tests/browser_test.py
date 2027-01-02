@@ -1979,6 +1979,12 @@ def test_store_season(open_page):
         page.locator('[data-activity="onlineStore"]').click()
         page.get_by_text("Run a four-week season").click()
         for i in range(1,5):
+            if i == 2:
+                page.reload()
+                page.locator("#welcome-start").click()
+                page.locator('[data-go="advanced"]').click()
+                page.locator('[data-activity="onlineStore"]').click()
+                page.get_by_text("Resume week 2").click()
             fits(page, "season")
             page.get_by_label("Channel", exact=True).select_option(index=i%2)
             page.get_by_text(f"Close week {i}").click()
@@ -1989,4 +1995,11 @@ def test_store_season(open_page):
         fits(page, "season score")
         page.get_by_text("New season").click()
         expect(page.get_by_text("Week 1 · Spring launch")).to_be_visible()
-        assert save_of(page) == before
+        page.locator(".season-archive > summary").click()
+        page.locator(".season-archive details").first.locator("summary").first.click()
+        expect(page.locator(".season-archive")).to_contain_text("Behind best$0")
+        saved = save_of(page)
+        assert len(saved.pop("storeSeasons")["reports"]) == 1
+        assert saved == before
+        page.locator('[data-go="badges"]').click()
+        expect(page.locator(".season-awards")).to_contain_text("Earned · Complete a four-week season")

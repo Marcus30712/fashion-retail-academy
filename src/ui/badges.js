@@ -1,3 +1,4 @@
+import { seasonAwards } from "../pack/seasons.js";
 import { serviceBadges } from "./service.js";
 import { digitalBadges } from "../reward/digital.js";
 import { el, mount, icon, bar } from "./dom.js";
@@ -36,6 +37,9 @@ export function render(root, app) {
       badgePanel(app),
       sectionTitle("Milestones"),
       app.retail ? commerceAwards(app.save) : null,
+      app.retail && el("section",{class:"panel study season-awards"},el("h2",null,"Online Store Simulator"),
+        seasonAwards(app.save).map(([title,goal,earned])=>el("div",{class:"digital-award"+(earned?" earned":"")},
+          icon(earned?"badge":"star"),el("div",null,el("strong",null,title),el("small",null,(earned?"Earned · ":"")+goal))))),
       app.retail ? serviceBadges(app.save) : null,
       el("section", { class: "panel study" },
         el("h2", null, ko ? "수료증" : "Certificates"),

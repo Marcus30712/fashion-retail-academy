@@ -1,3 +1,4 @@
+import { seasons } from "../pack/seasons.js";
 import { seasonPanel } from "./season.js";
 import { el } from "./dom.js";
 import { lina } from "./lina.js";
@@ -5,7 +6,7 @@ import { products, simulate } from "../pack/onlineStore.js";
 
 const money = n => (n < 0 ? "−$" : "$") + Math.abs(n);
 
-export function onlineStore() {
+export function onlineStore(app) {
   let previous;
   const results = el("section",{class:"panel study shop-report",tabindex:"-1"});
   results.hidden = true;
@@ -64,12 +65,17 @@ export function onlineStore() {
       el("details",null,el("summary",null,"How the model works"),
         el("p",null,"These fictional estimates start with 200 visits. Each ad dollar adds two visits. From low to high prices, purchase intent is 8%, 5%, 2% for tees and 6%, 4%, 2% for jackets. A size guide adds one percentage point. Each shopper buys one unit if available. No returns or taxes are modeled.")),
       el("button",{class:"btn primary",onclick:run},"Run week")),results);
-  const campaign = seasonPanel();
+
+  const label = () => {
+    const {active,reports}=seasons(app.save);
+    return active.length ? "Resume week "+(active.length+1) : reports.length ? "Four-week seasons · Reports" : "Run a four-week season";
+  };
   const body = el("div",null,single);
   const toggle = el("button",{class:"btn ghost",onclick:()=>{
     const start = body.firstChild === single;
-    body.replaceChildren(start ? campaign : single);
-    toggle.textContent = start ? "← One-week practice" : "Run a four-week season";
-  }},"Run a four-week season");
+
+    body.replaceChildren(start ? seasonPanel(app) : single);
+    toggle.textContent = start ? "← One-week practice" : label();
+  }},label());
   return el("div",null,toggle,body);
 }
