@@ -1,3 +1,4 @@
+import { seasonPanel } from "./season.js";
 import { el } from "./dom.js";
 import { lina } from "./lina.js";
 import { products, simulate } from "../pack/onlineStore.js";
@@ -54,7 +55,7 @@ export function onlineStore() {
     results.scrollIntoView({block:"start"});
   }
   const field = (label,input)=>el("label",null,label,input);
-  return el("section",{class:"shop-lab"},
+  const single = el("section",{class:"shop-lab"},
     el("header",{class:"practice-title"},el("h1",null,"Online Store Simulator"),lina("present")),
     el("p",null,"Launch one product for a week. Aim for $150 in contribution with no missed orders. Practice only · No XP or score changes."),
     el("div",{class:"panel study",onchange:()=>{results.hidden=true;}},
@@ -63,4 +64,12 @@ export function onlineStore() {
       el("details",null,el("summary",null,"How the model works"),
         el("p",null,"These fictional estimates start with 200 visits. Each ad dollar adds two visits. From low to high prices, purchase intent is 8%, 5%, 2% for tees and 6%, 4%, 2% for jackets. A size guide adds one percentage point. Each shopper buys one unit if available. No returns or taxes are modeled.")),
       el("button",{class:"btn primary",onclick:run},"Run week")),results);
+  const campaign = seasonPanel();
+  const body = el("div",null,single);
+  const toggle = el("button",{class:"btn ghost",onclick:()=>{
+    const start = body.firstChild === single;
+    body.replaceChildren(start ? campaign : single);
+    toggle.textContent = start ? "← One-week practice" : "Run a four-week season";
+  }},"Run a four-week season");
+  return el("div",null,toggle,body);
 }
