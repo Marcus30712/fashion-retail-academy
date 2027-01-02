@@ -1,0 +1,564 @@
+{
+  "id": 6,
+  "title": "EC24 · Pilot decision",
+  "lessons": [
+    {
+      "id": "EC24.1",
+      "title": "Pool pickup results correctly",
+      "goal": "Calculate a combined on-time rate from unequal branches.",
+      "cards": [
+        {
+          "say": "Count each eligible pickup once using its order ID. In the service audit North prepared 18 of 20 on time and South prepared 40 of 50.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.1 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        },
+        {
+          "say": "Pool the underlying orders before calculating the rate. Together the branches prepared 58 of 70 on time, about 82.9%.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.1 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        },
+        {
+          "say": "The target is at least 85%. Multiply 70 by 0.85 to get 59.5, then round up to 60 whole orders. Two more timely pickups would meet the target at the same volume.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.1 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Count each eligible pickup once using its order ID.",
+        "Pool the underlying orders before calculating the rate.",
+        "The target is at least 85%."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Pool pickup results correctly",
+          "q": "How many pickups were eligible across both branches?",
+          "options": [
+            "58",
+            "50",
+            "70"
+          ],
+          "answer": 2,
+          "explain": "Add the twenty North pickups to the fifty South pickups.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.1 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Pool pickup results correctly",
+          "q": "How many were ready on time across both branches?",
+          "options": [
+            "58",
+            "60",
+            "40"
+          ],
+          "answer": 0,
+          "explain": "The two on-time counts are eighteen and forty.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.1 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Pool pickup results correctly",
+          "q": "What is the combined on-time rate to one decimal place?",
+          "options": [
+            "82.9%",
+            "85.0%",
+            "90.0%"
+          ],
+          "answer": 0,
+          "explain": "Divide 58 by 70. Averaging branch percentages gives equal weight to unequal volumes.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.1 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Pool pickup results correctly",
+          "q": "What is the minimum whole number on time for 85% of 70?",
+          "options": [
+            "59",
+            "58",
+            "60"
+          ],
+          "answer": 2,
+          "explain": "Fifty-nine falls below 59.5, so the next whole order is needed.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.1 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Pool pickup results correctly",
+          "q": "At fixed volume, how many late orders must become timely?",
+          "options": [
+            "1",
+            "2",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "The minimum sixty exceeds the current fifty-eight by two.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.1 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain why the simple branch average is misleading.",
+          "model": "South handled more orders. Pooling 58 of 70 gives 82.9%, below the 85% target.",
+          "keys": [
+            "Volume",
+            "Combined rate",
+            "Target"
+          ],
+          "explain": "Calculate a combined on-time rate from unequal branches.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.1 · fictional exercise"
+            },
+            {
+              "id": "r59",
+              "loc": "Steps in a Successful Marketing Research Plan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC24.2",
+      "title": "Separate new demand from shifted orders",
+      "goal": "Estimate incremental contribution after pilot costs.",
+      "cards": [
+        {
+          "say": "Use a separate finance sample of 30 pilot orders. Eighteen would have happened through another channel with unchanged baseline contribution. The team estimates twelve additional orders.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.2 · fictional exercise"
+            },
+            {
+              "id": "r41",
+              "loc": "Describe and Prepare Multi-Step and Simple Income Statements for Merchandising Companies"
+            }
+          ]
+        },
+        {
+          "say": "Each additional order contributes $15 before pilot costs. Twelve times $15 gives $180. Handling costs $4 on every pilot order, including the shifted ones.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.2 · fictional exercise"
+            },
+            {
+              "id": "r41",
+              "loc": "Describe and Prepare Multi-Step and Simple Income Statements for Merchandising Companies"
+            }
+          ]
+        },
+        {
+          "say": "Subtract $120 handling and $30 total return processing. The pilot adds an estimated $30 before fixed costs, assuming the team’s demand estimate holds.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.2 · fictional exercise"
+            },
+            {
+              "id": "r41",
+              "loc": "Describe and Prepare Multi-Step and Simple Income Statements for Merchandising Companies"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Use a separate finance sample of 30 pilot orders.",
+        "Each additional order contributes $15 before pilot costs.",
+        "Subtract $120 handling and $30 total return processing."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Separate new demand from shifted orders",
+          "q": "How many orders are estimated to be additional?",
+          "options": [
+            "30",
+            "18",
+            "12"
+          ],
+          "answer": 2,
+          "explain": "Subtract eighteen shifted orders from thirty pilot orders.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.2 · fictional exercise"
+            },
+            {
+              "id": "r41",
+              "loc": "Describe and Prepare Multi-Step and Simple Income Statements for Merchandising Companies"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Separate new demand from shifted orders",
+          "q": "What contribution comes from those additional orders before pilot costs?",
+          "options": [
+            "$450",
+            "$180",
+            "$270"
+          ],
+          "answer": 1,
+          "explain": "Multiply twelve additional orders by $15.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.2 · fictional exercise"
+            },
+            {
+              "id": "r41",
+              "loc": "Describe and Prepare Multi-Step and Simple Income Statements for Merchandising Companies"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Separate new demand from shifted orders",
+          "q": "How much handling cost applies to all thirty orders?",
+          "options": [
+            "$120",
+            "$48",
+            "$72"
+          ],
+          "answer": 0,
+          "explain": "All thirty require the new $4 handling step.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.2 · fictional exercise"
+            },
+            {
+              "id": "r41",
+              "loc": "Describe and Prepare Multi-Step and Simple Income Statements for Merchandising Companies"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Separate new demand from shifted orders",
+          "q": "What is estimated incremental contribution after handling and returns?",
+          "options": [
+            "$60",
+            "$150",
+            "$30"
+          ],
+          "answer": 2,
+          "explain": "Subtract $120 and $30 from $180.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.2 · fictional exercise"
+            },
+            {
+              "id": "r41",
+              "loc": "Describe and Prepare Multi-Step and Simple Income Statements for Merchandising Companies"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Separate new demand from shifted orders",
+          "q": "If only ten orders are additional and costs stay fixed at $150, what remains?",
+          "options": [
+            "$30",
+            "$150",
+            "$0"
+          ],
+          "answer": 2,
+          "explain": "Ten times $15 exactly covers the pilot costs.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.2 · fictional exercise"
+            },
+            {
+              "id": "r41",
+              "loc": "Describe and Prepare Multi-Step and Simple Income Statements for Merchandising Companies"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain why all thirty orders cannot count as growth.",
+          "model": "Eighteen shifted from existing channels. Twelve additional orders generate $180 before $150 of pilot costs, leaving $30.",
+          "keys": [
+            "Shifted",
+            "Additional",
+            "Costs"
+          ],
+          "explain": "Estimate incremental contribution after pilot costs.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.2 · fictional exercise"
+            },
+            {
+              "id": "r41",
+              "loc": "Describe and Prepare Multi-Step and Simple Income Statements for Merchandising Companies"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC24.3",
+      "title": "Decide whether to expand",
+      "goal": "Use both service and financial thresholds to recommend a next step.",
+      "cards": [
+        {
+          "say": "Thread Lane requires positive incremental contribution and at least 85% on-time pickup before expansion. A single passing measure is insufficient.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.3 · fictional exercise"
+            },
+            {
+              "id": "r71",
+              "loc": "Factors Influencing Channel Choice"
+            }
+          ]
+        },
+        {
+          "say": "Read the two samples separately. The finance estimate is positive at $30. The service audit reports 58 timely pickups out of 70, or 82.9%.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.3 · fictional exercise"
+            },
+            {
+              "id": "r71",
+              "loc": "Factors Influencing Channel Choice"
+            }
+          ]
+        },
+        {
+          "say": "Revise and retest the pilot. Investigate South’s late picks, trial a staffing adjustment and count its cost in the next review. Check both thresholds again before expansion.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.3 · fictional exercise"
+            },
+            {
+              "id": "r71",
+              "loc": "Factors Influencing Channel Choice"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Thread Lane requires positive incremental contribution and at least 85% on-time pickup before expansion.",
+        "Read the two samples separately.",
+        "Revise and retest the pilot."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Decide whether to expand",
+          "q": "Which threshold currently passes?",
+          "options": [
+            "Both thresholds",
+            "Service only",
+            "Financial contribution only"
+          ],
+          "answer": 2,
+          "explain": "The $30 estimate is positive while 82.9% falls short.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.3 · fictional exercise"
+            },
+            {
+              "id": "r71",
+              "loc": "Factors Influencing Channel Choice"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Decide whether to expand",
+          "q": "Which recommendation fits the brief?",
+          "options": [
+            "Expand immediately",
+            "Revise and retest",
+            "Assume the pilot earned $180 after costs"
+          ],
+          "answer": 1,
+          "explain": "The service condition still needs work.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.3 · fictional exercise"
+            },
+            {
+              "id": "r71",
+              "loc": "Factors Influencing Channel Choice"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Decide whether to expand",
+          "q": "North missed two pickups and South missed ten. Where should Lina investigate first by missed count?",
+          "options": [
+            "North",
+            "Both missed the same number",
+            "South"
+          ],
+          "answer": 2,
+          "explain": "South accounts for ten of the twelve delays.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.3 · fictional exercise"
+            },
+            {
+              "id": "r71",
+              "loc": "Factors Influencing Channel Choice"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Decide whether to expand",
+          "q": "An extra shift costs $35 with no other change. What happens to the $30 contribution?",
+          "options": [
+            "It falls to −$5",
+            "It rises to $65",
+            "It stays at $30"
+          ],
+          "answer": 0,
+          "explain": "A service improvement can consume more than the available contribution.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.3 · fictional exercise"
+            },
+            {
+              "id": "r71",
+              "loc": "Factors Influencing Channel Choice"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Decide whether to expand",
+          "q": "Which next result passes both gates?",
+          "options": [
+            "86% on time and $10 contribution",
+            "84% and $60 contribution",
+            "90% and $0 contribution"
+          ],
+          "answer": 0,
+          "explain": "Only the first option reaches 85% and stays strictly positive.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.3 · fictional exercise"
+            },
+            {
+              "id": "r71",
+              "loc": "Factors Influencing Channel Choice"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Give Lina your final recommendation and name the next evidence needed.",
+          "model": "Revise the pilot. Contribution is positive at $30 but 82.9% misses 85%. Retest South’s staffing and measure service and contribution after added costs.",
+          "keys": [
+            "Decision",
+            "Thresholds",
+            "Retest"
+          ],
+          "explain": "Use both service and financial thresholds to recommend a next step.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC24.3 · fictional exercise"
+            },
+            {
+              "id": "r71",
+              "loc": "Factors Influencing Channel Choice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

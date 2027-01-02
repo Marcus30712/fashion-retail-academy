@@ -1,0 +1,156 @@
+{
+  "id": "ec-omnichannel",
+  "name": "Omnichannel Retail",
+  "role": "Advanced · 6 modules",
+  "summary": "Help Lina connect online orders with two stores. Resolve stock conflicts and decide whether to expand pickup.",
+  "lang": "en",
+  "version": "1.0.0",
+  "focus": [
+    "Pickup",
+    "Dispatch",
+    "Inventory",
+    "Returns",
+    "Pilot decisions"
+  ],
+  "sources": [
+    {
+      "id": "studio",
+      "kind": "case",
+      "title": "Thread Lane · original omnichannel cases"
+    },
+    {
+      "id": "r53",
+      "title": "commercetools/commercetools-api-reference",
+      "url": "https://github.com/commercetools/commercetools-api-reference/blob/2195970e4e5f3df29e8481ee2c7fbd38011f7979/api-specs/api/types/channel/ChannelRoleEnum.raml",
+      "kind": "web"
+    },
+    {
+      "id": "r49",
+      "title": "commercetools/commercetools-api-reference",
+      "url": "https://github.com/commercetools/commercetools-api-reference/blob/2195970e4e5f3df29e8481ee2c7fbd38011f7979/api-specs/api/types/order/Delivery.raml",
+      "kind": "web"
+    },
+    {
+      "id": "r72",
+      "title": "openstax/osbooks-principles-marketing",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0/modules/m00113/index.cnxml",
+      "kind": "web"
+    },
+    {
+      "id": "r30",
+      "title": "magento/devdocs",
+      "url": "https://github.com/magento/devdocs/blob/f99b4927ca0b0c75eb4910ecd718da00957f9491/src/guides/v2.3/rest/modules/inventory/check-salable-quantity.md",
+      "kind": "web"
+    },
+    {
+      "id": "r44",
+      "title": "commercetools/commercetools-api-reference",
+      "url": "https://github.com/commercetools/commercetools-api-reference/blob/2195970e4e5f3df29e8481ee2c7fbd38011f7979/api-specs/api/types/order/PaymentState.raml",
+      "kind": "web"
+    },
+    {
+      "id": "r28",
+      "title": "magento/devdocs",
+      "url": "https://github.com/magento/devdocs/blob/f99b4927ca0b0c75eb4910ecd718da00957f9491/src/guides/v2.3/inventory/reservations.md",
+      "kind": "web"
+    },
+    {
+      "id": "r29",
+      "title": "magento/devdocs",
+      "url": "https://github.com/magento/devdocs/blob/f99b4927ca0b0c75eb4910ecd718da00957f9491/src/guides/v2.3/inventory/source-selection-algorithms.md",
+      "kind": "web"
+    },
+    {
+      "id": "r51",
+      "title": "commercetools/commercetools-api-reference",
+      "url": "https://github.com/commercetools/commercetools-api-reference/blob/2195970e4e5f3df29e8481ee2c7fbd38011f7979/api-specs/api/types/order/Parcel.raml",
+      "kind": "web"
+    },
+    {
+      "id": "r32",
+      "title": "magento/devdocs",
+      "url": "https://github.com/magento/devdocs/blob/f99b4927ca0b0c75eb4910ecd718da00957f9491/src/guides/v2.3/rest/modules/inventory/manage-source-selection.md",
+      "kind": "web"
+    },
+    {
+      "id": "r42",
+      "title": "openstax/osbooks-principles-accounting-bundle",
+      "url": "https://github.com/openstax/osbooks-principles-accounting-bundle/blob/2165bf6454c0279c1284e19ac7febc101f7956ad/modules/m67862/index.cnxml",
+      "kind": "web"
+    },
+    {
+      "id": "r52",
+      "title": "commercetools/commercetools-api-reference",
+      "url": "https://github.com/commercetools/commercetools-api-reference/blob/2195970e4e5f3df29e8481ee2c7fbd38011f7979/api-specs/api/types/inventory/InventoryEntry.raml",
+      "kind": "web"
+    },
+    {
+      "id": "r33",
+      "title": "woocommerce/woocommerce",
+      "url": "https://github.com/woocommerce/woocommerce/blob/6ca18a697e8d3d6dde3218722b2c7ef62779fa9f/plugins/woocommerce/includes/class-wc-order.php",
+      "kind": "web"
+    },
+    {
+      "id": "r47",
+      "title": "commercetools/commercetools-api-reference",
+      "url": "https://github.com/commercetools/commercetools-api-reference/blob/2195970e4e5f3df29e8481ee2c7fbd38011f7979/api-specs/api/types/order/ReturnShipmentState.raml",
+      "kind": "web"
+    },
+    {
+      "id": "r46",
+      "title": "commercetools/commercetools-api-reference",
+      "url": "https://github.com/commercetools/commercetools-api-reference/blob/2195970e4e5f3df29e8481ee2c7fbd38011f7979/api-specs/api/types/order/ReturnPaymentState.raml",
+      "kind": "web"
+    },
+    {
+      "id": "r59",
+      "title": "openstax/osbooks-principles-marketing",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0/modules/m00036/index.cnxml",
+      "kind": "web"
+    },
+    {
+      "id": "r41",
+      "title": "openstax/osbooks-principles-accounting-bundle",
+      "url": "https://github.com/openstax/osbooks-principles-accounting-bundle/blob/2165bf6454c0279c1284e19ac7febc101f7956ad/modules/m67866/index.cnxml",
+      "kind": "web"
+    },
+    {
+      "id": "r71",
+      "title": "openstax/osbooks-principles-marketing",
+      "url": "https://github.com/openstax/osbooks-principles-marketing/blob/d1a10f7b8fbadf4c91de66ed48c93c36210dffe0/modules/m00112/index.cnxml",
+      "kind": "web"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": "EC19 · Channel integration",
+      "file": "ch1.json"
+    },
+    {
+      "id": 2,
+      "title": "EC20 · Store pickup",
+      "file": "ch2.json"
+    },
+    {
+      "id": 3,
+      "title": "EC21 · Ship from store",
+      "file": "ch3.json"
+    },
+    {
+      "id": 4,
+      "title": "EC22 · Unified stock",
+      "file": "ch4.json"
+    },
+    {
+      "id": 5,
+      "title": "EC23 · Cross-channel returns",
+      "file": "ch5.json"
+    },
+    {
+      "id": 6,
+      "title": "EC24 · Pilot decision",
+      "file": "ch6.json"
+    }
+  ]
+}

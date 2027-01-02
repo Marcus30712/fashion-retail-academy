@@ -7,7 +7,7 @@ CORE = "foundations affordable management premium luxury strategy simulation".sp
 
 
 def lessons():
-    for slug in CORE + ["store-floor", "ec-foundations", "ec-operations", "ec-growth"]:
+    for slug in CORE + ["store-floor", "ec-foundations", "ec-operations", "ec-growth", "ec-omnichannel"]:
         folder = ROOT / slug
         meta = json.loads((folder / "pack.json").read_text(encoding="utf-8"))
         sources = {s["id"] for s in meta["sources"]}
@@ -44,7 +44,7 @@ def test_content_coverage():
                 assert all(f"{term} — {definition}" in text for term, definition in i["pairs"])
             if slug in CORE[1:]:
                 assert lesson["summary"][0] != i["explain"]
-    assert total == 204
+    assert total == 222
 
 
 def test_case_calculations():
@@ -113,7 +113,7 @@ def test_unique_exercises_with_context():
 
 
 def test_digital_releases():
-    for course_id, first_module in [("ec-foundations", 1), ("ec-operations", 7), ("ec-growth", 13)]:
+    for course_id, first_module in [("ec-foundations", 1), ("ec-operations", 7), ("ec-growth", 13), ("ec-omnichannel", 19)]:
         check_digital_course(course_id, first_module)
 
 
@@ -151,3 +151,25 @@ def test_growth_metric_answers():
     assert answer("EC18.2", 3) == f"{10 / 40:.0%}"
     assert answer("EC18.3", 3) == f"${3 * 12 - 8}"
     assert answer("EC18.3", 4) == f"${12 - 8}"
+
+
+def test_omnichannel_pilot_decisions():
+    import math
+    course = {lesson["id"]: lesson for slug, lesson, _ in lessons() if slug == "ec-omnichannel"}
+
+    def answer(lid, n):
+        item = course[lid]["items"][n - 1]
+        return item["options"][item["answer"]]
+
+    assert answer("EC21.2", 2) == f"${2 * 6 - 9}"
+    assert answer("EC23.1", 4) == f"${40 - 5}"
+    on_time, eligible = 18 + 40, 20 + 50
+    target = math.ceil(eligible * .85)
+    assert answer("EC24.1", 3) == f"{on_time / eligible:.1%}"
+    assert answer("EC24.1", 4) == str(target)
+    assert answer("EC24.1", 5) == str(target - on_time)
+    contribution = (30 - 18) * 15 - 30 * 4 - 30
+    assert answer("EC24.2", 4) == f"${contribution}"
+    assert contribution > 0 and on_time < target
+    assert answer("EC24.3", 2) == "Revise and retest"
+    assert answer("EC24.3", 4) == f"It falls to −${35 - contribution}"

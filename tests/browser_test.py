@@ -1755,7 +1755,7 @@ def test_beta_help(open_page):
         assert save_of(page) == before
 
 
-@pytest.mark.parametrize("slug,start", [("ec-foundations", 1), ("ec-operations", 7), ("ec-growth", 13)])
+@pytest.mark.parametrize("slug,start", [("ec-foundations", 1), ("ec-operations", 7), ("ec-growth", 13), ("ec-omnichannel", 19)])
 def test_digital_course(open_page, slug, start):
     packs = os.path.join(ROOT, "data", "packs")
     with dev_server(packs) as url:
@@ -1792,35 +1792,26 @@ def test_commerce_course_switch(open_page):
         page.locator("#welcome-start").click()
         page.locator("#pack-chip").click()
         page.locator('[data-group="digital"] > summary').click()
-        page.locator('[data-pack="ec-foundations"]').click()
-        page.locator("#now-start").click()
-        play(page, load_lesson(packs, "ec-foundations", "EC01.1"))
-        page.reload()
-        page.locator("#welcome-start").click()
+        completed = {}
         xp = save_of(page)["xp"]
-        page.locator("#pack-chip").click()
-        page.locator('[data-pack="ec-operations"]').click()
-        expect(page.locator(".course-bar")).to_have_attribute("aria-valuenow", "0")
-        page.locator("#now-start").click()
-        play(page, load_lesson(packs, "ec-operations", "EC07.1"))
-        page.reload()
-        page.locator("#welcome-start").click()
-        saved = save_of(page)
-        assert saved["xp"] > xp > 0
-        assert saved["packs"]["ec-foundations"]["completed_lessons"] == ["EC01.1"]
-        assert saved["packs"]["ec-operations"]["completed_lessons"] == ["EC07.1"]
-        page.locator("#pack-chip").click()
-        page.locator('[data-pack="ec-growth"]').click()
-        expect(page.locator(".course-bar")).to_have_attribute("aria-valuenow", "0")
-        page.locator("#now-start").click()
-        play(page, load_lesson(packs, "ec-growth", "EC13.1"))
-        page.reload()
-        page.locator("#welcome-start").click()
-        after = save_of(page)
-        assert after["xp"] > saved["xp"]
-        for slug in ("ec-foundations", "ec-operations"):
-            assert after["packs"][slug]["completed_lessons"] == saved["packs"][slug]["completed_lessons"]
-        assert after["packs"]["ec-growth"]["completed_lessons"] == ["EC13.1"]
+        for slug, lesson_id in (("ec-foundations", "EC01.1"), ("ec-operations", "EC07.1"),
+                                ("ec-growth", "EC13.1"), ("ec-omnichannel", "EC19.1")):
+            page.locator(f'[data-pack="{slug}"]').click()
+            expect(page.locator(".course-bar")).to_have_attribute("aria-valuenow", "0")
+            page.locator("#now-start").click()
+            play(page, load_lesson(packs, slug, lesson_id))
+            page.reload()
+            page.locator("#welcome-start").click()
+            saved = save_of(page)
+            assert saved["xp"] > xp
+            xp = saved["xp"]
+            completed[slug] = [lesson_id]
+            for course, expected in completed.items():
+                assert saved["packs"][course]["completed_lessons"] == expected
+            page.locator("#pack-chip").click()
+        page.locator("#dashboard").click()
+        expect(page.locator(".track-progress")).to_contain_text("Digital Commerce · 4/72")
+        expect(page.locator(".academy-bar").first).to_have_attribute("aria-valuenow", "0")
 
 
 def test_integrated_curriculum(open_page):
@@ -1837,9 +1828,9 @@ def test_integrated_curriculum(open_page):
         }""")
         page.locator("#pack-chip").click()
         roadmap = page.locator(".roadmap")
-        expect(roadmap).to_contain_text("11 courses · 204 lessons available")
-        expect(roadmap).to_contain_text("66 modules + 5 chapters")
-        for key, courses, modules, lessons in [("core",7,48,144), ("digital",3,18,54), ("bonus",1,5,6)]:
+        expect(roadmap).to_contain_text("12 courses · 222 lessons available")
+        expect(roadmap).to_contain_text("72 modules + 5 chapters")
+        for key, courses, modules, lessons in [("core",7,48,144), ("digital",4,24,72), ("bonus",1,5,6)]:
             group = roadmap.locator(f'[data-track="{key}"]')
             expect(group.locator(".map-course")).to_have_count(courses)
             expect(group.locator(".module")).to_have_count(modules)
@@ -1855,6 +1846,6 @@ def test_integrated_curriculum(open_page):
         page.locator("#pack-chip").click()
         expect(page.locator(".map-course summary[aria-current]")).to_contain_text("Digital Marketing")
         page.locator("#dashboard").click()
-        expect(page.locator(".track-progress")).to_contain_text("All courses · 2/204")
-        expect(page.locator(".track-progress")).to_contain_text("Digital Commerce · 1/54")
+        expect(page.locator(".track-progress")).to_contain_text("All courses · 2/222")
+        expect(page.locator(".track-progress")).to_contain_text("Digital Commerce · 1/72")
         expect(page.locator(".academy-bar").first).to_have_attribute("aria-valuenow", "0")

@@ -1,0 +1,564 @@
+{
+  "id": 5,
+  "title": "EC23 · Cross-channel returns",
+  "lessons": [
+    {
+      "id": "EC23.1",
+      "title": "Return a web order at the counter",
+      "goal": "Match the item and check remaining refund value.",
+      "cards": [
+        {
+          "say": "Thread Lane accepts eligible web returns at North under this pilot. A receipt identifies TL74, a $40 tee and a $20 belt.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.1 · fictional exercise"
+            },
+            {
+              "id": "r33",
+              "loc": "Remaining refundable balance"
+            }
+          ]
+        },
+        {
+          "say": "Check the specific order line before refunding. A previous $5 credit already reduced the tee’s refundable balance.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.1 · fictional exercise"
+            },
+            {
+              "id": "r33",
+              "loc": "Remaining refundable balance"
+            }
+          ]
+        },
+        {
+          "say": "The approved tee return can receive at most $35 here. Check prior credits again if a second claim arrives through the website.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.1 · fictional exercise"
+            },
+            {
+              "id": "r33",
+              "loc": "Remaining refundable balance"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Thread Lane accepts eligible web returns at North under this pilot.",
+        "Check the specific order line before refunding.",
+        "The approved tee return can receive at most $35 here."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Return a web order at the counter",
+          "q": "What links this counter visit to the web purchase?",
+          "options": [
+            "The store opening time",
+            "TL74",
+            "The display price"
+          ],
+          "answer": 1,
+          "explain": "The order reference locates the original transaction.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.1 · fictional exercise"
+            },
+            {
+              "id": "r33",
+              "loc": "Remaining refundable balance"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Return a web order at the counter",
+          "q": "Which price starts the tee calculation?",
+          "options": [
+            "$60",
+            "$20",
+            "$40"
+          ],
+          "answer": 2,
+          "explain": "The belt is a separate line and remains with the shopper.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.1 · fictional exercise"
+            },
+            {
+              "id": "r33",
+              "loc": "Remaining refundable balance"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Return a web order at the counter",
+          "q": "What must be deducted from the tee’s original value?",
+          "options": [
+            "The earlier $5 credit",
+            "The belt price",
+            "The current shelf discount"
+          ],
+          "answer": 0,
+          "explain": "Prior credit on the same line reduces the balance.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.1 · fictional exercise"
+            },
+            {
+              "id": "r33",
+              "loc": "Remaining refundable balance"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Return a web order at the counter",
+          "q": "How much is still refundable on the tee before this return?",
+          "options": [
+            "$40",
+            "$55",
+            "$35"
+          ],
+          "answer": 2,
+          "explain": "Subtract the existing $5 credit from $40.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.1 · fictional exercise"
+            },
+            {
+              "id": "r33",
+              "loc": "Remaining refundable balance"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Return a web order at the counter",
+          "q": "After a successful $35 refund, what remains for a duplicate web claim on that tee?",
+          "options": [
+            "$0",
+            "$5",
+            "$35"
+          ],
+          "answer": 0,
+          "explain": "The prior credit and refund together cover the full tee value.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.1 · fictional exercise"
+            },
+            {
+              "id": "r33",
+              "loc": "Remaining refundable balance"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain the refund calculation to Jo.",
+          "model": "The tee was $40 and you already received $5 credit. The remaining refund is $35.",
+          "keys": [
+            "Line price",
+            "Credit",
+            "Balance"
+          ],
+          "explain": "Match the item and check remaining refund value.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.1 · fictional exercise"
+            },
+            {
+              "id": "r33",
+              "loc": "Remaining refundable balance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC23.2",
+      "title": "Inspect before restocking",
+      "goal": "Separate returned goods from sellable inventory.",
+      "cards": [
+        {
+          "say": "A return desk receives two tees. Both enter the inspection area before either appears as available.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.2 · fictional exercise"
+            },
+            {
+              "id": "r47",
+              "loc": "Return Shipment State"
+            }
+          ]
+        },
+        {
+          "say": "One passes the shop’s condition check and can return to stock. The other has a torn seam and goes to a separate review bin.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.2 · fictional exercise"
+            },
+            {
+              "id": "r47",
+              "loc": "Return Shipment State"
+            }
+          ]
+        },
+        {
+          "say": "Count only approved goods as sellable. Starting from six available tees, the single approved return brings availability to seven.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.2 · fictional exercise"
+            },
+            {
+              "id": "r47",
+              "loc": "Return Shipment State"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "A return desk receives two tees.",
+        "One passes the shop’s condition check and can return to stock.",
+        "Count only approved goods as sellable."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Inspect before restocking",
+          "q": "How many tees physically arrived at the desk?",
+          "options": [
+            "2",
+            "1",
+            "0"
+          ],
+          "answer": 0,
+          "explain": "Both garments reached the return desk.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.2 · fictional exercise"
+            },
+            {
+              "id": "r47",
+              "loc": "Return Shipment State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Inspect before restocking",
+          "q": "Where do the tees go before inspection?",
+          "options": [
+            "Directly into online stock",
+            "A customer shipment",
+            "Inspection area"
+          ],
+          "answer": 2,
+          "explain": "The shop checks condition before making either tee available.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.2 · fictional exercise"
+            },
+            {
+              "id": "r47",
+              "loc": "Return Shipment State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Inspect before restocking",
+          "q": "Which tee can rejoin sellable stock now?",
+          "options": [
+            "The torn tee",
+            "The one that passed inspection",
+            "Both automatically"
+          ],
+          "answer": 1,
+          "explain": "Only one unit has clearance for resale.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.2 · fictional exercise"
+            },
+            {
+              "id": "r47",
+              "loc": "Return Shipment State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Inspect before restocking",
+          "q": "How many available units should the shop show after inspection?",
+          "options": [
+            "7",
+            "8",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "Add one approved unit to the starting six.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.2 · fictional exercise"
+            },
+            {
+              "id": "r47",
+              "loc": "Return Shipment State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Inspect before restocking",
+          "q": "What should accompany the torn tee?",
+          "options": [
+            "A ready-to-sell label",
+            "A new pickup confirmation",
+            "A recorded defect and review status"
+          ],
+          "answer": 2,
+          "explain": "The next team needs to know why the item is isolated.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.2 · fictional exercise"
+            },
+            {
+              "id": "r47",
+              "loc": "Return Shipment State"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Reconcile the two returns.",
+          "model": "Two arrived. One passed and raised available stock to seven. The torn tee remains under review.",
+          "keys": [
+            "Received",
+            "Approved",
+            "Isolated"
+          ],
+          "explain": "Separate returned goods from sellable inventory.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.2 · fictional exercise"
+            },
+            {
+              "id": "r47",
+              "loc": "Return Shipment State"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC23.3",
+      "title": "Explain a pending refund",
+      "goal": "Communicate independent return and payment states.",
+      "cards": [
+        {
+          "say": "Jo returned a jacket at North. The store received and inspected it, but the payment record still shows a pending refund.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.3 · fictional exercise"
+            },
+            {
+              "id": "r46",
+              "loc": "Return Payment State"
+            }
+          ]
+        },
+        {
+          "say": "Tell the shopper the last verified step. Give a follow-up time under the shop’s service policy without promising a bank posting date.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.3 · fictional exercise"
+            },
+            {
+              "id": "r46",
+              "loc": "Return Payment State"
+            }
+          ]
+        },
+        {
+          "say": "Use the approved support channel for account questions. Reference the return case and avoid asking for full card details in chat.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.3 · fictional exercise"
+            },
+            {
+              "id": "r46",
+              "loc": "Return Payment State"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Jo returned a jacket at North.",
+        "Tell the shopper the last verified step.",
+        "Use the approved support channel for account questions."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Explain a pending refund",
+          "q": "Which step is confirmed complete?",
+          "options": [
+            "Bank posting",
+            "A second refund",
+            "Inspection"
+          ],
+          "answer": 2,
+          "explain": "The store has inspected the returned jacket.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.3 · fictional exercise"
+            },
+            {
+              "id": "r46",
+              "loc": "Return Payment State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Explain a pending refund",
+          "q": "Which record answers whether the refund has completed?",
+          "options": [
+            "Shelf count",
+            "Garment tag",
+            "Payment record"
+          ],
+          "answer": 2,
+          "explain": "The financial status is tracked separately from inspection.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.3 · fictional exercise"
+            },
+            {
+              "id": "r46",
+              "loc": "Return Payment State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Explain a pending refund",
+          "q": "What can Lina commit to while settlement is uncertain?",
+          "options": [
+            "A guaranteed bank posting date",
+            "A time to check again",
+            "Immediate cash plus another refund"
+          ],
+          "answer": 1,
+          "explain": "Lina can control when she checks the record.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.3 · fictional exercise"
+            },
+            {
+              "id": "r46",
+              "loc": "Return Payment State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Explain a pending refund",
+          "q": "What should Lina avoid requesting in chat?",
+          "options": [
+            "Full card details",
+            "Return case reference",
+            "The type of item"
+          ],
+          "answer": 0,
+          "explain": "Payment credentials require protected handling.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.3 · fictional exercise"
+            },
+            {
+              "id": "r46",
+              "loc": "Return Payment State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Explain a pending refund",
+          "q": "The customer asks again. What should Lina do before initiating anything new?",
+          "options": [
+            "Issue a duplicate credit",
+            "Check the existing refund",
+            "Reverse the inspection"
+          ],
+          "answer": 1,
+          "explain": "The current transaction may still be processing.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.3 · fictional exercise"
+            },
+            {
+              "id": "r46",
+              "loc": "Return Payment State"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Draft a safe status message.",
+          "model": "We received and inspected your jacket. The refund is pending. I will check again tomorrow morning.",
+          "keys": [
+            "Receipt",
+            "Pending",
+            "Follow-up"
+          ],
+          "explain": "Communicate independent return and payment states.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC23.3 · fictional exercise"
+            },
+            {
+              "id": "r46",
+              "loc": "Return Payment State"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

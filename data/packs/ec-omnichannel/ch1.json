@@ -1,0 +1,564 @@
+{
+  "id": 1,
+  "title": "EC19 · Channel integration",
+  "lessons": [
+    {
+      "id": "EC19.1",
+      "title": "Connect the counter to the website",
+      "goal": "Distinguish multiple sales channels from a coordinated handoff.",
+      "cards": [
+        {
+          "say": "A channel is a way to reach or serve a shopper. Thread Lane sells online and at two counters, North and South.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.1 · fictional exercise"
+            },
+            {
+              "id": "r53",
+              "loc": "Channel Role Enum"
+            }
+          ]
+        },
+        {
+          "say": "Multichannel retail offers several routes. At first North staff cannot see website orders, so Jo has to restart a request in store.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.1 · fictional exercise"
+            },
+            {
+              "id": "r53",
+              "loc": "Channel Role Enum"
+            }
+          ]
+        },
+        {
+          "say": "Omnichannel retail connects the steps. In the pilot, authorized staff retrieve Jo’s web order, check its status and continue the same request at North.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.1 · fictional exercise"
+            },
+            {
+              "id": "r53",
+              "loc": "Channel Role Enum"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "A channel is a way to reach or serve a shopper.",
+        "Multichannel retail offers several routes.",
+        "Omnichannel retail connects the steps."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Connect the counter to the website",
+          "q": "Which fact establishes multiple channels?",
+          "options": [
+            "Three sizes",
+            "Two shifts",
+            "Web and store sales"
+          ],
+          "answer": 2,
+          "explain": "A site and a store are different shopping routes.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.1 · fictional exercise"
+            },
+            {
+              "id": "r53",
+              "loc": "Channel Role Enum"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Connect the counter to the website",
+          "q": "What interrupted Jo’s original visit?",
+          "options": [
+            "The tee had two colors",
+            "Staff could not retrieve the web order",
+            "The branch opened early"
+          ],
+          "answer": 1,
+          "explain": "The counter lacked access to the earlier transaction.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.1 · fictional exercise"
+            },
+            {
+              "id": "r53",
+              "loc": "Channel Role Enum"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Connect the counter to the website",
+          "q": "Which change supports a continuous handoff?",
+          "options": [
+            "A shared order reference and status",
+            "Matching window colors",
+            "A second independent checkout"
+          ],
+          "answer": 0,
+          "explain": "The counter can continue work on the existing purchase.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.1 · fictional exercise"
+            },
+            {
+              "id": "r53",
+              "loc": "Channel Role Enum"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Connect the counter to the website",
+          "q": "Who needs access to the order here?",
+          "options": [
+            "Every visitor",
+            "Authorized service staff",
+            "All social followers"
+          ],
+          "answer": 1,
+          "explain": "Access should match the task being performed.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.1 · fictional exercise"
+            },
+            {
+              "id": "r53",
+              "loc": "Channel Role Enum"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Connect the counter to the website",
+          "q": "How could Lina test the connection?",
+          "options": [
+            "Start online and continue the same request at North",
+            "Count store windows",
+            "Compare logos"
+          ],
+          "answer": 0,
+          "explain": "One end-to-end trial checks whether the order context survives.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.1 · fictional exercise"
+            },
+            {
+              "id": "r53",
+              "loc": "Channel Role Enum"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Describe the change from Jo’s viewpoint.",
+          "model": "I ordered online. North found the same order and continued my request without a restart.",
+          "keys": [
+            "Online",
+            "Same order",
+            "Counter"
+          ],
+          "explain": "Distinguish multiple sales channels from a coordinated handoff.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.1 · fictional exercise"
+            },
+            {
+              "id": "r53",
+              "loc": "Channel Role Enum"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC19.2",
+      "title": "One purchase across three teams",
+      "goal": "Reconcile sales and service events by order ID.",
+      "cards": [
+        {
+          "say": "Order TL71 is one $60 online sale. South packs it and North hands it to Jo.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.2 · fictional exercise"
+            },
+            {
+              "id": "r49",
+              "loc": "Delivery"
+            }
+          ]
+        },
+        {
+          "say": "Each team records its own action against TL71. A packing scan and a collection scan describe work on that sale.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.2 · fictional exercise"
+            },
+            {
+              "id": "r49",
+              "loc": "Delivery"
+            }
+          ]
+        },
+        {
+          "say": "Count the paid order once in sales reporting. Track store workload separately so the teams receive credit for their work.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.2 · fictional exercise"
+            },
+            {
+              "id": "r49",
+              "loc": "Delivery"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Order TL71 is one $60 online sale.",
+        "Each team records its own action against TL71.",
+        "Count the paid order once in sales reporting."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "One purchase across three teams",
+          "q": "Which channel captured TL71?",
+          "options": [
+            "Website",
+            "South counter",
+            "North counter"
+          ],
+          "answer": 0,
+          "explain": "Jo placed the order online before the stores handled it.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.2 · fictional exercise"
+            },
+            {
+              "id": "r49",
+              "loc": "Delivery"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "One purchase across three teams",
+          "q": "Which team packed TL71?",
+          "options": [
+            "South",
+            "North",
+            "The payment provider"
+          ],
+          "answer": 0,
+          "explain": "The packing event belongs to South.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.2 · fictional exercise"
+            },
+            {
+              "id": "r49",
+              "loc": "Delivery"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "One purchase across three teams",
+          "q": "Which field joins all three records?",
+          "options": [
+            "Tee color",
+            "Branch name",
+            "TL71"
+          ],
+          "answer": 2,
+          "explain": "The order reference stays constant across locations.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.2 · fictional exercise"
+            },
+            {
+              "id": "r49",
+              "loc": "Delivery"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "One purchase across three teams",
+          "q": "Each record shows $60. How much sales revenue belongs to TL71?",
+          "options": [
+            "$120",
+            "$60",
+            "$180"
+          ],
+          "answer": 1,
+          "explain": "Three event records refer to one paid sale.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.2 · fictional exercise"
+            },
+            {
+              "id": "r49",
+              "loc": "Delivery"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "One purchase across three teams",
+          "q": "How can North show its contribution?",
+          "options": [
+            "Count a completed handoff",
+            "Enter a second sale",
+            "Delete South’s scan"
+          ],
+          "answer": 0,
+          "explain": "A service count recognizes work without inflating revenue.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.2 · fictional exercise"
+            },
+            {
+              "id": "r49",
+              "loc": "Delivery"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Reconcile the transaction for finance.",
+          "model": "TL71 is one $60 web sale. South packed it and North completed the handoff.",
+          "keys": [
+            "Order ID",
+            "Sale",
+            "Handoff"
+          ],
+          "explain": "Reconcile sales and service events by order ID.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.2 · fictional exercise"
+            },
+            {
+              "id": "r49",
+              "loc": "Delivery"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC19.3",
+      "title": "Resolve a channel price conflict",
+      "goal": "Apply a published offer to the correct order route.",
+      "cards": [
+        {
+          "say": "Thread Lane advertises a $36 web offer on a $45 jacket. The fictional terms cover orders placed online by Friday, including store pickup.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.3 · fictional exercise"
+            },
+            {
+              "id": "r72",
+              "loc": "Managing the Distribution Channel"
+            }
+          ]
+        },
+        {
+          "say": "The order route determines eligibility here. Jo orders online on Thursday and collects Saturday. Sam visits the shop to buy at the counter on Thursday.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.3 · fictional exercise"
+            },
+            {
+              "id": "r72",
+              "loc": "Managing the Distribution Channel"
+            }
+          ]
+        },
+        {
+          "say": "Explain both prices before charging. Check the offer record and refer any conflicting confirmation to the supervisor before making an adjustment.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.3 · fictional exercise"
+            },
+            {
+              "id": "r72",
+              "loc": "Managing the Distribution Channel"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Thread Lane advertises a $36 web offer on a $45 jacket.",
+        "The order route determines eligibility here.",
+        "Explain both prices before charging."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Resolve a channel price conflict",
+          "q": "What is the saving on the web offer?",
+          "options": [
+            "$9",
+            "$36",
+            "$81"
+          ],
+          "answer": 0,
+          "explain": "Subtract the offer price from $45.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.3 · fictional exercise"
+            },
+            {
+              "id": "r72",
+              "loc": "Managing the Distribution Channel"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Resolve a channel price conflict",
+          "q": "Which date controls Jo’s eligibility?",
+          "options": [
+            "Saturday collection date",
+            "Thursday order date",
+            "Stock arrival date"
+          ],
+          "answer": 1,
+          "explain": "The brief uses the online order date.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.3 · fictional exercise"
+            },
+            {
+              "id": "r72",
+              "loc": "Managing the Distribution Channel"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Resolve a channel price conflict",
+          "q": "What price applies to Jo’s confirmed order?",
+          "options": [
+            "$45",
+            "$9",
+            "$36"
+          ],
+          "answer": 2,
+          "explain": "The web order qualified before Friday and pickup is permitted.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.3 · fictional exercise"
+            },
+            {
+              "id": "r72",
+              "loc": "Managing the Distribution Channel"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Resolve a channel price conflict",
+          "q": "What price applies to Sam’s counter purchase under these terms?",
+          "options": [
+            "$45",
+            "$36",
+            "$40"
+          ],
+          "answer": 0,
+          "explain": "The stated discount covers web orders only.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.3 · fictional exercise"
+            },
+            {
+              "id": "r72",
+              "loc": "Managing the Distribution Channel"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Resolve a channel price conflict",
+          "q": "Jo’s confirmation shows a different amount. What comes first?",
+          "options": [
+            "Charge both prices",
+            "Review the record before adjusting",
+            "Erase the confirmation"
+          ],
+          "answer": 1,
+          "explain": "Resolve conflicting evidence before changing the amount.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.3 · fictional exercise"
+            },
+            {
+              "id": "r72",
+              "loc": "Managing the Distribution Channel"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain the difference to Sam.",
+          "model": "The counter price is $45. Eligible online orders by Friday cost $36 and can be collected here.",
+          "keys": [
+            "Counter",
+            "Deadline",
+            "Pickup"
+          ],
+          "explain": "Apply a published offer to the correct order route.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC19.3 · fictional exercise"
+            },
+            {
+              "id": "r72",
+              "loc": "Managing the Distribution Channel"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

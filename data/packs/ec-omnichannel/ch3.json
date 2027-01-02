@@ -1,0 +1,564 @@
+{
+  "id": 3,
+  "title": "EC21 · Ship from store",
+  "lessons": [
+    {
+      "id": "EC21.1",
+      "title": "Choose a dispatch store",
+      "goal": "Rank feasible locations before comparing distance.",
+      "cards": [
+        {
+          "say": "Ship from store uses branch stock to fulfill online orders. A courier leaves each branch at 4 pm.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.1 · fictional exercise"
+            },
+            {
+              "id": "r29",
+              "loc": "Priority and distance selection"
+            }
+          ]
+        },
+        {
+          "say": "At 3:30 North is closest but has no packing slot before 4. South has the right tee and a 3:40 slot. East has a slot but the wrong color.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.1 · fictional exercise"
+            },
+            {
+              "id": "r29",
+              "loc": "Priority and distance selection"
+            }
+          ]
+        },
+        {
+          "say": "Check variant, packing capacity and courier cutoff first. Use distance to compare locations that can actually meet the promise.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.1 · fictional exercise"
+            },
+            {
+              "id": "r29",
+              "loc": "Priority and distance selection"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Ship from store uses branch stock to fulfill online orders.",
+        "At 3:30 North is closest but has no packing slot before 4.",
+        "Check variant, packing capacity and courier cutoff first."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Choose a dispatch store",
+          "q": "Which branch is nearest?",
+          "options": [
+            "East",
+            "South",
+            "North"
+          ],
+          "answer": 2,
+          "explain": "North wins on distance alone.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.1 · fictional exercise"
+            },
+            {
+              "id": "r29",
+              "loc": "Priority and distance selection"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Choose a dispatch store",
+          "q": "Why exclude North for today’s run?",
+          "options": [
+            "Wrong color",
+            "No timely packing slot",
+            "No courier service"
+          ],
+          "answer": 1,
+          "explain": "The parcel cannot be prepared before collection.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.1 · fictional exercise"
+            },
+            {
+              "id": "r29",
+              "loc": "Priority and distance selection"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Choose a dispatch store",
+          "q": "Why exclude East?",
+          "options": [
+            "No packing slot",
+            "Higher selling price",
+            "Wrong color"
+          ],
+          "answer": 2,
+          "explain": "A free slot cannot replace the requested variant.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.1 · fictional exercise"
+            },
+            {
+              "id": "r29",
+              "loc": "Priority and distance selection"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Choose a dispatch store",
+          "q": "Which branch meets all stated constraints?",
+          "options": [
+            "South",
+            "North",
+            "East"
+          ],
+          "answer": 0,
+          "explain": "South can pack the correct tee at 3:40.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.1 · fictional exercise"
+            },
+            {
+              "id": "r29",
+              "loc": "Priority and distance selection"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Choose a dispatch store",
+          "q": "How long separates South’s slot start and courier departure?",
+          "options": [
+            "20 minutes",
+            "30 minutes",
+            "40 minutes"
+          ],
+          "answer": 0,
+          "explain": "From 3:40 to 4 pm there are twenty minutes.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.1 · fictional exercise"
+            },
+            {
+              "id": "r29",
+              "loc": "Priority and distance selection"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Justify the routing decision.",
+          "model": "South has the correct tee and a slot before the cutoff. North is closer but cannot pack in time.",
+          "keys": [
+            "Variant",
+            "Capacity",
+            "Cutoff"
+          ],
+          "explain": "Rank feasible locations before comparing distance.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.1 · fictional exercise"
+            },
+            {
+              "id": "r29",
+              "loc": "Priority and distance selection"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC21.2",
+      "title": "One parcel or two?",
+      "goal": "Compare delivery cost against a time commitment.",
+      "cards": [
+        {
+          "say": "A jacket and belt must arrive by Friday. South can send both in one $9 parcel due Thursday.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.2 · fictional exercise"
+            },
+            {
+              "id": "r51",
+              "loc": "Parcel"
+            }
+          ]
+        },
+        {
+          "say": "A split shipment uses two $6 parcels. Both are due Wednesday. The order value is unchanged.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.2 · fictional exercise"
+            },
+            {
+              "id": "r51",
+              "loc": "Parcel"
+            }
+          ]
+        },
+        {
+          "say": "Compare cost per complete order. Choose the cheaper feasible route, then revisit the decision if the promised date changes.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.2 · fictional exercise"
+            },
+            {
+              "id": "r51",
+              "loc": "Parcel"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "A jacket and belt must arrive by Friday.",
+        "A split shipment uses two $6 parcels.",
+        "Compare cost per complete order."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "One parcel or two?",
+          "q": "What does the split route cost in total?",
+          "options": [
+            "$12",
+            "$6",
+            "$18"
+          ],
+          "answer": 0,
+          "explain": "Two parcels each cost six dollars.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.2 · fictional exercise"
+            },
+            {
+              "id": "r51",
+              "loc": "Parcel"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "One parcel or two?",
+          "q": "How much does consolidation save?",
+          "options": [
+            "$3",
+            "$6",
+            "$9"
+          ],
+          "answer": 0,
+          "explain": "The difference between $12 and $9 is $3.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.2 · fictional exercise"
+            },
+            {
+              "id": "r51",
+              "loc": "Parcel"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "One parcel or two?",
+          "q": "Which plan meets Friday at lower cost?",
+          "options": [
+            "Two parcels",
+            "Neither plan",
+            "One South parcel"
+          ],
+          "answer": 2,
+          "explain": "Both meet Friday and the single parcel costs less.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.2 · fictional exercise"
+            },
+            {
+              "id": "r51",
+              "loc": "Parcel"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "One parcel or two?",
+          "q": "The deadline changes to Wednesday. Which plan still meets the estimate?",
+          "options": [
+            "One South parcel",
+            "Split shipment",
+            "Either route"
+          ],
+          "answer": 1,
+          "explain": "Thursday falls after the new deadline.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.2 · fictional exercise"
+            },
+            {
+              "id": "r51",
+              "loc": "Parcel"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "One parcel or two?",
+          "q": "What must Lina provide for the split route?",
+          "options": [
+            "Two purchase receipts for new sales",
+            "One arbitrary tracking number",
+            "Tracking for both parcels"
+          ],
+          "answer": 2,
+          "explain": "The shopper needs to follow each delivery separately.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.2 · fictional exercise"
+            },
+            {
+              "id": "r51",
+              "loc": "Parcel"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Present both delivery choices.",
+          "model": "One parcel costs $9 and arrives Thursday by estimate. Two cost $12 and are due Wednesday.",
+          "keys": [
+            "Cost",
+            "Date",
+            "Trade-off"
+          ],
+          "explain": "Compare delivery cost against a time commitment.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.2 · fictional exercise"
+            },
+            {
+              "id": "r51",
+              "loc": "Parcel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC21.3",
+      "title": "Recover a failed pick",
+      "goal": "Reroute once without causing duplicate shipments.",
+      "cards": [
+        {
+          "say": "A failed pick occurs when the assigned team cannot supply the item. North finds a broken zip on the last jacket for TL73.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.3 · fictional exercise"
+            },
+            {
+              "id": "r32",
+              "loc": "Selecting a stock source"
+            }
+          ]
+        },
+        {
+          "say": "Pause North’s dispatch and record the damage. Confirm that South has a sound matching jacket and can still meet the deadline.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.3 · fictional exercise"
+            },
+            {
+              "id": "r32",
+              "loc": "Selecting a stock source"
+            }
+          ]
+        },
+        {
+          "say": "Assign one active dispatch to TL73. Close the old task, confirm the replacement task and tell the shopper about any change in timing.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.3 · fictional exercise"
+            },
+            {
+              "id": "r32",
+              "loc": "Selecting a stock source"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "A failed pick occurs when the assigned team cannot supply the item.",
+        "Pause North’s dispatch and record the damage.",
+        "Assign one active dispatch to TL73."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Recover a failed pick",
+          "q": "What triggered the failed pick?",
+          "options": [
+            "Broken zip",
+            "Unpaid order",
+            "A changed address"
+          ],
+          "answer": 0,
+          "explain": "The final matching item failed inspection.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.3 · fictional exercise"
+            },
+            {
+              "id": "r32",
+              "loc": "Selecting a stock source"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Recover a failed pick",
+          "q": "What prevents North from shipping the damaged unit?",
+          "options": [
+            "Pause dispatch and isolate it",
+            "Print a second label",
+            "Change the order date"
+          ],
+          "answer": 0,
+          "explain": "Blocking the task and item prevents accidental dispatch.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.3 · fictional exercise"
+            },
+            {
+              "id": "r32",
+              "loc": "Selecting a stock source"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Recover a failed pick",
+          "q": "What must South confirm?",
+          "options": [
+            "Only store distance",
+            "Only the jacket price",
+            "Condition, match and timing"
+          ],
+          "answer": 2,
+          "explain": "A replacement needs to satisfy the original request.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.3 · fictional exercise"
+            },
+            {
+              "id": "r32",
+              "loc": "Selecting a stock source"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Recover a failed pick",
+          "q": "How many active dispatch tasks should remain for this one jacket?",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": 0,
+          "explain": "The replacement takes over the original task.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.3 · fictional exercise"
+            },
+            {
+              "id": "r32",
+              "loc": "Selecting a stock source"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Recover a failed pick",
+          "q": "South cannot meet the promised date. What should Lina do?",
+          "options": [
+            "Keep the old date without checking",
+            "Explain the delay and offer options",
+            "Charge a second sale"
+          ],
+          "answer": 1,
+          "explain": "The customer needs an updated choice before relying on delivery.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.3 · fictional exercise"
+            },
+            {
+              "id": "r32",
+              "loc": "Selecting a stock source"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Report the recovery for TL73.",
+          "model": "North stopped the damaged pick. South verified a replacement. Confirm one dispatch and update the shopper.",
+          "keys": [
+            "Damage",
+            "Replacement",
+            "Communication"
+          ],
+          "explain": "Reroute once without causing duplicate shipments.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC21.3 · fictional exercise"
+            },
+            {
+              "id": "r32",
+              "loc": "Selecting a stock source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

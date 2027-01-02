@@ -1,0 +1,564 @@
+{
+  "id": 4,
+  "title": "EC22 · Unified stock",
+  "lessons": [
+    {
+      "id": "EC22.1",
+      "title": "Reconcile a missing tee",
+      "goal": "Investigate a physical count before adjusting records.",
+      "cards": [
+        {
+          "say": "The inventory ledger records eight navy medium tees at North. A count covering the shelf and pickup bay finds seven.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.1 · fictional exercise"
+            },
+            {
+              "id": "r42",
+              "loc": "Compare and Contrast Perpetual versus Periodic Inventory Systems"
+            }
+          ]
+        },
+        {
+          "say": "Calculate variance as physical units minus recorded units. Seven minus eight is negative one. Recount the same locations and check recent movements.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.1 · fictional exercise"
+            },
+            {
+              "id": "r42",
+              "loc": "Compare and Contrast Perpetual versus Periodic Inventory Systems"
+            }
+          ]
+        },
+        {
+          "say": "A transfer slip confirms one tee left for South before the count. North has not posted it yet. Record the verified transfer once and reconcile the balances.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.1 · fictional exercise"
+            },
+            {
+              "id": "r42",
+              "loc": "Compare and Contrast Perpetual versus Periodic Inventory Systems"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "The inventory ledger records eight navy medium tees at North.",
+        "Calculate variance as physical units minus recorded units.",
+        "A transfer slip confirms one tee left for South before the count."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Reconcile a missing tee",
+          "q": "Which quantities must cover the same time and locations?",
+          "options": [
+            "Ledger and physical count",
+            "Price and ad budget",
+            "Sales and website visits"
+          ],
+          "answer": 0,
+          "explain": "Different boundaries can produce a false discrepancy.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.1 · fictional exercise"
+            },
+            {
+              "id": "r42",
+              "loc": "Compare and Contrast Perpetual versus Periodic Inventory Systems"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Reconcile a missing tee",
+          "q": "What is the variance under Lina’s rule?",
+          "options": [
+            "1",
+            "−7",
+            "−1"
+          ],
+          "answer": 2,
+          "explain": "The physical count is one below the ledger.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.1 · fictional exercise"
+            },
+            {
+              "id": "r42",
+              "loc": "Compare and Contrast Perpetual versus Periodic Inventory Systems"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Reconcile a missing tee",
+          "q": "What should follow the first mismatch?",
+          "options": [
+            "Recount and inspect movements",
+            "Assume theft",
+            "Invent a sale"
+          ],
+          "answer": 0,
+          "explain": "A movement may still be awaiting entry.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.1 · fictional exercise"
+            },
+            {
+              "id": "r42",
+              "loc": "Compare and Contrast Perpetual versus Periodic Inventory Systems"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Reconcile a missing tee",
+          "q": "Which evidence explains the missing unit?",
+          "options": [
+            "A new product photo",
+            "Verified outbound transfer",
+            "A price reduction"
+          ],
+          "answer": 1,
+          "explain": "The tee left before counting but remained in the ledger.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.1 · fictional exercise"
+            },
+            {
+              "id": "r42",
+              "loc": "Compare and Contrast Perpetual versus Periodic Inventory Systems"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Reconcile a missing tee",
+          "q": "What should North show after posting the transfer once?",
+          "options": [
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": 1,
+          "explain": "The recorded eight decrease by one to match the count.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.1 · fictional exercise"
+            },
+            {
+              "id": "r42",
+              "loc": "Compare and Contrast Perpetual versus Periodic Inventory Systems"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain the variance to South.",
+          "model": "We counted seven against eight recorded. One verified transfer explains the gap, so post it once.",
+          "keys": [
+            "Count",
+            "Transfer",
+            "Posting"
+          ],
+          "explain": "Investigate a physical count before adjusting records.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.1 · fictional exercise"
+            },
+            {
+              "id": "r42",
+              "loc": "Compare and Contrast Perpetual versus Periodic Inventory Systems"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC22.2",
+      "title": "Two shoppers, one last tee",
+      "goal": "Protect the final unit across simultaneous requests.",
+      "cards": [
+        {
+          "say": "A shared stock display can lag behind reservations. Jo and Sam both see one remaining navy medium.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.2 · fictional exercise"
+            },
+            {
+              "id": "r52",
+              "loc": "Inventory Entry"
+            }
+          ]
+        },
+        {
+          "say": "Only an accepted reservation commits the unit in this case. Jo’s hold is confirmed first and Sam’s request is declined.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.2 · fictional exercise"
+            },
+            {
+              "id": "r52",
+              "loc": "Inventory Entry"
+            }
+          ]
+        },
+        {
+          "say": "Recheck availability after the decision. Offer Sam another verified location or an optional alert without revealing Jo’s details.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.2 · fictional exercise"
+            },
+            {
+              "id": "r52",
+              "loc": "Inventory Entry"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "A shared stock display can lag behind reservations.",
+        "Only an accepted reservation commits the unit in this case.",
+        "Recheck availability after the decision."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Two shoppers, one last tee",
+          "q": "How many physical units existed before the requests?",
+          "options": [
+            "2",
+            "0",
+            "1"
+          ],
+          "answer": 2,
+          "explain": "Two screens referred to the same garment.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.2 · fictional exercise"
+            },
+            {
+              "id": "r52",
+              "loc": "Inventory Entry"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Two shoppers, one last tee",
+          "q": "What establishes who has the hold?",
+          "options": [
+            "Accepted reservation record",
+            "First page view",
+            "Largest basket"
+          ],
+          "answer": 0,
+          "explain": "The shared reservation decision controls allocation.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.2 · fictional exercise"
+            },
+            {
+              "id": "r52",
+              "loc": "Inventory Entry"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Two shoppers, one last tee",
+          "q": "How many units remain available after Jo’s confirmed hold?",
+          "options": [
+            "1",
+            "−1",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "The only unit is committed and Sam’s request failed.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.2 · fictional exercise"
+            },
+            {
+              "id": "r52",
+              "loc": "Inventory Entry"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Two shoppers, one last tee",
+          "q": "What should Lina do if the display still shows one?",
+          "options": [
+            "Promise both shoppers the tee",
+            "Recheck the reservation and current stock",
+            "Ignore the confirmed hold"
+          ],
+          "answer": 1,
+          "explain": "A stale display can differ from the allocation record.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.2 · fictional exercise"
+            },
+            {
+              "id": "r52",
+              "loc": "Inventory Entry"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Two shoppers, one last tee",
+          "q": "Which reply protects the other shopper’s privacy?",
+          "options": [
+            "Jo took it at 3 pm",
+            "Here is the other order number",
+            "I can check another branch"
+          ],
+          "answer": 2,
+          "explain": "An alternative can be offered without naming another buyer.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.2 · fictional exercise"
+            },
+            {
+              "id": "r52",
+              "loc": "Inventory Entry"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain the outcome to Sam.",
+          "model": "The last unit is reserved. I can check another store or offer an alert with your permission.",
+          "keys": [
+            "Reserved",
+            "Alternative",
+            "Permission"
+          ],
+          "explain": "Protect the final unit across simultaneous requests.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.2 · fictional exercise"
+            },
+            {
+              "id": "r52",
+              "loc": "Inventory Entry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC22.3",
+      "title": "Release a reservation once",
+      "goal": "Recognize duplicate cancellation messages.",
+      "cards": [
+        {
+          "say": "North has five sound tees and two active holds for one tee each. Three are available for new orders.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.3 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        },
+        {
+          "say": "Cancelling one active hold raises availability to four. The physical count stays at five because nothing moved.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.3 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        },
+        {
+          "say": "The same cancellation arrives again. Match the reservation reference and check whether release already occurred before changing availability.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.3 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "North has five sound tees and two active holds for one tee each.",
+        "Cancelling one active hold raises availability to four.",
+        "The same cancellation arrives again."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Release a reservation once",
+          "q": "How many units are initially available?",
+          "options": [
+            "5",
+            "3",
+            "2"
+          ],
+          "answer": 1,
+          "explain": "Five physical units less two holds leave three.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.3 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Release a reservation once",
+          "q": "What changes when one hold is cancelled?",
+          "options": [
+            "Physical stock rises by one",
+            "Available stock rises by one",
+            "Both holds disappear"
+          ],
+          "answer": 1,
+          "explain": "Cancellation frees a commitment without adding a garment.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.3 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Release a reservation once",
+          "q": "How many holds remain after the first release?",
+          "options": [
+            "0",
+            "2",
+            "1"
+          ],
+          "answer": 2,
+          "explain": "Only one of the two distinct holds was cancelled.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.3 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Release a reservation once",
+          "q": "What should the repeated message do to availability?",
+          "options": [
+            "Leave it at four",
+            "Raise it to five",
+            "Reduce it to three"
+          ],
+          "answer": 0,
+          "explain": "That reservation has already been released.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.3 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Release a reservation once",
+          "q": "Which field helps distinguish a repeat from a separate release?",
+          "options": [
+            "Tee color alone",
+            "Shelf location",
+            "Reservation reference"
+          ],
+          "answer": 2,
+          "explain": "The reference identifies the specific commitment.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.3 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Brief a colleague on the duplicate message.",
+          "model": "Five physical units and one remaining hold leave four available. Ignore the duplicate release after checking its reference.",
+          "keys": [
+            "Physical",
+            "Held",
+            "Available"
+          ],
+          "explain": "Recognize duplicate cancellation messages.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC22.3 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

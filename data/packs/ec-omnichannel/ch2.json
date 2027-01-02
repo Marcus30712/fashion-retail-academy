@@ -1,0 +1,564 @@
+{
+  "id": 2,
+  "title": "EC20 · Store pickup",
+  "lessons": [
+    {
+      "id": "EC20.1",
+      "title": "Can I collect it here?",
+      "goal": "Verify the selected location and exact variant.",
+      "cards": [
+        {
+          "say": "A pickup option indicates a possible collection route. A confirmed reservation sets aside a particular unit.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.1 · fictional exercise"
+            },
+            {
+              "id": "r30",
+              "loc": "Salable quantity checks"
+            }
+          ]
+        },
+        {
+          "say": "Jo needs a navy medium at North. North has one navy large and South has two navy mediums available.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.1 · fictional exercise"
+            },
+            {
+              "id": "r30",
+              "loc": "Salable quantity checks"
+            }
+          ]
+        },
+        {
+          "say": "Verify size, color and branch together. Ask whether South works for Jo before reserving there and wait for confirmation.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.1 · fictional exercise"
+            },
+            {
+              "id": "r30",
+              "loc": "Salable quantity checks"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "A pickup option indicates a possible collection route.",
+        "Jo needs a navy medium at North.",
+        "Verify size, color and branch together."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Can I collect it here?",
+          "q": "What did the pickup option establish?",
+          "options": [
+            "A guaranteed hold",
+            "A possible service",
+            "A packed order"
+          ],
+          "answer": 1,
+          "explain": "The option appears before a unit is reserved.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.1 · fictional exercise"
+            },
+            {
+              "id": "r30",
+              "loc": "Salable quantity checks"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Can I collect it here?",
+          "q": "How many matching units are available at North?",
+          "options": [
+            "1",
+            "2",
+            "0"
+          ],
+          "answer": 2,
+          "explain": "The navy tee at North is large.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.1 · fictional exercise"
+            },
+            {
+              "id": "r30",
+              "loc": "Salable quantity checks"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Can I collect it here?",
+          "q": "Where is the requested variant available?",
+          "options": [
+            "North",
+            "South",
+            "Both branches"
+          ],
+          "answer": 1,
+          "explain": "South lists two navy mediums.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.1 · fictional exercise"
+            },
+            {
+              "id": "r30",
+              "loc": "Salable quantity checks"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Can I collect it here?",
+          "q": "What should Lina ask before changing the pickup point?",
+          "options": [
+            "Can you collect at South?",
+            "Should I silently change the size?",
+            "Can I mark it collected?"
+          ],
+          "answer": 0,
+          "explain": "Travel plans may make another branch unsuitable.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.1 · fictional exercise"
+            },
+            {
+              "id": "r30",
+              "loc": "Salable quantity checks"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Can I collect it here?",
+          "q": "Which record confirms a hold?",
+          "options": [
+            "A product thumbnail",
+            "Accepted reservation for the variant at South",
+            "The general pickup banner"
+          ],
+          "answer": 1,
+          "explain": "A hold must identify the chosen unit type and location.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.1 · fictional exercise"
+            },
+            {
+              "id": "r30",
+              "loc": "Salable quantity checks"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Reply to Jo’s availability question.",
+          "model": "North has only large. South shows two navy mediums. May I request a hold there?",
+          "keys": [
+            "North",
+            "South",
+            "Permission"
+          ],
+          "explain": "Verify the selected location and exact variant.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.1 · fictional exercise"
+            },
+            {
+              "id": "r30",
+              "loc": "Salable quantity checks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC20.2",
+      "title": "Paid does not mean ready",
+      "goal": "Decide when to send the pickup message.",
+      "cards": [
+        {
+          "say": "Payment status describes the money. TL72 was paid at 10 am and a medium was reserved at South.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.2 · fictional exercise"
+            },
+            {
+              "id": "r44",
+              "loc": "Payment State"
+            }
+          ]
+        },
+        {
+          "say": "Picking means locating the correct garment. The first item scanned at 10:10 is large, so Lina keeps the order in preparation.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.2 · fictional exercise"
+            },
+            {
+              "id": "r44",
+              "loc": "Payment State"
+            }
+          ]
+        },
+        {
+          "say": "Thread Lane requires a matching scan and placement in the pickup bay. The medium passes at 10:20 and reaches the bay at 10:25.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.2 · fictional exercise"
+            },
+            {
+              "id": "r44",
+              "loc": "Payment State"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Payment status describes the money.",
+        "Picking means locating the correct garment.",
+        "Thread Lane requires a matching scan and placement in the pickup bay."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Paid does not mean ready",
+          "q": "What was confirmed at 10 am?",
+          "options": [
+            "Physical handoff",
+            "Payment and reservation",
+            "Bay placement"
+          ],
+          "answer": 1,
+          "explain": "The team still had to locate the garment.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.2 · fictional exercise"
+            },
+            {
+              "id": "r44",
+              "loc": "Payment State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Paid does not mean ready",
+          "q": "Why reject the first scan?",
+          "options": [
+            "Payment failure",
+            "Wrong size",
+            "Wrong customer name"
+          ],
+          "answer": 1,
+          "explain": "A large cannot satisfy this medium order.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.2 · fictional exercise"
+            },
+            {
+              "id": "r44",
+              "loc": "Payment State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Paid does not mean ready",
+          "q": "What remains after the correct scan at 10:20?",
+          "options": [
+            "Place the item in the bay",
+            "Charge Jo again",
+            "Cancel the order"
+          ],
+          "answer": 0,
+          "explain": "The shop requires both checks before notification.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.2 · fictional exercise"
+            },
+            {
+              "id": "r44",
+              "loc": "Payment State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Paid does not mean ready",
+          "q": "When can Lina first send the ready message?",
+          "options": [
+            "10:10",
+            "10:25",
+            "10:00"
+          ],
+          "answer": 1,
+          "explain": "The bay placement completes the last required step.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.2 · fictional exercise"
+            },
+            {
+              "id": "r44",
+              "loc": "Payment State"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Paid does not mean ready",
+          "q": "Which event still needs recording after the ready message?",
+          "options": [
+            "A second payment",
+            "Another sale",
+            "Actual collection"
+          ],
+          "answer": 2,
+          "explain": "A prepared order may still be waiting for its shopper.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.2 · fictional exercise"
+            },
+            {
+              "id": "r44",
+              "loc": "Payment State"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Explain the delay after payment.",
+          "model": "Payment was confirmed. We checked the size and placed the tee in the pickup bay before notifying you.",
+          "keys": [
+            "Payment",
+            "Scan",
+            "Bay"
+          ],
+          "explain": "Decide when to send the pickup message.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.2 · fictional exercise"
+            },
+            {
+              "id": "r44",
+              "loc": "Payment State"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EC20.3",
+      "title": "Handle an expired hold",
+      "goal": "Close an uncollected order without losing track of payment.",
+      "cards": [
+        {
+          "say": "An expiry time triggers a review. Under this pilot policy Lina checks the collection log and approved extensions after 6 pm.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.3 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        },
+        {
+          "say": "For an uncollected order with no extension, confirm cancellation and release its active hold once. Inspect the returned bay item before offering it again.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.3 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        },
+        {
+          "say": "Check the payment record separately. A paid cancellation requires the shop’s refund process and a verified status update.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.3 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "An expiry time triggers a review.",
+        "For an uncollected order with no extension, confirm cancellation and release its active hold once.",
+        "Check the payment record separately."
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "concept": "Handle an expired hold",
+          "q": "What should Lina check before cancelling at 6:05?",
+          "options": [
+            "Only the clock",
+            "Yesterday’s sales",
+            "Collection and extension records"
+          ],
+          "answer": 2,
+          "explain": "A completed pickup or approved extension changes the decision.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.3 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Handle an expired hold",
+          "q": "An extension runs until tomorrow. What happens now?",
+          "options": [
+            "Sell the held unit",
+            "Keep the hold active",
+            "Send an automatic cancellation"
+          ],
+          "answer": 1,
+          "explain": "The extended deadline is still in force.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.3 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Handle an expired hold",
+          "q": "No extension or pickup exists. What precedes release here?",
+          "options": [
+            "Confirmed cancellation",
+            "A new payment",
+            "A second reservation"
+          ],
+          "answer": 0,
+          "explain": "The order must close under the pilot rule first.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.3 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Handle an expired hold",
+          "q": "What determines physical resale eligibility?",
+          "options": [
+            "Condition check",
+            "Expiry time alone",
+            "The buyer’s address"
+          ],
+          "answer": 0,
+          "explain": "The garment must still be fit for sale.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.3 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "concept": "Handle an expired hold",
+          "q": "The hold is released. What confirms repayment?",
+          "options": [
+            "The shelf count",
+            "Verified refund status",
+            "The closed bay ticket"
+          ],
+          "answer": 1,
+          "explain": "Inventory and payment records describe different outcomes.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.3 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "mode": "interview",
+          "concept": "Shift debrief",
+          "q": "Hand over an expired paid order.",
+          "model": "Check collection and extensions, cancel if eligible, release once and verify the refund.",
+          "keys": [
+            "Eligibility",
+            "Release",
+            "Refund"
+          ],
+          "explain": "Close an uncollected order without losing track of payment.",
+          "src": [
+            {
+              "id": "studio",
+              "loc": "EC20.3 · fictional exercise"
+            },
+            {
+              "id": "r28",
+              "loc": "Reservation calculations and lifecycle"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
