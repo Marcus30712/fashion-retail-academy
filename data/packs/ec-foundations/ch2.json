@@ -63,7 +63,7 @@
             "Thread Lane"
           ],
           "answer": 0,
-          "explain": "Jo buys for personal use.",
+          "explain": "Jo will wear the tee. The consumer is the person using the product, even when several businesses handle it first.",
           "src": [
             {
               "id": "studio",
@@ -249,7 +249,7 @@
             "Thread Lane"
           ],
           "answer": 1,
-          "explain": "Both sellers list on Market Row.",
+          "explain": "Market Row displays both offers. Each shop can set its own terms on the same platform.",
           "src": [
             {
               "id": "studio",
@@ -271,7 +271,7 @@
             "Mill Outlet"
           ],
           "answer": 1,
-          "explain": "The shipping provider is listed separately.",
+          "explain": "Offer A names Thread Lane as the seller. Check the seller field separately from the shipping provider.",
           "src": [
             {
               "id": "studio",
@@ -315,7 +315,7 @@
             "Seller on the order confirmation"
           ],
           "answer": 2,
-          "explain": "The confirmation records the chosen offer.",
+          "explain": "The confirmation identifies the seller Jo chose. The same photo can appear on several sellers’ listings.",
           "src": [
             {
               "id": "studio",
@@ -360,7 +360,7 @@
             "Host",
             "Shipping"
           ],
-          "explain": "Identify who sells, hosts and delivers.",
+          "explain": "Read the seller and shipping fields aloud. Market Row can host and deliver the order while Thread Lane makes the sale.",
           "src": [
             {
               "id": "studio",
@@ -393,7 +393,7 @@
           ]
         },
         {
-          "say": "Market Row charges 15% of the price. Multiply $40 by 0.15 to get $6, leaving $34.",
+          "say": "Market Row charges 15% of the price. The fee is $40 × 15 ÷ 100 = $6. The $34 left is before product and delivery costs.",
           "src": [
             {
               "id": "studio",
@@ -435,7 +435,7 @@
             "$36"
           ],
           "answer": 0,
-          "explain": "Both channels charge the shopper $40.",
+          "explain": "Apply the fee to the $40 selling price. The $34 left after the fee is the seller’s proceeds.",
           "src": [
             {
               "id": "studio",

@@ -167,7 +167,7 @@
           }
         },
         {
-          "say": "Sol leaves in two hours. Hand lettering a gift card takes three hours from approval. A blank card and standard wrap are ready in 15 minutes. Sol would enjoy writing a personal message if lettering is impossible.",
+          "say": "Sol leaves in two hours. Hand lettering a gift card takes three hours from approval. A blank card and standard wrap are ready in 15 minutes. Sol would enjoy writing a personal message if lettering is impossible. Even immediate approval would make the lettering an hour late. Ask Sol before switching to a blank card.",
           "src": {
             "id": "lane",
             "loc": "31-2 · Shift brief"

@@ -155,7 +155,7 @@
           }
         },
         {
-          "say": "The till lists eight medium tees. Lina counts six, including two with torn seams. Three undamaged tees are reserved for pickup. A group wants four tees. Another branch can confirm a transfer. Keep damaged items separate and report the count gap.",
+          "say": "The till lists eight medium tees. Lina counts six, including two with torn seams. Three undamaged tees are reserved for pickup. A group wants four tees. Another branch can confirm a transfer. Keep damaged items separate and report the count gap. Start with the physical count. Six minus two damaged and three reserved leaves one free. Confirm three more before promising four.",
           "src": {
             "id": "lane",
             "loc": "44-2 · Shift brief"

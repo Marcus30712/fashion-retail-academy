@@ -207,7 +207,7 @@
           ]
         },
         {
-          "say": "Only an accepted reservation commits the unit in this case. Jo’s hold is confirmed first and Sam’s request is declined.",
+          "say": "Only an accepted reservation commits the unit in this case. Jo’s hold is confirmed first and Sam’s request is declined. Both shoppers could see the last tee. Only Jo received a confirmed hold, so there are zero free units.",
           "src": [
             {
               "id": "studio",
@@ -271,7 +271,7 @@
             "Largest basket"
           ],
           "answer": 0,
-          "explain": "The shared reservation decision controls allocation.",
+          "explain": "Look for the accepted hold in the shared record. Viewing a page or filling a basket does not establish a reservation here.",
           "src": [
             {
               "id": "studio",
@@ -501,7 +501,7 @@
             "Reduce it to three"
           ],
           "answer": 0,
-          "explain": "That reservation has already been released.",
+          "explain": "The first cancellation already released the unit. Repeating it would incorrectly raise availability from four to five.",
           "src": [
             {
               "id": "studio",
@@ -523,7 +523,7 @@
             "Reservation reference"
           ],
           "answer": 2,
-          "explain": "The reference identifies the specific commitment.",
+          "explain": "Match the reservation reference to the original hold. Two different shoppers can reserve identical tees from the same shelf.",
           "src": [
             {
               "id": "studio",
@@ -546,7 +546,7 @@
             "Held",
             "Available"
           ],
-          "explain": "Recognize duplicate cancellation messages.",
+          "explain": "Five units minus one active hold leaves four available. The repeated cancellation refers to a hold already removed.",
           "src": [
             {
               "id": "studio",

@@ -20,7 +20,7 @@
           }
         },
         {
-          "say": "For Saturday, the door counter records 200 visits and the till records 40 purchases totaling $1,200. Use one period for both counts. Show purchases per 100 visits and dollars per purchase separately.",
+          "say": "For Saturday, the door counter records 200 visits and the till records 40 purchases totaling $1,200. Use one period for both counts. Show purchases per 100 visits and dollars per purchase separately. 40 ÷ 200 × 100 gives 20 purchases per 100 visits. $1,200 ÷ 40 gives $30 per purchase.",
           "src": {
             "id": "lane",
             "loc": "21-1 · Shift brief"

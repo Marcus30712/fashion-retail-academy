@@ -314,7 +314,7 @@
           }
         },
         {
-          "say": "A weekend offer covers marked scarves only. Kim asks for 15% off jacket B after seeing a sign near the rack. Lina has no authority to change the jacket price. Studio policy requires reporting confusing signs and referring disputed terms to the lead.",
+          "say": "A weekend offer covers marked scarves only. Kim asks for 15% off jacket B after seeing a sign near the rack. Lina has no authority to change the jacket price. Studio policy requires reporting confusing signs and referring disputed terms to the lead. Acknowledge why the sign looked relevant. Offer to check with the lead before quoting a different price.",
           "src": {
             "id": "lane",
             "loc": "26-3 · Shift brief"

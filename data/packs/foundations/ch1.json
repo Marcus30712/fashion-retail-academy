@@ -26,7 +26,7 @@
           ]
         },
         {
-          "say": "A final customer buys for personal use, including gifts. A reseller buys in order to sell again. A transfer moves stock between shops in the same business without a customer purchase.\n\nIf the shop pays $8 and sells a scarf for $20, revenue is $20. The $12 difference is gross profit. The shop still has to pay other expenses, such as rent.",
+          "say": "A final customer buys for personal use, including gifts. A reseller buys in order to sell again. A transfer moves stock between shops in the same business without a customer purchase.\n\nIf the shop pays $8 and sells a scarf for $20, revenue is $20. The $12 difference is gross profit. The shop still has to pay other expenses, such as rent. A sale can earn revenue even when the customer pays later.",
           "src": {
             "id": "studio",
             "loc": "Lesson 1.1 · Worked example"

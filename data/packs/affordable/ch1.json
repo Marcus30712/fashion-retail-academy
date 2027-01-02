@@ -26,7 +26,7 @@
           ]
         },
         {
-          "say": "Welcome to Thread Lane, our fictional neighborhood shop. On your first morning Lina asks you to help Sam find two washable work shirts for $30 total. The $12 shirt needs hand washing. The $14 shirt can go in a machine. Sam only uses a machine.",
+          "say": "Welcome to Thread Lane, our fictional neighborhood shop. On your first morning Lina asks you to help Sam find two washable work shirts for $30 total. The $12 shirt needs hand washing. The $14 shirt can go in a machine. Sam only uses a machine. Two machine-washable shirts cost 2 × $14 = $28. That leaves $2 in Sam’s budget.",
           "src": {
             "id": "lane",
             "loc": "8-1 · Shift brief"

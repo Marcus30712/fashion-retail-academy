@@ -63,7 +63,7 @@
             "Hero"
           ],
           "answer": 2,
-          "explain": "The hero introduces the collection.",
+          "explain": "The hero is the large opening image that introduces a collection before shoppers browse individual products.",
           "src": [
             {
               "id": "studio",
@@ -85,7 +85,7 @@
             "Tide"
           ],
           "answer": 0,
-          "explain": "Only small remains for linen.",
+          "explain": "The linen shirt suits warm weather but only small is available. Shoppers needing other sizes cannot buy it here.",
           "src": [
             {
               "id": "studio",
@@ -107,7 +107,7 @@
             "Missing price"
           ],
           "answer": 1,
-          "explain": "The brief calls for warm-weather options.",
+          "explain": "The brief prioritizes warm weather. A full size range cannot make a heavy coat suitable for that purpose.",
           "src": [
             {
               "id": "studio",
@@ -151,7 +151,7 @@
             "Featured placement"
           ],
           "answer": 2,
-          "explain": "The original coverage advantage has changed.",
+          "explain": "Tide now has only small left. Compare the available sizes again before keeping it in the featured spot.",
           "src": [
             {
               "id": "studio",
@@ -174,7 +174,7 @@
             "Coverage",
             "Linen"
           ],
-          "explain": "Balance seasonal relevance with size availability.",
+          "explain": "Explain why Tide fits the season, then compare its three available sizes with the single size left in linen.",
           "src": [
             {
               "id": "studio",
@@ -271,7 +271,7 @@
             "Sand $22, navy $24"
           ],
           "answer": 2,
-          "explain": "Listing each price removes ambiguity.",
+          "explain": "Pair each color with its price. Showing only $22 would understate the $24 cost of navy.",
           "src": [
             {
               "id": "studio",
@@ -337,7 +337,7 @@
             "Navy is blue"
           ],
           "answer": 0,
-          "explain": "The cheapest available option has changed.",
+          "explain": "Sand was the only $22 option. Once it sells out, shoppers can no longer buy an available tee at that price.",
           "src": [
             {
               "id": "studio",

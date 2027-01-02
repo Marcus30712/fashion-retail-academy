@@ -63,7 +63,7 @@
             "A hot commute"
           ],
           "answer": 2,
-          "explain": "The uncomfortable journey created a need.",
+          "explain": "The hot commute made Jo want a cooler shirt. That need arose before any product search.",
           "src": [
             {
               "id": "studio",
@@ -107,7 +107,7 @@
             "Entering the delivery address"
           ],
           "answer": 1,
-          "explain": "Jo is evaluating differences between shirts.",
+          "explain": "Reading two fabric labels side by side helps Jo compare the shirts against the same need.",
           "src": [
             {
               "id": "studio",
@@ -129,7 +129,7 @@
             "Wearing the purchase"
           ],
           "answer": 0,
-          "explain": "Jo chooses after comparing the options.",
+          "explain": "Jo selects a shirt after comparing fabrics. Payment follows that choice, and a review comes after use.",
           "src": [
             {
               "id": "studio",
@@ -174,7 +174,7 @@
             "Comparison",
             "Use"
           ],
-          "explain": "Put shopping decisions in order.",
+          "explain": "Start with the problem on the commute. Explain how it led to comparison, purchase and a review after wearing the shirt.",
           "src": [
             {
               "id": "studio",
@@ -293,7 +293,7 @@
             "The customer’s preferred tee"
           ],
           "answer": 1,
-          "explain": "The chart only gives body measurements.",
+          "explain": "The chart describes the wearer’s body. Jo needs the width of the actual medium tee laid flat to compare it with another tee.",
           "src": [
             {
               "id": "studio",
@@ -546,7 +546,7 @@
             "12",
             "Investigate"
           ],
-          "explain": "Calculate losses between consecutive steps.",
+          "explain": "Subtract the count at each step from the previous count. The larger loss was before the cart, so investigate the product page first.",
           "src": [
             {
               "id": "studio",

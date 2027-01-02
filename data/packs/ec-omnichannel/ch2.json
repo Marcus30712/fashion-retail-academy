@@ -107,7 +107,7 @@
             "Both branches"
           ],
           "answer": 1,
-          "explain": "South lists two navy mediums.",
+          "explain": "South lists two tees matching both navy and medium. A different size at North cannot fill this request.",
           "src": [
             {
               "id": "studio",

@@ -271,7 +271,7 @@
             "The payment provider"
           ],
           "answer": 0,
-          "explain": "The packing event belongs to South.",
+          "explain": "The packing entry for TL71 names South. Check the team recorded against the specific task you are investigating.",
           "src": [
             {
               "id": "studio",
@@ -435,7 +435,7 @@
             "$81"
           ],
           "answer": 0,
-          "explain": "Subtract the offer price from $45.",
+          "explain": "The web price is $36. Subtract it from the $45 reference price to find the $9 saving.",
           "src": [
             {
               "id": "studio",

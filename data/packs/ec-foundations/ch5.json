@@ -151,7 +151,7 @@
             "One"
           ],
           "answer": 2,
-          "explain": "All three units belong to TL21.",
+          "explain": "One confirmation number, TL21, covers all three units. Count order numbers when measuring orders.",
           "src": [
             {
               "id": "studio",
@@ -337,7 +337,7 @@
             "Use it as the code"
           ],
           "answer": 1,
-          "explain": "Only the incorrect field needs correction.",
+          "explain": "Keep the street address. Asking Jo to retype correct information creates another chance for an error.",
           "src": [
             {
               "id": "studio",
@@ -360,7 +360,7 @@
             "Five digits",
             "Zero"
           ],
-          "explain": "Write a clear checkout instruction.",
+          "explain": "Name the field and give the required length. A leading zero counts as one of the five digits in this checkout.",
           "src": [
             {
               "id": "studio",
@@ -457,7 +457,7 @@
             "No final result yet"
           ],
           "answer": 2,
-          "explain": "Processing indicates an unresolved attempt.",
+          "explain": "Processing means the provider has yet to report a final result. Check the original attempt before trying again.",
           "src": [
             {
               "id": "studio",
@@ -523,7 +523,7 @@
             "Checking the order"
           ],
           "answer": 0,
-          "explain": "The original attempt already succeeded.",
+          "explain": "The first payment succeeded. Asking Jo to pay again could lead to a duplicate charge.",
           "src": [
             {
               "id": "studio",

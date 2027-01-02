@@ -129,7 +129,7 @@
             "102 cm"
           ],
           "answer": 0,
-          "explain": "Subtract 50 from 52 without doubling.",
+          "explain": "Both widths are measured flat. Subtract 50 cm from 52 cm to get 2 cm. Doubling would compare circumferences instead.",
           "src": [
             {
               "id": "studio",
@@ -174,7 +174,7 @@
             "52 cm",
             "Flat"
           ],
-          "explain": "Label body and garment measurements clearly.",
+          "explain": "Give the size, units and measurement method. A flat garment width cannot be compared directly with a body circumference.",
           "src": [
             {
               "id": "studio",
@@ -271,7 +271,7 @@
             "A price label"
           ],
           "answer": 1,
-          "explain": "Decorative artwork contributes no new meaning.",
+          "explain": "Use empty alternative text so screen readers skip the decorative wave and focus on meaningful product information.",
           "src": [
             {
               "id": "studio",
@@ -546,7 +546,7 @@
             "Care",
             "Returns"
           ],
-          "explain": "Remove claims that lack evidence.",
+          "explain": "Keep the verified blend and care instructions. Remove unsupported promises and point shoppers to the actual return terms.",
           "src": [
             {
               "id": "studio",

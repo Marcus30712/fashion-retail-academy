@@ -293,7 +293,7 @@
             "A refund deadline"
           ],
           "answer": 1,
-          "explain": "Lina controls the follow-up time.",
+          "explain": "Lina can commit to reporting back by Thursday noon. The carrier controls when the parcel actually arrives.",
           "src": [
             {
               "id": "studio",

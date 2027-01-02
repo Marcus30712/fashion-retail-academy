@@ -129,7 +129,7 @@
             "All seven"
           ],
           "answer": 0,
-          "explain": "The screen has already removed reservations.",
+          "explain": "The seven units already exclude holds. Remove just the damaged tee to leave six available for sale.",
           "src": [
             {
               "id": "studio",
@@ -435,7 +435,7 @@
             "4"
           ],
           "answer": 2,
-          "explain": "The rule includes the threshold itself.",
+          "explain": "The rule includes four units. A drop from five to four triggers the alert immediately.",
           "src": [
             {
               "id": "studio",
@@ -479,7 +479,7 @@
             "A confirmed delivery"
           ],
           "answer": 1,
-          "explain": "Buying still requires a separate decision.",
+          "explain": "The notification tells Lina to review stock. A buyer still needs to decide whether to place an order.",
           "src": [
             {
               "id": "studio",

@@ -63,7 +63,7 @@
             "North"
           ],
           "answer": 2,
-          "explain": "North wins on distance alone.",
+          "explain": "North is closest by distance. Check inventory and dispatch capacity separately before choosing a shipping location.",
           "src": [
             {
               "id": "studio",
@@ -174,7 +174,7 @@
             "Capacity",
             "Cutoff"
           ],
-          "explain": "Rank feasible locations before comparing distance.",
+          "explain": "First exclude branches that lack the right tee or a timely dispatch slot. Then compare distances among the remaining branches.",
           "src": [
             {
               "id": "studio",
@@ -315,7 +315,7 @@
             "Either route"
           ],
           "answer": 1,
-          "explain": "Thursday falls after the new deadline.",
+          "explain": "The single parcel would arrive on Thursday, a day too late. The split shipment still meets Wednesday’s deadline.",
           "src": [
             {
               "id": "studio",
@@ -435,7 +435,7 @@
             "A changed address"
           ],
           "answer": 0,
-          "explain": "The final matching item failed inspection.",
+          "explain": "The last matching item had a broken zip. A recorded unit can fail inspection even after an order is accepted.",
           "src": [
             {
               "id": "studio",
@@ -546,7 +546,7 @@
             "Replacement",
             "Communication"
           ],
-          "explain": "Reroute once without causing duplicate shipments.",
+          "explain": "Confirm North has stopped its shipment before authorizing South. One active dispatch prevents two parcels going to the same shopper.",
           "src": [
             {
               "id": "studio",

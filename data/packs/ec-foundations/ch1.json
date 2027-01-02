@@ -355,7 +355,7 @@
             "Counter",
             "One store order"
           ],
-          "explain": "Separate discovery, ordering and collection.",
+          "explain": "The website helped Jo find the tee. Count the order once, at the counter where Jo placed it.",
           "src": [
             {
               "id": "studio",

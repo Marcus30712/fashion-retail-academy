@@ -360,7 +360,7 @@
             "Additional",
             "Costs"
           ],
-          "explain": "Estimate incremental contribution after pilot costs.",
+          "explain": "Only 12 extra orders added contribution. Deduct both pilot costs from $180 to get $30 left after costs.",
           "src": [
             {
               "id": "studio",
@@ -457,7 +457,7 @@
             "Assume the pilot earned $180 after costs"
           ],
           "answer": 1,
-          "explain": "The service condition still needs work.",
+          "explain": "The pilot left $30 after costs but missed a service requirement. Improve that step and measure it again before expanding.",
           "src": [
             {
               "id": "studio",

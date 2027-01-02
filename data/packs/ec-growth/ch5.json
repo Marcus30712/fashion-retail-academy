@@ -207,7 +207,7 @@
           ]
         },
         {
-          "say": "Compare adjacent counts. Twenty stop before the address step and thirty stop between address and payment.",
+          "say": "Compare 100 − 80 = 20 with 80 − 50 = 30. More sessions ended between address and payment. Investigate it before assuming a cause.",
           "src": [
             {
               "id": "studio",
@@ -457,7 +457,7 @@
             "Randomly with stable assignment"
           ],
           "answer": 2,
-          "explain": "Random assignment helps balance other differences.",
+          "explain": "Assign shoppers at random to reduce selection bias. Keep each shopper in the same group on repeat visits.",
           "src": [
             {
               "id": "studio",

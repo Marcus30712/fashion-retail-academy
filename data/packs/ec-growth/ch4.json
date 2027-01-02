@@ -546,7 +546,7 @@
             "Contribution",
             "Decision"
           ],
-          "explain": "Reconcile advertising revenue with variable costs.",
+          "explain": "Compare credited sales with both variable costs and ad spend. Even at four dollars of sales per ad dollar, the campaign lost $20 on this measure.",
           "src": [
             {
               "id": "studio",

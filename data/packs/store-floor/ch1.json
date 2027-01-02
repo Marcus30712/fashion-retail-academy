@@ -26,7 +26,7 @@
           ]
         },
         {
-          "say": "In this practice shift the shopper wants a navy jacket for a long train ride, room for a sweater and a price of $120 or less. Confirm those details in one sentence.",
+          "say": "The shopper wants a navy jacket for a long train ride. It must fit over a sweater and cost no more than $120. Confirm the color, fit and budget in one sentence.",
           "src": [
             {
               "id": "shift",

@@ -167,7 +167,7 @@
           }
         },
         {
-          "say": "In the same survey, requests for easy-care shirts rose from 20 of 100 to 30 of 200, then 36 of 240. Compare requests as a share of respondents each week. Keep the question and visit times consistent. Three weeks give limited evidence about next season.",
+          "say": "In the same survey, requests for easy-care shirts rose from 20 of 100 to 30 of 200, then 36 of 240. Compare requests as a share of respondents each week. Keep the question and visit times consistent. Three weeks give limited evidence about next season. The weekly shares are 20%, 15% and 15%. More people answered, so the count rose even as the share fell.",
           "src": {
             "id": "lane",
             "loc": "37-2 · Shift brief"

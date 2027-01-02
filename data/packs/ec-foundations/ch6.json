@@ -85,7 +85,7 @@
             "Thursday"
           ],
           "answer": 2,
-          "explain": "The window extends through Thursday.",
+          "explain": "Thursday is the last day included in the estimate. A parcel arriving that day still meets the window.",
           "src": [
             {
               "id": "studio",
@@ -107,7 +107,7 @@
             "Only if prepaid"
           ],
           "answer": 1,
-          "explain": "Thursday is still inside the window.",
+          "explain": "On Wednesday there is still time for delivery on Thursday, the last day of the estimate.",
           "src": [
             {
               "id": "studio",
@@ -249,7 +249,7 @@
             "One"
           ],
           "answer": 2,
-          "explain": "Both parcels reference TL30.",
+          "explain": "Both parcels carry order number TL30. A shop can split one order across multiple shipments.",
           "src": [
             {
               "id": "studio",
@@ -457,7 +457,7 @@
             "Original payment"
           ],
           "answer": 0,
-          "explain": "The scan records the physical handoff.",
+          "explain": "The receipt scan records the warehouse handoff. A return request only tells you the customer intends to send the item.",
           "src": [
             {
               "id": "studio",
@@ -479,7 +479,7 @@
             "Ship it to another buyer"
           ],
           "answer": 1,
-          "explain": "The inspection flagged damage.",
+          "explain": "Keep the damaged belt aside for assessment. Adding it to available stock could let another customer order it.",
           "src": [
             {
               "id": "studio",

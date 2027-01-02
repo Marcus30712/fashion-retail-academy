@@ -107,7 +107,7 @@
             "T-N-L"
           ],
           "answer": 1,
-          "explain": "The color comes before the size.",
+          "explain": "In Lina’s code, the middle letter identifies sand and the final letter identifies large. That gives T-S-L.",
           "src": [
             {
               "id": "studio",
@@ -360,7 +360,7 @@
             "Tags",
             "Correction"
           ],
-          "explain": "Separate shared details from variant records.",
+          "explain": "Check both tags against the catalog. The mediums share a style and size but need distinct codes for different colors.",
           "src": [
             {
               "id": "studio",
@@ -457,7 +457,7 @@
             "Too many photos"
           ],
           "answer": 1,
-          "explain": "The visibility setting excludes the listing.",
+          "explain": "The catalog setting hides Tide from this collection. Shoppers cannot show interest through a listing they cannot see.",
           "src": [
             {
               "id": "studio",
@@ -479,7 +479,7 @@
             "Open a signed-out browser"
           ],
           "answer": 2,
-          "explain": "A signed-out session avoids staff privileges.",
+          "explain": "A staff account may show unpublished items. Opening the page while signed out tests what a visitor can see.",
           "src": [
             {
               "id": "studio",
@@ -546,7 +546,7 @@
             "Visibility",
             "Shopper"
           ],
-          "explain": "Check listing visibility before judging demand.",
+          "explain": "Check publication and collection visibility, then open the link while signed out. A hidden listing can explain low traffic.",
           "src": [
             {
               "id": "studio",

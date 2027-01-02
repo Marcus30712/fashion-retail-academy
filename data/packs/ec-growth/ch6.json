@@ -63,7 +63,7 @@
             "12 orders"
           ],
           "answer": 2,
-          "explain": "AOV uses the eligible order count.",
+          "explain": "Average order value divides eligible sales by orders. Here $600 ÷ 12 orders = $50 per order, even though only nine people bought.",
           "src": [
             {
               "id": "studio",
@@ -271,7 +271,7 @@
             "5"
           ],
           "answer": 1,
-          "explain": "The measure counts distinct returning customers.",
+          "explain": "Count each returning shopper once during the window. Four repeat orders from one person add one returning customer.",
           "src": [
             {
               "id": "studio",

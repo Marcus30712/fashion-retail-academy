@@ -151,7 +151,7 @@
             "This cut fits every body shape"
           ],
           "answer": 0,
-          "explain": "One example supports a specific observation.",
+          "explain": "Describe the hem movement visible on this wearer. Another body shape or activity could produce a different result.",
           "src": [
             {
               "id": "studio",
@@ -337,7 +337,7 @@
             "Local compliance lead"
           ],
           "answer": 2,
-          "explain": "Requirements vary and need appropriate review.",
+          "explain": "Ask the local compliance lead to check the disclosure rules for the intended audience before publishing.",
           "src": [
             {
               "id": "studio",

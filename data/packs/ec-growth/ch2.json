@@ -249,7 +249,7 @@
             "Share count"
           ],
           "answer": 0,
-          "explain": "The catalog holds the product facts.",
+          "explain": "Check the color field in Tide’s catalog record. That field supplies the value used for filtering.",
           "src": [
             {
               "id": "studio",
@@ -271,7 +271,7 @@
             "Color filter"
           ],
           "answer": 2,
-          "explain": "The filter limits which products appear.",
+          "explain": "The color filter restricts the list to matching products. Selecting navy hides products without that color.",
           "src": [
             {
               "id": "studio",
@@ -435,7 +435,7 @@
             "Zero results"
           ],
           "answer": 2,
-          "explain": "The four styles appeared under sweatpants.",
+          "explain": "The original search for joggers returned zero results. Four styles appeared only when the shopper searched for sweatpants.",
           "src": [
             {
               "id": "studio",

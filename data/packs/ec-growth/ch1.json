@@ -85,7 +85,7 @@
             "Unpaid search"
           ],
           "answer": 2,
-          "explain": "The first result was explicitly unpaid.",
+          "explain": "The first visit came through an unpaid search result. Later email visits have their own sources.",
           "src": [
             {
               "id": "studio",
@@ -174,7 +174,7 @@
             "Social",
             "Email"
           ],
-          "explain": "Classify visits using the evidence available.",
+          "explain": "Describe each entry route separately. Three visits can come from one shopper, so avoid counting three people.",
           "src": [
             {
               "id": "studio",
@@ -249,7 +249,7 @@
             "0"
           ],
           "answer": 0,
-          "explain": "The rule counts each visit once.",
+          "explain": "The measure counts visits containing a guide view. Three views during the same visit qualify that visit once.",
           "src": [
             {
               "id": "studio",
@@ -457,7 +457,7 @@
             "0"
           ],
           "answer": 1,
-          "explain": "Every display adds an impression.",
+          "explain": "Each display counts as one impression. Four displays to one person give four impressions and reach one person.",
           "src": [
             {
               "id": "studio",

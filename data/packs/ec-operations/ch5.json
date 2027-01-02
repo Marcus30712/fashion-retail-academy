@@ -21,7 +21,7 @@
           ]
         },
         {
-          "say": "Twenty percent of $50 is $10. The price falls to $40 and the voucher brings it to $35.",
+          "say": "Twenty percent of $50 is $10. The price falls to $40 and the voucher brings it to $35. The voucher saves a fixed amount. Applying it first would shrink the amount used to calculate the percentage discount.",
           "src": [
             {
               "id": "studio",
@@ -107,7 +107,7 @@
             "$30"
           ],
           "answer": 1,
-          "explain": "Subtract the voucher from $40.",
+          "explain": "Apply the $5 voucher to the reduced $40 price. The shopper pays $40 − $5 = $35.",
           "src": [
             {
               "id": "studio",
@@ -315,7 +315,7 @@
             "The parcel weight"
           ],
           "answer": 0,
-          "explain": "TIDE5 cannot stack with another discount.",
+          "explain": "Check the combination rule first. The loyalty discount already applied prevents using TIDE5 on the same purchase.",
           "src": [
             {
               "id": "studio",
@@ -457,7 +457,7 @@
             "The manufacturer"
           ],
           "answer": 0,
-          "explain": "The shop receives the carrier invoice.",
+          "explain": "Thread Lane receives the carrier bill. Free delivery for a shopper can still cost the store money.",
           "src": [
             {
               "id": "studio",
@@ -546,7 +546,7 @@
             "Shipping",
             "Contribution"
           ],
-          "explain": "Calculate the contribution left after delivery.",
+          "explain": "Subtract $22 for the product and $6 for delivery from $40. The remaining $12 still needs to cover fixed costs.",
           "src": [
             {
               "id": "studio",

@@ -249,7 +249,7 @@
             "0"
           ],
           "answer": 0,
-          "explain": "Both garments reached the return desk.",
+          "explain": "Two tees arrived at the desk. Count both receipts before checking which items can return to sale.",
           "src": [
             {
               "id": "studio",
@@ -360,7 +360,7 @@
             "Approved",
             "Isolated"
           ],
-          "explain": "Separate returned goods from sellable inventory.",
+          "explain": "Count two arrivals but add only the passing tee to stock. Six available units become seven after inspection.",
           "src": [
             {
               "id": "studio",
@@ -501,7 +501,7 @@
             "The type of item"
           ],
           "answer": 0,
-          "explain": "Payment credentials require protected handling.",
+          "explain": "Use the return reference to locate the case. Keep full card details out of chat and use the approved payment channel.",
           "src": [
             {
               "id": "studio",
@@ -546,7 +546,7 @@
             "Pending",
             "Follow-up"
           ],
-          "explain": "Communicate independent return and payment states.",
+          "explain": "Confirm receipt and inspection separately from refund status. Give a time for the next update while the payment is pending.",
           "src": [
             {
               "id": "studio",

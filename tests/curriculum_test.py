@@ -182,3 +182,31 @@ def test_choice_feedback_is_independent_of_display_order():
         for item in lesson["items"]:
             if item["type"] == "choice":
                 assert not positional.search(item["explain"]), (slug, lesson["id"])
+
+
+def test_response_clarity():
+    goals = set()
+    for slug, lesson, _ in lessons():
+        ref = (slug, lesson["id"])
+        goal = lesson["goal"].strip().casefold()
+        assert goal not in goals, ref
+        goals.add(goal)
+        for item in lesson["items"]:
+            kind = item["type"]
+            if kind in ("choice", "best", "blank"):
+                options = item["chips" if kind == "blank" else "options"]
+                assert 0 <= item["answer"] < len(options), ref
+                assert len(set(s.strip().casefold() for s in options)) == len(options), ref
+            elif kind == "match":
+                for column in zip(*item["pairs"]):
+                    assert len(set(column)) == len(column), ref
+            elif kind == "order":
+                assert len(set(item["lines"])) == len(item["lines"]), ref
+            elif kind == "truefalse":
+                assert isinstance(item["answer"], bool), ref
+            elif kind == "speak":
+                model = item["model"]
+                lines = model if isinstance(model, list) else [model]
+                assert item["keys"] and lines and all(line.strip() for line in lines), ref
+            else:
+                raise AssertionError((ref, kind))
