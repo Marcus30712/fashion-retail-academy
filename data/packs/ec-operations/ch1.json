@@ -518,8 +518,8 @@
           "concept": "Why is nobody buying?",
           "q": "What should happen before cutting the price?",
           "options": [
-            "Assume poor demand",
-            "Remove all sizes",
+            "Forecast demand from hidden listings",
+            "Discontinue the entire size range",
             "Restore visibility and observe visits"
           ],
           "answer": 2,

@@ -310,8 +310,8 @@
           "concept": "Read a marketplace listing",
           "q": "What best links a purchase to its seller?",
           "options": [
-            "Matching photo",
-            "Parcel color",
+            "Photo on the product page",
+            "Brand on the shipping box",
             "Seller on the order confirmation"
           ],
           "answer": 2,

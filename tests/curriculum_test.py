@@ -173,3 +173,12 @@ def test_omnichannel_pilot_decisions():
     assert contribution > 0 and on_time < target
     assert answer("EC24.3", 2) == "Revise and retest"
     assert answer("EC24.3", 4) == f"It falls to −${35 - contribution}"
+
+
+def test_choice_feedback_is_independent_of_display_order():
+    import re
+    positional = re.compile(r"\b(first|second|third|last) (option|message|answer|choice|reply|statement)\b", re.I)
+    for slug, lesson, _ in lessons():
+        for item in lesson["items"]:
+            if item["type"] == "choice":
+                assert not positional.search(item["explain"]), (slug, lesson["id"])

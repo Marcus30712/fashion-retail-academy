@@ -48,3 +48,21 @@ export function seasonAwards(save) {
     ["Demand Matcher","Fill all demand across four weeks",filled]
   ];
 }
+
+// An invalid import must not silently remove a saved week, report or award.
+export function validSeasons(data) {
+  if (!data || !Array.isArray(data.active) || !Array.isArray(data.reports) ||
+      data.reports.length>10 || !Array.isArray(data.best) || typeof data.filled!=="boolean") return false;
+  const consistent = plans => plans.every(p=>p?.product===plans[0]?.product);
+  if (!consistent(data.active) || replay(data.active,false).length!==data.active.length) return false;
+  if (!data.reports.length) return !data.best.length && !data.filled;
+  const best = replay(data.best,true);
+  if (!best.length || !consistent(data.best)) return false;
+  const high = score(best).contribution;
+  return [data.best,...data.reports].every(plans=>{
+    const weeks = replay(plans,true);
+    if (!weeks.length || !consistent(plans)) return false;
+    const result = score(weeks);
+    return result.contribution<=high && (data.filled || result.missed>0);
+  });
+}

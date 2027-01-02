@@ -158,8 +158,9 @@ async function offlineReport(repair) {
   const missing = [];
   for (const path of files) {
     const response = await cache.match(path);
-    if (CHAPTER_FILES.includes(path) ? !await correctChapter(response,path) : !response?.ok)
-      missing.push(path);
+    const valid = path === "./" || path === "index.html" ? await correctShell(response)
+      : CHAPTER_FILES.includes(path) ? await correctChapter(response,path) : response?.ok;
+    if (!valid) missing.push(path);
   }
   if (repair && missing.length) {
     await Promise.all(missing.map(async path => {

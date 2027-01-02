@@ -523,7 +523,7 @@
             "90% and $0 contribution"
           ],
           "answer": 0,
-          "explain": "Only the first option reaches 85% and stays strictly positive.",
+          "explain": "At 86% on time, the pilot clears the 85% threshold. Its $10 contribution is above zero.",
           "src": [
             {
               "id": "studio",

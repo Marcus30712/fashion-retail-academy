@@ -29,6 +29,15 @@ function exportSave(app) {
   toast(t`저장을 파일로 내보냈어요.`);
 }
 
+function seasonComparison(current, incoming) {
+  if (!current.storeSeasons && !incoming.storeSeasons) return null;
+  const counts = s => (s.storeSeasons?.active?.length ?? 0) + " / 4 weeks · " +
+    (s.storeSeasons?.reports?.length ?? 0) + " reports";
+  return el("section", {class:"season-comparison"}, el("strong",null,"Online Store Simulator"),
+    el("p",null,"Device · " + counts(current)),el("p",null,"File · " + counts(incoming)),
+    current.storeSeasons && el("p",{class:"warn"},"Import replaces your season, reports and personal best. Records will not merge."));
+}
+
 async function importSave(app, file) {
   let raw;
   try { raw = JSON.parse(await file.text()); } catch { toast(notSaveText(), "bad"); return; }
@@ -39,6 +48,7 @@ async function importSave(app, file) {
     title: t`저장 가져오기`,
     body: [app.retail && lang() === "en" ? el("p", null, "On this device · " + importCompare(app.save, app.save).summary) : null,
       el("p", null, app.retail && lang() === "en" ? "From this file · " + cmp.summary : cmp.summary), cmp.warn ? el("p", { class: "warn" }, cmp.warn) : null,
+      app.retail && seasonComparison(app.save, res.save),
       el("p", { class: "muted" }, t`지금 기록은 가져온 기록으로 바뀌어요.`)],
     buttons: [{ label: t`그만두기`, value: false }, { label: t`가져오기`, value: true, kind: "primary" }],
   });

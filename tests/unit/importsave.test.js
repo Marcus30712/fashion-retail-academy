@@ -83,3 +83,19 @@ test("A broken store history cannot silently reset the simulation on restore",()
   for(const plans of [null,{},[defaults()],[posted,null],Array(5).fill(posted)])
     assert.equal(read(plans).ok,false);
 });
+
+import { checkpoint } from "../../src/pack/seasons.js";
+import { trade } from "../../src/pack/onlineStore.js";
+
+test("academy backups preserve active weeks and refuse broken season histories",()=>{
+  const read = raw => checkAcademyBackup(raw,["foundations"]);
+  const weeks=[];
+  for(let i=0;i<4;i++) weeks.push(trade(weeks,{product:0,tier:1,guide:true,buy:16,channel:"Social",ads:50,express:false}));
+  const raw=checkpoint(checkpoint(newSave(),weeks),weeks.slice(0,2));
+  assert.deepEqual(read(raw).save.storeSeasons,raw.storeSeasons);
+  const data=raw.storeSeasons;
+  for(const change of [{active:[null]}, {active:weeks}, {best:[]}, {reports:[[]]},
+    {reports:[weeks.slice(1)]}, {filled:"yes"}, {active:[weeks[0],{...weeks[1],product:1}]}]){
+    assert.equal(read({...raw,storeSeasons:{...data,...change}}).ok,false);
+  }
+});

@@ -147,8 +147,8 @@
           "q": "How could Lina test the connection?",
           "options": [
             "Start online and continue the same request at North",
-            "Count store windows",
-            "Compare logos"
+            "Check stock counts in two separate store reports",
+            "Compare the website and North’s store branding"
           ],
           "answer": 0,
           "explain": "One end-to-end trial checks whether the order context survives.",

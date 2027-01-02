@@ -430,9 +430,9 @@
           "concept": "Close a damaged return",
           "q": "Which launch check helps avoid a misleading offer?",
           "options": [
-            "Check only the logo",
+            "Compare the live logo with the approved brand artwork",
             "Compare the live size chart and price with approved records",
-            "Count page views"
+            "Compare product views with last week’s traffic"
           ],
           "answer": 1,
           "explain": "The live details must match the approved product information.",
@@ -518,8 +518,8 @@
           "concept": "Close a damaged return",
           "q": "An identical claim arrives after the refund. What happens first?",
           "options": [
-            "Refund another $25",
-            "Return the tee to stock",
+            "Send another $25 before reviewing the order",
+            "Put the tee back on sale before checking the claim",
             "Check the recorded refund and block duplicate credit"
           ],
           "answer": 2,

@@ -310,12 +310,12 @@
           "concept": "Fix an address error",
           "q": "Which error gives a next step?",
           "options": [
-            "Invalid",
+            "Your postal code is invalid",
             "Enter all five postal code digits",
-            "Order problem"
+            "We could not process this address"
           ],
           "answer": 1,
-          "explain": "The first message names both the field and the rule.",
+          "explain": "Asking for all five postal code digits identifies the field and tells the shopper exactly how to fix it.",
           "src": [
             {
               "id": "studio",

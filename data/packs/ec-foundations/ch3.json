@@ -102,9 +102,9 @@
           "concept": "From a need to a review",
           "q": "Which action compares options?",
           "options": [
-            "Opening the receipt",
+            "Opening the receipt for one shirt",
             "Checking two fabric labels side by side",
-            "Entering an address"
+            "Entering the delivery address"
           ],
           "answer": 1,
           "explain": "Jo is evaluating differences between shirts.",

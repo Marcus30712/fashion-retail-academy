@@ -2028,3 +2028,36 @@ def test_advanced_summary(open_page):
         expect(summary).to_contain_text("Resume Online Store")
         summary.locator(".primary").click()
         expect(page.get_by_text("Week 2 · Payday rush")).to_be_visible()
+
+
+def test_season_backup_protection(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.set_viewport_size({"width":320, "height":640})
+        page.locator("#welcome-start").click()
+        initial = save_of(page)
+        page.locator('[data-go="advanced"]').click()
+        page.locator('[data-activity="onlineStore"]').click()
+        page.get_by_text("Run a four-week season").click()
+        page.get_by_text("Close week 1").click()
+        page.locator('[data-go="settings"]').click()
+        saved = save_of(page)
+        upload = page.locator("#import-file")
+
+        def load(raw):
+            upload.set_input_files(dict(name="backup.json", mimeType="application/json",
+                                        buffer=json.dumps(raw).encode()))
+
+        load({**saved, "storeSeasons":{**saved["storeSeasons"], "active":[None]}})
+        expect(page.locator("#toasts .toast.bad")).to_be_visible()
+        expect(page.locator(".modal")).to_have_count(0)
+        load(initial)
+        expect(page.locator(".season-comparison")).to_contain_text("Device · 1 / 4")
+        expect(page.locator(".season-comparison")).to_contain_text("File · 0 / 4")
+        fits(page, "season import")
+        page.locator(".modal .ghost").click()
+        assert save_of(page) == saved
+        load(saved)
+        page.locator(".modal .primary").click()
+        home_ready(page)
+        assert save_of(page)["storeSeasons"] == saved["storeSeasons"]

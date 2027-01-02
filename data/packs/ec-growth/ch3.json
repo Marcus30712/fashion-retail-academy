@@ -147,8 +147,8 @@
           "q": "Which caption is supported by one demonstration?",
           "options": [
             "The hem rose slightly on this wearer",
-            "Never rides up",
-            "Fits every body"
+            "The hem stays in place on every run",
+            "This cut fits every body shape"
           ],
           "answer": 0,
           "explain": "One example supports a specific observation.",
@@ -518,8 +518,8 @@
           "concept": "When two creators claim one order",
           "q": "What remains unknown after removing duplicates?",
           "options": [
-            "The distinct count",
-            "The window length",
+            "How many distinct purchases were recorded",
+            "How long the stated reporting window lasted",
             "How many purchases would have happened anyway"
           ],
           "answer": 2,

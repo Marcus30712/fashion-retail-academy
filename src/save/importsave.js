@@ -1,3 +1,4 @@
+import { validSeasons } from "../pack/seasons.js";
 import { replay } from "../pack/store.js";
 // 저장 가져오기 검사. 순수 함수만.
 // - 아무 JSON이나 받아 진행을 지우지 않도록: saveVer 숫자 또는 packs 객체가 있고,
@@ -48,6 +49,7 @@ export function checkAcademyBackup(raw, courseIds) {
   if (raw.saveVer !== undefined && (!Number.isInteger(raw.saveVer) || raw.saveVer < 1 || raw.saveVer > newSave().saveVer))
     return { ok:false };
   // Never silently replace a saved simulation with an empty run.
+  if (raw.storeSeasons !== undefined && !validSeasons(raw.storeSeasons)) return {ok:false};
   if (raw.storePlans !== undefined && (!Array.isArray(raw.storePlans) ||
       replay(raw.storePlans).history.length !== raw.storePlans.length)) return {ok:false};
   const ids = Object.keys(raw.packs);

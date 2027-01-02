@@ -431,3 +431,25 @@ def test_corrupt_chapter_is_not_ready_and_can_be_repaired(dist):
         page.context.set_offline(True)
         assert page.evaluate("path => fetch(path).then(r => r.json())", path) == json.loads((dist/path).read_bytes())
         browser.close()
+
+
+def test_wrong_cached_shell_requires_repair(dist):
+    with static_server(dist) as (_, url), sync_playwright() as pw:
+        browser = pw.chromium.launch()
+        page = browser.new_page(locale="en-US")
+        page.set_default_timeout(15000)
+        page.goto(url)
+        page.wait_for_function("!!navigator.serviceWorker.controller")
+        page.evaluate("""async () => {
+          const cache = await caches.open((await caches.keys())[0]);
+          await cache.put("./", await fetch("manifest.webmanifest"));
+        }""")
+        page.locator('[data-go="settings"]').click()
+        page.wait_for_function("document.querySelector('#offline-status')?.textContent.includes('Missing: 1')")
+        page.locator("#offline-check").click()
+        page.wait_for_function("document.querySelector('#offline-status').textContent.includes('Ready offline')")
+        page.context.set_offline(True)
+        previous = page.evaluate("window.APP_BUILD")
+        page.reload()
+        assert page.evaluate("window.APP_BUILD") == previous
+        browser.close()

@@ -518,8 +518,8 @@
           "concept": "Estimate value before buying more ads",
           "q": "Which evidence helps challenge the three-order assumption?",
           "options": [
-            "A single popular photo",
-            "Ad impressions alone",
+            "Likes on the most popular product photo",
+            "Ad impressions over the same period",
             "Observed repeat orders over a comparable period"
           ],
           "answer": 2,
