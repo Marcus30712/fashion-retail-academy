@@ -6,7 +6,7 @@ import { products, simulate } from "../pack/onlineStore.js";
 
 const money = n => (n < 0 ? "−$" : "$") + Math.abs(n);
 
-export function onlineStore(app) {
+export function onlineStore(app,resume=false) {
   let previous;
   const results = el("section",{class:"panel study shop-report",tabindex:"-1"});
   results.hidden = true;
@@ -77,5 +77,6 @@ export function onlineStore(app) {
     body.replaceChildren(start ? seasonPanel(app) : single);
     toggle.textContent = start ? "← One-week practice" : label();
   }},label());
+  if (resume) toggle.click();
   return el("div",null,toggle,body);
 }

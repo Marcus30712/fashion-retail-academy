@@ -2003,3 +2003,28 @@ def test_store_season(open_page):
         assert saved == before
         page.locator('[data-go="badges"]').click()
         expect(page.locator(".season-awards")).to_contain_text("Earned · Complete a four-week season")
+
+
+def test_advanced_summary(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        client = open_page(url)
+        page = client.page
+        page.set_viewport_size({"width":320, "height":640})
+        page.locator("#welcome-start").click()
+        page.locator('[data-go="advanced"]').click()
+        before = save_of(page)
+        summary = page.locator(".practice-summary")
+        summary.locator("summary").click()
+        fits(page, "practice progress")
+        expect(summary).to_contain_text("0 / 85")
+        page.locator("#practice-search").fill("store")
+        expect(summary).to_be_hidden()
+        page.locator("#practice-search").fill("")
+        assert save_of(page) == before
+        page.locator('[data-activity="onlineStore"]').click()
+        page.get_by_text("Run a four-week season").click()
+        page.get_by_text("Close week 1").click()
+        page.locator('[data-go="advanced"]').click()
+        expect(summary).to_contain_text("Resume Online Store")
+        summary.locator(".primary").click()
+        expect(page.get_by_text("Week 2 · Payday rush")).to_be_visible()

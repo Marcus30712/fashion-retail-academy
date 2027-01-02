@@ -1,3 +1,4 @@
+import { practiceSummary } from "./practiceProgress.js";
 import { onlineStore } from "./onlineStore.js";
 import { commerceMath, commerceStudies } from "../pack/commerce.js";
 import { dictionary, workshop, inventory, workforce, manager } from "./store.js";
@@ -113,7 +114,9 @@ function directory(app, filter = {}) {
     commerceCases:"ecommerce case studies shipping stock returns checkout pricing ads creator clearance",workshop:"profit loss costs",math:"numbers calculations",inventory:"stock orders",
     workforce:"staff hours schedule",manager:"store management",visuals:"diagrams charts vmd",
     glossary:"terms definitions",service:"customers returns",insights:"rewards"};
+  const summary = app.retail ? practiceSummary(app) : null;
   function apply(){
+    if (summary) summary.hidden=!!(search.value.trim() || category.value);
     const words=search.value.toLowerCase().trim().split(/\s+/);
     for(const group of groups){
       const name=group.querySelector("h2").textContent;
@@ -130,11 +133,11 @@ function directory(app, filter = {}) {
   search.oninput=category.onchange=apply;
   apply();
   return [el("header",{class:"practice-title"},el("h1",null,t`심화학습`),lina("present")),
-    el("div",{class:"practice-filters"},search,category),empty,...groups];
+    summary, el("div",{class:"practice-filters"},search,category),empty,...groups];
 }
 
-export function render(root, app, {section,filter} = {}) {
-  const panels = { onlineStore, dictionary, workshop, inventory, workforce, manager,
+export function render(root, app, {section,filter,resume} = {}) {
+  const panels = { onlineStore: a => onlineStore(a,resume), dictionary, workshop, inventory, workforce, manager,
     commerceMath: a => mathPanel(a, true), commerceCases: a => studyPanel(a, true),
     service: servicePanel, math: mathPanel, studies: studyPanel, decisions: decisionPanel,
     week: weekPanel, shift: challenge, calculator, visuals: visualLibrary,

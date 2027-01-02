@@ -821,3 +821,9 @@ body:has(.academy-tour[open]) { overflow:hidden; }
 .shop-report {margin-top:1rem;scroll-margin-top:1rem}
 .shop-report[hidden] {display:none}
 .shop-row {border-bottom:1px solid #8885;padding-bottom:.3rem}
+
+.practice-summary {padding:12px}
+.practice-summary summary {padding:14px 2px 4px;min-height:44px;font-weight:700;cursor:pointer}
+.practice-summary details[open] > * + * {margin-top:12px}
+.practice-summary small {display:block;color:var(--ink-2)}
+.practice-summary .btn {white-space:normal;overflow-wrap:anywhere}
