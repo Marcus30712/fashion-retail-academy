@@ -1,3 +1,4 @@
+import {buyingLab} from "./buyingLab.js";
 import { practiceSummary } from "./practiceProgress.js";
 import { onlineStore } from "./onlineStore.js";
 import { commerceMath, commerceStudies } from "../pack/commerce.js";
@@ -89,6 +90,7 @@ function directory(app, filter = {}) {
       link("inventory","hanger","Inventory & Buying","12 decisions"),
       link("workforce","chat","Workforce Planning","12 decisions")),
     group("Simulations",
+      app.retail && link("buyingLab","hanger","Seasonal Buying Lab","5 steps"),
       app.retail && link("manager","star","Store Manager","4 weeks"),
       link("decisions","path","Decision Making",decisions.filter(d => runs[d.id]?.length === 2).length + " / " + decisions.length),
       link("week","review","Business Simulation",weeks.filter(w => record(app.save,w).report.length).length + " / " + weeks.length),
@@ -110,7 +112,7 @@ function directory(app, filter = {}) {
       apply();
       search.focus();
     }},"Clear filters"));
-  const keywords={onlineStore:"ecommerce pricing ads inventory stock profit",commerceMath:"ecommerce ctr cpc cvr cpa cac roas aov conversion ads returns pickup calculations",
+  const keywords={buyingLab:"omnichannel stock returns inventory margin capstone profit",onlineStore:"ecommerce pricing ads inventory stock profit",commerceMath:"ecommerce ctr cpc cvr cpa cac roas aov conversion ads returns pickup calculations",
     commerceCases:"ecommerce case studies shipping stock returns checkout pricing ads creator clearance",workshop:"profit loss costs",math:"numbers calculations",inventory:"stock orders",
     workforce:"staff hours schedule",manager:"store management",visuals:"diagrams charts vmd",
     glossary:"terms definitions",service:"customers returns",insights:"rewards"};
@@ -137,7 +139,7 @@ function directory(app, filter = {}) {
 }
 
 export function render(root, app, {section,filter,resume} = {}) {
-  const panels = { onlineStore: a => onlineStore(a,resume), dictionary, workshop, inventory, workforce, manager,
+  const panels = { buyingLab, onlineStore: a => onlineStore(a,resume), dictionary, workshop, inventory, workforce, manager,
     commerceMath: a => mathPanel(a, true), commerceCases: a => studyPanel(a, true),
     service: servicePanel, math: mathPanel, studies: studyPanel, decisions: decisionPanel,
     week: weekPanel, shift: challenge, calculator, visuals: visualLibrary,

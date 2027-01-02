@@ -1156,10 +1156,10 @@ def test_practice_directory(open_page):
         page.locator("#welcome-start").click()
         page.locator('[data-go="advanced"]').click()
         expect(page.locator(".practice-group")).to_have_count(6)
-        expect(page.locator(".practice-link")).to_have_count(18)
+        expect(page.locator(".practice-link")).to_have_count(19)
         fits(page, "advanced directory")
         before = save_of(page)
-        for name in ["onlineStore","commerceMath","commerceCases","dictionary","workshop","inventory","workforce","manager","calculator", "shift", "week", "math", "insights", "visuals", "service", "studies", "decisions"]:
+        for name in ["buyingLab","onlineStore","commerceMath","commerceCases","dictionary","workshop","inventory","workforce","manager","calculator", "shift", "week", "math", "insights", "visuals", "service", "studies", "decisions"]:
             link = page.locator(f'[data-activity="{name}"]')
             link.click()
             fits(page, name)
@@ -1170,7 +1170,7 @@ def test_practice_directory(open_page):
         page.locator('[data-activity="glossary"]').click()
         expect(page.locator(".definitions")).to_contain_text("Retail")
         page.locator(".academy-screen .top button").click()
-        expect(page.locator(".practice-link")).to_have_count(18)
+        expect(page.locator(".practice-link")).to_have_count(19)
         assert save_of(page) == before
 
 
@@ -1646,7 +1646,7 @@ def test_mobile_navigation_filters(open_page):
         page.locator("#practice-search").fill("unknown")
         fits(page, "no matching practice")
         page.get_by_text("Clear filters").click()
-        expect(page.locator(".practice-link:visible")).to_have_count(18)
+        expect(page.locator(".practice-link:visible")).to_have_count(19)
         assert save_of(page) == before
 
 
@@ -2154,4 +2154,36 @@ def test_course_final_mobile(open_page):
         expect(box).to_contain_text("Course check · 2/3")
         expect(box).to_contain_text("lesson 5-2")
         box.get_by_text("Done", exact=True).click()
+        assert save_of(page) == before
+
+
+def test_buying_lab(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.set_viewport_size({"width": 320, "height": 640})
+        page.locator("#welcome-start").click()
+        home_ready(page)
+        before = save_of(page)
+        page.locator('[data-go="advanced"]').click()
+        page.locator('[data-activity="buyingLab"]').click()
+        lab = page.locator(".buying-lab")
+        for label in ["Web requests first","Cancel Web","Retry Store","Repeat cancellation","Fulfill Store"]:
+            lab.get_by_text(label, exact=True).click()
+        expect(lab).to_contain_text("Store · ship · Fulfilled")
+        for i in range(1,5):
+            lab.locator("summary").nth(i).click()
+        lab.get_by_label("Damaged units").select_option(label="1")
+        expect(lab).to_contain_text("Order 5 units")
+        lab.get_by_label("Supply").select_option(label="Basic")
+        expect(lab).to_contain_text("168 / 142")
+        for n,v in enumerate(["2","26","-2"]):
+            lab.locator('input[type="number"]').nth(n).fill(v)
+        lab.get_by_label("Manager note").fill("Refill to serve two more shoppers despite rush fees. Offer a waitlist.")
+        lab.get_by_text("Check my plan").click()
+        expect(lab).to_contain_text("Evidence · 3/3")
+        lab.get_by_role("checkbox").first.check()
+        expect(lab).to_contain_text("self-check 1/3")
+        fits(page, "buying lab")
+        lab.get_by_label("Supply").select_option(label="Seasonal")
+        expect(lab).not_to_contain_text("Evidence ·")
         assert save_of(page) == before

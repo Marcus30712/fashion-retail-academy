@@ -839,3 +839,14 @@ body:has(.academy-tour[open]) { overflow:hidden; }
 .course-check .modal-actions { flex-direction: column; }
 .course-check .modal-actions .btn { flex: none; white-space: normal; height: auto; }
 .course-check section + section { border-top: 1px solid currentColor; padding-top: 1rem; }
+
+.buying-lab { display:grid; gap:12px; overflow-wrap:anywhere; }
+.buying-lab > *,.buying-lab fieldset { min-width:0; }
+.buying-lab summary { font-size:1.08rem; }
+.buying-lab small { display:block; margin:.5rem 0; }
+.buying-lab textarea,.buying-lab input[type=number] {
+  width:100%; min-height:44px; font:inherit; font-size:1rem;
+  padding:.6rem; background:var(--card); color:inherit; border:1px solid currentColor; border-radius:10px;
+}
+.buying-lab fieldset label { display:grid; grid-template-columns:auto 1fr; min-height:44px; }
+.buying-lab fieldset input { width:20px; height:20px; }
