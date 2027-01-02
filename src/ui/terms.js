@@ -4,6 +4,7 @@ import { el, dialog } from "./dom.js";
 import { commerceTerms } from "../pack/digitalHelp.js";
 
 const aliases = {
+  "gross margin rate":"gross margin", "markup rate":"markup",
   aov:"average order value", ctr:"click-through rate", cpc:"cost per click", cpa:"cost per action", roas:"return on ad spend",
   upt: "units per transaction", atv: "average transaction value",
   cogs: "cost of goods sold", clv: "customer lifetime value",

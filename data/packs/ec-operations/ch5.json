@@ -129,7 +129,7 @@
             "$9"
           ],
           "answer": 2,
-          "explain": "Twenty percent of $45 equals $9.",
+          "explain": "$45 × 0.20 = $9 off, leaving $36 before any other adjustments.",
           "src": [
             {
               "id": "studio",

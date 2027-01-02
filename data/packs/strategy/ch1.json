@@ -161,7 +161,7 @@
           ]
         },
         {
-          "say": "Each extra shirt order brings $50. Product and handling cost $35 per order. A pickup station costs $300 per month. Assume every order is additional and capacity is sufficient. Divide monthly fixed cost by contribution per order to find break-even volume.",
+          "say": "Each extra shirt order brings $50. Product and handling cost $35 per order. A pickup station costs $300 per month. Assume every order is additional and capacity is sufficient. Each order contributes $50 − $35 = $15. At 20 orders, 20 × $15 covers the $300 fee. With zero or negative contribution, no volume covers this fee.",
           "src": {
             "id": "lane",
             "loc": "36-2 · Shift brief"

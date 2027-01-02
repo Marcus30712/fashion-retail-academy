@@ -1,3 +1,4 @@
+import {courseCheck} from "./finals.js";
 import { list as reviewList } from "./mistakes.js";
 import { studyMinutes } from "../pack/academy.js";
 import { dailyTip } from "./welcome.js";
@@ -199,6 +200,6 @@ export function render(root, app) {
         el("h2", {class:"path-heading"}, t`학습 로드맵`),
         el("button", {type:"button", onclick:()=>app.show("chooser")}, t`과정 목록`, " ›")) : null,
       pack.id === "simulation" ? challenge(app) : null,
-      chapterList(app, pack, curId)),
+      chapterList(app, pack, curId), app.retail && courseCheck(pack)),
     tabBar("home", id => id === "home" ? window.scrollTo(0, 0) : app.show(id), true)));
 }

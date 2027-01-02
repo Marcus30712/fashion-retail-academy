@@ -2134,3 +2134,24 @@ def test_smart_review_focus(open_page):
         expect(page.locator(".review-progress")).to_contain_text("Schedule unchanged")
         assert save_of(page)==saved
         assert not client.errors
+
+
+def test_course_final_mobile(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.set_viewport_size({"width":320,"height":640})
+        page.locator("#welcome-start").click()
+        home_ready(page)
+        before = save_of(page)
+        page.get_by_text("Final course check", exact=True).click()
+        page.get_by_text("Start course check").click()
+        page.get_by_text("Exit", exact=True).click()
+        page.get_by_text("Start course check").click()
+        box = page.get_by_role("dialog")
+        for label in ["Retail", "66.7%", "Ask for a size breakdown"]:
+            assert box.evaluate("e => e.scrollWidth <= e.clientWidth")
+            box.get_by_text(label, exact=True).click()
+        expect(box).to_contain_text("Course check · 2/3")
+        expect(box).to_contain_text("lesson 5-2")
+        box.get_by_text("Done", exact=True).click()
+        assert save_of(page) == before

@@ -435,7 +435,7 @@
             "$12"
           ],
           "answer": 0,
-          "explain": "Multiply three orders by $12 each.",
+          "explain": "3 orders × $12 per order = $36 before acquisition cost.",
           "src": [
             {
               "id": "studio",

@@ -249,7 +249,7 @@
             "$18"
           ],
           "answer": 0,
-          "explain": "Two parcels each cost six dollars.",
+          "explain": "2 parcels × $6 per parcel = $12 in shipping.",
           "src": [
             {
               "id": "studio",

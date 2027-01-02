@@ -249,7 +249,7 @@
             "Navy"
           ],
           "answer": 2,
-          "explain": "Jo must keep the work color.",
+          "explain": "Navy is required for work. Changing color would add unusable options.",
           "src": [
             {
               "id": "studio",
@@ -293,7 +293,7 @@
             "Both"
           ],
           "answer": 1,
-          "explain": "Keeping navy preserves the fixed requirement.",
+          "explain": "Keep navy and relax a preference first so the results still meet the work requirement.",
           "src": [
             {
               "id": "studio",
@@ -315,7 +315,7 @@
             "All colors automatically"
           ],
           "answer": 1,
-          "explain": "The color filter remains active.",
+          "explain": "Removing one filter leaves the navy filter active, so other colors are still excluded.",
           "src": [
             {
               "id": "studio",
@@ -377,7 +377,7 @@
     {
       "id": "EC04.3",
       "title": "Check the exact option",
-      "goal": "Avoid promising an unavailable variant.",
+      "goal": "Name the unavailable color and size, then offer to check an alternative before promising it.",
       "cards": [
         {
           "say": "A variant is one specific combination. A navy medium and a navy large are different variants of the same tee.",
@@ -457,7 +457,7 @@
             "Navy M"
           ],
           "answer": 2,
-          "explain": "Availability belongs to the exact combination.",
+          "explain": "Stock belongs to a specific color and size. Another size in stock does not make this one available.",
           "src": [
             {
               "id": "studio",
@@ -546,7 +546,7 @@
             "Sold out",
             "Permission"
           ],
-          "explain": "Avoid promising an unavailable variant.",
+          "explain": "Name the unavailable color and size, then offer to check an alternative before promising it.",
           "src": [
             {
               "id": "studio",

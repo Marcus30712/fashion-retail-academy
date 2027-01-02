@@ -479,7 +479,7 @@
             "$34"
           ],
           "answer": 2,
-          "explain": "Subtract the $6 fee from $40.",
+          "explain": "$40 − $6 = $34 after the fee, before any other expenses.",
           "src": [
             {
               "id": "studio",

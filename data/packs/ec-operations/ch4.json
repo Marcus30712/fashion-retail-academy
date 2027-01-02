@@ -107,7 +107,7 @@
             "9"
           ],
           "answer": 1,
-          "explain": "Remove four excluded units from ten.",
+          "explain": "10 − 4 = 6 units available after exclusions.",
           "src": [
             {
               "id": "studio",

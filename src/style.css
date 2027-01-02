@@ -835,3 +835,7 @@ body:has(.academy-tour[open]) { overflow:hidden; }
 .topic-review section {margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
 .topic-review h3 {margin:0}
 .focus-pick,.topic-review,.recall-change {overflow-wrap:anywhere}
+
+.course-check .modal-actions { flex-direction: column; }
+.course-check .modal-actions .btn { flex: none; white-space: normal; height: auto; }
+.course-check section + section { border-top: 1px solid currentColor; padding-top: 1rem; }

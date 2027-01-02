@@ -271,7 +271,7 @@
             "$270"
           ],
           "answer": 1,
-          "explain": "Multiply twelve additional orders by $15.",
+          "explain": "12 extra orders × $15 = $180 before pilot costs.",
           "src": [
             {
               "id": "studio",
@@ -315,7 +315,7 @@
             "$30"
           ],
           "answer": 2,
-          "explain": "Subtract $120 and $30 from $180.",
+          "explain": "$180 − $120 − $30 = $30 left after both costs.",
           "src": [
             {
               "id": "studio",

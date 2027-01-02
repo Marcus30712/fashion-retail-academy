@@ -28,6 +28,8 @@ export const extra = [
 
 export function evaluate(row,raw) {
   const [title,formula,example,fn,tip,,unit=""] = row;
+  if(title==="Break-even units" && /^-?\d{1,8}([.,]\d{1,2})?$/.test(raw[1]) && Number(String(raw[1]).replace(",","."))<=0)
+    return {error:"No sales volume covers positive fixed costs when unit contribution is zero or negative."};
   if(raw.length!==example.length || raw.some((v,i)=>!(i===0&&["ROI","Operating margin","CLV","GMROI"].includes(title)?
     /^-?\d{1,8}([.,]\d{1,2})?$/:/^\d{1,8}([.,]\d{1,2})?$/).test(v)))
     return {error:"Enter an amount with up to eight digits and two decimals. Omit thousands separators."};
