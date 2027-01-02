@@ -790,3 +790,9 @@ body:has(.academy-tour[open]) { overflow:hidden; }
 .course-group[open] > summary span { display: none; }
 .course-group .pack-list { padding: 0 8px 10px; }
 .course-group .picker-bar { width: 100%; height: 6px; margin: 8px 0 4px; }
+
+.map-group > summary { color: var(--accent-ink); font-size: 1.06rem; }
+.roadmap summary span { display: block; font-size: .9rem; font-weight: 500; color: var(--ink-2); margin-top: 5px; }
+.map-course { margin-inline-start: 10px; }
+.map-course summary[aria-current] { background: var(--accent-soft); padding-inline: 10px; border-radius: 12px; }
+.map-bar { width: 100%; height: 6px; margin: 9px 0; }

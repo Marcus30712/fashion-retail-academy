@@ -594,11 +594,12 @@ def test_academy_path(open_page):
         page = open_page(url).page
         page.locator("#welcome-start").click()
         page.locator("#pack-chip").click()
-        expect(page.locator(".roadmap details")).to_have_count(7)
-        expect(page.locator(".module")).to_have_count(48)
-        expect(page.locator(".module p")).to_have_count(144)
-        page.locator(".roadmap summary").first.click()
-        expect(page.locator(".module button")).to_have_count(48)
+        expect(page.locator(".roadmap [data-track=core] details")).to_have_count(7)
+        expect(page.locator(".roadmap [data-track=core] .module")).to_have_count(48)
+        expect(page.locator(".roadmap [data-track=core] .module p")).to_have_count(144)
+        page.locator(".roadmap [data-track=core] > summary").click()
+        page.locator(".roadmap [data-track=core] .map-course > summary").first.click()
+        expect(page.locator(".roadmap [data-track=core] .module button")).to_have_count(48)
         page.locator(".module button").first.click()
         for lid in ("1-1", "1-2", "1-3"):
             home_ready(page)
@@ -669,7 +670,8 @@ def test_affordable_start(open_page):
         page = open_page(url).page
         page.locator("#welcome-start").click()
         page.locator("#pack-chip").click()
-        page.locator(".roadmap summary").nth(1).click()
+        page.locator(".roadmap [data-track=core] > summary").click()
+        page.locator(".roadmap [data-track=core] .map-course > summary").nth(1).click()
         page.locator(".module button").nth(7).click()
         home_ready(page)
         expect(page.locator(".now-ch")).to_contain_text("Module 8")
@@ -691,7 +693,8 @@ def test_management_start(open_page):
         page = open_page(url).page
         page.locator("#welcome-start").click()
         page.locator("#pack-chip").click()
-        page.locator(".roadmap summary").nth(2).click()
+        page.locator(".roadmap [data-track=core] > summary").click()
+        page.locator(".roadmap [data-track=core] .map-course > summary").nth(2).click()
         page.locator(".module button").nth(15).click()
         home_ready(page)
         expect(page.locator(".now-ch")).to_contain_text("Module 16")
@@ -714,7 +717,8 @@ def test_premium_start(open_page):
         page = open_page(url).page
         page.locator("#welcome-start").click()
         page.locator("#pack-chip").click()
-        page.locator(".roadmap summary").nth(3).click()
+        page.locator(".roadmap [data-track=core] > summary").click()
+        page.locator(".roadmap [data-track=core] .map-course > summary").nth(3).click()
         page.locator(".module button").nth(23).click()
         home_ready(page)
         expect(page.locator(".now-ch")).to_contain_text("Module 24")
@@ -737,7 +741,8 @@ def test_luxury_start(open_page):
         page = open_page(url).page
         page.locator("#welcome-start").click()
         page.locator("#pack-chip").click()
-        page.locator(".roadmap summary").nth(4).click()
+        page.locator(".roadmap [data-track=core] > summary").click()
+        page.locator(".roadmap [data-track=core] .map-course > summary").nth(4).click()
         page.locator(".module button").nth(29).click()
         home_ready(page)
         expect(page.locator(".now-ch")).to_contain_text("Module 30")
@@ -760,7 +765,8 @@ def test_strategy_start(open_page):
         page = open_page(url).page
         page.locator("#welcome-start").click()
         page.locator("#pack-chip").click()
-        page.locator(".roadmap summary").nth(5).click()
+        page.locator(".roadmap [data-track=core] > summary").click()
+        page.locator(".roadmap [data-track=core] .map-course > summary").nth(5).click()
         page.locator(".module button").nth(35).click()
         home_ready(page)
         expect(page.locator(".now-ch")).to_contain_text("Module 36")
@@ -783,7 +789,8 @@ def test_simulation_start(open_page):
         page = open_page(url).page
         page.locator("#welcome-start").click()
         page.locator("#pack-chip").click()
-        page.locator(".roadmap summary").nth(6).click()
+        page.locator(".roadmap [data-track=core] > summary").click()
+        page.locator(".roadmap [data-track=core] .map-course > summary").nth(6).click()
         page.locator(".module button").nth(43).click()
         home_ready(page)
         expect(page.locator(".now-ch")).to_contain_text("Module 44")
@@ -1814,3 +1821,40 @@ def test_commerce_course_switch(open_page):
         for slug in ("ec-foundations", "ec-operations"):
             assert after["packs"][slug]["completed_lessons"] == saved["packs"][slug]["completed_lessons"]
         assert after["packs"]["ec-growth"]["completed_lessons"] == ["EC13.1"]
+
+
+def test_integrated_curriculum(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.set_viewport_size({"width":320, "height":640})
+        page.locator("#welcome-start").click()
+        page.evaluate("""() => {
+          const app = window.__app;
+          const packs = {...app.save.packs};
+          for (const [id, lid] of [["ec-growth","EC13.1"],["store-floor","1-1"]])
+            packs[id] = {...app.progress(id), completed_lessons:[lid]};
+          app.commit({...app.save,packs});
+        }""")
+        page.locator("#pack-chip").click()
+        roadmap = page.locator(".roadmap")
+        expect(roadmap).to_contain_text("11 courses · 204 lessons available")
+        expect(roadmap).to_contain_text("66 modules + 5 chapters")
+        for key, courses, modules, lessons in [("core",7,48,144), ("digital",3,18,54), ("bonus",1,5,6)]:
+            group = roadmap.locator(f'[data-track="{key}"]')
+            expect(group.locator(".map-course")).to_have_count(courses)
+            expect(group.locator(".module")).to_have_count(modules)
+            expect(group.locator(".module p")).to_have_count(lessons)
+            expect(group.locator(".map-bar")).to_have_attribute("aria-valuenow", "0" if key == "core" else "1")
+        roadmap.locator("[data-track=digital] > summary").click()
+        course = roadmap.locator("[data-course=ec-growth]")
+        course.locator("summary").click()
+        fits(page, "Digital curriculum")
+        course.locator("button").nth(3).click()
+        expect(page.locator("#pack-chip")).to_contain_text("Digital Marketing")
+        expect(page.locator('[data-chapter="4"][open]')).to_contain_text("EC16")
+        page.locator("#pack-chip").click()
+        expect(page.locator(".map-course summary[aria-current]")).to_contain_text("Digital Marketing")
+        page.locator("#dashboard").click()
+        expect(page.locator(".track-progress")).to_contain_text("All courses · 2/204")
+        expect(page.locator(".track-progress")).to_contain_text("Digital Commerce · 1/54")
+        expect(page.locator(".academy-bar").first).to_have_attribute("aria-valuenow", "0")

@@ -1,3 +1,4 @@
+import { catalog } from "../pack/catalog.js";
 import { personal } from "./personal.js";
 import { calendar } from "./calendar.js";
 import { el, mount, bar } from "./dom.js";
@@ -121,6 +122,7 @@ export function render(root, app, { back = "chooser", glossary: showTerms = fals
   if (showTerms) return glossary(main, app);
   const { rows, count, total, graduated } = academyProgress(app.save);
   const { areas, practice, subjects } = learningReport(app.save);
+  const report = catalog(app.index, app.save);
   const next = rows.find(r => r.next);
   const open = row => {
     app.commit({ ...app.save, currentPack: row.id });
@@ -136,6 +138,12 @@ export function render(root, app, { back = "chooser", glossary: showTerms = fals
       el("p", null, graduated ? "You finished every core lesson. Choose one decision from your final challenge and explain its impact." : coaching[next.number - 1]),
       graduated ? button("Graduation certificate", () => certificate(main, app, null, back), "graduate", true)
         : button("Continue · " + next.next.id + " " + next.next.title, () => open(next), "continue-course", true)),
+    el("section", { class: "panel track-progress" },
+      el("h2", null, "All courses · " + report.done + "/" + report.total),
+      report.groups.map(g => el("div", null,
+        el("p", null, g.label + " · " + g.done + "/" + g.total),
+        bar(g.done, g.total, "map-bar", g.label))),
+      el("small", null, "Only Core Academy lessons count toward graduation.")),
     personal(app,practice[0]),
     calendar(app, total-count),
     insights(app, areas, practice),
@@ -144,7 +152,7 @@ export function render(root, app, { back = "chooser", glossary: showTerms = fals
       el("small",null,"Lowest first. Only completed lessons with recorded scores count."),
       subjects.map(s => el("section",{class:"study"}, el("strong",null, s.number + " · " + s.title),
         accuracy(s.correct,s.total,s.title)))) : null,
-    el("small", null, "Bonus lessons and challenge replays are separate. Finish a level to unlock its certificate."),
+    el("small", null, "Finish a core level to unlock its certificate."),
     ...rows.map((row, i) => el("section", { class: "panel academy-level" },
       el("small", null, "LEVEL " + row.number + " · " + row.count + " / " + row.total),
       el("h2", null, row.name), bar(row.count, row.total, "academy-bar", row.name),
