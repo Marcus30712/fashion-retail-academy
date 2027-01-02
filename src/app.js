@@ -81,6 +81,10 @@ function createApp(cfg, index, loaded) {
       const saved = storage && store(storage, next, saveKey(cfg));
       if (!saved && (storage || requireStorage)) toast(t`저장하지 못했어요. 저장 공간을 확인해 주세요.`, "bad");
       if (!saved && requireStorage) return false;
+      if (app.forward && app.forward.save !== next) {
+        app.forward = null;
+        root.querySelector(".page-forward")?.remove();
+      }
       app.save = next;
       persist();
       return true;
@@ -112,7 +116,8 @@ function createApp(cfg, index, loaded) {
     },
     // Keep one live screen so a mistaken exit can be undone without replaying rewards.
     back(name, params) {
-      const previous = { nodes: [...root.childNodes], screen: app.screen, y: window.scrollY, save: app.save };
+      root.querySelector(".page-forward")?.remove();
+      const previous = { focus:document.activeElement, nodes: [...root.childNodes], screen: app.screen, y: window.scrollY, save: app.save };
       const restore = app.returnPoint;
       if (restore?.screen==="advanced" && name==="advanced" && !params?.section)
         params={...params,filter:restore.filter};
@@ -122,11 +127,18 @@ function createApp(cfg, index, loaded) {
         if (tools) tools.open = restore.tools;
         if (restore.chapters) for (const chapter of root.querySelectorAll("details.chapter"))
           chapter.open=restore.chapters.includes(chapter.dataset.chapter);
+        if (restore.goal) root.querySelector(".lesson-goal")?.setAttribute("open","");
+        if (restore.focusId) document.getElementById(restore.focusId)?.focus({preventScroll:true});
         window.scrollTo(0, restore.y);
         app.returnPoint = null;
       }
       previous.returnPoint = restore;
-      if (app.retail) app.forward = previous;
+      if (app.retail && previous.save === app.save) {
+        app.forward = previous;
+        const host=root.querySelector(".home-screen > .top, .practice-screen .practice-title, .academy-screen > .top") || root.querySelector("main");
+        host?.append(el("button",{type:"button",class:"page-forward",onclick:()=>app.restoreForward(),
+          "aria-label":"Forward"},"Forward →"));
+      }
     },
     restoreForward() {
       const page = app.forward;
@@ -135,6 +147,7 @@ function createApp(cfg, index, loaded) {
       app.screen = page.screen;
       app.returnPoint = page.returnPoint;
       root.replaceChildren(...page.nodes);
+      if (root.contains(page.focus)) page.focus.focus({preventScroll:true});
       window.scrollTo(0, page.y);
     },
     show(name, params = {}) {
@@ -143,6 +156,8 @@ function createApp(cfg, index, loaded) {
         app.returnPoint = { screen: app.screen, pack: app.pack()?.id, y: window.scrollY,
           filter: {query:root.querySelector("#practice-search")?.value,category:root.querySelector("#practice-category")?.value},
           chapters: [...root.querySelectorAll("details.chapter[open]")].map(c=>c.dataset.chapter),
+          focusId: root.contains(document.activeElement) ? document.activeElement.id : "",
+          goal: Boolean(root.querySelector(".lesson-goal[open]")),
           tools: Boolean(root.querySelector(".home-extra[open]")) };
       }
       let screen = SCREENS[name] ? name : "home";

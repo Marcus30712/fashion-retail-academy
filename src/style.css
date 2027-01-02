@@ -43,7 +43,7 @@
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body {
   margin: 0; min-height: 100dvh; background: var(--paper); color: var(--ink);
-  font-family: var(--sans); font-size: 17px; line-height: 1.6;
+  font-family: var(--sans); font-size: 1.0625rem; line-height: 1.6;
   word-break: keep-all; overflow-wrap: anywhere; -webkit-tap-highlight-color: transparent;
 }
 #app { max-width: var(--maxw); margin: 0 auto; min-height: 100dvh; overflow-x: clip; }
@@ -850,3 +850,49 @@ body:has(.academy-tour[open]) { overflow:hidden; }
 }
 .buying-lab fieldset label { display:grid; grid-template-columns:auto 1fr; min-height:44px; }
 .buying-lab fieldset input { width:20px; height:20px; }
+
+/* Keep the course action above the tools on compact displays. */
+.home-screen .now-panel .lina-present { float:right; width:27%; margin:0 0 0 8px; }
+.home-screen .lesson-goal { clear:both; }
+.lesson-goal summary { color:#f9edd5; font-weight:700; cursor:pointer; }
+.home-screen .tools-body .status { margin:0; }
+.home-screen .tools-body .stats-row { flex-wrap:wrap; }
+.home-screen .pack-chip b { white-space:normal; text-align:left; }
+.page-forward {
+  margin-inline-start:auto; background:var(--accent-soft); color:var(--accent-ink);
+  border:1px solid var(--line); border-radius:12px; min-height:44px;
+  font-size:.92rem; padding:6px 10px; font-weight:700; flex:none;
+}
+.practice-title:has(.page-forward), .home-screen > .top:has(.page-forward) { flex-wrap:wrap; }
+.with-tabs :is(.academy-name,.practice-title h1), :is(.settings-screen,.awards-screen) main > h1 {
+  font:700 1.55rem/1.2 Georgia,serif; letter-spacing:-.02em;
+}
+.screen summary:not(.inline-term) { min-height:44px; padding-block:10px; cursor:pointer; }
+.screen :is(button,summary,input,select,textarea) { scroll-margin-block:8px; }
+.tab { min-width:0; min-height:44px; line-height:1.15; padding:4px 2px; }
+.tab.on { box-shadow:inset 0 3px var(--accent-ink); }
+@media (max-width:360px) {
+  .screen.with-tabs { padding-inline:12px; }
+  .practice-filters { grid-template-columns:minmax(0,1fr); }
+  .home-screen .now-panel { padding:14px; }
+  .home-screen .now-panel .now-title { font-size:1.4rem; }
+  .home-screen .study-time { margin-bottom:0; }
+}
+#app { container-type:inline-size; }
+.course-progress b { white-space:nowrap; }
+.settings-screen .seg-btn { flex-basis:max-content; }
+.home-screen .lesson-goal summary { min-height:44px; }
+@container (max-width:19.9rem) {
+  .screen.with-tabs { --tab-h:max(108px,3.8rem); }
+  .tabbar { display:grid; grid-template-columns:1fr 1fr; }
+  .tab { max-width:none; flex-direction:row; font-size:.74rem; }
+  .with-tabs :is(button,summary,input,select) { scroll-margin-bottom:calc(var(--tab-h) - 48px); }
+  .home-screen .now-panel .lina { float:none; margin:0 auto 10px; }
+  .home-screen .course-progress { display:grid; grid-template-columns:auto max-content; }
+  .home-screen .course-bar { grid-area:2/1/3/3; }
+  .home-screen .now-ch { letter-spacing:0; text-transform:none; }
+  .practice-filters,.academy-tools { grid-template-columns:minmax(0,1fr); }
+  .practice-link { flex-wrap:wrap; }
+  .practice-link strong { flex-basis:65%; }
+  .practice-link small { max-width:100%; }
+}

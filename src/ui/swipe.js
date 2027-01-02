@@ -31,7 +31,7 @@ export function installPageTurns(root, app) {
       if (page) app.restoreForward();
       else button.click();
     };
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return done();
+    if (!sheet.isConnected || matchMedia("(prefers-reduced-motion: reduce)").matches) return done();
     const animation = sheet.animate([
       { transform: sheet.style.transform },
       { transform: `translateX(${commit ? 0 : -width * direction}px)` }
@@ -46,7 +46,7 @@ export function installPageTurns(root, app) {
     if (drag) finish();
     if (e.touches.length !== 1 || sheet.isConnected || blocked()) return;
     const { clientX: x, clientY: y } = e.touches[0];
-    if ((x > 36 && x < innerWidth - 36) || e.target.closest("input, textarea, select, [contenteditable], [role=slider]")) return;
+    if (x < 12 || x > innerWidth - 12 || (x > 36 && x < innerWidth - 36) || e.target.closest("input, textarea, select, [contenteditable], [role=slider], .tabbar, .page-forward")) return;
     const direction = x <= 36 ? 1 : -1;
     const page = direction < 0 ? app.forward : null;
     const button = root.querySelector(actions);
@@ -66,7 +66,7 @@ export function installPageTurns(root, app) {
       sheet.classList.toggle("forward", drag.direction < 0);
       sheet.textContent = drag.direction < 0 ? "→" : "←";
       sheet.style.setProperty("--finger", drag.y + "px");
-      document.body.append(sheet);
+      if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.body.append(sheet);
     }
     e.preventDefault();
     drag.distance = Math.max(0, dx);

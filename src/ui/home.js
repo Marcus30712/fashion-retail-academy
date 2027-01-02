@@ -43,13 +43,15 @@ function nowPanel(app, pack, curId) {
   const l = ch.lessons.find((x) => x.id === curId);
   return el("section", { class: "panel now-panel" }, head,
     hasLina(pack.id) ? [
-      lina("wave", app.save),
+      lina(count ? "present" : "wave", app.save),
       !app.retail && el("p", { class: "lina-intro" }, count ? t`리나와 이어서 학습해요` : t`안녕하세요, 리나예요!`),
     ] : null,
     el("p", { class: "now-ch" }, moduleOffset(pack.id) ? t`모듈 ${ch.id + moduleOffset(pack.id)} · ${ch.title}` : t`${ch.id}장 · ${ch.title}`),
     el("p", { class: "now-title" }, l.title),
     app.retail ? el("small", { class: "study-time" }, "About " + studyMinutes(l) + " min · " + l.itemCount + " questions" + (l.speakCount ? " + speaking" : "")) : null,
-    l.goal ? el("p", { class: "muted" }, l.goal) : null,
+    l.goal && (app.retail
+      ? el("details",{class:"lesson-goal"},el("summary",null,"Lesson goal"),el("p",{class:"muted"},l.goal))
+      : el("p",{class:"muted"},l.goal)),
     el("button", { type: "button", class: "btn primary wide", id: "now-start", onclick: () => app.show("lesson", { lessonId: curId }) },
       icon("play"), prog.completed_lessons.length ? t`이어서 하기` : t`첫 레슨 시작`));
 }
@@ -171,15 +173,16 @@ function learningTools(app, pack) {
     el("details", {class:"home-extra"},
       el("summary",null,"Study tools & progress"),
       el("div", {class:"study tools-body"},
+        statusBar(app.save,app.today()),
         action("Search & bookmarks", () => app.show("library"), "library-open"),
         el("div", {class:"academy-tools"},
           action("My progress", () => app.show("academy", {back:"home"}), "dashboard"),
           action("Glossary", glossary, "glossary")),
-        action("Mistake notebook", () => app.show("mistakes")),
+        action("Mistake notebook", () => app.show("mistakes"),"open-notebook"),
         queue.length > speaking ? el("small", {class:"muted"}, "Upcoming speaking cards · " + (queue.length-speaking)) : null,
         el("details",null,el("summary",null,"Daily quests"), questPanel(app)),
         el("details",null,el("summary",null,"Lina’s next step & daily tip"),
-          el("section",{class:"panel daily"}, lina("present"),
+          el("section",{class:"panel daily"}, lina(missed.length ? "think" : practice && !speaking ? "measure" : "present"),
             el("p",null, missed.length ? "Revisit " + missed[0].topic + " in your mistake notebook."
               : speaking ? "Practice today’s speaking cards before your next lesson."
               : practice ? "Try a short Retail Math exercise." : "Compare Retail and Wholesale in the glossary."),
@@ -195,7 +198,7 @@ export function render(root, app) {
   mount(root, el("div", { class: "screen home-screen with-tabs" },
     app.retail ? el("h1", { class: "academy-name" }, app.cfg.shortName) : null,
     header(app, pack),
-    statusBar(app.save, app.today()),
+    !app.retail && statusBar(app.save, app.today()),
     el("main", null,
       !app.retail && el("h1", { class: "sr" }, t`학습 길`),
       nowPanel(app, pack, curId),

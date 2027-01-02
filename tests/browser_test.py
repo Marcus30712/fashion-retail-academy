@@ -2223,3 +2223,49 @@ def test_achievement_report(open_page):
         expect(page.locator(".award")).to_contain_text("No accreditation")
         fits(page,"digital certificate")
         assert save_of(page)==before
+
+
+def test_mobile_zoom_and_forward(open_page):
+    with dev_server(os.path.join(ROOT, "data", "packs")) as url:
+        page = open_page(url).page
+        page.set_viewport_size({"width":320, "height":640})
+        page.emulate_media(reduced_motion="reduce")
+        page.locator("#welcome-start").click()
+        home_ready(page)
+        before = save_of(page)
+        assert page.locator("#now-start").bounding_box()["y"] + 50 <= page.locator(".tabbar").bounding_box()["y"]
+        page.locator(".lesson-goal summary").focus()
+        page.keyboard.press("Enter")
+        page.locator("#pack-chip").click()
+        page.locator(".chooser-screen .icon-btn").first.click()
+        expect(page.locator("#pack-chip")).to_be_focused()
+        expect(page.locator(".lesson-goal")).to_have_attribute("open","")
+        page.locator(".page-forward").focus()
+        page.keyboard.press("Enter")
+        expect(page.locator(".chooser-screen")).to_be_visible()
+        def turn(x):
+            page.evaluate("""x => {
+              for (const [type,pos] of [["touchstart",x],["touchmove",x+110],["touchend",0]]) {
+                const point=new Touch({identifier:1,target:document.body,clientX:pos,clientY:240});
+                document.body.dispatchEvent(new TouchEvent(type,{touches:pos?[point]:[],bubbles:true,cancelable:true}));
+                if(document.querySelector(".page-turn")) throw Error("Motion should be disabled");
+              }
+            }""", x)
+
+        turn(4)
+        expect(page.locator(".chooser-screen")).to_be_visible()
+        turn(20)
+        home_ready(page)
+        page.locator(".page-forward").click()
+        page.locator('[data-go="home"]').click()
+        page.evaluate("document.documentElement.style.fontSize='200%'")
+        for tab in ["home","advanced","badges","settings"]:
+            page.locator(f'[data-go="{tab}"]').click()
+            expect(page.locator(".tab[aria-current=page]")).to_have_count(1)
+            expect(page.locator("h1").first).to_be_visible()
+            assert page.evaluate("""() => [...document.querySelectorAll('.tab span, .tab svg')].every(e=>{
+                const r=e.getBoundingClientRect(), nav=e.closest('nav').getBoundingClientRect();
+                return r.top>=nav.top && r.bottom<=innerHeight && r.right<=innerWidth;
+            })"""),tab
+            fits(page,tab)
+        assert save_of(page)==before
